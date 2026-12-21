@@ -1,7 +1,7 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Morioka2024	DUL15	391.0	DUL15	hba1c (change)		plasma	NR	hba1c_change_DUL15	0.0	week	8.68									percent	percent	dimensionless
-Morioka2024	DUL15	391.0	DUL15	hba1c (change)		plasma	NR	hba1c_change_DUL15	8.0	week	7.33									percent	percent	dimensionless
-Morioka2024	DUL15	391.0	DUL15	hba1c (change)		plasma	NR	hba1c_change_DUL15	16.0	week	7.04				0.73813152978968	0.03732891596928				percent	percent	dimensionless
-Morioka2024	DUL15	391.0	DUL15	hba1c (change)		plasma	NR	hba1c_change_DUL15	26.0	week	7.1499999999999995				0.873807542525414	0.04419034685803				percent	percent	dimensionless
-Morioka2024	DUL15	391.0	DUL15	hba1c (change)		plasma	NR	hba1c_change_DUL15	38.0	week	7.21				0.941811608309036	0.0476294602880301				percent	percent	dimensionless
-Morioka2024	DUL15	391.0	DUL15	hba1c (change)		plasma	NR	hba1c_change_DUL15	52.0	week	7.18				0.940820288925862	0.04757932711195				percent	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Morioka2024	DUL15		391	dimensionless	DUL15	hba1c	sample mean			plasma	NR	hba1c_DUL15	0.0	week		percent	8.68			percent		percent					percent		dimensionless		Mean baseline HbA1c of the analysed arm (caption of Figure 1: 8.68 % dulaglutide 1.5 mg, 8.69 % dulaglutide 0.75 mg).
+Morioka2024	DUL15		391	dimensionless	DUL15	hba1c	sample mean			plasma	NR	hba1c_DUL15	8.0	week		percent	7.33			percent		percent					percent		dimensionless		Computed by the curator: baseline 8.68 % (caption) plus the LS mean change of the figure; no spread.
+Morioka2024	DUL15		391	dimensionless	DUL15	hba1c	sample mean			plasma	NR	hba1c_DUL15	16.0	week		percent	7.04			percent		percent					percent		dimensionless		Computed by the curator: baseline 8.68 % (caption) plus the LS mean change of the figure; no spread.
+Morioka2024	DUL15		391	dimensionless	DUL15	hba1c	sample mean			plasma	NR	hba1c_DUL15	26.0	week		percent	7.15			percent		percent					percent		dimensionless		Computed by the curator: baseline 8.68 % (caption) plus the LS mean change of the figure; no spread.
+Morioka2024	DUL15		391	dimensionless	DUL15	hba1c	sample mean			plasma	NR	hba1c_DUL15	38.0	week		percent	7.21			percent		percent					percent		dimensionless		Computed by the curator: baseline 8.68 % (caption) plus the LS mean change of the figure; no spread.
+Morioka2024	DUL15		391	dimensionless	DUL15	hba1c	sample mean			plasma	NR	hba1c_DUL15	52.0	week		percent	7.18			percent		percent					percent		dimensionless		Computed by the curator: baseline 8.68 % (caption) plus the LS mean change of the figure; no spread.

@@ -29,7 +29,7 @@ class FDAGBCN(DulaglutideSimulationExperiment):
     """Simulation experiment of FDA_GBCN (FDA review of BLA 125469, Fig. 34).
 
     A single dose of 1.5 mg dulaglutide SC into the abdomen, the upper arm and
-    the thigh of 45 healthy subjects in a crossover (29 M / 16 F, 84.5 kg, BMI
+    the thigh of 45 healthy subjects in a crossover (29 M / 16 F, 84.5 kg, BODYWEIGHT__BMI
     28.7). The model has no parameter of the injection site: the three sites
     are the same simulation (relative bioavailability arm/abdomen 96.6 %,
     thigh/abdomen 99.0 %, Cmax of the thigh 11 % lower, Tab. 11).
@@ -73,7 +73,7 @@ class FDAGBCN(DulaglutideSimulationExperiment):
                 end=16 * 24,
                 preinit_changes={
                     **self.default_changes(),
-                    # healthy subjects, height from body weight and BMI
+                    # healthy subjects, height from body weight and BODYWEIGHT__BMI
                     **self.baseline_changes(self.bodyweight),
                     "HEIGHT": Q(100 * (self.bodyweight / self.bmi) ** 0.5, "cm"),
                     # dose
@@ -101,7 +101,7 @@ class FDAGBCN(DulaglutideSimulationExperiment):
                     self,
                     task=f"task_dul_{group}",
                     xid="time",
-                    yid="[Cvep_dul]",
+                    yid="Carm_dul",
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.PLASMA,
@@ -132,7 +132,7 @@ class FDAGBCN(DulaglutideSimulationExperiment):
         plots[0].add_data(
             task="task_dul_abdomen",
             xid="time",
-            yid="[Cvep_dul]",
+            yid="Carm_dul",
             label="all sites",
             color="black",
         )

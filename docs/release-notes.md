@@ -1,5 +1,164 @@
 # Release notes
 
+## Release notes for dulaglutide-model 0.9.0
+
+Made from pkdb_models c778e08d88 with pkpdsim 0.79.1.
+
+App: <https://matthiaskoenig.github.io/dulaglutide-model/dulaglutide_app.html>
+
+The changes since 0.8.0.
+
+### Core libraries
+
+pkpdsim 0.11.0 → 0.79.1 (latest 5 of 428):
+
+- A unit of a submodel which the flattening merges into another, and whose
+- **The reactions of a substance in the plasma of the blood** (`PlasmaReaction` of `pkpdsim.pbpk.plasma`).
+- **The saturable slow pool of a tissue.**
+- **The sublingual route** (`Route.sublingual`).
+- **The transdermal and the vaginal route, drug delivery devices.**
+
+sbmlsim 0.13.0 → 0.87.0 (latest 5 of 790):
+
+- `sbmlsim[reports]` renders HTML reports and `sbmlsim[pdf]` adds Typst PDF compilation.
+- `sbmlsim[io]` reads and writes netCDF and HDF5.
+- `sbmlsim[pk]` adds non-compartmental analysis with pkpdutils 2.1.1, `sbmlsim[sciml]` includes HDF5 weights and `sbmlsim[release]` adds Antimony export and release templates.
+- `sbmlsim[full]` includes all the features above.
+- Evaluate priors, whiten correlated priors and compute density estimates, clustering and interpolation envelopes in Rust.
+
+sbmlutils 0.17.0 → 0.30.1 (latest 5 of 95):
+
+- Open SBML Level 2 Versions 1 through 5 with `sbmlutils.native.open_document`.
+- The standard installation now requires sbmlsim-core 0.100.0 or later.
+- Run seven editable examples in the [browser scratchpad](https://matthiaskoenig.github.io/sbmlutils/#try-sbmlutils), including the Repressilator.
+- Use `model.plot()` to inspect reactions and validation findings in the terminal.
+- Build, parse and validate supported Level 3 models through Rust.
+
+### Libraries
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `markdown-it-py` | 4.2.0 | 4.4.0 |
+| `numpy` | 2.5.3 | 2.5.5 |
+| `pandas` | 3.0.6 | 3.1.2 |
+| `petab` | 0.9.0 | 0.11.0 |
+| `pillow` | 12.3.0 | 13.0.0 |
+| `pint` | 0.26.1 | 0.26.2 |
+| `pkpdsim` | 0.11.0 | 0.79.1 |
+| `pkpdutils` | 1.3.0 | 2.1.1 |
+| `pymetadata` | 0.8.1 | 0.10.0 |
+| `python-libsbml` | 5.21.2 | 5.22.0 |
+| `sbmlsim` | 0.13.0 | 0.87.0 |
+| `sbmlsim-core` | - | 0.100.0 |
+| `sbmlutils` | 0.17.0 | 0.30.1 |
+| `typst` | 0.15.0 | 0.15.2 |
+| `xarray` | 2026.9.0 | 2026.12.0 |
+
+59 other packages changed.
+
+<details>
+<summary>All changed packages</summary>
+
+| Package | Previous | New |
+| --- | --- | --- |
+| `antimony` | 3.1.3 | 3.3.0 |
+| `anyio` | - | 4.16.0 |
+| `backoff` | 2.2.1 | - |
+| `certifi` | 2026.10.19 | - |
+| `chardet` | 7.6.0 | - |
+| `charset-normalizer` | 3.5.2 | - |
+| `click` | 8.5.0 | 8.5.1 |
+| `cloudpickle` | 3.1.2 | 3.1.3 |
+| `colorbrewer` | 0.3 | - |
+| `colour` | 0.1.5 | - |
+| `cycler` | 0.12.1 | - |
+| `decorator` | 5.3.1 | - |
+| `deepmerge` | 3.0.1 | - |
+| `defusedxml` | - | 0.7.1 |
+| `dill` | 0.4.1 | - |
+| `et-xmlfile` | 2.0.0 | - |
+| `fonttools` | 4.66.1 | - |
+| `h11` | - | 0.16.0 |
+| `h5netcdf` | 1.8.1 | 1.9.0 |
+| `httpcore2` | - | 2.18.1 |
+| `httpx2` | - | 2.18.1 |
+| `httpx2-jsfetch` | - | 1.0 |
+| `igraph` | 1.0.0 | - |
+| `kiwisolver` | 1.5.1 | - |
+| `libroadrunner` | 2.11.0 | - |
+| `markdown` | 3.11 | 3.11.3 |
+| `markdown-it-py` | 4.2.0 | 4.4.0 |
+| `matplotlib` | 3.11.2 | - |
+| `multiprocess` | 0.70.19 | - |
+| `narwhals` | 2.26.0 | 2.29.0 |
+| `networkx` | 3.7 | - |
+| `numpy` | 2.5.3 | 2.5.5 |
+| `openpyxl` | 3.1.5 | - |
+| `packaging` | 26.3 | 26.4 |
+| `pandas` | 3.0.6 | 3.1.2 |
+| `petab` | 0.9.0 | 0.11.0 |
+| `pillow` | 12.3.0 | 13.0.0 |
+| `pint` | 0.26.1 | 0.26.2 |
+| `pkpdsim` | 0.11.0 | 0.79.1 |
+| `pkpdutils` | 1.3.0 | 2.1.1 |
+| `pkpdutils-core` | - | 0.8.0 |
+| `platformdirs` | 4.12.4 | 4.14.8 |
+| `py4cytoscape` | 1.13.0 | - |
+| `pydantic` | 2.14.1 | 2.14.4 |
+| `pydantic-core` | 2.50.1 | 2.50.5 |
+| `pymdown-extensions` | 12.1 | 13.1.2 |
+| `pymetadata` | 0.8.1 | 0.10.0 |
+| `pymetadata-core` | - | 0.5.0 |
+| `pyparsing` | 3.3.3 | - |
+| `python-dateutil` | 2.9.0.post0 | 4.0.0 |
+| `python-libsbml` | 5.21.2 | 5.22.0 |
+| `pyyaml` | 6.0.3 | 6.0.5 |
+| `requests` | 2.34.2 | - |
+| `salib` | 1.6.0 | - |
+| `sbml4humans` | - | 0.20.0 |
+| `sbmlmath` | 0.4.1 | 0.6.0 |
+| `sbmlode` | 0.3.0 | - |
+| `sbmlsim` | 0.13.0 | 0.87.0 |
+| `sbmlsim-core` | - | 0.100.0 |
+| `sbmlutils` | 0.17.0 | 0.30.1 |
+| `seaborn` | 0.13.2 | - |
+| `simrun` | - | 0.7.0 |
+| `six` | 1.17.0 | - |
+| `texttable` | 1.7.0 | - |
+| `threadpoolctl` | 3.7.0 | 3.8.0 |
+| `truststore` | - | 0.10.5 |
+| `typing-inspection` | 0.4.4 | 0.4.5 |
+| `typst` | 0.15.0 | 0.15.2 |
+| `tzdata` | 2026.5 | 2026.6 |
+| `urllib3` | 2.8.0 | - |
+| `xarray` | 2026.9.0 | 2026.12.0 |
+| `xmltodict` | 1.0.4 | - |
+| `zensical` | 0.0.70 | 0.1.3 |
+| `zensical-ui` | - | 0.0.43 |
+
+</details>
+
+### Data
+
+- Changed: `dulaglutide/Barrington2011`, `dulaglutide/Barrington2011a`, `dulaglutide/Blonde2015`, `dulaglutide/Chen2018`, `dulaglutide/Dungan2014`, `dulaglutide/Dungan2016`, `dulaglutide/FDAGBCM`, `dulaglutide/FDAGBCN`, `dulaglutide/FDAGBDO`, `dulaglutide/FDAGBDR`, `dulaglutide/Gao2024`, `dulaglutide/Gerstein2019`, `dulaglutide/Giorgino2015`, `dulaglutide/Grunberger2012`, `dulaglutide/Liu2025`, `dulaglutide/Morioka2024`, `dulaglutide/Nauck2014`, `dulaglutide/Pratley2018`, `dulaglutide/Terauchi2014`, `dulaglutide/Umpierrez2011`, `dulaglutide/Umpierrez2014`, `dulaglutide/Wang2019`, `dulaglutide/Weinstock2015`, `dulaglutide/Wysham2014`, `dulaglutide/Xu2022`, `dulaglutide/Zhang2023`
+
+### Analysis
+
+#### Models
+
+- `dulaglutide_body.xml`: added 5 species, 4 reactions, 236 parameters; removed 20 species, 29 reactions, 69 parameters; changed values `BW_ref` 75 → 73, `HEIGHT` 170 → 176, `Kp_dul` 0.0870081 → 0.0361633, `ftissue_dul` 0.0282682 → 0.00107156
+- `dulaglutide_body_flat.xml`: new, 40 species, 56 reactions, 358 parameters
+
+#### Experiments
+
+- Changed simulations, data: `DulaglutideParameterScan`
+- Changed simulations, data, figures: `Barrington2011`, `Barrington2011a`, `Blonde2015`, `Chen2018`, `DoseDependencyExperiment`, `Dungan2014`, `Dungan2016`, `FDAGBCM`, `FDAGBCN`, `FDAGBDO`, `FDAGBDR`, `Gao2024`, `Gerstein2019`, `Giorgino2015`, `Grunberger2012`, `Liu2025`, `Morioka2024`, `Nauck2014`, `Pratley2018`, `Terauchi2014`, `Umpierrez2011`, `Umpierrez2014`, `Wang2019`, `Weinstock2015`, `Wysham2014`, `Xu2022`, `Zhang2023`
+
+#### Fits
+
+- `PD`: `PD_20261019_103700__c0378` → `PD_20261220_120731__b302b`, moved `BODYWEIGHT__EC50_SAT_glp1` none → 1.20727e-06, `BODYWEIGHT__Emax_SAT_glp1` none → 0.355323, `BODYWEIGHT__k_SAT_glp1` none → 1.655e-05, `EC50_SAT_glp1` 4.24725e-07 → none, `EC50_glp1_fpg` 3.40378e-07 → none, `Emax_SAT_glp1` 0.203822 → none, `Emax_glp1_fpg` 0.61412 → none, `HBA1C__EC50_glp1_fpg` none → 3.65834e-07, `HBA1C__Emax_glp1_fpg` none → 0.622034, `HBA1C__f_trial_fpg` none → 0.0427438, `HBA1C__k_fpg` none → 0.000266626, `HBA1C__k_hb_deg` none → 2.26406e-05, `f_trial_fpg` 0.0424122 → none, `k_SAT_glp1` 2.10877e-05 → none, `k_fpg` 0.0003105 → none, `k_hb_deg` 2.42752e-05 → none
+- `PK`: `PK_20261018_102441__faa2d` → `PK_20261220_120136__3212e`, moved `DULCAT_k` 0.00160903 → none, `Fsc_dul` 0.478929 → none, `Kp_dul` 0.0870081 → 0.0361633, `Ksc_dul` 0.000480963 → none, `LI__DULCAT_k` none → 0.000320022, `f_sc_dul` none → 0.471244, `ftissue_dul` 0.0282682 → 0.00107156, `ka_sc_dul` none → 0.0344979, `sigma_s__Carm_dul` none → 0.189711
+
 ## Release notes for dulaglutide-model 0.8.0
 
 Made from pkdb_models 3a0b49144b with pkpdsim 0.11.0.

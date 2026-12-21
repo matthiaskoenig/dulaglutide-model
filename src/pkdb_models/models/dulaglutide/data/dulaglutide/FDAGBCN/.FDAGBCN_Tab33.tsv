@@ -1,25 +1,25 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	mean	median	se	min	max	sd	cv	unit	comments
-FDAGBCN	all	43.0	DUL15	auc_end	dulaglutide	plasma	NR	336.0	hr	13200.0	NA	NA	NA	NA	NA	24.0	ng/ml*hr	geometric mean/abdomen
-FDAGBCN	all	43.0	DUL15	auc_end	dulaglutide	plasma	NR	168.0	hr	9410.0	NA	NA	NA	NA	NA	26.0	ng/ml*hr	geometric mean/abdomen
-FDAGBCN	all	43.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	15100.0	NA	NA	NA	NA	NA	24.0	ng/ml*hr	geometric mean/abdomen
-FDAGBCN	all	43.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	76.9	NA	NA	NA	NA	NA	30.0	ng/ml	geometric mean/abdomen
-FDAGBCN	all	43.0	DUL15	tmax	dulaglutide	plasma	NR	NA	NA	NA	48.0	NA	24.0	72.0	NA	NA	hr	abdomen
-FDAGBCN	all	43.0	DUL15	thalf	dulaglutide	plasma	NR	NA	NA	102.0	NA	NA	80.7	155.0	NA	NA	hr	geometric mean/abdomen
-FDAGBCN	all	43.0	DUL15	clearance	dulaglutide	plasma	NR	NA	NA	0.0996	NA	NA	NA	NA	NA	24.0	l/hr	geometric mean/abdomen
-FDAGBCN	all	43.0	DUL15	vd	dulaglutide	plasma	NR	NA	NA	14.6	NA	NA	NA	NA	NA	28.0	l	geometric mean/abdomen
-FDAGBCN	all	40.0	DUL15	auc_end	dulaglutide	plasma	NR	336.0	hr	13000.0	NA	NA	NA	NA	NA	24.0	ng/ml*hr	geometric mean/arm
-FDAGBCN	all	40.0	DUL15	auc_end	dulaglutide	plasma	NR	168.0	hr	9270.0	NA	NA	NA	NA	NA	24.0	ng/ml*hr	geometric mean/arm
-FDAGBCN	all	40.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	14800.0	NA	NA	NA	NA	NA	25.0	ng/ml*hr	geometric mean/arm
-FDAGBCN	all	40.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	76.1	NA	NA	NA	NA	NA	25.0	ng/ml	geometric mean/arm
-FDAGBCN	all	40.0	DUL15	tmax	dulaglutide	plasma	NR	NA	NA	NA	48.0	NA	12.0	72.0	NA	NA	hr	arm
-FDAGBCN	all	40.0	DUL15	thalf	dulaglutide	plasma	NR	NA	NA	103.0	NA	NA	75.0	146.0	NA	NA	hr	geometric mean/arm
-FDAGBCN	all	40.0	DUL15	clearance	dulaglutide	plasma	NR	NA	NA	0.101	NA	NA	NA	NA	NA	25.0	l/hr	geometric mean/arm
-FDAGBCN	all	40.0	DUL15	vd	dulaglutide	plasma	NR	NA	NA	15.0	NA	NA	NA	NA	NA	26.0	l	geometric mean/arm
-FDAGBCN	all	39.0	DUL15	auc_end	dulaglutide	plasma	NR	336.0	hr	12600.0	NA	NA	NA	NA	NA	21.0	ng/ml*hr	geometric mean/thigh
-FDAGBCN	all	39.0	DUL15	auc_end	dulaglutide	plasma	NR	168.0	hr	8660.0	NA	NA	NA	NA	NA	24.0	ng/ml*hr	geometric mean/thigh
-FDAGBCN	all	39.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	14600.0	NA	NA	NA	NA	NA	18.0	ng/ml*hr	geometric mean/thigh
-FDAGBCN	all	39.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	68.5	NA	NA	NA	NA	NA	27.0	ng/ml	geometric mean/thigh
-FDAGBCN	all	39.0	DUL15	tmax	dulaglutide	plasma	NR	NA	NA	NA	48.0	NA	12.0	120.0	NA	NA	hr	thigh
-FDAGBCN	all	39.0	DUL15	thalf	dulaglutide	plasma	NR	NA	NA	107.0	NA	NA	75.6	194.0	NA	NA	hr	geometric mean/thigh
-FDAGBCN	all	39.0	DUL15	clearance	dulaglutide	plasma	NR	NA	NA	0.101	NA	NA	NA	NA	NA	20.0	l/hr	geometric mean/thigh
-FDAGBCN	all	39.0	DUL15	vd	dulaglutide	plasma	NR	NA	NA	15.5	NA	NA	NA	NA	NA	25.0	l	geometric mean/thigh
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+FDAGBCN	all	NA	40	DUL15	auc_end	geometric mean	NA	dulaglutide	plasma	NR	auc_end_dulaglutide_plasma_DUL15_all_Tab33	168.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	9270.0	1.2669948273599922	0.24	ng/ml*hr	injection into the arm
+FDAGBCN	all	NA	43	DUL15	auc_end	geometric mean	NA	dulaglutide	plasma	NR	auc_end_dulaglutide_plasma_DUL15_all_Tab33	168.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	9410.0	1.2914426458898653	0.26	ng/ml*hr	injection into the abdominal wall
+FDAGBCN	all	NA	44	DUL15	auc_end	geometric mean	NA	dulaglutide	plasma	NR	auc_end_dulaglutide_plasma_DUL15_all_Tab33	168.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	8660.0	1.2669948273599922	0.24	ng/ml*hr	injection into the thigh
+FDAGBCN	all	NA	40	DUL15	auc_end	geometric mean	NA	dulaglutide	plasma	NR	auc_end_dulaglutide_plasma_DUL15_all_Tab33	336.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	13000.0	1.2669948273599922	0.24	ng/ml*hr	injection into the arm
+FDAGBCN	all	NA	43	DUL15	auc_end	geometric mean	NA	dulaglutide	plasma	NR	auc_end_dulaglutide_plasma_DUL15_all_Tab33	336.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	13200.0	1.2669948273599922	0.24	ng/ml*hr	injection into the abdominal wall
+FDAGBCN	all	NA	44	DUL15	auc_end	geometric mean	NA	dulaglutide	plasma	NR	auc_end_dulaglutide_plasma_DUL15_all_Tab33	336.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	12600.0	1.2308912077191412	0.21	ng/ml*hr	injection into the thigh
+FDAGBCN	all	NA	40	DUL15	auc_inf	geometric mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_all_Tab33	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	14800.0	1.2791818284939318	0.25	ng/ml*hr	injection into the arm
+FDAGBCN	all	NA	43	DUL15	auc_inf	geometric mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_all_Tab33	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	15100.0	1.2669948273599922	0.24	ng/ml*hr	injection into the abdominal wall
+FDAGBCN	all	NA	44	DUL15	auc_inf	geometric mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_all_Tab33	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	14600.0	1.1955030307519012	0.18	ng/ml*hr	injection into the thigh
+FDAGBCN	all	NA	40	DUL15	clearance	geometric mean	NA	dulaglutide	plasma	NR	clearance_dulaglutide_plasma_DUL15_all	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.101	1.2791818284939318	0.25	l/hr	injection into the arm
+FDAGBCN	all	NA	41	DUL15	clearance	geometric mean	NA	dulaglutide	plasma	NR	clearance_dulaglutide_plasma_DUL15_all	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.101	1.2190138356507818	0.2	l/hr	injection into the thigh
+FDAGBCN	all	NA	43	DUL15	clearance	geometric mean	NA	dulaglutide	plasma	NR	clearance_dulaglutide_plasma_DUL15_all	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.0996	1.2669948273599922	0.24	l/hr	injection into the abdominal wall
+FDAGBCN	all	NA	40	DUL15	cmax	geometric mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_all_Tab33	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	76.1	1.2791818284939318	0.25	ng/ml	injection into the arm
+FDAGBCN	all	NA	43	DUL15	cmax	geometric mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_all_Tab33	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	76.9	1.3411941572071522	0.3	ng/ml	injection into the abdominal wall
+FDAGBCN	all	NA	44	DUL15	cmax	geometric mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_all_Tab33	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	68.5	1.3037757977931919	0.27	ng/ml	injection into the thigh
+FDAGBCN	all	NA	40	DUL15	thalf	geometric mean	NA	dulaglutide	plasma	NR	thalf_dulaglutide_plasma_DUL15_all	NA	NA	NA	NA	NA	NA	NA	NA	75.0	146.0	103.0	NA	NA	hr	injection into the arm
+FDAGBCN	all	NA	41	DUL15	thalf	geometric mean	NA	dulaglutide	plasma	NR	thalf_dulaglutide_plasma_DUL15_all	NA	NA	NA	NA	NA	NA	NA	NA	75.6	194.0	107.0	NA	NA	hr	injection into the thigh
+FDAGBCN	all	NA	43	DUL15	thalf	geometric mean	NA	dulaglutide	plasma	NR	thalf_dulaglutide_plasma_DUL15_all	NA	NA	NA	NA	NA	NA	NA	NA	80.7	155.0	102.0	NA	NA	hr	injection into the abdominal wall
+FDAGBCN	all	NA	40	DUL15	tmax	sample mean	NA	dulaglutide	plasma	NR	tmax_dulaglutide_plasma_DUL15_all	NA	NA	NA	NA	48.0	NA	NA	NA	12.0	72.0	NA	NA	NA	hr	injection into the arm
+FDAGBCN	all	NA	43	DUL15	tmax	sample mean	NA	dulaglutide	plasma	NR	tmax_dulaglutide_plasma_DUL15_all	NA	NA	NA	NA	48.0	NA	NA	NA	24.0	72.0	NA	NA	NA	hr	injection into the abdominal wall
+FDAGBCN	all	NA	44	DUL15	tmax	sample mean	NA	dulaglutide	plasma	NR	tmax_dulaglutide_plasma_DUL15_all	NA	NA	NA	NA	48.0	NA	NA	NA	12.0	120.0	NA	NA	NA	hr	injection into the thigh
+FDAGBCN	all	NA	40	DUL15	vd	geometric mean	NA	dulaglutide	plasma	NR	vd_dulaglutide_plasma_DUL15_all	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	15.0	1.2914426458898653	0.26	l	injection into the arm
+FDAGBCN	all	NA	41	DUL15	vd	geometric mean	NA	dulaglutide	plasma	NR	vd_dulaglutide_plasma_DUL15_all	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	15.5	1.2791818284939318	0.25	l	injection into the thigh
+FDAGBCN	all	NA	43	DUL15	vd	geometric mean	NA	dulaglutide	plasma	NR	vd_dulaglutide_plasma_DUL15_all	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	14.6	1.3161797827200103	0.28	l	injection into the abdominal wall

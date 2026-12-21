@@ -1,8 +1,9 @@
 {
   "experiment_id": "Umpierrez2011",
-  "base_path": "/home/mkoenig/git/dulaglutide-model/src/pkdb_models/models/dulaglutide",
+  "engine": "core",
+  "base_path": "../../../src/pkdb_models/models/dulaglutide",
   "data_path": [
-    "/home/mkoenig/git/dulaglutide-model/src/pkdb_models/models/dulaglutide/data/dulaglutide"
+    "../../../src/pkdb_models/models/dulaglutide/data/dulaglutide"
   ],
   "models": {
     "model": {
@@ -11,36 +12,34 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/dulaglutide-model/src/pkdb_models/models/dulaglutide/models/output/models/dulaglutide_body.xml",
-        "path": "/home/mkoenig/git/dulaglutide-model/src/pkdb_models/models/dulaglutide/models/output/models/dulaglutide_body.xml",
+        "source": "../../../src/pkdb_models/models/dulaglutide/models/output/models/dulaglutide_body_flat.xml",
+        "path": "../../../src/pkdb_models/models/dulaglutide/models/output/models/dulaglutide_body_flat.xml",
         "content": null
       },
       "base_path": null,
       "changes": {},
       "selections": [
-        "Abody_dul",
-        "Acat_dul",
-        "Asc_deg_dul",
+        "Aloss_sc_dul",
+        "Asc_dul",
+        "BODYWEIGHT__BW0",
+        "BODYWEIGHT__BW_change",
+        "BODYWEIGHT__BW_ratio",
+        "BODYWEIGHT__FAT",
+        "BODYWEIGHT__LBW0",
+        "BODYWEIGHT__SAT",
         "BW",
-        "BW0",
-        "BW_change",
-        "BW_ratio",
-        "FAT",
+        "Carm_dul",
+        "HBA1C__fpg0",
+        "HBA1C__fpg_change",
+        "HBA1C__fpg_ratio",
+        "HBA1C__hba1c",
+        "HBA1C__hba1c0",
+        "HBA1C__hba1c_change",
+        "HBA1C__hba1c_ratio",
         "IVDOSE_dul",
-        "LBW0",
         "Ri_dul",
-        "SAT",
-        "SCDEPOT_dul",
         "SCDOSE_dul",
-        "[Cvep_dul]",
-        "[fpg]",
-        "fpg0",
-        "fpg_change",
-        "fpg_ratio",
-        "hba1c",
-        "hba1c0",
-        "hba1c_change",
-        "hba1c_ratio",
+        "[HBA1C__fpg]",
         "time"
       ],
       "parameters": {}
@@ -84,15 +83,15 @@
       "start": 0.0,
       "end": 2688,
       "preinit_changes": {
-        "BW0": {
+        "BODYWEIGHT__BW0": {
           "value": 94.7,
           "unit": "kilogram"
         },
-        "hba1c0": {
+        "HBA1C__hba1c0": {
           "value": 8.05,
           "unit": "percent"
         },
-        "fpg0": {
+        "HBA1C__fpg0": {
           "value": 9.196000000000002,
           "unit": "millimolar"
         },
@@ -238,15 +237,15 @@
       "start": 0.0,
       "end": 2688,
       "preinit_changes": {
-        "BW0": {
+        "BODYWEIGHT__BW0": {
           "value": 94.8,
           "unit": "kilogram"
         },
-        "hba1c0": {
+        "HBA1C__hba1c0": {
           "value": 8.25,
           "unit": "percent"
         },
-        "fpg0": {
+        "HBA1C__fpg0": {
           "value": 9.418000000000001,
           "unit": "millimolar"
         },
@@ -392,15 +391,15 @@
       "start": 0.0,
       "end": 2688,
       "preinit_changes": {
-        "BW0": {
+        "BODYWEIGHT__BW0": {
           "value": 96.7,
           "unit": "kilogram"
         },
-        "hba1c0": {
+        "HBA1C__hba1c0": {
           "value": 8.25,
           "unit": "percent"
         },
-        "fpg0": {
+        "HBA1C__fpg0": {
           "value": 9.418000000000001,
           "unit": "millimolar"
         },
@@ -546,15 +545,15 @@
       "start": 0.0,
       "end": 2688,
       "preinit_changes": {
-        "BW0": {
+        "BODYWEIGHT__BW0": {
           "value": 98.6,
           "unit": "kilogram"
         },
-        "hba1c0": {
+        "HBA1C__hba1c0": {
           "value": 8.43,
           "unit": "percent"
         },
-        "fpg0": {
+        "HBA1C__fpg0": {
           "value": 9.6178,
           "unit": "millimolar"
         },
@@ -748,11 +747,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__SCDEPOT_dul": {
+    "task_dul_PLAC__Asc_dul": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__SCDEPOT_dul",
-      "index": "SCDEPOT_dul",
-      "selection": "SCDEPOT_dul",
+      "sid": "task_dul_PLAC__Asc_dul",
+      "index": "Asc_dul",
+      "selection": "Asc_dul",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -761,11 +760,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__conc__Cvep_dul": {
+    "task_dul_PLAC__Carm_dul": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__conc__Cvep_dul",
-      "index": "Cvep_dul",
-      "selection": "[Cvep_dul]",
+      "sid": "task_dul_PLAC__Carm_dul",
+      "index": "Carm_dul",
+      "selection": "Carm_dul",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -774,11 +773,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__Abody_dul": {
+    "task_dul_PLAC__Aloss_sc_dul": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__Abody_dul",
-      "index": "Abody_dul",
-      "selection": "Abody_dul",
+      "sid": "task_dul_PLAC__Aloss_sc_dul",
+      "index": "Aloss_sc_dul",
+      "selection": "Aloss_sc_dul",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -787,37 +786,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__Acat_dul": {
+    "task_dul_PLAC__BODYWEIGHT__BW0": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__Acat_dul",
-      "index": "Acat_dul",
-      "selection": "Acat_dul",
-      "unit": null,
-      "task": "task_dul_PLAC",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_PLAC__Asc_deg_dul": {
-      "type": "TASK",
-      "sid": "task_dul_PLAC__Asc_deg_dul",
-      "index": "Asc_deg_dul",
-      "selection": "Asc_deg_dul",
-      "unit": null,
-      "task": "task_dul_PLAC",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_PLAC__BW0": {
-      "type": "TASK",
-      "sid": "task_dul_PLAC__BW0",
-      "index": "BW0",
-      "selection": "BW0",
+      "sid": "task_dul_PLAC__BODYWEIGHT__BW0",
+      "index": "BODYWEIGHT__BW0",
+      "selection": "BODYWEIGHT__BW0",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -839,11 +812,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__BW_change": {
+    "task_dul_PLAC__BODYWEIGHT__BW_change": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__BW_change",
-      "index": "BW_change",
-      "selection": "BW_change",
+      "sid": "task_dul_PLAC__BODYWEIGHT__BW_change",
+      "index": "BODYWEIGHT__BW_change",
+      "selection": "BODYWEIGHT__BW_change",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -852,11 +825,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__BW_ratio": {
+    "task_dul_PLAC__BODYWEIGHT__BW_ratio": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__BW_ratio",
-      "index": "BW_ratio",
-      "selection": "BW_ratio",
+      "sid": "task_dul_PLAC__BODYWEIGHT__BW_ratio",
+      "index": "BODYWEIGHT__BW_ratio",
+      "selection": "BODYWEIGHT__BW_ratio",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -865,11 +838,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__LBW0": {
+    "task_dul_PLAC__BODYWEIGHT__LBW0": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__LBW0",
-      "index": "LBW0",
-      "selection": "LBW0",
+      "sid": "task_dul_PLAC__BODYWEIGHT__LBW0",
+      "index": "BODYWEIGHT__LBW0",
+      "selection": "BODYWEIGHT__LBW0",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -878,11 +851,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__FAT": {
+    "task_dul_PLAC__BODYWEIGHT__FAT": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__FAT",
-      "index": "FAT",
-      "selection": "FAT",
+      "sid": "task_dul_PLAC__BODYWEIGHT__FAT",
+      "index": "BODYWEIGHT__FAT",
+      "selection": "BODYWEIGHT__FAT",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -891,11 +864,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__SAT": {
+    "task_dul_PLAC__BODYWEIGHT__SAT": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__SAT",
-      "index": "SAT",
-      "selection": "SAT",
+      "sid": "task_dul_PLAC__BODYWEIGHT__SAT",
+      "index": "BODYWEIGHT__SAT",
+      "selection": "BODYWEIGHT__SAT",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -904,11 +877,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__hba1c0": {
+    "task_dul_PLAC__HBA1C__hba1c0": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__hba1c0",
-      "index": "hba1c0",
-      "selection": "hba1c0",
+      "sid": "task_dul_PLAC__HBA1C__hba1c0",
+      "index": "HBA1C__hba1c0",
+      "selection": "HBA1C__hba1c0",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -917,11 +890,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__hba1c": {
+    "task_dul_PLAC__HBA1C__hba1c": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__hba1c",
-      "index": "hba1c",
-      "selection": "hba1c",
+      "sid": "task_dul_PLAC__HBA1C__hba1c",
+      "index": "HBA1C__hba1c",
+      "selection": "HBA1C__hba1c",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -930,11 +903,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__hba1c_change": {
+    "task_dul_PLAC__HBA1C__hba1c_change": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__hba1c_change",
-      "index": "hba1c_change",
-      "selection": "hba1c_change",
+      "sid": "task_dul_PLAC__HBA1C__hba1c_change",
+      "index": "HBA1C__hba1c_change",
+      "selection": "HBA1C__hba1c_change",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -943,11 +916,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__hba1c_ratio": {
+    "task_dul_PLAC__HBA1C__hba1c_ratio": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__hba1c_ratio",
-      "index": "hba1c_ratio",
-      "selection": "hba1c_ratio",
+      "sid": "task_dul_PLAC__HBA1C__hba1c_ratio",
+      "index": "HBA1C__hba1c_ratio",
+      "selection": "HBA1C__hba1c_ratio",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -956,11 +929,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__fpg0": {
+    "task_dul_PLAC__HBA1C__fpg0": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__fpg0",
-      "index": "fpg0",
-      "selection": "fpg0",
+      "sid": "task_dul_PLAC__HBA1C__fpg0",
+      "index": "HBA1C__fpg0",
+      "selection": "HBA1C__fpg0",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -969,11 +942,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__conc__fpg": {
+    "task_dul_PLAC__conc__HBA1C__fpg": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__conc__fpg",
-      "index": "fpg",
-      "selection": "[fpg]",
+      "sid": "task_dul_PLAC__conc__HBA1C__fpg",
+      "index": "HBA1C__fpg",
+      "selection": "[HBA1C__fpg]",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -982,11 +955,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__fpg_change": {
+    "task_dul_PLAC__HBA1C__fpg_change": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__fpg_change",
-      "index": "fpg_change",
-      "selection": "fpg_change",
+      "sid": "task_dul_PLAC__HBA1C__fpg_change",
+      "index": "HBA1C__fpg_change",
+      "selection": "HBA1C__fpg_change",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -995,11 +968,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__fpg_ratio": {
+    "task_dul_PLAC__HBA1C__fpg_ratio": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__fpg_ratio",
-      "index": "fpg_ratio",
-      "selection": "fpg_ratio",
+      "sid": "task_dul_PLAC__HBA1C__fpg_ratio",
+      "index": "HBA1C__fpg_ratio",
+      "selection": "HBA1C__fpg_ratio",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -1060,11 +1033,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL0510__SCDEPOT_dul": {
+    "task_dul_DUL0510__Asc_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL0510__SCDEPOT_dul",
-      "index": "SCDEPOT_dul",
-      "selection": "SCDEPOT_dul",
+      "sid": "task_dul_DUL0510__Asc_dul",
+      "index": "Asc_dul",
+      "selection": "Asc_dul",
       "unit": null,
       "task": "task_dul_DUL0510",
       "dataset": null,
@@ -1073,11 +1046,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL0510__conc__Cvep_dul": {
+    "task_dul_DUL0510__Carm_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL0510__conc__Cvep_dul",
-      "index": "Cvep_dul",
-      "selection": "[Cvep_dul]",
+      "sid": "task_dul_DUL0510__Carm_dul",
+      "index": "Carm_dul",
+      "selection": "Carm_dul",
       "unit": null,
       "task": "task_dul_DUL0510",
       "dataset": null,
@@ -1086,11 +1059,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL0510__Abody_dul": {
+    "task_dul_DUL0510__Aloss_sc_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL0510__Abody_dul",
-      "index": "Abody_dul",
-      "selection": "Abody_dul",
+      "sid": "task_dul_DUL0510__Aloss_sc_dul",
+      "index": "Aloss_sc_dul",
+      "selection": "Aloss_sc_dul",
       "unit": null,
       "task": "task_dul_DUL0510",
       "dataset": null,
@@ -1099,37 +1072,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL0510__Acat_dul": {
+    "task_dul_DUL0510__BODYWEIGHT__BW0": {
       "type": "TASK",
-      "sid": "task_dul_DUL0510__Acat_dul",
-      "index": "Acat_dul",
-      "selection": "Acat_dul",
-      "unit": null,
-      "task": "task_dul_DUL0510",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_DUL0510__Asc_deg_dul": {
-      "type": "TASK",
-      "sid": "task_dul_DUL0510__Asc_deg_dul",
-      "index": "Asc_deg_dul",
-      "selection": "Asc_deg_dul",
-      "unit": null,
-      "task": "task_dul_DUL0510",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_DUL0510__BW0": {
-      "type": "TASK",
-      "sid": "task_dul_DUL0510__BW0",
-      "index": "BW0",
-      "selection": "BW0",
+      "sid": "task_dul_DUL0510__BODYWEIGHT__BW0",
+      "index": "BODYWEIGHT__BW0",
+      "selection": "BODYWEIGHT__BW0",
       "unit": null,
       "task": "task_dul_DUL0510",
       "dataset": null,
@@ -1151,11 +1098,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL0510__BW_change": {
+    "task_dul_DUL0510__BODYWEIGHT__BW_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL0510__BW_change",
-      "index": "BW_change",
-      "selection": "BW_change",
+      "sid": "task_dul_DUL0510__BODYWEIGHT__BW_change",
+      "index": "BODYWEIGHT__BW_change",
+      "selection": "BODYWEIGHT__BW_change",
       "unit": null,
       "task": "task_dul_DUL0510",
       "dataset": null,
@@ -1164,11 +1111,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL0510__BW_ratio": {
+    "task_dul_DUL0510__BODYWEIGHT__BW_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL0510__BW_ratio",
-      "index": "BW_ratio",
-      "selection": "BW_ratio",
+      "sid": "task_dul_DUL0510__BODYWEIGHT__BW_ratio",
+      "index": "BODYWEIGHT__BW_ratio",
+      "selection": "BODYWEIGHT__BW_ratio",
       "unit": null,
       "task": "task_dul_DUL0510",
       "dataset": null,
@@ -1177,11 +1124,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL0510__LBW0": {
+    "task_dul_DUL0510__BODYWEIGHT__LBW0": {
       "type": "TASK",
-      "sid": "task_dul_DUL0510__LBW0",
-      "index": "LBW0",
-      "selection": "LBW0",
+      "sid": "task_dul_DUL0510__BODYWEIGHT__LBW0",
+      "index": "BODYWEIGHT__LBW0",
+      "selection": "BODYWEIGHT__LBW0",
       "unit": null,
       "task": "task_dul_DUL0510",
       "dataset": null,
@@ -1190,11 +1137,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL0510__FAT": {
+    "task_dul_DUL0510__BODYWEIGHT__FAT": {
       "type": "TASK",
-      "sid": "task_dul_DUL0510__FAT",
-      "index": "FAT",
-      "selection": "FAT",
+      "sid": "task_dul_DUL0510__BODYWEIGHT__FAT",
+      "index": "BODYWEIGHT__FAT",
+      "selection": "BODYWEIGHT__FAT",
       "unit": null,
       "task": "task_dul_DUL0510",
       "dataset": null,
@@ -1203,11 +1150,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL0510__SAT": {
+    "task_dul_DUL0510__BODYWEIGHT__SAT": {
       "type": "TASK",
-      "sid": "task_dul_DUL0510__SAT",
-      "index": "SAT",
-      "selection": "SAT",
+      "sid": "task_dul_DUL0510__BODYWEIGHT__SAT",
+      "index": "BODYWEIGHT__SAT",
+      "selection": "BODYWEIGHT__SAT",
       "unit": null,
       "task": "task_dul_DUL0510",
       "dataset": null,
@@ -1216,11 +1163,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL0510__hba1c0": {
+    "task_dul_DUL0510__HBA1C__hba1c0": {
       "type": "TASK",
-      "sid": "task_dul_DUL0510__hba1c0",
-      "index": "hba1c0",
-      "selection": "hba1c0",
+      "sid": "task_dul_DUL0510__HBA1C__hba1c0",
+      "index": "HBA1C__hba1c0",
+      "selection": "HBA1C__hba1c0",
       "unit": null,
       "task": "task_dul_DUL0510",
       "dataset": null,
@@ -1229,11 +1176,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL0510__hba1c": {
+    "task_dul_DUL0510__HBA1C__hba1c": {
       "type": "TASK",
-      "sid": "task_dul_DUL0510__hba1c",
-      "index": "hba1c",
-      "selection": "hba1c",
+      "sid": "task_dul_DUL0510__HBA1C__hba1c",
+      "index": "HBA1C__hba1c",
+      "selection": "HBA1C__hba1c",
       "unit": null,
       "task": "task_dul_DUL0510",
       "dataset": null,
@@ -1242,11 +1189,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL0510__hba1c_change": {
+    "task_dul_DUL0510__HBA1C__hba1c_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL0510__hba1c_change",
-      "index": "hba1c_change",
-      "selection": "hba1c_change",
+      "sid": "task_dul_DUL0510__HBA1C__hba1c_change",
+      "index": "HBA1C__hba1c_change",
+      "selection": "HBA1C__hba1c_change",
       "unit": null,
       "task": "task_dul_DUL0510",
       "dataset": null,
@@ -1255,11 +1202,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL0510__hba1c_ratio": {
+    "task_dul_DUL0510__HBA1C__hba1c_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL0510__hba1c_ratio",
-      "index": "hba1c_ratio",
-      "selection": "hba1c_ratio",
+      "sid": "task_dul_DUL0510__HBA1C__hba1c_ratio",
+      "index": "HBA1C__hba1c_ratio",
+      "selection": "HBA1C__hba1c_ratio",
       "unit": null,
       "task": "task_dul_DUL0510",
       "dataset": null,
@@ -1268,11 +1215,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL0510__fpg0": {
+    "task_dul_DUL0510__HBA1C__fpg0": {
       "type": "TASK",
-      "sid": "task_dul_DUL0510__fpg0",
-      "index": "fpg0",
-      "selection": "fpg0",
+      "sid": "task_dul_DUL0510__HBA1C__fpg0",
+      "index": "HBA1C__fpg0",
+      "selection": "HBA1C__fpg0",
       "unit": null,
       "task": "task_dul_DUL0510",
       "dataset": null,
@@ -1281,11 +1228,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL0510__conc__fpg": {
+    "task_dul_DUL0510__conc__HBA1C__fpg": {
       "type": "TASK",
-      "sid": "task_dul_DUL0510__conc__fpg",
-      "index": "fpg",
-      "selection": "[fpg]",
+      "sid": "task_dul_DUL0510__conc__HBA1C__fpg",
+      "index": "HBA1C__fpg",
+      "selection": "[HBA1C__fpg]",
       "unit": null,
       "task": "task_dul_DUL0510",
       "dataset": null,
@@ -1294,11 +1241,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL0510__fpg_change": {
+    "task_dul_DUL0510__HBA1C__fpg_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL0510__fpg_change",
-      "index": "fpg_change",
-      "selection": "fpg_change",
+      "sid": "task_dul_DUL0510__HBA1C__fpg_change",
+      "index": "HBA1C__fpg_change",
+      "selection": "HBA1C__fpg_change",
       "unit": null,
       "task": "task_dul_DUL0510",
       "dataset": null,
@@ -1307,11 +1254,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL0510__fpg_ratio": {
+    "task_dul_DUL0510__HBA1C__fpg_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL0510__fpg_ratio",
-      "index": "fpg_ratio",
-      "selection": "fpg_ratio",
+      "sid": "task_dul_DUL0510__HBA1C__fpg_ratio",
+      "index": "HBA1C__fpg_ratio",
+      "selection": "HBA1C__fpg_ratio",
       "unit": null,
       "task": "task_dul_DUL0510",
       "dataset": null,
@@ -1372,11 +1319,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1010__SCDEPOT_dul": {
+    "task_dul_DUL1010__Asc_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL1010__SCDEPOT_dul",
-      "index": "SCDEPOT_dul",
-      "selection": "SCDEPOT_dul",
+      "sid": "task_dul_DUL1010__Asc_dul",
+      "index": "Asc_dul",
+      "selection": "Asc_dul",
       "unit": null,
       "task": "task_dul_DUL1010",
       "dataset": null,
@@ -1385,11 +1332,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1010__conc__Cvep_dul": {
+    "task_dul_DUL1010__Carm_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL1010__conc__Cvep_dul",
-      "index": "Cvep_dul",
-      "selection": "[Cvep_dul]",
+      "sid": "task_dul_DUL1010__Carm_dul",
+      "index": "Carm_dul",
+      "selection": "Carm_dul",
       "unit": null,
       "task": "task_dul_DUL1010",
       "dataset": null,
@@ -1398,11 +1345,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1010__Abody_dul": {
+    "task_dul_DUL1010__Aloss_sc_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL1010__Abody_dul",
-      "index": "Abody_dul",
-      "selection": "Abody_dul",
+      "sid": "task_dul_DUL1010__Aloss_sc_dul",
+      "index": "Aloss_sc_dul",
+      "selection": "Aloss_sc_dul",
       "unit": null,
       "task": "task_dul_DUL1010",
       "dataset": null,
@@ -1411,37 +1358,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1010__Acat_dul": {
+    "task_dul_DUL1010__BODYWEIGHT__BW0": {
       "type": "TASK",
-      "sid": "task_dul_DUL1010__Acat_dul",
-      "index": "Acat_dul",
-      "selection": "Acat_dul",
-      "unit": null,
-      "task": "task_dul_DUL1010",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_DUL1010__Asc_deg_dul": {
-      "type": "TASK",
-      "sid": "task_dul_DUL1010__Asc_deg_dul",
-      "index": "Asc_deg_dul",
-      "selection": "Asc_deg_dul",
-      "unit": null,
-      "task": "task_dul_DUL1010",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_DUL1010__BW0": {
-      "type": "TASK",
-      "sid": "task_dul_DUL1010__BW0",
-      "index": "BW0",
-      "selection": "BW0",
+      "sid": "task_dul_DUL1010__BODYWEIGHT__BW0",
+      "index": "BODYWEIGHT__BW0",
+      "selection": "BODYWEIGHT__BW0",
       "unit": null,
       "task": "task_dul_DUL1010",
       "dataset": null,
@@ -1463,11 +1384,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1010__BW_change": {
+    "task_dul_DUL1010__BODYWEIGHT__BW_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL1010__BW_change",
-      "index": "BW_change",
-      "selection": "BW_change",
+      "sid": "task_dul_DUL1010__BODYWEIGHT__BW_change",
+      "index": "BODYWEIGHT__BW_change",
+      "selection": "BODYWEIGHT__BW_change",
       "unit": null,
       "task": "task_dul_DUL1010",
       "dataset": null,
@@ -1476,11 +1397,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1010__BW_ratio": {
+    "task_dul_DUL1010__BODYWEIGHT__BW_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL1010__BW_ratio",
-      "index": "BW_ratio",
-      "selection": "BW_ratio",
+      "sid": "task_dul_DUL1010__BODYWEIGHT__BW_ratio",
+      "index": "BODYWEIGHT__BW_ratio",
+      "selection": "BODYWEIGHT__BW_ratio",
       "unit": null,
       "task": "task_dul_DUL1010",
       "dataset": null,
@@ -1489,11 +1410,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1010__LBW0": {
+    "task_dul_DUL1010__BODYWEIGHT__LBW0": {
       "type": "TASK",
-      "sid": "task_dul_DUL1010__LBW0",
-      "index": "LBW0",
-      "selection": "LBW0",
+      "sid": "task_dul_DUL1010__BODYWEIGHT__LBW0",
+      "index": "BODYWEIGHT__LBW0",
+      "selection": "BODYWEIGHT__LBW0",
       "unit": null,
       "task": "task_dul_DUL1010",
       "dataset": null,
@@ -1502,11 +1423,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1010__FAT": {
+    "task_dul_DUL1010__BODYWEIGHT__FAT": {
       "type": "TASK",
-      "sid": "task_dul_DUL1010__FAT",
-      "index": "FAT",
-      "selection": "FAT",
+      "sid": "task_dul_DUL1010__BODYWEIGHT__FAT",
+      "index": "BODYWEIGHT__FAT",
+      "selection": "BODYWEIGHT__FAT",
       "unit": null,
       "task": "task_dul_DUL1010",
       "dataset": null,
@@ -1515,11 +1436,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1010__SAT": {
+    "task_dul_DUL1010__BODYWEIGHT__SAT": {
       "type": "TASK",
-      "sid": "task_dul_DUL1010__SAT",
-      "index": "SAT",
-      "selection": "SAT",
+      "sid": "task_dul_DUL1010__BODYWEIGHT__SAT",
+      "index": "BODYWEIGHT__SAT",
+      "selection": "BODYWEIGHT__SAT",
       "unit": null,
       "task": "task_dul_DUL1010",
       "dataset": null,
@@ -1528,11 +1449,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1010__hba1c0": {
+    "task_dul_DUL1010__HBA1C__hba1c0": {
       "type": "TASK",
-      "sid": "task_dul_DUL1010__hba1c0",
-      "index": "hba1c0",
-      "selection": "hba1c0",
+      "sid": "task_dul_DUL1010__HBA1C__hba1c0",
+      "index": "HBA1C__hba1c0",
+      "selection": "HBA1C__hba1c0",
       "unit": null,
       "task": "task_dul_DUL1010",
       "dataset": null,
@@ -1541,11 +1462,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1010__hba1c": {
+    "task_dul_DUL1010__HBA1C__hba1c": {
       "type": "TASK",
-      "sid": "task_dul_DUL1010__hba1c",
-      "index": "hba1c",
-      "selection": "hba1c",
+      "sid": "task_dul_DUL1010__HBA1C__hba1c",
+      "index": "HBA1C__hba1c",
+      "selection": "HBA1C__hba1c",
       "unit": null,
       "task": "task_dul_DUL1010",
       "dataset": null,
@@ -1554,11 +1475,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1010__hba1c_change": {
+    "task_dul_DUL1010__HBA1C__hba1c_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL1010__hba1c_change",
-      "index": "hba1c_change",
-      "selection": "hba1c_change",
+      "sid": "task_dul_DUL1010__HBA1C__hba1c_change",
+      "index": "HBA1C__hba1c_change",
+      "selection": "HBA1C__hba1c_change",
       "unit": null,
       "task": "task_dul_DUL1010",
       "dataset": null,
@@ -1567,11 +1488,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1010__hba1c_ratio": {
+    "task_dul_DUL1010__HBA1C__hba1c_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL1010__hba1c_ratio",
-      "index": "hba1c_ratio",
-      "selection": "hba1c_ratio",
+      "sid": "task_dul_DUL1010__HBA1C__hba1c_ratio",
+      "index": "HBA1C__hba1c_ratio",
+      "selection": "HBA1C__hba1c_ratio",
       "unit": null,
       "task": "task_dul_DUL1010",
       "dataset": null,
@@ -1580,11 +1501,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1010__fpg0": {
+    "task_dul_DUL1010__HBA1C__fpg0": {
       "type": "TASK",
-      "sid": "task_dul_DUL1010__fpg0",
-      "index": "fpg0",
-      "selection": "fpg0",
+      "sid": "task_dul_DUL1010__HBA1C__fpg0",
+      "index": "HBA1C__fpg0",
+      "selection": "HBA1C__fpg0",
       "unit": null,
       "task": "task_dul_DUL1010",
       "dataset": null,
@@ -1593,11 +1514,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1010__conc__fpg": {
+    "task_dul_DUL1010__conc__HBA1C__fpg": {
       "type": "TASK",
-      "sid": "task_dul_DUL1010__conc__fpg",
-      "index": "fpg",
-      "selection": "[fpg]",
+      "sid": "task_dul_DUL1010__conc__HBA1C__fpg",
+      "index": "HBA1C__fpg",
+      "selection": "[HBA1C__fpg]",
       "unit": null,
       "task": "task_dul_DUL1010",
       "dataset": null,
@@ -1606,11 +1527,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1010__fpg_change": {
+    "task_dul_DUL1010__HBA1C__fpg_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL1010__fpg_change",
-      "index": "fpg_change",
-      "selection": "fpg_change",
+      "sid": "task_dul_DUL1010__HBA1C__fpg_change",
+      "index": "HBA1C__fpg_change",
+      "selection": "HBA1C__fpg_change",
       "unit": null,
       "task": "task_dul_DUL1010",
       "dataset": null,
@@ -1619,11 +1540,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1010__fpg_ratio": {
+    "task_dul_DUL1010__HBA1C__fpg_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL1010__fpg_ratio",
-      "index": "fpg_ratio",
-      "selection": "fpg_ratio",
+      "sid": "task_dul_DUL1010__HBA1C__fpg_ratio",
+      "index": "HBA1C__fpg_ratio",
+      "selection": "HBA1C__fpg_ratio",
       "unit": null,
       "task": "task_dul_DUL1010",
       "dataset": null,
@@ -1684,11 +1605,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1020__SCDEPOT_dul": {
+    "task_dul_DUL1020__Asc_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL1020__SCDEPOT_dul",
-      "index": "SCDEPOT_dul",
-      "selection": "SCDEPOT_dul",
+      "sid": "task_dul_DUL1020__Asc_dul",
+      "index": "Asc_dul",
+      "selection": "Asc_dul",
       "unit": null,
       "task": "task_dul_DUL1020",
       "dataset": null,
@@ -1697,11 +1618,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1020__conc__Cvep_dul": {
+    "task_dul_DUL1020__Carm_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL1020__conc__Cvep_dul",
-      "index": "Cvep_dul",
-      "selection": "[Cvep_dul]",
+      "sid": "task_dul_DUL1020__Carm_dul",
+      "index": "Carm_dul",
+      "selection": "Carm_dul",
       "unit": null,
       "task": "task_dul_DUL1020",
       "dataset": null,
@@ -1710,11 +1631,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1020__Abody_dul": {
+    "task_dul_DUL1020__Aloss_sc_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL1020__Abody_dul",
-      "index": "Abody_dul",
-      "selection": "Abody_dul",
+      "sid": "task_dul_DUL1020__Aloss_sc_dul",
+      "index": "Aloss_sc_dul",
+      "selection": "Aloss_sc_dul",
       "unit": null,
       "task": "task_dul_DUL1020",
       "dataset": null,
@@ -1723,37 +1644,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1020__Acat_dul": {
+    "task_dul_DUL1020__BODYWEIGHT__BW0": {
       "type": "TASK",
-      "sid": "task_dul_DUL1020__Acat_dul",
-      "index": "Acat_dul",
-      "selection": "Acat_dul",
-      "unit": null,
-      "task": "task_dul_DUL1020",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_DUL1020__Asc_deg_dul": {
-      "type": "TASK",
-      "sid": "task_dul_DUL1020__Asc_deg_dul",
-      "index": "Asc_deg_dul",
-      "selection": "Asc_deg_dul",
-      "unit": null,
-      "task": "task_dul_DUL1020",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_DUL1020__BW0": {
-      "type": "TASK",
-      "sid": "task_dul_DUL1020__BW0",
-      "index": "BW0",
-      "selection": "BW0",
+      "sid": "task_dul_DUL1020__BODYWEIGHT__BW0",
+      "index": "BODYWEIGHT__BW0",
+      "selection": "BODYWEIGHT__BW0",
       "unit": null,
       "task": "task_dul_DUL1020",
       "dataset": null,
@@ -1775,11 +1670,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1020__BW_change": {
+    "task_dul_DUL1020__BODYWEIGHT__BW_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL1020__BW_change",
-      "index": "BW_change",
-      "selection": "BW_change",
+      "sid": "task_dul_DUL1020__BODYWEIGHT__BW_change",
+      "index": "BODYWEIGHT__BW_change",
+      "selection": "BODYWEIGHT__BW_change",
       "unit": null,
       "task": "task_dul_DUL1020",
       "dataset": null,
@@ -1788,11 +1683,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1020__BW_ratio": {
+    "task_dul_DUL1020__BODYWEIGHT__BW_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL1020__BW_ratio",
-      "index": "BW_ratio",
-      "selection": "BW_ratio",
+      "sid": "task_dul_DUL1020__BODYWEIGHT__BW_ratio",
+      "index": "BODYWEIGHT__BW_ratio",
+      "selection": "BODYWEIGHT__BW_ratio",
       "unit": null,
       "task": "task_dul_DUL1020",
       "dataset": null,
@@ -1801,11 +1696,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1020__LBW0": {
+    "task_dul_DUL1020__BODYWEIGHT__LBW0": {
       "type": "TASK",
-      "sid": "task_dul_DUL1020__LBW0",
-      "index": "LBW0",
-      "selection": "LBW0",
+      "sid": "task_dul_DUL1020__BODYWEIGHT__LBW0",
+      "index": "BODYWEIGHT__LBW0",
+      "selection": "BODYWEIGHT__LBW0",
       "unit": null,
       "task": "task_dul_DUL1020",
       "dataset": null,
@@ -1814,11 +1709,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1020__FAT": {
+    "task_dul_DUL1020__BODYWEIGHT__FAT": {
       "type": "TASK",
-      "sid": "task_dul_DUL1020__FAT",
-      "index": "FAT",
-      "selection": "FAT",
+      "sid": "task_dul_DUL1020__BODYWEIGHT__FAT",
+      "index": "BODYWEIGHT__FAT",
+      "selection": "BODYWEIGHT__FAT",
       "unit": null,
       "task": "task_dul_DUL1020",
       "dataset": null,
@@ -1827,11 +1722,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1020__SAT": {
+    "task_dul_DUL1020__BODYWEIGHT__SAT": {
       "type": "TASK",
-      "sid": "task_dul_DUL1020__SAT",
-      "index": "SAT",
-      "selection": "SAT",
+      "sid": "task_dul_DUL1020__BODYWEIGHT__SAT",
+      "index": "BODYWEIGHT__SAT",
+      "selection": "BODYWEIGHT__SAT",
       "unit": null,
       "task": "task_dul_DUL1020",
       "dataset": null,
@@ -1840,11 +1735,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1020__hba1c0": {
+    "task_dul_DUL1020__HBA1C__hba1c0": {
       "type": "TASK",
-      "sid": "task_dul_DUL1020__hba1c0",
-      "index": "hba1c0",
-      "selection": "hba1c0",
+      "sid": "task_dul_DUL1020__HBA1C__hba1c0",
+      "index": "HBA1C__hba1c0",
+      "selection": "HBA1C__hba1c0",
       "unit": null,
       "task": "task_dul_DUL1020",
       "dataset": null,
@@ -1853,11 +1748,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1020__hba1c": {
+    "task_dul_DUL1020__HBA1C__hba1c": {
       "type": "TASK",
-      "sid": "task_dul_DUL1020__hba1c",
-      "index": "hba1c",
-      "selection": "hba1c",
+      "sid": "task_dul_DUL1020__HBA1C__hba1c",
+      "index": "HBA1C__hba1c",
+      "selection": "HBA1C__hba1c",
       "unit": null,
       "task": "task_dul_DUL1020",
       "dataset": null,
@@ -1866,11 +1761,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1020__hba1c_change": {
+    "task_dul_DUL1020__HBA1C__hba1c_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL1020__hba1c_change",
-      "index": "hba1c_change",
-      "selection": "hba1c_change",
+      "sid": "task_dul_DUL1020__HBA1C__hba1c_change",
+      "index": "HBA1C__hba1c_change",
+      "selection": "HBA1C__hba1c_change",
       "unit": null,
       "task": "task_dul_DUL1020",
       "dataset": null,
@@ -1879,11 +1774,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1020__hba1c_ratio": {
+    "task_dul_DUL1020__HBA1C__hba1c_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL1020__hba1c_ratio",
-      "index": "hba1c_ratio",
-      "selection": "hba1c_ratio",
+      "sid": "task_dul_DUL1020__HBA1C__hba1c_ratio",
+      "index": "HBA1C__hba1c_ratio",
+      "selection": "HBA1C__hba1c_ratio",
       "unit": null,
       "task": "task_dul_DUL1020",
       "dataset": null,
@@ -1892,11 +1787,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1020__fpg0": {
+    "task_dul_DUL1020__HBA1C__fpg0": {
       "type": "TASK",
-      "sid": "task_dul_DUL1020__fpg0",
-      "index": "fpg0",
-      "selection": "fpg0",
+      "sid": "task_dul_DUL1020__HBA1C__fpg0",
+      "index": "HBA1C__fpg0",
+      "selection": "HBA1C__fpg0",
       "unit": null,
       "task": "task_dul_DUL1020",
       "dataset": null,
@@ -1905,11 +1800,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1020__conc__fpg": {
+    "task_dul_DUL1020__conc__HBA1C__fpg": {
       "type": "TASK",
-      "sid": "task_dul_DUL1020__conc__fpg",
-      "index": "fpg",
-      "selection": "[fpg]",
+      "sid": "task_dul_DUL1020__conc__HBA1C__fpg",
+      "index": "HBA1C__fpg",
+      "selection": "[HBA1C__fpg]",
       "unit": null,
       "task": "task_dul_DUL1020",
       "dataset": null,
@@ -1918,11 +1813,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1020__fpg_change": {
+    "task_dul_DUL1020__HBA1C__fpg_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL1020__fpg_change",
-      "index": "fpg_change",
-      "selection": "fpg_change",
+      "sid": "task_dul_DUL1020__HBA1C__fpg_change",
+      "index": "HBA1C__fpg_change",
+      "selection": "HBA1C__fpg_change",
       "unit": null,
       "task": "task_dul_DUL1020",
       "dataset": null,
@@ -1931,11 +1826,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1020__fpg_ratio": {
+    "task_dul_DUL1020__HBA1C__fpg_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL1020__fpg_ratio",
-      "index": "fpg_ratio",
-      "selection": "fpg_ratio",
+      "sid": "task_dul_DUL1020__HBA1C__fpg_ratio",
+      "index": "HBA1C__fpg_ratio",
+      "selection": "HBA1C__fpg_ratio",
       "unit": null,
       "task": "task_dul_DUL1020",
       "dataset": null,
@@ -1956,6 +1851,7 @@
       "settings": {
         "legend_scope": "row"
       },
+      "caption": "FPG change [mM], HbA1c change [percent] and bodyweight change [kg] over time [week] in 3 panels. Lines are the simulations of the model and markers the measured data with their error bars.",
       "subplots": [
         {
           "sid": null,
@@ -1996,7 +1892,7 @@
                 "sid": "Fig2_3_5__plot0_curve0",
                 "name": "PLAC",
                 "x": "task_dul_PLAC__time",
-                "y": "task_dul_PLAC__fpg_change",
+                "y": "task_dul_PLAC__HBA1C__fpg_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2022,11 +1918,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig2_3_5__plot0_curve1",
-                "name": "PLAC\u00b1SD",
+                "name": "PLAC \u00b1 SD",
                 "x": "fpg_change_PLAC__time",
                 "y": "fpg_change_PLAC__mean",
                 "xerr": null,
@@ -2054,13 +1952,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig2_3_5__plot0_curve2",
                 "name": "DUL0510",
                 "x": "task_dul_DUL0510__time",
-                "y": "task_dul_DUL0510__fpg_change",
+                "y": "task_dul_DUL0510__HBA1C__fpg_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2086,11 +1986,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig2_3_5__plot0_curve3",
-                "name": "DUL0510\u00b1SD",
+                "name": "DUL0510 \u00b1 SD",
                 "x": "fpg_change_DUL0510__time",
                 "y": "fpg_change_DUL0510__mean",
                 "xerr": null,
@@ -2118,13 +2020,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig2_3_5__plot0_curve4",
                 "name": "DUL1010",
                 "x": "task_dul_DUL1010__time",
-                "y": "task_dul_DUL1010__fpg_change",
+                "y": "task_dul_DUL1010__HBA1C__fpg_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2150,11 +2054,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig2_3_5__plot0_curve5",
-                "name": "DUL1010\u00b1SD",
+                "name": "DUL1010 \u00b1 SD",
                 "x": "fpg_change_DUL1010__time",
                 "y": "fpg_change_DUL1010__mean",
                 "xerr": null,
@@ -2182,13 +2088,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               },
               {
                 "sid": "Fig2_3_5__plot0_curve6",
                 "name": "DUL1020",
                 "x": "task_dul_DUL1020__time",
-                "y": "task_dul_DUL1020__fpg_change",
+                "y": "task_dul_DUL1020__HBA1C__fpg_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2214,11 +2122,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 6
               },
               {
                 "sid": "Fig2_3_5__plot0_curve7",
-                "name": "DUL1020\u00b1SD",
+                "name": "DUL1020 \u00b1 SD",
                 "x": "fpg_change_DUL1020__time",
                 "y": "fpg_change_DUL1020__mean",
                 "xerr": null,
@@ -2246,11 +2156,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 7
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
@@ -2296,7 +2210,7 @@
                 "sid": "Fig2_3_5__plot1_curve0",
                 "name": "PLAC",
                 "x": "task_dul_PLAC__time",
-                "y": "task_dul_PLAC__hba1c_change",
+                "y": "task_dul_PLAC__HBA1C__hba1c_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2322,11 +2236,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig2_3_5__plot1_curve1",
-                "name": "PLAC\u00b1SD",
+                "name": "PLAC \u00b1 SD",
                 "x": "hba1c_change_PLAC__time",
                 "y": "hba1c_change_PLAC__mean",
                 "xerr": null,
@@ -2354,13 +2270,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig2_3_5__plot1_curve2",
                 "name": "DUL0510",
                 "x": "task_dul_DUL0510__time",
-                "y": "task_dul_DUL0510__hba1c_change",
+                "y": "task_dul_DUL0510__HBA1C__hba1c_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2386,11 +2304,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig2_3_5__plot1_curve3",
-                "name": "DUL0510\u00b1SD",
+                "name": "DUL0510 \u00b1 SD",
                 "x": "hba1c_change_DUL0510__time",
                 "y": "hba1c_change_DUL0510__mean",
                 "xerr": null,
@@ -2418,13 +2338,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig2_3_5__plot1_curve4",
                 "name": "DUL1010",
                 "x": "task_dul_DUL1010__time",
-                "y": "task_dul_DUL1010__hba1c_change",
+                "y": "task_dul_DUL1010__HBA1C__hba1c_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2450,11 +2372,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig2_3_5__plot1_curve5",
-                "name": "DUL1010\u00b1SD",
+                "name": "DUL1010 \u00b1 SD",
                 "x": "hba1c_change_DUL1010__time",
                 "y": "hba1c_change_DUL1010__mean",
                 "xerr": null,
@@ -2482,13 +2406,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               },
               {
                 "sid": "Fig2_3_5__plot1_curve6",
                 "name": "DUL1020",
                 "x": "task_dul_DUL1020__time",
-                "y": "task_dul_DUL1020__hba1c_change",
+                "y": "task_dul_DUL1020__HBA1C__hba1c_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2514,11 +2440,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 6
               },
               {
                 "sid": "Fig2_3_5__plot1_curve7",
-                "name": "DUL1020\u00b1SD",
+                "name": "DUL1020 \u00b1 SD",
                 "x": "hba1c_change_DUL1020__time",
                 "y": "hba1c_change_DUL1020__mean",
                 "xerr": null,
@@ -2546,11 +2474,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 7
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 2,
@@ -2596,7 +2528,7 @@
                 "sid": "Fig2_3_5__plot2_curve0",
                 "name": "PLAC",
                 "x": "task_dul_PLAC__time",
-                "y": "task_dul_PLAC__BW_change",
+                "y": "task_dul_PLAC__BODYWEIGHT__BW_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2622,11 +2554,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig2_3_5__plot2_curve1",
-                "name": "PLAC\u00b1SD",
+                "name": "PLAC \u00b1 SD",
                 "x": "bodyweight_change_PLAC__time",
                 "y": "bodyweight_change_PLAC__mean",
                 "xerr": null,
@@ -2654,13 +2588,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig2_3_5__plot2_curve2",
                 "name": "DUL0510",
                 "x": "task_dul_DUL0510__time",
-                "y": "task_dul_DUL0510__BW_change",
+                "y": "task_dul_DUL0510__BODYWEIGHT__BW_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2686,11 +2622,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig2_3_5__plot2_curve3",
-                "name": "DUL0510\u00b1SD",
+                "name": "DUL0510 \u00b1 SD",
                 "x": "bodyweight_change_DUL0510__time",
                 "y": "bodyweight_change_DUL0510__mean",
                 "xerr": null,
@@ -2718,13 +2656,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig2_3_5__plot2_curve4",
                 "name": "DUL1010",
                 "x": "task_dul_DUL1010__time",
-                "y": "task_dul_DUL1010__BW_change",
+                "y": "task_dul_DUL1010__BODYWEIGHT__BW_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2750,11 +2690,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig2_3_5__plot2_curve5",
-                "name": "DUL1010\u00b1SD",
+                "name": "DUL1010 \u00b1 SD",
                 "x": "bodyweight_change_DUL1010__time",
                 "y": "bodyweight_change_DUL1010__mean",
                 "xerr": null,
@@ -2782,13 +2724,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               },
               {
                 "sid": "Fig2_3_5__plot2_curve6",
                 "name": "DUL1020",
                 "x": "task_dul_DUL1020__time",
-                "y": "task_dul_DUL1020__BW_change",
+                "y": "task_dul_DUL1020__BODYWEIGHT__BW_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2814,11 +2758,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 6
               },
               {
                 "sid": "Fig2_3_5__plot2_curve7",
-                "name": "DUL1020\u00b1SD",
+                "name": "DUL1020 \u00b1 SD",
                 "x": "bodyweight_change_DUL1020__time",
                 "y": "bodyweight_change_DUL1020__mean",
                 "xerr": null,
@@ -2846,18 +2792,23 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 7
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 3,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     }
   }
 }

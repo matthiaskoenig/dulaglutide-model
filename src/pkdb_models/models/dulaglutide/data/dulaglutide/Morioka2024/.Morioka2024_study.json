@@ -1,0 +1,21 @@
+{
+  "study": "Morioka2024",
+  "collected": "2026-01-30",
+  "dating": "git",
+  "dating_commit": "ce1d3c8bfcfae24ae3f3b734b0f49b38bb8dbe1a",
+  "updated": "2026-10-25",
+  "released": "2026-01-23",
+  "pkdb_id": "PKDB01121",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Morioka2024_Fig1.tsv": "6d758b6b2a34122f11a9a34cbac2b7fa2dcfc2c71fc841e6e10608c880c59d89",
+    ".Morioka2024_Fig2.tsv": "fca36059b99960d74450132fa891e7c4c4995258e9a4faec645580a733a526c7",
+    ".Morioka2024_Fig3.tsv": "ca3d3c6d820b96a4666f8ce0a7350fcb65b2c4303dac9d69c6f5c10b9cbc454d",
+    ".Morioka2024_TabGroups.tsv": "52cd24893799600fb8fe1d8634609c5750d81bcdcf93ea21f9d300a157ae8277",
+    ".Morioka2024_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Morioka2024_TabInterventions.tsv": "31f398aef497400e6824bc60dc3f101b15c5f26b4ac7ee0aae0cabebdfdf5fad"
+  },
+  "versions": {}
+}

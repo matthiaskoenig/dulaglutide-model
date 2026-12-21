@@ -1,0 +1,22 @@
+{
+  "study": "Liu2025",
+  "collected": "2025-06-24",
+  "dating": "git",
+  "dating_commit": "a1c39e7be843884c1ab5f1fc4551048a8d06a585",
+  "updated": "2026-10-25",
+  "released": "2025-08-06",
+  "pkdb_id": "PKDB01017",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Liu2025_Fig2.tsv": "81c3fd0c1ad3f181ad74dd567fefff4465c6f37b407f55b8a334967d8b35c76c",
+    ".Liu2025_Fig3.tsv": "37d99422a9bcc8457d93f37995207f4bfed0df45c2dc59844ac2e56180d3b996",
+    ".Liu2025_Tab2.tsv": "143fa0b5d0051fb2dbbf122a860263acf8f09d96e4e5aa2cfe982bfe20d13626",
+    ".Liu2025_Tab6.tsv": "f147c875db4b1d9e375b4ba1f4ac1a87fb003524b2dae4e69cbc100fe9373a19",
+    ".Liu2025_TabGroups.tsv": "c37dace3d550d314d27150cf59e9101e98bec91f0a468484a3ed8bd6d946ba8d",
+    ".Liu2025_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Liu2025_TabInterventions.tsv": "cc5f20298f82af3ab67dd9e16a485014a18750966f25d2ac66ac775adce9b03d"
+  },
+  "versions": {}
+}

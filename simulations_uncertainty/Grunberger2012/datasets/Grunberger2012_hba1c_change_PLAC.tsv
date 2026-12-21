@@ -1,5 +1,5 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Grunberger2012	PLAC	32.0	PLAC	hba1c (change)		plasma	NR	hba1c_change_PLAC	0.0	week	0.0									percent	percent	dimensionless
-Grunberger2012	PLAC	32.0	PLAC	hba1c (change)		plasma	NR	hba1c_change_PLAC	4.0	week	-0.0119047609007316				0.565685223103123		0.0999999643183108			percent	percent	dimensionless
-Grunberger2012	PLAC	32.0	PLAC	hba1c (change)		plasma	NR	hba1c_change_PLAC	8.0	week	-0.0023809612627581				0.633028720393615		0.111904725219042			percent	percent	dimensionless
-Grunberger2012	PLAC	32.0	PLAC	hba1c (change)		plasma	NR	hba1c_change_PLAC	12.0	week	0.0071428383752154				0.72730971935833		0.12857140864529			percent	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Grunberger2012	PLAC		32	dimensionless	PLAC	hba1c (change)	sample mean			plasma	NR	hba1c_change_PLAC	0.0	week		percent	0.0			percent		percent					percent		dimensionless		
+Grunberger2012	PLAC		32	dimensionless	PLAC	hba1c (change)	sample mean			plasma	NR	hba1c_change_PLAC	4.0	week		percent	-0.0119047609007316	0.5656852231031229	0.0999999643183108	percent		percent	47.51756274822445				percent		dimensionless		
+Grunberger2012	PLAC		32	dimensionless	PLAC	hba1c (change)	sample mean			plasma	NR	hba1c_change_PLAC	8.0	week		percent	-0.0023809612627581	0.6330287203936149	0.111904725219042	percent		percent	265.87107077093555				percent		dimensionless		
+Grunberger2012	PLAC		32	dimensionless	PLAC	hba1c (change)	sample mean			plasma	NR	hba1c_change_PLAC	12.0	week		percent	0.00714283837521547	0.7273097193583301	0.12857140864529	percent		percent	101.82362824867785				percent		dimensionless		

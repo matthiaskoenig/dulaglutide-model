@@ -1,8 +1,9 @@
 {
   "experiment_id": "FDAGBCN",
-  "base_path": "/home/mkoenig/git/dulaglutide-model/src/pkdb_models/models/dulaglutide",
+  "engine": "core",
+  "base_path": "../../../src/pkdb_models/models/dulaglutide",
   "data_path": [
-    "/home/mkoenig/git/dulaglutide-model/src/pkdb_models/models/dulaglutide/data/dulaglutide"
+    "../../../src/pkdb_models/models/dulaglutide/data/dulaglutide"
   ],
   "models": {
     "model": {
@@ -11,36 +12,34 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/dulaglutide-model/src/pkdb_models/models/dulaglutide/models/output/models/dulaglutide_body.xml",
-        "path": "/home/mkoenig/git/dulaglutide-model/src/pkdb_models/models/dulaglutide/models/output/models/dulaglutide_body.xml",
+        "source": "../../../src/pkdb_models/models/dulaglutide/models/output/models/dulaglutide_body_flat.xml",
+        "path": "../../../src/pkdb_models/models/dulaglutide/models/output/models/dulaglutide_body_flat.xml",
         "content": null
       },
       "base_path": null,
       "changes": {},
       "selections": [
-        "Abody_dul",
-        "Acat_dul",
-        "Asc_deg_dul",
+        "Aloss_sc_dul",
+        "Asc_dul",
+        "BODYWEIGHT__BW0",
+        "BODYWEIGHT__BW_change",
+        "BODYWEIGHT__BW_ratio",
+        "BODYWEIGHT__FAT",
+        "BODYWEIGHT__LBW0",
+        "BODYWEIGHT__SAT",
         "BW",
-        "BW0",
-        "BW_change",
-        "BW_ratio",
-        "FAT",
+        "Carm_dul",
+        "HBA1C__fpg0",
+        "HBA1C__fpg_change",
+        "HBA1C__fpg_ratio",
+        "HBA1C__hba1c",
+        "HBA1C__hba1c0",
+        "HBA1C__hba1c_change",
+        "HBA1C__hba1c_ratio",
         "IVDOSE_dul",
-        "LBW0",
         "Ri_dul",
-        "SAT",
-        "SCDEPOT_dul",
         "SCDOSE_dul",
-        "[Cvep_dul]",
-        "[fpg]",
-        "fpg0",
-        "fpg_change",
-        "fpg_ratio",
-        "hba1c",
-        "hba1c0",
-        "hba1c_change",
-        "hba1c_ratio",
+        "[HBA1C__fpg]",
         "time"
       ],
       "parameters": {}
@@ -77,15 +76,15 @@
       "start": 0.0,
       "end": 384,
       "preinit_changes": {
-        "BW0": {
+        "BODYWEIGHT__BW0": {
           "value": 84.53,
           "unit": "kilogram"
         },
-        "hba1c0": {
+        "HBA1C__hba1c0": {
           "value": 5.0,
           "unit": "percent"
         },
-        "fpg0": {
+        "HBA1C__fpg0": {
           "value": 5.0,
           "unit": "millimolar"
         },
@@ -110,15 +109,15 @@
       "start": 0.0,
       "end": 384,
       "preinit_changes": {
-        "BW0": {
+        "BODYWEIGHT__BW0": {
           "value": 84.53,
           "unit": "kilogram"
         },
-        "hba1c0": {
+        "HBA1C__hba1c0": {
           "value": 5.0,
           "unit": "percent"
         },
-        "fpg0": {
+        "HBA1C__fpg0": {
           "value": 5.0,
           "unit": "millimolar"
         },
@@ -143,15 +142,15 @@
       "start": 0.0,
       "end": 384,
       "preinit_changes": {
-        "BW0": {
+        "BODYWEIGHT__BW0": {
           "value": 84.53,
           "unit": "kilogram"
         },
-        "hba1c0": {
+        "HBA1C__hba1c0": {
           "value": 5.0,
           "unit": "percent"
         },
-        "fpg0": {
+        "HBA1C__fpg0": {
           "value": 5.0,
           "unit": "millimolar"
         },
@@ -224,11 +223,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_abdomen__SCDEPOT_dul": {
+    "task_dul_abdomen__Asc_dul": {
       "type": "TASK",
-      "sid": "task_dul_abdomen__SCDEPOT_dul",
-      "index": "SCDEPOT_dul",
-      "selection": "SCDEPOT_dul",
+      "sid": "task_dul_abdomen__Asc_dul",
+      "index": "Asc_dul",
+      "selection": "Asc_dul",
       "unit": null,
       "task": "task_dul_abdomen",
       "dataset": null,
@@ -237,11 +236,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_abdomen__conc__Cvep_dul": {
+    "task_dul_abdomen__Carm_dul": {
       "type": "TASK",
-      "sid": "task_dul_abdomen__conc__Cvep_dul",
-      "index": "Cvep_dul",
-      "selection": "[Cvep_dul]",
+      "sid": "task_dul_abdomen__Carm_dul",
+      "index": "Carm_dul",
+      "selection": "Carm_dul",
       "unit": null,
       "task": "task_dul_abdomen",
       "dataset": null,
@@ -250,11 +249,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_abdomen__Abody_dul": {
+    "task_dul_abdomen__Aloss_sc_dul": {
       "type": "TASK",
-      "sid": "task_dul_abdomen__Abody_dul",
-      "index": "Abody_dul",
-      "selection": "Abody_dul",
+      "sid": "task_dul_abdomen__Aloss_sc_dul",
+      "index": "Aloss_sc_dul",
+      "selection": "Aloss_sc_dul",
       "unit": null,
       "task": "task_dul_abdomen",
       "dataset": null,
@@ -263,37 +262,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_abdomen__Acat_dul": {
+    "task_dul_abdomen__BODYWEIGHT__BW0": {
       "type": "TASK",
-      "sid": "task_dul_abdomen__Acat_dul",
-      "index": "Acat_dul",
-      "selection": "Acat_dul",
-      "unit": null,
-      "task": "task_dul_abdomen",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_abdomen__Asc_deg_dul": {
-      "type": "TASK",
-      "sid": "task_dul_abdomen__Asc_deg_dul",
-      "index": "Asc_deg_dul",
-      "selection": "Asc_deg_dul",
-      "unit": null,
-      "task": "task_dul_abdomen",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_abdomen__BW0": {
-      "type": "TASK",
-      "sid": "task_dul_abdomen__BW0",
-      "index": "BW0",
-      "selection": "BW0",
+      "sid": "task_dul_abdomen__BODYWEIGHT__BW0",
+      "index": "BODYWEIGHT__BW0",
+      "selection": "BODYWEIGHT__BW0",
       "unit": null,
       "task": "task_dul_abdomen",
       "dataset": null,
@@ -315,11 +288,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_abdomen__BW_change": {
+    "task_dul_abdomen__BODYWEIGHT__BW_change": {
       "type": "TASK",
-      "sid": "task_dul_abdomen__BW_change",
-      "index": "BW_change",
-      "selection": "BW_change",
+      "sid": "task_dul_abdomen__BODYWEIGHT__BW_change",
+      "index": "BODYWEIGHT__BW_change",
+      "selection": "BODYWEIGHT__BW_change",
       "unit": null,
       "task": "task_dul_abdomen",
       "dataset": null,
@@ -328,11 +301,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_abdomen__BW_ratio": {
+    "task_dul_abdomen__BODYWEIGHT__BW_ratio": {
       "type": "TASK",
-      "sid": "task_dul_abdomen__BW_ratio",
-      "index": "BW_ratio",
-      "selection": "BW_ratio",
+      "sid": "task_dul_abdomen__BODYWEIGHT__BW_ratio",
+      "index": "BODYWEIGHT__BW_ratio",
+      "selection": "BODYWEIGHT__BW_ratio",
       "unit": null,
       "task": "task_dul_abdomen",
       "dataset": null,
@@ -341,11 +314,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_abdomen__LBW0": {
+    "task_dul_abdomen__BODYWEIGHT__LBW0": {
       "type": "TASK",
-      "sid": "task_dul_abdomen__LBW0",
-      "index": "LBW0",
-      "selection": "LBW0",
+      "sid": "task_dul_abdomen__BODYWEIGHT__LBW0",
+      "index": "BODYWEIGHT__LBW0",
+      "selection": "BODYWEIGHT__LBW0",
       "unit": null,
       "task": "task_dul_abdomen",
       "dataset": null,
@@ -354,11 +327,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_abdomen__FAT": {
+    "task_dul_abdomen__BODYWEIGHT__FAT": {
       "type": "TASK",
-      "sid": "task_dul_abdomen__FAT",
-      "index": "FAT",
-      "selection": "FAT",
+      "sid": "task_dul_abdomen__BODYWEIGHT__FAT",
+      "index": "BODYWEIGHT__FAT",
+      "selection": "BODYWEIGHT__FAT",
       "unit": null,
       "task": "task_dul_abdomen",
       "dataset": null,
@@ -367,11 +340,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_abdomen__SAT": {
+    "task_dul_abdomen__BODYWEIGHT__SAT": {
       "type": "TASK",
-      "sid": "task_dul_abdomen__SAT",
-      "index": "SAT",
-      "selection": "SAT",
+      "sid": "task_dul_abdomen__BODYWEIGHT__SAT",
+      "index": "BODYWEIGHT__SAT",
+      "selection": "BODYWEIGHT__SAT",
       "unit": null,
       "task": "task_dul_abdomen",
       "dataset": null,
@@ -380,11 +353,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_abdomen__hba1c0": {
+    "task_dul_abdomen__HBA1C__hba1c0": {
       "type": "TASK",
-      "sid": "task_dul_abdomen__hba1c0",
-      "index": "hba1c0",
-      "selection": "hba1c0",
+      "sid": "task_dul_abdomen__HBA1C__hba1c0",
+      "index": "HBA1C__hba1c0",
+      "selection": "HBA1C__hba1c0",
       "unit": null,
       "task": "task_dul_abdomen",
       "dataset": null,
@@ -393,11 +366,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_abdomen__hba1c": {
+    "task_dul_abdomen__HBA1C__hba1c": {
       "type": "TASK",
-      "sid": "task_dul_abdomen__hba1c",
-      "index": "hba1c",
-      "selection": "hba1c",
+      "sid": "task_dul_abdomen__HBA1C__hba1c",
+      "index": "HBA1C__hba1c",
+      "selection": "HBA1C__hba1c",
       "unit": null,
       "task": "task_dul_abdomen",
       "dataset": null,
@@ -406,11 +379,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_abdomen__hba1c_change": {
+    "task_dul_abdomen__HBA1C__hba1c_change": {
       "type": "TASK",
-      "sid": "task_dul_abdomen__hba1c_change",
-      "index": "hba1c_change",
-      "selection": "hba1c_change",
+      "sid": "task_dul_abdomen__HBA1C__hba1c_change",
+      "index": "HBA1C__hba1c_change",
+      "selection": "HBA1C__hba1c_change",
       "unit": null,
       "task": "task_dul_abdomen",
       "dataset": null,
@@ -419,11 +392,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_abdomen__hba1c_ratio": {
+    "task_dul_abdomen__HBA1C__hba1c_ratio": {
       "type": "TASK",
-      "sid": "task_dul_abdomen__hba1c_ratio",
-      "index": "hba1c_ratio",
-      "selection": "hba1c_ratio",
+      "sid": "task_dul_abdomen__HBA1C__hba1c_ratio",
+      "index": "HBA1C__hba1c_ratio",
+      "selection": "HBA1C__hba1c_ratio",
       "unit": null,
       "task": "task_dul_abdomen",
       "dataset": null,
@@ -432,11 +405,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_abdomen__fpg0": {
+    "task_dul_abdomen__HBA1C__fpg0": {
       "type": "TASK",
-      "sid": "task_dul_abdomen__fpg0",
-      "index": "fpg0",
-      "selection": "fpg0",
+      "sid": "task_dul_abdomen__HBA1C__fpg0",
+      "index": "HBA1C__fpg0",
+      "selection": "HBA1C__fpg0",
       "unit": null,
       "task": "task_dul_abdomen",
       "dataset": null,
@@ -445,11 +418,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_abdomen__conc__fpg": {
+    "task_dul_abdomen__conc__HBA1C__fpg": {
       "type": "TASK",
-      "sid": "task_dul_abdomen__conc__fpg",
-      "index": "fpg",
-      "selection": "[fpg]",
+      "sid": "task_dul_abdomen__conc__HBA1C__fpg",
+      "index": "HBA1C__fpg",
+      "selection": "[HBA1C__fpg]",
       "unit": null,
       "task": "task_dul_abdomen",
       "dataset": null,
@@ -458,11 +431,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_abdomen__fpg_change": {
+    "task_dul_abdomen__HBA1C__fpg_change": {
       "type": "TASK",
-      "sid": "task_dul_abdomen__fpg_change",
-      "index": "fpg_change",
-      "selection": "fpg_change",
+      "sid": "task_dul_abdomen__HBA1C__fpg_change",
+      "index": "HBA1C__fpg_change",
+      "selection": "HBA1C__fpg_change",
       "unit": null,
       "task": "task_dul_abdomen",
       "dataset": null,
@@ -471,11 +444,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_abdomen__fpg_ratio": {
+    "task_dul_abdomen__HBA1C__fpg_ratio": {
       "type": "TASK",
-      "sid": "task_dul_abdomen__fpg_ratio",
-      "index": "fpg_ratio",
-      "selection": "fpg_ratio",
+      "sid": "task_dul_abdomen__HBA1C__fpg_ratio",
+      "index": "HBA1C__fpg_ratio",
+      "selection": "HBA1C__fpg_ratio",
       "unit": null,
       "task": "task_dul_abdomen",
       "dataset": null,
@@ -536,11 +509,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_arm__SCDEPOT_dul": {
+    "task_dul_arm__Asc_dul": {
       "type": "TASK",
-      "sid": "task_dul_arm__SCDEPOT_dul",
-      "index": "SCDEPOT_dul",
-      "selection": "SCDEPOT_dul",
+      "sid": "task_dul_arm__Asc_dul",
+      "index": "Asc_dul",
+      "selection": "Asc_dul",
       "unit": null,
       "task": "task_dul_arm",
       "dataset": null,
@@ -549,11 +522,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_arm__conc__Cvep_dul": {
+    "task_dul_arm__Carm_dul": {
       "type": "TASK",
-      "sid": "task_dul_arm__conc__Cvep_dul",
-      "index": "Cvep_dul",
-      "selection": "[Cvep_dul]",
+      "sid": "task_dul_arm__Carm_dul",
+      "index": "Carm_dul",
+      "selection": "Carm_dul",
       "unit": null,
       "task": "task_dul_arm",
       "dataset": null,
@@ -562,11 +535,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_arm__Abody_dul": {
+    "task_dul_arm__Aloss_sc_dul": {
       "type": "TASK",
-      "sid": "task_dul_arm__Abody_dul",
-      "index": "Abody_dul",
-      "selection": "Abody_dul",
+      "sid": "task_dul_arm__Aloss_sc_dul",
+      "index": "Aloss_sc_dul",
+      "selection": "Aloss_sc_dul",
       "unit": null,
       "task": "task_dul_arm",
       "dataset": null,
@@ -575,37 +548,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_arm__Acat_dul": {
+    "task_dul_arm__BODYWEIGHT__BW0": {
       "type": "TASK",
-      "sid": "task_dul_arm__Acat_dul",
-      "index": "Acat_dul",
-      "selection": "Acat_dul",
-      "unit": null,
-      "task": "task_dul_arm",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_arm__Asc_deg_dul": {
-      "type": "TASK",
-      "sid": "task_dul_arm__Asc_deg_dul",
-      "index": "Asc_deg_dul",
-      "selection": "Asc_deg_dul",
-      "unit": null,
-      "task": "task_dul_arm",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_arm__BW0": {
-      "type": "TASK",
-      "sid": "task_dul_arm__BW0",
-      "index": "BW0",
-      "selection": "BW0",
+      "sid": "task_dul_arm__BODYWEIGHT__BW0",
+      "index": "BODYWEIGHT__BW0",
+      "selection": "BODYWEIGHT__BW0",
       "unit": null,
       "task": "task_dul_arm",
       "dataset": null,
@@ -627,11 +574,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_arm__BW_change": {
+    "task_dul_arm__BODYWEIGHT__BW_change": {
       "type": "TASK",
-      "sid": "task_dul_arm__BW_change",
-      "index": "BW_change",
-      "selection": "BW_change",
+      "sid": "task_dul_arm__BODYWEIGHT__BW_change",
+      "index": "BODYWEIGHT__BW_change",
+      "selection": "BODYWEIGHT__BW_change",
       "unit": null,
       "task": "task_dul_arm",
       "dataset": null,
@@ -640,11 +587,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_arm__BW_ratio": {
+    "task_dul_arm__BODYWEIGHT__BW_ratio": {
       "type": "TASK",
-      "sid": "task_dul_arm__BW_ratio",
-      "index": "BW_ratio",
-      "selection": "BW_ratio",
+      "sid": "task_dul_arm__BODYWEIGHT__BW_ratio",
+      "index": "BODYWEIGHT__BW_ratio",
+      "selection": "BODYWEIGHT__BW_ratio",
       "unit": null,
       "task": "task_dul_arm",
       "dataset": null,
@@ -653,11 +600,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_arm__LBW0": {
+    "task_dul_arm__BODYWEIGHT__LBW0": {
       "type": "TASK",
-      "sid": "task_dul_arm__LBW0",
-      "index": "LBW0",
-      "selection": "LBW0",
+      "sid": "task_dul_arm__BODYWEIGHT__LBW0",
+      "index": "BODYWEIGHT__LBW0",
+      "selection": "BODYWEIGHT__LBW0",
       "unit": null,
       "task": "task_dul_arm",
       "dataset": null,
@@ -666,11 +613,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_arm__FAT": {
+    "task_dul_arm__BODYWEIGHT__FAT": {
       "type": "TASK",
-      "sid": "task_dul_arm__FAT",
-      "index": "FAT",
-      "selection": "FAT",
+      "sid": "task_dul_arm__BODYWEIGHT__FAT",
+      "index": "BODYWEIGHT__FAT",
+      "selection": "BODYWEIGHT__FAT",
       "unit": null,
       "task": "task_dul_arm",
       "dataset": null,
@@ -679,11 +626,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_arm__SAT": {
+    "task_dul_arm__BODYWEIGHT__SAT": {
       "type": "TASK",
-      "sid": "task_dul_arm__SAT",
-      "index": "SAT",
-      "selection": "SAT",
+      "sid": "task_dul_arm__BODYWEIGHT__SAT",
+      "index": "BODYWEIGHT__SAT",
+      "selection": "BODYWEIGHT__SAT",
       "unit": null,
       "task": "task_dul_arm",
       "dataset": null,
@@ -692,11 +639,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_arm__hba1c0": {
+    "task_dul_arm__HBA1C__hba1c0": {
       "type": "TASK",
-      "sid": "task_dul_arm__hba1c0",
-      "index": "hba1c0",
-      "selection": "hba1c0",
+      "sid": "task_dul_arm__HBA1C__hba1c0",
+      "index": "HBA1C__hba1c0",
+      "selection": "HBA1C__hba1c0",
       "unit": null,
       "task": "task_dul_arm",
       "dataset": null,
@@ -705,11 +652,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_arm__hba1c": {
+    "task_dul_arm__HBA1C__hba1c": {
       "type": "TASK",
-      "sid": "task_dul_arm__hba1c",
-      "index": "hba1c",
-      "selection": "hba1c",
+      "sid": "task_dul_arm__HBA1C__hba1c",
+      "index": "HBA1C__hba1c",
+      "selection": "HBA1C__hba1c",
       "unit": null,
       "task": "task_dul_arm",
       "dataset": null,
@@ -718,11 +665,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_arm__hba1c_change": {
+    "task_dul_arm__HBA1C__hba1c_change": {
       "type": "TASK",
-      "sid": "task_dul_arm__hba1c_change",
-      "index": "hba1c_change",
-      "selection": "hba1c_change",
+      "sid": "task_dul_arm__HBA1C__hba1c_change",
+      "index": "HBA1C__hba1c_change",
+      "selection": "HBA1C__hba1c_change",
       "unit": null,
       "task": "task_dul_arm",
       "dataset": null,
@@ -731,11 +678,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_arm__hba1c_ratio": {
+    "task_dul_arm__HBA1C__hba1c_ratio": {
       "type": "TASK",
-      "sid": "task_dul_arm__hba1c_ratio",
-      "index": "hba1c_ratio",
-      "selection": "hba1c_ratio",
+      "sid": "task_dul_arm__HBA1C__hba1c_ratio",
+      "index": "HBA1C__hba1c_ratio",
+      "selection": "HBA1C__hba1c_ratio",
       "unit": null,
       "task": "task_dul_arm",
       "dataset": null,
@@ -744,11 +691,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_arm__fpg0": {
+    "task_dul_arm__HBA1C__fpg0": {
       "type": "TASK",
-      "sid": "task_dul_arm__fpg0",
-      "index": "fpg0",
-      "selection": "fpg0",
+      "sid": "task_dul_arm__HBA1C__fpg0",
+      "index": "HBA1C__fpg0",
+      "selection": "HBA1C__fpg0",
       "unit": null,
       "task": "task_dul_arm",
       "dataset": null,
@@ -757,11 +704,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_arm__conc__fpg": {
+    "task_dul_arm__conc__HBA1C__fpg": {
       "type": "TASK",
-      "sid": "task_dul_arm__conc__fpg",
-      "index": "fpg",
-      "selection": "[fpg]",
+      "sid": "task_dul_arm__conc__HBA1C__fpg",
+      "index": "HBA1C__fpg",
+      "selection": "[HBA1C__fpg]",
       "unit": null,
       "task": "task_dul_arm",
       "dataset": null,
@@ -770,11 +717,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_arm__fpg_change": {
+    "task_dul_arm__HBA1C__fpg_change": {
       "type": "TASK",
-      "sid": "task_dul_arm__fpg_change",
-      "index": "fpg_change",
-      "selection": "fpg_change",
+      "sid": "task_dul_arm__HBA1C__fpg_change",
+      "index": "HBA1C__fpg_change",
+      "selection": "HBA1C__fpg_change",
       "unit": null,
       "task": "task_dul_arm",
       "dataset": null,
@@ -783,11 +730,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_arm__fpg_ratio": {
+    "task_dul_arm__HBA1C__fpg_ratio": {
       "type": "TASK",
-      "sid": "task_dul_arm__fpg_ratio",
-      "index": "fpg_ratio",
-      "selection": "fpg_ratio",
+      "sid": "task_dul_arm__HBA1C__fpg_ratio",
+      "index": "HBA1C__fpg_ratio",
+      "selection": "HBA1C__fpg_ratio",
       "unit": null,
       "task": "task_dul_arm",
       "dataset": null,
@@ -848,11 +795,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_thigh__SCDEPOT_dul": {
+    "task_dul_thigh__Asc_dul": {
       "type": "TASK",
-      "sid": "task_dul_thigh__SCDEPOT_dul",
-      "index": "SCDEPOT_dul",
-      "selection": "SCDEPOT_dul",
+      "sid": "task_dul_thigh__Asc_dul",
+      "index": "Asc_dul",
+      "selection": "Asc_dul",
       "unit": null,
       "task": "task_dul_thigh",
       "dataset": null,
@@ -861,11 +808,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_thigh__conc__Cvep_dul": {
+    "task_dul_thigh__Carm_dul": {
       "type": "TASK",
-      "sid": "task_dul_thigh__conc__Cvep_dul",
-      "index": "Cvep_dul",
-      "selection": "[Cvep_dul]",
+      "sid": "task_dul_thigh__Carm_dul",
+      "index": "Carm_dul",
+      "selection": "Carm_dul",
       "unit": null,
       "task": "task_dul_thigh",
       "dataset": null,
@@ -874,11 +821,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_thigh__Abody_dul": {
+    "task_dul_thigh__Aloss_sc_dul": {
       "type": "TASK",
-      "sid": "task_dul_thigh__Abody_dul",
-      "index": "Abody_dul",
-      "selection": "Abody_dul",
+      "sid": "task_dul_thigh__Aloss_sc_dul",
+      "index": "Aloss_sc_dul",
+      "selection": "Aloss_sc_dul",
       "unit": null,
       "task": "task_dul_thigh",
       "dataset": null,
@@ -887,37 +834,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_thigh__Acat_dul": {
+    "task_dul_thigh__BODYWEIGHT__BW0": {
       "type": "TASK",
-      "sid": "task_dul_thigh__Acat_dul",
-      "index": "Acat_dul",
-      "selection": "Acat_dul",
-      "unit": null,
-      "task": "task_dul_thigh",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_thigh__Asc_deg_dul": {
-      "type": "TASK",
-      "sid": "task_dul_thigh__Asc_deg_dul",
-      "index": "Asc_deg_dul",
-      "selection": "Asc_deg_dul",
-      "unit": null,
-      "task": "task_dul_thigh",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_thigh__BW0": {
-      "type": "TASK",
-      "sid": "task_dul_thigh__BW0",
-      "index": "BW0",
-      "selection": "BW0",
+      "sid": "task_dul_thigh__BODYWEIGHT__BW0",
+      "index": "BODYWEIGHT__BW0",
+      "selection": "BODYWEIGHT__BW0",
       "unit": null,
       "task": "task_dul_thigh",
       "dataset": null,
@@ -939,11 +860,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_thigh__BW_change": {
+    "task_dul_thigh__BODYWEIGHT__BW_change": {
       "type": "TASK",
-      "sid": "task_dul_thigh__BW_change",
-      "index": "BW_change",
-      "selection": "BW_change",
+      "sid": "task_dul_thigh__BODYWEIGHT__BW_change",
+      "index": "BODYWEIGHT__BW_change",
+      "selection": "BODYWEIGHT__BW_change",
       "unit": null,
       "task": "task_dul_thigh",
       "dataset": null,
@@ -952,11 +873,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_thigh__BW_ratio": {
+    "task_dul_thigh__BODYWEIGHT__BW_ratio": {
       "type": "TASK",
-      "sid": "task_dul_thigh__BW_ratio",
-      "index": "BW_ratio",
-      "selection": "BW_ratio",
+      "sid": "task_dul_thigh__BODYWEIGHT__BW_ratio",
+      "index": "BODYWEIGHT__BW_ratio",
+      "selection": "BODYWEIGHT__BW_ratio",
       "unit": null,
       "task": "task_dul_thigh",
       "dataset": null,
@@ -965,11 +886,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_thigh__LBW0": {
+    "task_dul_thigh__BODYWEIGHT__LBW0": {
       "type": "TASK",
-      "sid": "task_dul_thigh__LBW0",
-      "index": "LBW0",
-      "selection": "LBW0",
+      "sid": "task_dul_thigh__BODYWEIGHT__LBW0",
+      "index": "BODYWEIGHT__LBW0",
+      "selection": "BODYWEIGHT__LBW0",
       "unit": null,
       "task": "task_dul_thigh",
       "dataset": null,
@@ -978,11 +899,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_thigh__FAT": {
+    "task_dul_thigh__BODYWEIGHT__FAT": {
       "type": "TASK",
-      "sid": "task_dul_thigh__FAT",
-      "index": "FAT",
-      "selection": "FAT",
+      "sid": "task_dul_thigh__BODYWEIGHT__FAT",
+      "index": "BODYWEIGHT__FAT",
+      "selection": "BODYWEIGHT__FAT",
       "unit": null,
       "task": "task_dul_thigh",
       "dataset": null,
@@ -991,11 +912,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_thigh__SAT": {
+    "task_dul_thigh__BODYWEIGHT__SAT": {
       "type": "TASK",
-      "sid": "task_dul_thigh__SAT",
-      "index": "SAT",
-      "selection": "SAT",
+      "sid": "task_dul_thigh__BODYWEIGHT__SAT",
+      "index": "BODYWEIGHT__SAT",
+      "selection": "BODYWEIGHT__SAT",
       "unit": null,
       "task": "task_dul_thigh",
       "dataset": null,
@@ -1004,11 +925,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_thigh__hba1c0": {
+    "task_dul_thigh__HBA1C__hba1c0": {
       "type": "TASK",
-      "sid": "task_dul_thigh__hba1c0",
-      "index": "hba1c0",
-      "selection": "hba1c0",
+      "sid": "task_dul_thigh__HBA1C__hba1c0",
+      "index": "HBA1C__hba1c0",
+      "selection": "HBA1C__hba1c0",
       "unit": null,
       "task": "task_dul_thigh",
       "dataset": null,
@@ -1017,11 +938,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_thigh__hba1c": {
+    "task_dul_thigh__HBA1C__hba1c": {
       "type": "TASK",
-      "sid": "task_dul_thigh__hba1c",
-      "index": "hba1c",
-      "selection": "hba1c",
+      "sid": "task_dul_thigh__HBA1C__hba1c",
+      "index": "HBA1C__hba1c",
+      "selection": "HBA1C__hba1c",
       "unit": null,
       "task": "task_dul_thigh",
       "dataset": null,
@@ -1030,11 +951,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_thigh__hba1c_change": {
+    "task_dul_thigh__HBA1C__hba1c_change": {
       "type": "TASK",
-      "sid": "task_dul_thigh__hba1c_change",
-      "index": "hba1c_change",
-      "selection": "hba1c_change",
+      "sid": "task_dul_thigh__HBA1C__hba1c_change",
+      "index": "HBA1C__hba1c_change",
+      "selection": "HBA1C__hba1c_change",
       "unit": null,
       "task": "task_dul_thigh",
       "dataset": null,
@@ -1043,11 +964,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_thigh__hba1c_ratio": {
+    "task_dul_thigh__HBA1C__hba1c_ratio": {
       "type": "TASK",
-      "sid": "task_dul_thigh__hba1c_ratio",
-      "index": "hba1c_ratio",
-      "selection": "hba1c_ratio",
+      "sid": "task_dul_thigh__HBA1C__hba1c_ratio",
+      "index": "HBA1C__hba1c_ratio",
+      "selection": "HBA1C__hba1c_ratio",
       "unit": null,
       "task": "task_dul_thigh",
       "dataset": null,
@@ -1056,11 +977,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_thigh__fpg0": {
+    "task_dul_thigh__HBA1C__fpg0": {
       "type": "TASK",
-      "sid": "task_dul_thigh__fpg0",
-      "index": "fpg0",
-      "selection": "fpg0",
+      "sid": "task_dul_thigh__HBA1C__fpg0",
+      "index": "HBA1C__fpg0",
+      "selection": "HBA1C__fpg0",
       "unit": null,
       "task": "task_dul_thigh",
       "dataset": null,
@@ -1069,11 +990,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_thigh__conc__fpg": {
+    "task_dul_thigh__conc__HBA1C__fpg": {
       "type": "TASK",
-      "sid": "task_dul_thigh__conc__fpg",
-      "index": "fpg",
-      "selection": "[fpg]",
+      "sid": "task_dul_thigh__conc__HBA1C__fpg",
+      "index": "HBA1C__fpg",
+      "selection": "[HBA1C__fpg]",
       "unit": null,
       "task": "task_dul_thigh",
       "dataset": null,
@@ -1082,11 +1003,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_thigh__fpg_change": {
+    "task_dul_thigh__HBA1C__fpg_change": {
       "type": "TASK",
-      "sid": "task_dul_thigh__fpg_change",
-      "index": "fpg_change",
-      "selection": "fpg_change",
+      "sid": "task_dul_thigh__HBA1C__fpg_change",
+      "index": "HBA1C__fpg_change",
+      "selection": "HBA1C__fpg_change",
       "unit": null,
       "task": "task_dul_thigh",
       "dataset": null,
@@ -1095,11 +1016,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_thigh__fpg_ratio": {
+    "task_dul_thigh__HBA1C__fpg_ratio": {
       "type": "TASK",
-      "sid": "task_dul_thigh__fpg_ratio",
-      "index": "fpg_ratio",
-      "selection": "fpg_ratio",
+      "sid": "task_dul_thigh__HBA1C__fpg_ratio",
+      "index": "HBA1C__fpg_ratio",
+      "selection": "HBA1C__fpg_ratio",
       "unit": null,
       "task": "task_dul_thigh",
       "dataset": null,
@@ -1118,6 +1039,7 @@
       "width": null,
       "height": null,
       "settings": {},
+      "caption": "Dulaglutide plasma [nM] over time [week]. Lines are the simulations of the model and markers the measured data with their error bars.",
       "subplots": [
         {
           "sid": null,
@@ -1158,7 +1080,7 @@
                 "sid": "Fig34__plot0_curve0",
                 "name": "all sites",
                 "x": "task_dul_abdomen__time",
-                "y": "task_dul_abdomen__conc__Cvep_dul",
+                "y": "task_dul_abdomen__Carm_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -1184,11 +1106,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig34__plot0_curve1",
-                "name": "abdomen\u00b1SD (n=43)",
+                "name": "abdomen \u00b1 SD (n=43)",
                 "x": "dulaglutide_abdomen__time",
                 "y": "dulaglutide_abdomen__mean",
                 "xerr": null,
@@ -1216,11 +1140,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig34__plot0_curve2",
-                "name": "arm\u00b1SD (n=40)",
+                "name": "arm \u00b1 SD (n=40)",
                 "x": "dulaglutide_arm__time",
                 "y": "dulaglutide_arm__mean",
                 "xerr": null,
@@ -1248,11 +1174,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig34__plot0_curve3",
-                "name": "thigh\u00b1SD (n=44)",
+                "name": "thigh \u00b1 SD (n=44)",
                 "x": "dulaglutide_thigh__time",
                 "y": "dulaglutide_thigh__mean",
                 "xerr": null,
@@ -1280,18 +1208,23 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     }
   }
 }

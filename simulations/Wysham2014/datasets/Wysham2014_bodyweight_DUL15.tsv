@@ -1,9 +1,9 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Wysham2014	DUL15	279.0	DUL15	weight			NR	bodyweight_DUL15	0.0	week	96.0									kg	kg	dimensionless
-Wysham2014	DUL15	279.0	DUL15	weight			NR	bodyweight_DUL15	2.0	week	95.0349206178127				1.80289194512469		0.10793631744192			kg	kg	dimensionless
-Wysham2014	DUL15	279.0	DUL15	weight			NR	bodyweight_DUL15	4.0	week	94.6666666868503				2.01499806972396		0.12063477896538			kg	kg	dimensionless
-Wysham2014	DUL15	279.0	DUL15	weight			NR	bodyweight_DUL15	8.0	week	94.5841268080493				2.65131644352192		0.15873016353577			kg	kg	dimensionless
-Wysham2014	DUL15	279.0	DUL15	weight			NR	bodyweight_DUL15	13.0	week	94.5523807753421				3.39368181123798		0.20317441556339			kg	kg	dimensionless
-Wysham2014	DUL15	279.0	DUL15	weight			NR	bodyweight_DUL15	26.0	week	94.660317092784				4.03000423062364		0.24127004233678			kg	kg	dimensionless
-Wysham2014	DUL15	279.0	DUL15	weight			NR	bodyweight_DUL15	39.0	week	95.0920633313637				4.77236959833958		0.285714294364393			kg	kg	dimensionless
-Wysham2014	DUL15	279.0	DUL15	weight			NR	bodyweight_DUL15	52.0	week	94.9142855966443				5.62079005114895		0.336507898255233			kg	kg	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Wysham2014	DUL15		279	dimensionless	DUL15	weight	sample mean				NR	bodyweight_DUL15	0.0	week		kg	96.0			kg		kg					kg		dimensionless		
+Wysham2014	DUL15		279	dimensionless	DUL15	weight	sample mean				NR	bodyweight_DUL15	2.0	week		kg	95.0349206178127	1.80289194512469	0.10793631744192	kg		kg	0.01897083654518009				kg		dimensionless		
+Wysham2014	DUL15		279	dimensionless	DUL15	weight	sample mean				NR	bodyweight_DUL15	4.0	week		kg	94.6666666868503	2.01499806972396	0.12063477896538	kg		kg	0.02128519087282761				kg		dimensionless		
+Wysham2014	DUL15		279	dimensionless	DUL15	weight	sample mean				NR	bodyweight_DUL15	8.0	week		kg	94.5841268080493	2.65131644352192	0.15873016353577	kg		kg	0.02803130433188381				kg		dimensionless		
+Wysham2014	DUL15		279	dimensionless	DUL15	weight	sample mean				NR	bodyweight_DUL15	13.0	week		kg	94.5523807753421	3.39368181123798	0.20317441556339	kg		kg	0.03589208207566364				kg		dimensionless		
+Wysham2014	DUL15		279	dimensionless	DUL15	weight	sample mean				NR	bodyweight_DUL15	26.0	week		kg	94.660317092784	4.03000423062364	0.24127004233678	kg		kg	0.042573322743822174				kg		dimensionless		
+Wysham2014	DUL15		279	dimensionless	DUL15	weight	sample mean				NR	bodyweight_DUL15	39.0	week		kg	95.0920633313637	4.77236959833958	0.285714294364393	kg		kg	0.050186834012734424				kg		dimensionless		
+Wysham2014	DUL15		279	dimensionless	DUL15	weight	sample mean				NR	bodyweight_DUL15	52.0	week		kg	94.9142855966443	5.62079005114895	0.336507898255233	kg		kg	0.05921964239435495				kg		dimensionless		

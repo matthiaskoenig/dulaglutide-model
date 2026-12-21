@@ -1,0 +1,19 @@
+{
+  "study": "Blonde2015",
+  "collected": "2025-08-18",
+  "dating": "git",
+  "dating_commit": "02d80648ee93082496b04f1df566879e28b81921",
+  "updated": "2026-10-25",
+  "released": "2025-08-06",
+  "pkdb_id": "PKDB01013",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Blonde2015_Fig2.tsv": "c4df239f08ca1f7f2374a44b80cdbf5c0c286e15d33585bad07b1cdf787bfb5d",
+    ".Blonde2015_TabGroups.tsv": "27701940adaa40dd1f9215c8716fb5138501946a4d0a416382b58e6045212d16",
+    ".Blonde2015_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Blonde2015_TabInterventions.tsv": "eb658c6bb82dd45e6352e30393b735afecd8c46dbe230c8e1785fbed2364e1dc"
+  },
+  "versions": {}
+}

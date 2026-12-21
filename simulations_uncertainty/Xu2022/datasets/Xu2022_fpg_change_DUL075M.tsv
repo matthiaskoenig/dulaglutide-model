@@ -1,5 +1,5 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	mean_se	ci	cv	comments	mean_unit	median_unit	count_unit
-Xu2022	B075	11.0	DUL075M	concentration change absolute	glucose	plasma	NR	fpg_change_DUL075M	0.0	day	0.0									mmol/l	mmol/l	dimensionless
-Xu2022	B075	11.0	DUL075M	concentration change absolute	glucose	plasma	NR	fpg_change_DUL075M	2.0	day	-0.958609147300005				0.924522129122628		1.09271532815515			mmol/l	mmol/l	dimensionless
-Xu2022	B075	11.0	DUL075M	concentration change absolute	glucose	plasma	NR	fpg_change_DUL075M	23.0	day	-2.18543020157819				0.899308277473792		1.06291445988966			mmol/l	mmol/l	dimensionless
-Xu2022	B075	11.0	DUL075M	concentration change absolute	glucose	plasma	NR	fpg_change_DUL075M	28.0	day	-1.90231763310122				0.907712509951356		1.07284762791272			mmol/l	mmol/l	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Xu2022	B075		11	dimensionless	DUL075M	concentration change absolute	sample mean		glucose	plasma	NR	fpg_change_DUL075M	0.0	day		mmol/l	0.0			mmol/l		mmol/l					mmol/l		dimensionless		
+Xu2022	B075		11	dimensionless	DUL075M	concentration change absolute	sample mean		glucose	plasma	NR	fpg_change_DUL075M	2.0	day		mmol/l	-0.958609147300005	0.924522129122628	0.27875391024366036	mmol/l		mmol/l	0.9644411715938809				mmol/l		dimensionless		95% CI -1.50 to -0.41
+Xu2022	B075		11	dimensionless	DUL075M	concentration change absolute	sample mean		glucose	plasma	NR	fpg_change_DUL075M	23.0	day		mmol/l	-2.18543020157819	0.899308277473792	0.2711516479310356	mmol/l		mmol/l	0.41150171569165844				mmol/l		dimensionless		95% CI -2.72 to -1.65
+Xu2022	B075		11	dimensionless	DUL075M	concentration change absolute	sample mean		glucose	plasma	NR	fpg_change_DUL075M	28.0	day		mmol/l	-1.90231763310122	0.907712509951356	0.27368561936549	mmol/l		mmol/l	0.47716138154676807				mmol/l		dimensionless		95% CI -2.44 to -1.37

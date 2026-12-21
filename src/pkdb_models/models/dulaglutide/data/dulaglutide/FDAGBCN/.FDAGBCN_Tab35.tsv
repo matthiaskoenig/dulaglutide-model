@@ -1,19 +1,19 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	mean	median	se	min	max	sd	cv	ci	unit	comments
-FDAGBCN	lowBMI	23.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	17146.0	NA	NA	NA	NA	3380.40525913745	NA	2319.0	ng/ml*hr	geometric mean/abdomen
-FDAGBCN	lowBMI	22.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	16620.0	NA	NA	NA	NA	3223.41338387865	NA	2261.0	ng/ml*hr	geometric mean/arm
-FDAGBCN	lowBMI	21.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	16490.0	NA	NA	NA	NA	3149.3020201505	NA	2261.0	ng/ml*hr	geometric mean/thigh
-FDAGBCN	lowBMI	23.0	DUL15	auc_end	dulaglutide	plasma	NR	168.0	hr	10958.0	NA	NA	NA	NA	2135.52984244776	NA	1465.0	ng/ml*hr	geometric mean/abdomen
-FDAGBCN	lowBMI	22.0	DUL15	auc_end	dulaglutide	plasma	NR	168.0	hr	10566.0	NA	NA	NA	NA	2040.11700678034	NA	1431.0	ng/ml*hr	geometric mean/arm
-FDAGBCN	lowBMI	24.0	DUL15	auc_end	dulaglutide	plasma	NR	168.0	hr	9722.0	NA	NA	NA	NA	1910.45309421934	NA	1283.0	ng/ml*hr	geometric mean/thigh
-FDAGBCN	lowBMI	23.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	90.5	NA	NA	NA	NA	20.4077937162243	NA	14.0	ng/ml	geometric mean/abdomen
-FDAGBCN	lowBMI	22.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	86.6	NA	NA	NA	NA	19.5315185135505	NA	13.7	ng/ml	geometric mean/arm
-FDAGBCN	lowBMI	24.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	77.1	NA	NA	NA	NA	17.4219027298256	NA	11.7	ng/ml	geometric mean/thigh
-FDAGBCN	highBMI	20.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	13051.0	NA	NA	NA	NA	2647.93946514869	NA	1948.0	ng/ml*hr	geometric mean/abdomen
-FDAGBCN	highBMI	18.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	12750.0	NA	NA	NA	NA	2497.87082399698	NA	1937.0	ng/ml*hr	geometric mean/arm
-FDAGBCN	highBMI	18.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	12383.0	NA	NA	NA	NA	2594.58755698602	NA	2012.0	ng/ml*hr	geometric mean/thigh
-FDAGBCN	highBMI	20.0	DUL15	auc_end	dulaglutide	plasma	NR	168.0	hr	7922.0	NA	NA	NA	NA	1567.28655201049	NA	1153.0	ng/ml*hr	geometric mean/abdomen
-FDAGBCN	highBMI	18.0	DUL15	auc_end	dulaglutide	plasma	NR	168.0	hr	7888.0	NA	NA	NA	NA	1533.28260698627	NA	1189.0	ng/ml*hr	geometric mean/arm
-FDAGBCN	highBMI	20.0	DUL15	auc_end	dulaglutide	plasma	NR	168.0	hr	7571.0	NA	NA	NA	NA	1497.9616481488	NA	1102.0	ng/ml*hr	geometric mean/thigh
-FDAGBCN	highBMI	20.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	63.9	NA	NA	NA	NA	14.5446366925518	NA	10.7	ng/ml	geometric mean/abdomen
-FDAGBCN	highBMI	18.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	64.7	NA	NA	NA	NA	14.5719877703489	NA	11.3	ng/ml	geometric mean/arm
-FDAGBCN	highBMI	20.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	59.4	NA	NA	NA	NA	13.593118404254	NA	9.99999999999999	ng/ml	geometric mean/thigh
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+FDAGBCN	highBMI	NA	20	DUL15	auc_end	geometric mean	NA	dulaglutide	plasma	NR	auc_end_dulaglutide_plasma_DUL15_highBMI_Tab35	168.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	7571.0	NA	NA	ng/ml*hr	geometric LS mean, 90% CI 7040-8142 (thigh)
+FDAGBCN	highBMI	NA	20	DUL15	auc_end	geometric mean	NA	dulaglutide	plasma	NR	auc_end_dulaglutide_plasma_DUL15_highBMI_Tab35	168.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	7922.0	NA	NA	ng/ml*hr	geometric LS mean, 90% CI 7367-8520 (abdomen)
+FDAGBCN	highBMI	NA	18	DUL15	auc_end	geometric mean	NA	dulaglutide	plasma	NR	auc_end_dulaglutide_plasma_DUL15_highBMI_Tab35	168.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	7888.0	NA	NA	ng/ml*hr	geometric LS mean, 90% CI 7316-8505 (arm)
+FDAGBCN	highBMI	NA	20	DUL15	auc_inf	geometric mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_highBMI_Tab35	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	13051.0	NA	NA	ng/ml*hr	geometric LS mean, 90% CI 12113-14061 (abdomen)
+FDAGBCN	highBMI	NA	18	DUL15	auc_inf	geometric mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_highBMI_Tab35	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	12750.0	NA	NA	ng/ml*hr	geometric LS mean, 90% CI 11818-13755 (arm)
+FDAGBCN	highBMI	NA	18	DUL15	auc_inf	geometric mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_highBMI_Tab35	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	13283.0	NA	NA	ng/ml*hr	geometric LS mean, 90% CI 12315-14327 (thigh)
+FDAGBCN	highBMI	NA	20	DUL15	cmax	geometric mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_highBMI_Tab35	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	59.4	NA	NA	ng/ml	geometric LS mean, 90% CI 54.6-64.6 (thigh)
+FDAGBCN	highBMI	NA	20	DUL15	cmax	geometric mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_highBMI_Tab35	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	63.9	NA	NA	ng/ml	geometric LS mean, 90% CI 58.7-69.4 (abdomen)
+FDAGBCN	highBMI	NA	18	DUL15	cmax	geometric mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_highBMI_Tab35	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	64.7	NA	NA	ng/ml	geometric LS mean, 90% CI 59.3-70.6 (arm)
+FDAGBCN	lowBMI	NA	22	DUL15	auc_end	geometric mean	NA	dulaglutide	plasma	NR	auc_end_dulaglutide_plasma_DUL15_lowBMI_Tab35	168.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	10566.0	NA	NA	ng/ml*hr	geometric LS mean, 90% CI 9875-11306 (arm)
+FDAGBCN	lowBMI	NA	23	DUL15	auc_end	geometric mean	NA	dulaglutide	plasma	NR	auc_end_dulaglutide_plasma_DUL15_lowBMI_Tab35	168.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	10958.0	NA	NA	ng/ml*hr	geometric LS mean, 90% CI 10250-11715 (abdomen)
+FDAGBCN	lowBMI	NA	24	DUL15	auc_end	geometric mean	NA	dulaglutide	plasma	NR	auc_end_dulaglutide_plasma_DUL15_lowBMI_Tab35	168.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	9722.0	NA	NA	ng/ml*hr	geometric LS mean, 90% CI 9102-10385 (thigh)
+FDAGBCN	lowBMI	NA	21	DUL15	auc_inf	geometric mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_lowBMI_Tab35	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	16490.0	NA	NA	ng/ml*hr	geometric LS mean, 90% CI 15398-17659 (thigh)
+FDAGBCN	lowBMI	NA	22	DUL15	auc_inf	geometric mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_lowBMI_Tab35	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	16620.0	NA	NA	ng/ml*hr	geometric LS mean, 90% CI 15528-17789 (arm)
+FDAGBCN	lowBMI	NA	23	DUL15	auc_inf	geometric mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_lowBMI_Tab35	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	17146.0	NA	NA	ng/ml*hr	geometric LS mean, 90% CI 16025-18344 (abdomen)
+FDAGBCN	lowBMI	NA	22	DUL15	cmax	geometric mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_lowBMI_Tab35	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	86.6	NA	NA	ng/ml	geometric LS mean, 90% CI 80.0-93.7 (arm)
+FDAGBCN	lowBMI	NA	23	DUL15	cmax	geometric mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_lowBMI_Tab35	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	90.5	NA	NA	ng/ml	geometric LS mean, 90% CI 83.8-97.8 (abdomen)
+FDAGBCN	lowBMI	NA	24	DUL15	cmax	geometric mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_lowBMI_Tab35	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	77.1	NA	NA	ng/ml	geometric LS mean, 90% CI 71.5-83.2 (thigh)

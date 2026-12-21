@@ -1,7 +1,7 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Gerstein2019	PLAC	4952.0	PLAC	weight (change)			NR	bodyweight_change_PLAC	0.0	month	0.0								kg	kg	dimensionless
-Gerstein2019	PLAC	4952.0	PLAC	weight (change)			NR	bodyweight_change_PLAC	12.0	month	-1.36882129277571								kg	kg	dimensionless
-Gerstein2019	PLAC	4952.0	PLAC	weight (change)			NR	bodyweight_change_PLAC	24.0	month	-1.0380228136882								kg	kg	dimensionless
-Gerstein2019	PLAC	4952.0	PLAC	weight (change)			NR	bodyweight_change_PLAC	36.0	month	-1.3003802281369								kg	kg	dimensionless
-Gerstein2019	PLAC	4952.0	PLAC	weight (change)			NR	bodyweight_change_PLAC	48.0	month	-1.6083650190114								kg	kg	dimensionless
-Gerstein2019	PLAC	4952.0	PLAC	weight (change)			NR	bodyweight_change_PLAC	60.0	month	-2.20152091254751								kg	kg	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Gerstein2019	PLAC		4952	dimensionless	PLAC	weight (change)	sample mean				NR	bodyweight_change_PLAC	0.0	month		kg	0.0			kg		kg					kg		dimensionless		
+Gerstein2019	PLAC		4952	dimensionless	PLAC	weight (change)	sample mean				NR	bodyweight_change_PLAC	12.0	month		kg	-1.36882129277571			kg		kg					kg		dimensionless		
+Gerstein2019	PLAC		4952	dimensionless	PLAC	weight (change)	sample mean				NR	bodyweight_change_PLAC	24.0	month		kg	-1.0380228136882			kg		kg					kg		dimensionless		
+Gerstein2019	PLAC		4952	dimensionless	PLAC	weight (change)	sample mean				NR	bodyweight_change_PLAC	36.0	month		kg	-1.3003802281369			kg		kg					kg		dimensionless		
+Gerstein2019	PLAC		4952	dimensionless	PLAC	weight (change)	sample mean				NR	bodyweight_change_PLAC	48.0	month		kg	-1.6083650190114			kg		kg					kg		dimensionless		
+Gerstein2019	PLAC		4952	dimensionless	PLAC	weight (change)	sample mean				NR	bodyweight_change_PLAC	60.0	month		kg	-2.20152091254751			kg		kg					kg		dimensionless		

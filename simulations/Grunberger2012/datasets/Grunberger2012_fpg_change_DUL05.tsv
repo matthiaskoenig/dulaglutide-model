@@ -1,6 +1,6 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Grunberger2012	DUL05	34.0	DUL05	concentration change absolute	glucose	plasma	NR	fpg_change_DUL05	0.0	week	0.0									mmol/l	mmol/l	dimensionless
-Grunberger2012	DUL05	34.0	DUL05	concentration change absolute	glucose	plasma	NR	fpg_change_DUL05	2.0	week	-1.69999992005965				1.06329065977467		0.1823528437466			mmol/l	mmol/l	dimensionless
-Grunberger2012	DUL05	34.0	DUL05	concentration change absolute	glucose	plasma	NR	fpg_change_DUL05	4.0	week	-1.52352933924916				1.40628781562846		0.24117637068343			mmol/l	mmol/l	dimensionless
-Grunberger2012	DUL05	34.0	DUL05	concentration change absolute	glucose	plasma	NR	fpg_change_DUL05	8.0	week	-1.58235286618599				1.26908973834515		0.21764709454507			mmol/l	mmol/l	dimensionless
-Grunberger2012	DUL05	34.0	DUL05	concentration change absolute	glucose	plasma	NR	fpg_change_DUL05	12.0	week	-1.67058815659124				1.30338893055838		0.22352935748117			mmol/l	mmol/l	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Grunberger2012	DUL05		34	dimensionless	DUL05	concentration change absolute	sample mean		glucose	plasma	NR	fpg_change_DUL05	0.0	week		mmol/l	0.0			mmol/l		mmol/l					mmol/l		dimensionless		
+Grunberger2012	DUL05		34	dimensionless	DUL05	concentration change absolute	sample mean		glucose	plasma	NR	fpg_change_DUL05	2.0	week		mmol/l	-1.69999992005965	1.0632906597746663	0.1823528437466	mmol/l		mmol/l	0.6254651233968042				mmol/l		dimensionless		
+Grunberger2012	DUL05		34	dimensionless	DUL05	concentration change absolute	sample mean		glucose	plasma	NR	fpg_change_DUL05	4.0	week		mmol/l	-1.52352933924916	1.4062878156284588	0.24117637068343	mmol/l		mmol/l	0.923046100524404				mmol/l		dimensionless		
+Grunberger2012	DUL05		34	dimensionless	DUL05	concentration change absolute	sample mean		glucose	plasma	NR	fpg_change_DUL05	8.0	week		mmol/l	-1.58235286618599	1.2690897383451503	0.21764709454507	mmol/l		mmol/l	0.8020270101978513				mmol/l		dimensionless		
+Grunberger2012	DUL05		34	dimensionless	DUL05	concentration change absolute	sample mean		glucose	plasma	NR	fpg_change_DUL05	12.0	week		mmol/l	-1.67058815659124	1.3033889305583808	0.22352935748117	mmol/l		mmol/l	0.7801976360336993				mmol/l		dimensionless		

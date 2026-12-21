@@ -1,5 +1,5 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Umpierrez2011	DUL1020	65.0	DUL10W4, DUL20W12	hba1c (change)		plasma	NR	hba1c_change_lsmean_DUL1020	0.0	week	8.43									percent	percent	dimensionless
-Umpierrez2011	DUL1020	60.0	DUL10W4, DUL20W12	hba1c (change)		plasma	NR	hba1c_change_lsmean_DUL1020	4.0	week	7.719320368752851				0.5414660005183672		0.0699029600848391			percent	percent	dimensionless
-Umpierrez2011	DUL1020	59.0	DUL10W4, DUL20W12	hba1c (change)		plasma	NR	hba1c_change_lsmean_DUL1020	8.0	week	7.20087376663132				0.71591366844837		0.0932040208515799			percent	percent	dimensionless
-Umpierrez2011	DUL1020	54.0	DUL10W4, DUL20W12	hba1c (change)		plasma	NR	hba1c_change_lsmean_DUL1020	16.0	week	6.84				0.8818163074019442		0.12			percent	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Umpierrez2011	DUL1020		65	dimensionless	DUL10W4,DUL20W12	hba1c	sample mean			plasma	NR	hba1c_lsmean_DUL1020	0.0	week		percent	8.43			percent		percent					percent		dimensionless		
+Umpierrez2011	DUL1020		60	dimensionless	DUL10W4,DUL20W12	hba1c	sample mean			plasma	NR	hba1c_lsmean_DUL1020	4.0	week		percent	7.71932036875285	0.5414660005183672	0.0699029600848391	percent		percent	0.07014425812797917				percent		dimensionless		
+Umpierrez2011	DUL1020		59	dimensionless	DUL10W4,DUL20W12	hba1c	sample mean			plasma	NR	hba1c_lsmean_DUL1020	8.0	week		percent	7.20087376663132	0.71591366844837	0.0932040208515799	percent		percent	0.09942038864309734				percent		dimensionless		
+Umpierrez2011	DUL1020		54	dimensionless	DUL10W4,DUL20W12	hba1c	sample mean			plasma	NR	hba1c_lsmean_DUL1020	16.0	week		percent	6.84	0.8818163074019442	0.12	percent		percent	0.12892051277806202				percent		dimensionless		Table 1 baseline 8.43 % plus the week 16 LS mean change of the text -1.59 ± 0.12 %.

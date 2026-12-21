@@ -52,18 +52,18 @@ class Dungan2014(DulaglutideSimulationExperiment):
     }
     #: the absolute series (fitted) and the changes
     info: ClassVar[dict[str, str]] = {
-        "hba1c": "hba1c",  # Fig2B
-        "[fpg]": "fpg",  # Table 2
+        "HBA1C__hba1c": "hba1c",  # Fig2B
+        "[HBA1C__fpg]": "fpg",  # Table 2
         "BW": "bodyweight",  # Fig2F
-        "hba1c_change": "hba1c_change",  # Fig2B
-        "fpg_change": "fpg_change",  # Table 2
-        "BW_change": "bodyweight_change",  # Fig2F
+        "HBA1C__hba1c_change": "hba1c_change",  # Fig2B
+        "HBA1C__fpg_change": "fpg_change",  # Table 2
+        "BODYWEIGHT__BW_change": "bodyweight_change",  # Fig2F
     }
 
     @override
     def datasets(self) -> dict[str, DataSet]:
         dsets = {}
-        for fig_id in ["Fig2b", "Fig2f", "Tab2"]:
+        for fig_id in ["Fig2", "Tab2"]:
             df = self.load_dataframe(fig_id)
             for label, df_label in df.groupby("label"):
                 label = str(label)
@@ -87,8 +87,8 @@ class Dungan2014(DulaglutideSimulationExperiment):
                     # physiological changes
                     **self.baseline_changes(
                         self.bodyweights[intervention],
-                        hba1c=self.hba1cs[intervention],
-                        fpg=Q(self.fpgs[intervention], "mM"),
+                        HBA1C__hba1c=self.hba1cs[intervention],
+                        HBA1C__fpg=Q(self.fpgs[intervention], "mM"),
                     ),
                     # dose, week 0
                     "SCDOSE_dul": dose,

@@ -1,4 +1,4 @@
-study	name	time	time_end	time_unit	route	application	measurement_type	form	substance	value	unit	comments
-Wang2019	GLAR	S0T24R365	NA	hr	oral	multiple dose	dosing	tablet	insulin glargine	1.5	IU	NA
-Wang2019	DUL075	S0T168R52	NA	hr	subcutaneous	multiple dose	dosing	solution	dulaglutide	0.75	mg	NA
-Wang2019	DUL15	S0T168R52	NA	hr	subcutaneous	multiple dose	dosing	solution	dulaglutide	1.5	mg	NA
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Wang2019	DUL15	0.0	NA	hr	168.0	52	subcutaneous	multiple dose	dosing	solution	dulaglutide	1.5	mg	NA
+Wang2019	DUL075	0.0	NA	hr	168.0	52	subcutaneous	multiple dose	dosing	solution	dulaglutide	0.75	mg	NA
+Wang2019	GLAR	0.0	NA	hr	24.0	365	oral	multiple dose	dosing	tablet	insulin glargine	1.5	IU	NA

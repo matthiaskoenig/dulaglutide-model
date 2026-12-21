@@ -1,9 +1,9 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Giorgino2015	GLAR	262.0	GLAR	hba1c		plasma	NR	hba1c_GLAR	0.0	week	8.09985567564493				0.934281404692104	0.0577200979442392			percent	percent	dimensionless
-Giorgino2015	GLAR	262.0	GLAR	hba1c		plasma	NR	hba1c_GLAR	14.0	week	7.47936518421485				0.887563806099632	0.0548338750643502			percent	percent	dimensionless
-Giorgino2015	GLAR	262.0	GLAR	hba1c		plasma	NR	hba1c_GLAR	26.0	week	7.46782108535957				1.02771018668113	0.0634921473718899			percent	percent	dimensionless
-Giorgino2015	GLAR	262.0	GLAR	hba1c		plasma	NR	hba1c_GLAR	35.0	week	7.47359300267649				0.934283543091087	0.0577202300549695			percent	percent	dimensionless
-Giorgino2015	GLAR	262.0	GLAR	hba1c		plasma	NR	hba1c_GLAR	44.0	week	7.49668120038705				1.02770590988351	0.0634918831504505			percent	percent	dimensionless
-Giorgino2015	GLAR	262.0	GLAR	hba1c		plasma	NR	hba1c_GLAR	52.0	week	7.54862924890366				1.07442137007733	0.0663779739196295			percent	percent	dimensionless
-Giorgino2015	GLAR	262.0	GLAR	hba1c		plasma	NR	hba1c_GLAR	65.0	week	7.59769120665108				1.12113683027117	0.0692640646888094			percent	percent	dimensionless
-Giorgino2015	GLAR	262.0	GLAR	hba1c		plasma	NR	hba1c_GLAR	78.0	week	7.60923530550636				1.21456347386123	0.0750359820057307			percent	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Giorgino2015	GLAR		262	dimensionless	GLAR	hba1c	sample mean			plasma	NR	hba1c_GLAR	0.0	week		percent	8.09985567564493	0.9342814046921047	0.0577200979442392	percent		percent	0.11534543849976871				percent		dimensionless		
+Giorgino2015	GLAR		262	dimensionless	GLAR	hba1c	sample mean			plasma	NR	hba1c_GLAR	14.0	week		percent	7.47936518421485	0.8875638060996319	0.0548338750643502	percent		percent	0.11866833404161484				percent		dimensionless		
+Giorgino2015	GLAR		262	dimensionless	GLAR	hba1c	sample mean			plasma	NR	hba1c_GLAR	26.0	week		percent	7.46782108535957	1.0277101866811345	0.0634921473718899	percent		percent	0.13761848000026783				percent		dimensionless		
+Giorgino2015	GLAR		262	dimensionless	GLAR	hba1c	sample mean			plasma	NR	hba1c_GLAR	35.0	week		percent	7.47359300267649	0.9342835430910866	0.0577202300549695	percent		percent	0.12501129547146803				percent		dimensionless		
+Giorgino2015	GLAR		262	dimensionless	GLAR	hba1c	sample mean			plasma	NR	hba1c_GLAR	44.0	week		percent	7.49668120038705	1.0277059098835137	0.0634918831504505	percent		percent	0.1370881170497758				percent		dimensionless		
+Giorgino2015	GLAR		262	dimensionless	GLAR	hba1c	sample mean			plasma	NR	hba1c_GLAR	52.0	week		percent	7.54862924890366	1.0744213700773333	0.0663779739196295	percent		percent	0.1423333077635756				percent		dimensionless		
+Giorgino2015	GLAR		262	dimensionless	GLAR	hba1c	sample mean			plasma	NR	hba1c_GLAR	65.0	week		percent	7.59769120665108	1.1211368302711673	0.0692640646888094	percent		percent	0.14756283188894476				percent		dimensionless		
+Giorgino2015	GLAR		262	dimensionless	GLAR	hba1c	sample mean			plasma	NR	hba1c_GLAR	78.0	week		percent	7.60923530550636	1.2145634738612294	0.0750359820057307	percent		percent	0.15961702130335234				percent		dimensionless		

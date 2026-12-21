@@ -30,7 +30,7 @@ class Chen2018(DulaglutideSimulationExperiment):
     Asian patients with type 2 diabetes (n = 239 per arm, all oral
     antihyperglycemic medication stopped in a lead-in of 2 weeks), against
     glimepiride (not simulated). The changes of the HbA1c (Fig2B), the fasting
-    blood glucose at 26 weeks (Fig2D, LSM (SE) of the text) and the body
+    blood glucose at 26 weeks (LSM (SE) of the text, TabText1) and the body
     weight (Fig2F) are LS means with SE. The absolute series of the fits are
     the baselines of the simulations plus the changes.
     """
@@ -40,7 +40,7 @@ class Chen2018(DulaglutideSimulationExperiment):
         "DUL075": 0.75,  # mg
         "DUL15": 1.5,  # mg
     }
-    # the body weight is not reported, the BMI is 25.8 (DUL15) and 26.2 kg/m2
+    # the body weight is not reported, the BODYWEIGHT__BMI is 25.8 (DUL15) and 26.2 kg/m2
     # (DUL075, Table 1): 72 kg at 1.66 m
     bodyweight: ClassVar[float] = 72.0  # [kg]
     hba1cs: ClassVar[dict[str, float]] = {
@@ -60,38 +60,43 @@ class Chen2018(DulaglutideSimulationExperiment):
     #: the absolute series (fitted) and the changes (the data of the paper)
     info: ClassVar[dict[str, str]] = {
         # sid: label_prefix
-        "hba1c": "hba1c",  # Fig2B
-        "[fpg]": "fpg",  # Fig2D + baseline
+        "HBA1C__hba1c": "hba1c",  # Fig2B
+        "[HBA1C__fpg]": "fpg",  # TabText1 + baseline
         "BW": "bodyweight",  # Fig2F + baseline
-        "hba1c_change": "hba1c_change",  # Fig2B
-        "fpg_change": "fpg_change",  # Fig2D
-        "BW_change": "bodyweight_change",  # Fig2F
+        "HBA1C__hba1c_change": "hba1c_change",  # Fig2B
+        "HBA1C__fpg_change": "fpg_change",  # TabText1
+        "BODYWEIGHT__BW_change": "bodyweight_change",  # Fig2F
     }
+    #: the labels of the series of the text, the other series are labeled
+    #: `<name>_<intervention>`
+    text_labels: ClassVar[dict[str, str]] = {
+        "fpg_change": "concentration_change_absolute_glucose_blood_{0}_{0}",
+    }
+
+    def dataset_label(self, name: str, intervention: str) -> str:
+        """Get the label of the dataset of a series of an arm."""
+        if name in self.text_labels:
+            return self.text_labels[name].format(intervention)
+        return f"{name}_{intervention}"
 
     @override
     def datasets(self) -> dict[str, DataSet]:
         dsets = {}
-        for fig_id in ["Fig2b", "Fig2d", "Fig2f"]:
+        for fig_id in ["Fig2", "TabText1"]:
             df = self.load_dataframe(fig_id)
             for label, df_label in df.groupby("label"):
-                label = str(label)
-                dsets[label] = DataSet.from_df(df_label, self.ureg)
-                # the absolute series: the baseline of the simulation plus the
-                # change, with the error of the change
-                intervention = label.split("_")[-1]
-                if intervention not in self.interventions:
-                    continue
-                baseline = {
-                    "fpg_change_": self.fpgs[intervention],  # [mM]
-                    "bodyweight_change_": self.bodyweight,  # [kg]
-                }
-                for prefix, value in baseline.items():
-                    if label.startswith(prefix):
-                        df_abs = df_label.copy()
-                        df_abs["mean"] = df_abs["mean"] + value
-                        dsets[label.replace("_change", "")] = DataSet.from_df(
-                            df_abs, self.ureg
-                        )
+                dsets[str(label)] = DataSet.from_df(df_label, self.ureg)
+        # the absolute series: the baseline of the simulation plus the change,
+        # with the error of the change
+        for intervention in self.interventions:
+            baselines = {
+                "fpg": self.fpgs[intervention],  # [mM]
+                "bodyweight": self.bodyweight,  # [kg]
+            }
+            for name, value in baselines.items():
+                dset = dsets[self.dataset_label(f"{name}_change", intervention)].copy()
+                dset["mean"] += value
+                dsets[f"{name}_{intervention}"] = dset
 
         return dsets
 
@@ -109,8 +114,8 @@ class Chen2018(DulaglutideSimulationExperiment):
                     # physiological changes
                     **self.baseline_changes(
                         self.bodyweight,
-                        hba1c=self.hba1cs[intervention],
-                        fpg=Q(self.fpgs[intervention], "mM"),
+                        HBA1C__hba1c=self.hba1cs[intervention],
+                        HBA1C__fpg=Q(self.fpgs[intervention], "mM"),
                     ),
                     # dose, week 0
                     "SCDOSE_dul": dose,
@@ -134,7 +139,7 @@ class Chen2018(DulaglutideSimulationExperiment):
                     self,
                     reference=FitData(
                         self,
-                        dataset=f"{name}_{intervention}",
+                        dataset=self.dataset_label(name, intervention),
                         xid="time",
                         yid="mean",
                         yid_sd="mean_sd",
@@ -194,7 +199,7 @@ class Chen2018(DulaglutideSimulationExperiment):
 
                 # data
                 plots[kp].add_data(
-                    dataset=f"{name}_{intervention}",
+                    dataset=self.dataset_label(name, intervention),
                     xid="time",
                     yid="mean",
                     yid_sd="mean_sd",

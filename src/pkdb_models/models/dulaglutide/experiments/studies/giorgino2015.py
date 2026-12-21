@@ -63,22 +63,22 @@ class Giorgino2015(DulaglutideSimulationExperiment):
     }
     info: ClassVar[dict[str, str]] = {
         # sid: label_prefix
-        "[fpg]": "fpg",  # Fig2d
-        "hba1c": "hba1c",  # Fig2b
+        "[HBA1C__fpg]": "fpg",  # Fig2d
+        "HBA1C__hba1c": "hba1c",  # Fig2b
         "BW": "bodyweight",  # Fig2f, baseline + change
-        "BW_change": "bodyweight_change",  # Fig2f
+        "BODYWEIGHT__BW_change": "bodyweight_change",  # Fig2f
     }
     tissues: ClassVar[Mapping[str, Tissue]] = {
-        "[fpg]": Tissue.SERUM,
-        "hba1c": Tissue.BLOOD,
+        "[HBA1C__fpg]": Tissue.SERUM,
+        "HBA1C__hba1c": Tissue.BLOOD,
         "BW": Tissue.NONE,
-        "BW_change": Tissue.NONE,
+        "BODYWEIGHT__BW_change": Tissue.NONE,
     }
 
     @override
     def datasets(self) -> dict[str, DataSet]:
         dsets = {}
-        for fig_id in ["Fig2b", "Fig2d", "Fig2f"]:
+        for fig_id in ["Fig2"]:
             df = self.load_dataframe(fig_id)
             for label, df_label in df.groupby("label"):
                 label = str(label)
@@ -101,11 +101,11 @@ class Giorgino2015(DulaglutideSimulationExperiment):
                 end=81 * week,
                 preinit_changes={
                     **self.default_changes(),
-                    # baselines, height from body weight and BMI
+                    # baselines, height from body weight and BODYWEIGHT__BMI
                     **self.baseline_changes(
                         self.bodyweights[intervention],
-                        hba1c=self.hba1cs[intervention],
-                        fpg=Q(self.fpgs[intervention], "mg/dl") / self.Mr.glc,
+                        HBA1C__hba1c=self.hba1cs[intervention],
+                        HBA1C__fpg=Q(self.fpgs[intervention], "mg/dl") / self.Mr.glc,
                     ),
                     "HEIGHT": Q(
                         100

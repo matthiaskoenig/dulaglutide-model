@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Simulation experiments | sbmlsim</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDE2IDE2IiBzaGFwZS1yZW5kZXJpbmc9ImNyaXNwRWRnZXMiPjxzdHlsZT4udjB7ZmlsbDojMWQyMDI0fS52MXtmaWxsOiM0YTUxNTd9LnYye2ZpbGw6I2QyNDYyYX1AbWVkaWEgKHByZWZlcnMtY29sb3Itc2NoZW1lOiBkYXJrKXsudjB7ZmlsbDojZWNlZWYwfS52MXtmaWxsOiNhYWIyYjl9LnYye2ZpbGw6I2U1NTUzYX19PC9zdHlsZT48cGF0aCBjbGFzcz0idjEiIGQ9Ik0wIDEgTDMgMSBMMyAyIEwwIDIgWiIvPjxwYXRoIGNsYXNzPSJ2MiIgZD0iTTggMSBMOCAyIEwzIDIgTDMgMSBaIi8+PHBhdGggY2xhc3M9InYxIiBkPSJNMTUgMSBMMTUgMiBMOCAyIEw4IDEgWiIvPjxwYXRoIGNsYXNzPSJ2MCIgZD0iTTAgMCBMMyAwIEwzIDMgTDAgMyBaIi8+PHBhdGggY2xhc3M9InYxIiBkPSJNMTEgMCBMMTEgMyBMOCAzIEw4IDAgWiIvPjxwYXRoIGNsYXNzPSJ2MSIgZD0iTTEyIDAgTDE1IDAgTDE1IDMgTDEyIDMgWiIvPjxwYXRoIGNsYXNzPSJ2MSIgZD0iTTExIDUgTDExIDYgTDAgNiBMMCA1IFoiLz48cGF0aCBjbGFzcz0idjIiIGQ9Ik0xNSA1IEwxNSA2IEwxMSA2IEwxMSA1IFoiLz48cGF0aCBjbGFzcz0idjAiIGQ9Ik0zIDQgTDMgNyBMMCA3IEwwIDQgWiIvPjxwYXRoIGNsYXNzPSJ2MCIgZD0iTTQgNCBMNyA0IEw3IDcgTDQgNyBaIi8+PHBhdGggY2xhc3M9InYwIiBkPSJNMTEgNyBMOCA3IEw4IDQgTDExIDQgWiIvPjxwYXRoIGNsYXNzPSJ2MSIgZD0iTTcgOSBMNyAxMCBMMCAxMCBMMCA5IFoiLz48cGF0aCBjbGFzcz0idjIiIGQ9Ik0xMiA5IEwxMiAxMCBMNyAxMCBMNyA5IFoiLz48cGF0aCBjbGFzcz0idjEiIGQ9Ik0xNSA5IEwxNSAxMCBMMTIgMTAgTDEyIDkgWiIvPjxwYXRoIGNsYXNzPSJ2MCIgZD0iTTAgMTEgTDAgOCBMMyA4IEwzIDExIFoiLz48cGF0aCBjbGFzcz0idjAiIGQ9Ik00IDExIEw0IDggTDcgOCBMNyAxMSBaIi8+PHBhdGggY2xhc3M9InYxIiBkPSJNMTUgOCBMMTUgMTEgTDEyIDExIEwxMiA4IFoiLz48cGF0aCBjbGFzcz0idjEiIGQ9Ik0wIDEzIEwzIDEzIEwzIDE0IEwwIDE0IFoiLz48cGF0aCBjbGFzcz0idjIiIGQ9Ik04IDEzIEw4IDE0IEwzIDE0IEwzIDEzIFoiLz48cGF0aCBjbGFzcz0idjEiIGQ9Ik0xNSAxMyBMMTUgMTQgTDggMTQgTDggMTMgWiIvPjxwYXRoIGNsYXNzPSJ2MCIgZD0iTTMgMTUgTDAgMTUgTDAgMTIgTDMgMTIgWiIvPjxwYXRoIGNsYXNzPSJ2MSIgZD0iTTggMTUgTDggMTIgTDExIDEyIEwxMSAxNSBaIi8+PHBhdGggY2xhc3M9InYxIiBkPSJNMTIgMTUgTDEyIDEyIEwxNSAxMiBMMTUgMTUgWiIvPjwvc3ZnPgo=">
 <style>
 :root {
   --bg: #ffffff; --bg-soft: #f6f7f9; --bg-card: #ffffff;
@@ -130,10 +131,33 @@ tr.total td { font-weight: 650; border-top: 2px solid var(--line); }
   border-radius: 6px; border: 1px solid var(--line);
   background: var(--bg); color: var(--fg); box-shadow: 0 4px 16px rgb(0 0 0 / 18%);
   font-size: 12px; font-weight: 400; line-height: 1.45; text-align: left;
-  white-space: normal; opacity: 0; visibility: hidden; transition: opacity .12s;
-  z-index: 20; pointer-events: none;
+  white-space: normal; z-index: 20; pointer-events: none;
+  /* not drawn until it is asked for: a hidden tooltip near the right edge of
+     the page would widen the page and give it a horizontal scrollbar */
+  display: none;
 }
-.hint:hover::after, .hint:focus::after { opacity: 1; visibility: visible; }
+.hint:hover::after, .hint:focus::after { display: block; }
+/* a table wider than its card, e.g. the metrics with a column per criterion,
+   scrolls inside the card and not out of it; the tooltips of its header open
+   downwards, into the table, since the card clips what leaves it */
+.card.scroll { overflow-x: auto; }
+/* a shadow at an edge the table continues past, since an overlay scrollbar
+   shows nothing until the table is scrolled: the covers in the colour of the
+   card move with the table and hide a shadow at the edge it ends at */
+.card.scroll {
+  background:
+    linear-gradient(to right, var(--bg-card) 30%, transparent) left / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--bg-card) 30%, transparent) right / 40px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / 14%), transparent) left / 14px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / 14%), transparent) right / 14px 100% no-repeat scroll,
+    var(--bg-card);
+}
+.card.scroll th .hint::after { bottom: auto; top: calc(100% + 8px); }
+/* a matrix, e.g. the correlation of the parameters with a column per
+   parameter, scrolls inside its card and not the page, its heading and its
+   text stay in place; the tooltips of its header open downwards */
+.matrix { overflow-x: auto; }
+.matrix th .hint::after { bottom: auto; top: calc(100% + 8px); }
 /* a tooltip of the last columns would leave the page */
 td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; transform: none; }
 /* on a phone a wide table scrolls inside its card and not the page; the
@@ -154,10 +178,13 @@ td:last-child .hint::after, th:last-child .hint::after { left: auto; right: 0; t
 }
 
 figure { margin: 0; }
-figure img {
+figure img, figure svg {
   width: 100%; height: auto; background: #fff; border: 1px solid var(--line);
   border-radius: 8px; cursor: zoom-in;
 }
+figure[data-hydrated] svg { cursor: auto; }
+/* figures.js draws an interactive SVG in place of the image of a figure */
+figure[data-hydrated] > img { display: none !important; }
 figcaption { color: var(--fg-soft); font-size: 12.5px; margin-top: 6px; }
 
 .mapping { }
@@ -181,14 +208,17 @@ pre.code {
   display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
+#lightbox img, #lightbox svg { max-width: 100%; max-height: 100%; background: #fff; border-radius: 8px; }
 footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-width: 1400px; margin: 0 auto; }
 </style>
 <style>
-  /* the figures of an experiment are thumbnails of one height, a click opens
-     a figure in full size */
-  #experiments figure img { height: 220px; object-fit: contain; }
-  #experiments figure a.interactive { display: flex; align-items: center; justify-content: center; height: 220px; border: 1px dashed var(--line); border-radius: 8px; }
+  /* the figures of an experiment one below the other in their own size, at
+     most the width of the page, so the legend entries and the points of an
+     interactive figure are read and hit as on the page of the experiment */
+  #experiments .grid { grid-template-columns: minmax(0, 1fr); }
+  #experiments figure img, #experiments figure svg {
+    width: auto; max-width: 100%; height: auto; display: block; margin: 0 auto;
+  }
   .chip[data-kind="passed"][aria-pressed="true"] { background: var(--training); }
   .chip[data-kind="failed"][aria-pressed="true"] { background: var(--outlier); }
 </style>
@@ -222,11 +252,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Barrington2011/Barrington2011_Fig1.svg" alt="Fig1">
-        <figcaption>Fig1</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1" data-figure-spec-src="Barrington2011/Barrington2011_Fig1.spec.js">
+  <img loading="lazy" src="Barrington2011/Barrington2011_Fig1.svg" alt="Fig1" width="1008" height="360">
+        <figcaption><span class="mono">Fig1</span>: Dulaglutide plasma [nM] over time [week] in 2 panels. Lines are the simulations of the model and markers the measured data.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -234,15 +262,11 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">2 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Barrington2011a/Barrington2011a_Fig1_pk.svg" alt="Fig1_pk">
-        <figcaption>Fig1_pk</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Barrington2011a/Barrington2011a_Fig2_Fig3_pd.svg" alt="Fig2_Fig3_pd">
-        <figcaption>Fig2_Fig3_pd</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1_pk" data-figure-spec-src="Barrington2011a/Barrington2011a_Fig1_pk.spec.js">
+  <img loading="lazy" src="Barrington2011a/Barrington2011a_Fig1_pk.svg" alt="Fig1_pk" width="504" height="360">
+        <figcaption><span class="mono">Fig1_pk</span>: Dulaglutide plasma [nM] over time [week]. Lines are the simulations of the model and markers the measured data.</figcaption></figure><figure data-figure="Fig2_Fig3_pd" data-figure-spec-src="Barrington2011a/Barrington2011a_Fig2_Fig3_pd.spec.js">
+  <img loading="lazy" src="Barrington2011a/Barrington2011a_Fig2_Fig3_pd.svg" alt="Fig2_Fig3_pd" width="1512" height="720">
+        <figcaption><span class="mono">Fig2_Fig3_pd</span>: FPG [mM], HbA1c [percent], bodyweight [kg], FPG change [mM], HbA1c change [percent] and bodyweight change [kg] over time [week] in 6 panels. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -250,11 +274,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Blonde2015/Blonde2015_Fig2.svg" alt="Fig2">
-        <figcaption>Fig2</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig2" data-figure-spec-src="Blonde2015/Blonde2015_Fig2.spec.js">
+  <img loading="lazy" src="Blonde2015/Blonde2015_Fig2.svg" alt="Fig2" width="1008" height="720">
+        <figcaption><span class="mono">Fig2</span>: HbA1c [percent], bodyweight [kg], HbA1c change [percent] and bodyweight change [kg] over time [week] in 4 panels. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -262,11 +284,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Chen2018/Chen2018_Fig2.svg" alt="Fig2">
-        <figcaption>Fig2</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig2" data-figure-spec-src="Chen2018/Chen2018_Fig2.spec.js">
+  <img loading="lazy" src="Chen2018/Chen2018_Fig2.svg" alt="Fig2" width="1512" height="720">
+        <figcaption><span class="mono">Fig2</span>: HbA1c [percent], FPG [mM], bodyweight [kg], HbA1c change [percent], FPG change [mM] and bodyweight change [kg] over time [week] in 6 panels. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -274,11 +294,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Dungan2014/Dungan2014_Fig2.svg" alt="Fig2">
-        <figcaption>Fig2</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig2" data-figure-spec-src="Dungan2014/Dungan2014_Fig2.spec.js">
+  <img loading="lazy" src="Dungan2014/Dungan2014_Fig2.svg" alt="Fig2" width="1512" height="720">
+        <figcaption><span class="mono">Fig2</span>: HbA1c [percent], FPG [mM], bodyweight [kg], HbA1c change [percent], FPG change [mM] and bodyweight change [kg] over time [week] in 6 panels. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -286,11 +304,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Dungan2016/Dungan2016_Fig2.svg" alt="Fig2">
-        <figcaption>Fig2</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig2" data-figure-spec-src="Dungan2016/Dungan2016_Fig2.spec.js">
+  <img loading="lazy" src="Dungan2016/Dungan2016_Fig2.svg" alt="Fig2" width="1512" height="720">
+        <figcaption><span class="mono">Fig2</span>: HbA1c [percent], FPG [mM], bodyweight [kg], HbA1c change [percent], FPG change [mM] and bodyweight change [kg] over time [week] in 6 panels. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -298,11 +314,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="FDAGBCM/FDAGBCM_Fig42.svg" alt="Fig42">
-        <figcaption>Fig42</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig42" data-figure-spec-src="FDAGBCM/FDAGBCM_Fig42.spec.js">
+  <img loading="lazy" src="FDAGBCM/FDAGBCM_Fig42.svg" alt="Fig42" width="504" height="360">
+        <figcaption><span class="mono">Fig42</span>: Dulaglutide plasma [nM] over time [week]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -310,11 +324,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="FDAGBCN/FDAGBCN_Fig34.svg" alt="Fig34">
-        <figcaption>Fig34</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig34" data-figure-spec-src="FDAGBCN/FDAGBCN_Fig34.spec.js">
+  <img loading="lazy" src="FDAGBCN/FDAGBCN_Fig34.svg" alt="Fig34" width="504" height="360">
+        <figcaption><span class="mono">Fig34</span>: Dulaglutide plasma [nM] over time [week]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -322,11 +334,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="FDAGBDO/FDAGBDO_Fig45.svg" alt="Fig45">
-        <figcaption>Fig45</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig45" data-figure-spec-src="FDAGBDO/FDAGBDO_Fig45.spec.js">
+  <img loading="lazy" src="FDAGBDO/FDAGBDO_Fig45.svg" alt="Fig45" width="504" height="360">
+        <figcaption><span class="mono">Fig45</span>: Dulaglutide plasma [nM] over time [week]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -334,15 +344,11 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">2 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="FDAGBDR/FDAGBDR_Fig15.svg" alt="Fig15">
-        <figcaption>Fig15</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="FDAGBDR/FDAGBDR_Fig32.svg" alt="Fig32">
-        <figcaption>Fig32</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig15" data-figure-spec-src="FDAGBDR/FDAGBDR_Fig15.spec.js">
+  <img loading="lazy" src="FDAGBDR/FDAGBDR_Fig15.svg" alt="Fig15" width="504" height="360">
+        <figcaption><span class="mono">Fig15</span>: Dulaglutide plasma [nM] over time [week]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure><figure data-figure="Fig32" data-figure-spec-src="FDAGBDR/FDAGBDR_Fig32.spec.js">
+  <img loading="lazy" src="FDAGBDR/FDAGBDR_Fig32.svg" alt="Fig32" width="504" height="360">
+        <figcaption><span class="mono">Fig32</span>: Dulaglutide plasma [nM] over time [week]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -350,11 +356,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Gao2024/Gao2024_Fig2.svg" alt="Fig2">
-        <figcaption>Fig2</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig2" data-figure-spec-src="Gao2024/Gao2024_Fig2.spec.js">
+  <img loading="lazy" src="Gao2024/Gao2024_Fig2.svg" alt="Fig2" width="504" height="360">
+        <figcaption><span class="mono">Fig2</span>: Dulaglutide plasma [nM] over time [week]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -362,11 +366,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Gerstein2019/Gerstein2019_Fig4.svg" alt="Fig4">
-        <figcaption>Fig4</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig4" data-figure-spec-src="Gerstein2019/Gerstein2019_Fig4.spec.js">
+  <img loading="lazy" src="Gerstein2019/Gerstein2019_Fig4.svg" alt="Fig4" width="1008" height="360">
+        <figcaption><span class="mono">Fig4</span>: HbA1c [percent] and bodyweight [kg] over time [week] in 2 panels. Lines are the simulations of the model and markers the measured data.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -374,11 +376,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Giorgino2015/Giorgino2015_Fig2.svg" alt="Fig2">
-        <figcaption>Fig2</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig2" data-figure-spec-src="Giorgino2015/Giorgino2015_Fig2.spec.js">
+  <img loading="lazy" src="Giorgino2015/Giorgino2015_Fig2.svg" alt="Fig2" width="1512" height="360">
+        <figcaption><span class="mono">Fig2</span>: FPG [mM], HbA1c [percent] and bodyweight change [kg] over time [week] in 3 panels. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -386,11 +386,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Grunberger2012/Grunberger2012_Fig3.svg" alt="Fig3">
-        <figcaption>Fig3</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig3" data-figure-spec-src="Grunberger2012/Grunberger2012_Fig3.spec.js">
+  <img loading="lazy" src="Grunberger2012/Grunberger2012_Fig3.svg" alt="Fig3" width="1512" height="360">
+        <figcaption><span class="mono">Fig3</span>: FPG change [mM], HbA1c [percent] and HbA1c change [percent] over time [week] in 3 panels. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -398,15 +396,11 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">2 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Liu2025/Liu2025_Fig3.svg" alt="Fig3">
-        <figcaption>Fig3</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Liu2025/Liu2025_Fig2_Tab6.svg" alt="Fig2_Tab6">
-        <figcaption>Fig2_Tab6</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig3" data-figure-spec-src="Liu2025/Liu2025_Fig3.spec.js">
+  <img loading="lazy" src="Liu2025/Liu2025_Fig3.svg" alt="Fig3" width="504" height="360">
+        <figcaption><span class="mono">Fig3</span>: Dulaglutide plasma [nM] over time [d]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure><figure data-figure="Fig2_Tab6" data-figure-spec-src="Liu2025/Liu2025_Fig2_Tab6.spec.js">
+  <img loading="lazy" src="Liu2025/Liu2025_Fig2_Tab6.svg" alt="Fig2_Tab6" width="1512" height="360">
+        <figcaption><span class="mono">Fig2_Tab6</span>: FPG change [mM], HbA1c change [percent] and bodyweight change [kg] over time [week] in 3 panels. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -414,11 +408,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Morioka2024/Morioka2024_Fig1_3.svg" alt="Fig1_3">
-        <figcaption>Fig1_3</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1_3" data-figure-spec-src="Morioka2024/Morioka2024_Fig1_3.spec.js">
+  <img loading="lazy" src="Morioka2024/Morioka2024_Fig1_3.svg" alt="Fig1_3" width="1512" height="360">
+        <figcaption><span class="mono">Fig1_3</span>: FPG change [mM], HbA1c change [percent] and bodyweight change [kg] over time [week] in 3 panels. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -426,11 +418,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Nauck2014/Nauck2014_Fig2.svg" alt="Fig2">
-        <figcaption>Fig2</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig2" data-figure-spec-src="Nauck2014/Nauck2014_Fig2.spec.js">
+  <img loading="lazy" src="Nauck2014/Nauck2014_Fig2.svg" alt="Fig2" width="1512" height="360">
+        <figcaption><span class="mono">Fig2</span>: FPG change [mM], HbA1c [percent] and bodyweight change [kg] over time [week] in 3 panels. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -438,11 +428,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Pratley2018/Pratley2018_Fig2.svg" alt="Fig2">
-        <figcaption>Fig2</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig2" data-figure-spec-src="Pratley2018/Pratley2018_Fig2.spec.js">
+  <img loading="lazy" src="Pratley2018/Pratley2018_Fig2.svg" alt="Fig2" width="1512" height="360">
+        <figcaption><span class="mono">Fig2</span>: FPG change [mM], HbA1c change [percent] and bodyweight change [kg] over time [week] in 3 panels. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -450,11 +438,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Terauchi2014/Terauchi2014_Fig1_Tab2.svg" alt="Fig1_Tab2">
-        <figcaption>Fig1_Tab2</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1_Tab2" data-figure-spec-src="Terauchi2014/Terauchi2014_Fig1_Tab2.spec.js">
+  <img loading="lazy" src="Terauchi2014/Terauchi2014_Fig1_Tab2.svg" alt="Fig1_Tab2" width="1512" height="360">
+        <figcaption><span class="mono">Fig1_Tab2</span>: FPG change [mM], HbA1c change [percent] and bodyweight change [kg] over time [week] in 3 panels. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -462,11 +448,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Umpierrez2011/Umpierrez2011_Fig2_3_5.svg" alt="Fig2_3_5">
-        <figcaption>Fig2_3_5</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig2_3_5" data-figure-spec-src="Umpierrez2011/Umpierrez2011_Fig2_3_5.spec.js">
+  <img loading="lazy" src="Umpierrez2011/Umpierrez2011_Fig2_3_5.svg" alt="Fig2_3_5" width="1512" height="360">
+        <figcaption><span class="mono">Fig2_3_5</span>: FPG change [mM], HbA1c change [percent] and bodyweight change [kg] over time [week] in 3 panels. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -474,11 +458,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Umpierrez2014/Umpierrez2014_Fig2.svg" alt="Fig2">
-        <figcaption>Fig2</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig2" data-figure-spec-src="Umpierrez2014/Umpierrez2014_Fig2.spec.js">
+  <img loading="lazy" src="Umpierrez2014/Umpierrez2014_Fig2.svg" alt="Fig2" width="1512" height="720">
+        <figcaption><span class="mono">Fig2</span>: FPG [mM], HbA1c [percent], bodyweight [kg], FPG change [mM], HbA1c change [percent] and bodyweight change [kg] over time [week] in 6 panels. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -486,11 +468,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Wang2019/Wang2019_Fig2.svg" alt="Fig2">
-        <figcaption>Fig2</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig2" data-figure-spec-src="Wang2019/Wang2019_Fig2.spec.js">
+  <img loading="lazy" src="Wang2019/Wang2019_Fig2.svg" alt="Fig2" width="1512" height="720">
+        <figcaption><span class="mono">Fig2</span>: FPG [mM], HbA1c [percent], bodyweight [kg], FPG change [mM], HbA1c change [percent] and bodyweight change [kg] over time [week] in 6 panels. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -498,11 +478,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Weinstock2015/Weinstock2015_Fig2.svg" alt="Fig2">
-        <figcaption>Fig2</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig2" data-figure-spec-src="Weinstock2015/Weinstock2015_Fig2.spec.js">
+  <img loading="lazy" src="Weinstock2015/Weinstock2015_Fig2.svg" alt="Fig2" width="1512" height="720">
+        <figcaption><span class="mono">Fig2</span>: FPG [mM], HbA1c [percent], bodyweight [kg], FPG change [mM], HbA1c change [percent] and bodyweight change [kg] over time [week] in 6 panels. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -510,11 +488,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Wysham2014/Wysham2014_Fig2.svg" alt="Fig2">
-        <figcaption>Fig2</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig2" data-figure-spec-src="Wysham2014/Wysham2014_Fig2.spec.js">
+  <img loading="lazy" src="Wysham2014/Wysham2014_Fig2.svg" alt="Fig2" width="1512" height="720">
+        <figcaption><span class="mono">Fig2</span>: FPG [mM], HbA1c [percent], bodyweight [kg], FPG change [mM], HbA1c change [percent] and bodyweight change [kg] over time [week] in 6 panels. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -522,15 +498,11 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">2 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Xu2022/Xu2022_Fig1_pk.svg" alt="Fig1_pk">
-        <figcaption>Fig1_pk</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="Xu2022/Xu2022_Fig2_Fig3_pd.svg" alt="Fig2_Fig3_pd">
-        <figcaption>Fig2_Fig3_pd</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig1_pk" data-figure-spec-src="Xu2022/Xu2022_Fig1_pk.spec.js">
+  <img loading="lazy" src="Xu2022/Xu2022_Fig1_pk.svg" alt="Fig1_pk" width="1008" height="360">
+        <figcaption><span class="mono">Fig1_pk</span>: Dulaglutide plasma [nM] over time [week] in 2 panels (healthy, single dose; T2DM, weekly doses). Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure><figure data-figure="Fig2_Fig3_pd" data-figure-spec-src="Xu2022/Xu2022_Fig2_Fig3_pd.spec.js">
+  <img loading="lazy" src="Xu2022/Xu2022_Fig2_Fig3_pd.svg" alt="Fig2_Fig3_pd" width="1008" height="720">
+        <figcaption><span class="mono">Fig2_Fig3_pd</span>: FPG [mM], HbA1c [percent], FPG change [mM] and HbA1c change [percent] over time [week] in 4 panels. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -538,11 +510,9 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">1 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="Zhang2023/Zhang2023_Fig2.svg" alt="Fig2">
-        <figcaption>Fig2</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig2" data-figure-spec-src="Zhang2023/Zhang2023_Fig2.spec.js">
+  <img loading="lazy" src="Zhang2023/Zhang2023_Fig2.svg" alt="Fig2" width="504" height="360">
+        <figcaption><span class="mono">Fig2</span>: Dulaglutide plasma [nM] over time [week]. Lines are the simulations of the model and markers the measured data with their error bars.</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -550,15 +520,11 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">2 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_dose_dependency_pk_dul_SC.svg" alt="Fig_dose_dependency_pk_dul_SC">
-        <figcaption>Fig_dose_dependency_pk_dul_SC</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_dose_dependency_bodyweight_dul_SC.svg" alt="Fig_dose_dependency_bodyweight_dul_SC">
-        <figcaption>Fig_dose_dependency_bodyweight_dul_SC</figcaption>
-      </figure>
-    </div>
+<figure data-figure="Fig_dose_dependency_pk_dul_SC" data-figure-spec-src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_dose_dependency_pk_dul_SC.spec.js">
+  <img loading="lazy" src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_dose_dependency_pk_dul_SC.svg" alt="Fig_dose_dependency_pk_dul_SC" width="1008" height="1800">
+        <figcaption><span class="mono">Fig_dose_dependency_pk_dul_SC</span>: Dulaglutide plasma [nM], SC depot dulaglutide [nmol], dulaglutide degraded SC [nmol], bodyweight [kg], bodyweight change [kg] and 4 other quantities over time [week] in 10 panels. Lines are the simulations of the model (0 mg, 0.25 mg, 0.5 mg, 0.75 mg and 1.5 mg).</figcaption></figure><figure data-figure="Fig_dose_dependency_bodyweight_dul_SC" data-figure-spec-src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_dose_dependency_bodyweight_dul_SC.spec.js">
+  <img loading="lazy" src="DoseDependencyExperiment/DoseDependencyExperiment_Fig_dose_dependency_bodyweight_dul_SC.svg" alt="Fig_dose_dependency_bodyweight_dul_SC" width="1008" height="720">
+        <figcaption><span class="mono">Fig_dose_dependency_bodyweight_dul_SC</span>: Dulaglutide plasma [nM], lean body weight [kg], bodyweight [kg] and fat weight [kg] over time [week] in 4 panels. Lines are the simulations of the model (0 mg, 0.25 mg, 0.5 mg, 0.75 mg and 1.5 mg).</figcaption></figure>    </div>
   </div>
   <div class="card mapping" data-filter="card">
     <header>
@@ -566,23 +532,15 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
       <span class="exp">4 figure(s) · 1 model(s)</span>
     </header>
     <div class="grid">
-      <figure>
-        <img loading="lazy" src="DulaglutideParameterScan/DulaglutideParameterScan_timecourse__dose_scan.svg" alt="timecourse__dose_scan">
-        <figcaption>timecourse__dose_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="DulaglutideParameterScan/DulaglutideParameterScan_timecourse__bodyweight_scan.svg" alt="timecourse__bodyweight_scan">
-        <figcaption>timecourse__bodyweight_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="DulaglutideParameterScan/DulaglutideParameterScan_pk_dose_scan.svg" alt="pk_dose_scan">
-        <figcaption>pk_dose_scan</figcaption>
-      </figure>
-      <figure>
-        <img loading="lazy" src="DulaglutideParameterScan/DulaglutideParameterScan_pk_bodyweight_scan.svg" alt="pk_bodyweight_scan">
-        <figcaption>pk_bodyweight_scan</figcaption>
-      </figure>
-    </div>
+<figure data-figure="timecourse__dose_scan" data-figure-spec-src="DulaglutideParameterScan/DulaglutideParameterScan_timecourse__dose_scan.spec.js">
+  <img loading="lazy" src="DulaglutideParameterScan/DulaglutideParameterScan_timecourse__dose_scan.svg" alt="timecourse__dose_scan" width="864" height="432">
+        <figcaption><span class="mono">timecourse__dose_scan</span></figcaption></figure><figure data-figure="timecourse__bodyweight_scan" data-figure-spec-src="DulaglutideParameterScan/DulaglutideParameterScan_timecourse__bodyweight_scan.spec.js">
+  <img loading="lazy" src="DulaglutideParameterScan/DulaglutideParameterScan_timecourse__bodyweight_scan.svg" alt="timecourse__bodyweight_scan" width="864" height="432">
+        <figcaption><span class="mono">timecourse__bodyweight_scan</span></figcaption></figure><figure data-figure="pk_dose_scan" data-figure-spec-src="DulaglutideParameterScan/DulaglutideParameterScan_pk_dose_scan.spec.js">
+  <img loading="lazy" src="DulaglutideParameterScan/DulaglutideParameterScan_pk_dose_scan.svg" alt="pk_dose_scan" width="1728" height="432">
+        <figcaption><span class="mono">pk_dose_scan</span></figcaption></figure><figure data-figure="pk_bodyweight_scan" data-figure-spec-src="DulaglutideParameterScan/DulaglutideParameterScan_pk_bodyweight_scan.spec.js">
+  <img loading="lazy" src="DulaglutideParameterScan/DulaglutideParameterScan_pk_bodyweight_scan.svg" alt="pk_bodyweight_scan" width="1728" height="432">
+        <figcaption><span class="mono">pk_bodyweight_scan</span></figcaption></figure>    </div>
   </div>
   <p class="empty hidden" data-empty>No experiment matches the search.</p>
 </section>
@@ -590,10 +548,10 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 </main>
 
 <footer>
-<br>created by sbmlsim 0.13.0</footer>
+<br>created by sbmlsim 0.87.0</footer>
 
-<div id="lightbox"><img alt=""></div>
-
+<div id="lightbox"></div>
+<script src="figures.js" defer></script>
 <script>
 (function () {
   "use strict";
@@ -707,14 +665,31 @@ footer { color: var(--fg-soft); font-size: 12.5px; padding: 8px 24px 32px; max-w
 
   // ---- click a figure to enlarge it ------------------------------------
   const lightbox = document.getElementById("lightbox");
-  const lightboxImage = lightbox.querySelector("img");
-  function closeLightbox() { lightbox.classList.remove("open"); lightboxImage.src = ""; }
-  for (const image of document.querySelectorAll("figure img")) {
-    image.addEventListener("click", () => {
-      lightboxImage.src = image.getAttribute("src");
-      lightbox.classList.add("open");
-    });
+  function closeLightbox() { lightbox.classList.remove("open"); lightbox.replaceChildren(); }
+  function enlarge(figure) {
+    let copy;
+    if (figure.tagName.toLowerCase() === "svg") {
+      copy = figure.cloneNode(true);
+    } else {
+      copy = document.createElement("img");
+      copy.alt = "";
+      copy.src = figure.getAttribute("src");
+    }
+    lightbox.replaceChildren(copy);
+    lightbox.classList.add("open");
   }
+  // a figure which figures.js made interactive takes the clicks for its
+  // legend and its curves and is enlarged by a double click; the script
+  // replaces its SVG, so the listeners are on the document
+  document.addEventListener("click", (event) => {
+    const node = event.target.closest("figure > img, figure > svg");
+    if (node && !node.parentElement.hasAttribute("data-hydrated")) enlarge(node);
+  });
+  document.addEventListener("dblclick", (event) => {
+    const figure = event.target.closest("figure[data-hydrated]");
+    const svg = figure && figure.querySelector("svg");
+    if (svg) enlarge(svg);
+  });
   lightbox.addEventListener("click", closeLightbox);
 
   apply();

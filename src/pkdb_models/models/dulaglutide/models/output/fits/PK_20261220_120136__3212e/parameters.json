@@ -1,0 +1,25 @@
+{
+  "sets": [
+    {
+      "sid": "PK_20261220_120136__3212e_0",
+      "values": {
+        "LI__DULCAT_k": 0.00032002238192950375,
+        "Kp_dul": 0.0361633472098357,
+        "ftissue_dul": 0.001071561280151515,
+        "ka_sc_dul": 0.03449791038684031,
+        "f_sc_dul": 0.4712435643317657,
+        "sigma_s__Carm_dul": 0.1897109305575958
+      },
+      "units": {
+        "LI__DULCAT_k": "1/min",
+        "Kp_dul": "dimensionless",
+        "ftissue_dul": "l/min",
+        "ka_sc_dul": "1/hr",
+        "f_sc_dul": "dimensionless",
+        "sigma_s__Carm_dul": "dimensionless"
+      },
+      "cost": -2121.510581153095,
+      "provenance": "optimization 'PK_20261220_120136__3212e', run '54'"
+    }
+  ]
+}

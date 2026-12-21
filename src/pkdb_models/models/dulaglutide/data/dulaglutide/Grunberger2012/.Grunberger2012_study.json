@@ -1,0 +1,20 @@
+{
+  "study": "Grunberger2012",
+  "collected": "2026-01-30",
+  "dating": "git",
+  "dating_commit": "ce1d3c8bfcfae24ae3f3b734b0f49b38bb8dbe1a",
+  "updated": "2026-10-25",
+  "released": "2026-01-23",
+  "pkdb_id": "PKDB01120",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Grunberger2012_Fig3.tsv": "eb1aa8967ff42c1637b092c72b03d0d4d3100514bf69cd6ba93ede4a4c5c1e7e",
+    ".Grunberger2012_TabGroups.tsv": "9552f3d6834df5c93ef54319453806900fcb6a6626a2a7b35e819471e11bb984",
+    ".Grunberger2012_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Grunberger2012_TabInterventions.tsv": "85998cd572b200e97fcddc39e462cc3822d14278d5c8c2a9d9870419db00f625",
+    ".Grunberger2012_TabText1.tsv": "6df622416971a5c297eafea607a05252db9293c83e62e0d5a5f5bc0bf1ad8a8c"
+  },
+  "versions": {}
+}

@@ -1,0 +1,20 @@
+{
+  "study": "Terauchi2014",
+  "collected": "2026-10-18",
+  "dating": "git",
+  "dating_commit": "c046c991fef163833727f4d3ede3402915434058",
+  "updated": "2026-10-25",
+  "released": "2026-01-23",
+  "pkdb_id": "PKDB01122",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Terauchi2014_Fig1.tsv": "69b4f84b06d2ea5a86239e898c2b512fd5b365e96c63f6a31837693ddd27a3ec",
+    ".Terauchi2014_Tab2.tsv": "e67591242c9355ebce35c7618f4a8d8aac18aa1a45ab13cbf5f284c2f3cf0b33",
+    ".Terauchi2014_TabGroups.tsv": "886ab00ee5dd66672dd4b24e779f26ebf2b98a57b02d005be7575c86b4760fce",
+    ".Terauchi2014_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Terauchi2014_TabInterventions.tsv": "a2cc57c600bdc35c4ecf93b62257dca0e210a620b5cb88ff2ff66aa572230767"
+  },
+  "versions": {}
+}

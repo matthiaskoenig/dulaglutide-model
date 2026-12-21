@@ -1,8 +1,8 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Wang2019	DUL075	252.0	DUL075	hba1c (change)		plasma	NR	hba1c_change_DUL075	0.0	week	0.0									percent	percent	dimensionless
-Wang2019	DUL075	252.0	DUL075	hba1c (change)		plasma	NR	hba1c_change_DUL075	4.0	week	-0.830252126485359				0.693675566891275		0.0436974533465729			percent	percent	dimensionless
-Wang2019	DUL075	252.0	DUL075	hba1c (change)		plasma	NR	hba1c_change_DUL075	8.0	week	-1.29075635381105				0.747036478504865		0.04705887481946			percent	percent	dimensionless
-Wang2019	DUL075	252.0	DUL075	hba1c (change)		plasma	NR	hba1c_change_DUL075	14.0	week	-1.46890758867023				0.960474018427225		0.0605041760356502			percent	percent	dimensionless
-Wang2019	DUL075	252.0	DUL075	hba1c (change)		plasma	NR	hba1c_change_DUL075	26.0	week	-1.33781510040539				1.01383289453002		0.06386546928341			percent	percent	dimensionless
-Wang2019	DUL075	252.0	DUL075	hba1c (change)		plasma	NR	hba1c_change_DUL075	39.0	week	-1.19663873239725				1.17391359386026		0.07394960547696			percent	percent	dimensionless
-Wang2019	DUL075	252.0	DUL075	hba1c (change)		plasma	NR	hba1c_change_DUL075	52.0	week	-1.02521008403361				1.22727246996308		0.0773108987247211			percent	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Wang2019	DUL075		252	dimensionless	DUL075	hba1c (change)	sample mean			plasma	NR	hba1c_change_DUL075	0.0	week		percent	0.0			percent		percent					percent		dimensionless		
+Wang2019	DUL075		252	dimensionless	DUL075	hba1c (change)	sample mean			plasma	NR	hba1c_change_DUL075	4.0	week		percent	-0.830252126485359	0.6936755668912742	0.0436974533465729	percent		percent	0.8354998978777163				percent		dimensionless		
+Wang2019	DUL075		252	dimensionless	DUL075	hba1c (change)	sample mean			plasma	NR	hba1c_change_DUL075	8.0	week		percent	-1.29075635381105	0.7470364785048645	0.04705887481946	percent		percent	0.5787587070938571				percent		dimensionless		
+Wang2019	DUL075		252	dimensionless	DUL075	hba1c (change)	sample mean			plasma	NR	hba1c_change_DUL075	14.0	week		percent	-1.46890758867023	0.9604740184272258	0.0605041760356502	percent		percent	0.6538696006715589				percent		dimensionless		
+Wang2019	DUL075		252	dimensionless	DUL075	hba1c (change)	sample mean			plasma	NR	hba1c_change_DUL075	26.0	week		percent	-1.33	1.0635920270479655	0.067	percent		percent	0.7996932534195229				percent		dimensionless		LS mean (SE) printed in the text (3.1 Efficacy): -1.33 (0.067) percent
+Wang2019	DUL075		252	dimensionless	DUL075	hba1c (change)	sample mean			plasma	NR	hba1c_change_DUL075	39.0	week		percent	-1.19663873239725	1.173913593860257	0.07394960547696	percent		percent	0.9810091902244653				percent		dimensionless		
+Wang2019	DUL075		252	dimensionless	DUL075	hba1c (change)	sample mean			plasma	NR	hba1c_change_DUL075	52.0	week		percent	-1.03	1.2064625978454533	0.076	percent		percent	1.1713229105295662				percent		dimensionless		LS mean (SE) printed in the text (3.1 Efficacy): -1.03 (0.076) percent

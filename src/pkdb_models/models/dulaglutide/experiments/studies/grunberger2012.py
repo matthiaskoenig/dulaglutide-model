@@ -43,6 +43,7 @@ class Grunberger2012(DulaglutideSimulationExperiment):
         "DUL10": 1.0,  # mg
         "DUL15": 1.5,  # mg
     }
+    # Table 1 (TabGroups)
     bodyweights: ClassVar[dict[str, float]] = {
         "PLAC": 90.9,  # kg
         "DUL01": 87.1,  # kg
@@ -79,22 +80,22 @@ class Grunberger2012(DulaglutideSimulationExperiment):
     }
     info: ClassVar[dict[str, str]] = {
         # sid: label_prefix
-        "[fpg]": "fpg",  # Fig3d, estimated baseline + change
-        "fpg_change": "fpg_change",  # Fig3d
-        "hba1c": "hba1c",  # Fig3a
-        "hba1c_change": "hba1c_change",  # Fig3b
+        "[HBA1C__fpg]": "fpg",  # Fig3d, estimated baseline + change
+        "HBA1C__fpg_change": "fpg_change",  # Fig3d
+        "HBA1C__hba1c": "hba1c",  # Fig3a
+        "HBA1C__hba1c_change": "hba1c_change",  # Fig3b
     }
     tissues: ClassVar[Mapping[str, Tissue]] = {
-        "[fpg]": Tissue.PLASMA,
-        "fpg_change": Tissue.PLASMA,
-        "hba1c": Tissue.BLOOD,
-        "hba1c_change": Tissue.BLOOD,
+        "[HBA1C__fpg]": Tissue.PLASMA,
+        "HBA1C__fpg_change": Tissue.PLASMA,
+        "HBA1C__hba1c": Tissue.BLOOD,
+        "HBA1C__hba1c_change": Tissue.BLOOD,
     }
 
     @override
     def datasets(self) -> dict[str, DataSet]:
         dsets = {}
-        for fig_id in ["Fig3ab", "Fig3d"]:
+        for fig_id in ["Fig3"]:
             df = self.load_dataframe(fig_id)
             for label, df_label in df.groupby("label"):
                 label = str(label)
@@ -122,11 +123,11 @@ class Grunberger2012(DulaglutideSimulationExperiment):
                 end=13 * week,
                 preinit_changes={
                     **self.default_changes(),
-                    # baselines, height from body weight and BMI
+                    # baselines, height from body weight and BODYWEIGHT__BMI
                     **self.baseline_changes(
                         self.bodyweights[intervention],
-                        hba1c=self.hba1cs[intervention],
-                        fpg=Q(self.fpgs[intervention], "mM"),
+                        HBA1C__hba1c=self.hba1cs[intervention],
+                        HBA1C__fpg=Q(self.fpgs[intervention], "mM"),
                     ),
                     "HEIGHT": Q(
                         100
@@ -184,9 +185,9 @@ class Grunberger2012(DulaglutideSimulationExperiment):
     def figures(self) -> dict[str, Figure]:
         # the panels of the publication: Fig. 3d, 3a, 3b
         pd_info = {
-            "fpg_change": "fpg_change",
-            "hba1c": "hba1c",
-            "hba1c_change": "hba1c_change",
+            "HBA1C__fpg_change": "fpg_change",
+            "HBA1C__hba1c": "hba1c",
+            "HBA1C__hba1c_change": "hba1c_change",
         }
 
         fig = Figure(

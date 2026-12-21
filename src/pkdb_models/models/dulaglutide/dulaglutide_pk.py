@@ -25,10 +25,10 @@ from typing import TYPE_CHECKING
 import numpy as np
 import pandas as pd
 from pkpdsim.pk import nca_frame, scan_nca
-from pkpdsim.scan import scan_dimensions, start_values
 from pkpdutils import Route
 from sbmlsim import Q
 from sbmlsim.result import ScanResult
+from sbmlsim.result.scan import scan_dimensions, start_values
 
 if TYPE_CHECKING:
     from pkdb_models.models.dulaglutide.experiments.base_experiment import (
@@ -38,7 +38,7 @@ if TYPE_CHECKING:
 #: subcutaneous dose of the scans
 DOSE = "SCDOSE_dul"
 #: the concentration of dulaglutide in venous plasma
-CONCENTRATION = "[Cvep_dul]"
+CONCENTRATION = "Carm_dul"
 #: the name of the analyte, the column `substance` of the parameters
 SUBSTANCE = "dulaglutide"
 #: the limit of quantification relative to the maximal concentration

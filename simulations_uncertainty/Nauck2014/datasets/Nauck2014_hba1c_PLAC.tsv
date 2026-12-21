@@ -1,6 +1,6 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Nauck2014	PLAC	177.0	PLAC	hba1c		plasma	NR	hba1c_PLAC	0.0	week	8.09647059913292				0.406950943161974		0.0305883060019703			percent	percent	dimensionless
-Nauck2014	PLAC	177.0	PLAC	hba1c		plasma	NR	hba1c_PLAC	4.0	week	8.08941177585694				0.438254310721996		0.0329412111909306			percent	percent	dimensionless
-Nauck2014	PLAC	177.0	PLAC	hba1c		plasma	NR	hba1c_PLAC	8.0	week	8.16235302151478				0.719987484714887		0.0541175733097692			percent	percent	dimensionless
-Nauck2014	PLAC	177.0	PLAC	hba1c		plasma	NR	hba1c_PLAC	12.0	week	8.15294118534075				0.813900453347569		0.0611765042948402			percent	percent	dimensionless
-Nauck2014	PLAC	177.0	PLAC	hba1c		plasma	NR	hba1c_PLAC	26.0	week	7.98352942671726				1.09563506031686		0.0823529741227809			percent	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Nauck2014	PLAC		177	dimensionless	PLAC	hba1c	sample mean			plasma	NR	hba1c_PLAC	0.0	week		percent	8.09647059913292	0.4069509431619744	0.0305883060019703	percent		percent	0.050262758096788034				percent		dimensionless		
+Nauck2014	PLAC		177	dimensionless	PLAC	hba1c	sample mean			plasma	NR	hba1c_PLAC	4.0	week		percent	8.08941177585694	0.4382543107219962	0.0329412111909306	percent		percent	0.054176289063436925				percent		dimensionless		
+Nauck2014	PLAC		177	dimensionless	PLAC	hba1c	sample mean			plasma	NR	hba1c_PLAC	8.0	week		percent	8.16235302151478	0.7199874847148866	0.0541175733097692	percent		percent	0.08820832458693025				percent		dimensionless		
+Nauck2014	PLAC		177	dimensionless	PLAC	hba1c	sample mean			plasma	NR	hba1c_PLAC	12.0	week		percent	8.15294118534075	0.813900453347569	0.0611765042948402	percent		percent	0.09982905982579492				percent		dimensionless		
+Nauck2014	PLAC		177	dimensionless	PLAC	hba1c	sample mean			plasma	NR	hba1c_PLAC	26.0	week		percent	7.98352942671726	1.0956350603168619	0.0823529741227809	percent		percent	0.13723692890142888				percent		dimensionless		

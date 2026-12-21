@@ -1,4 +1,4 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Blonde2015	GLAR	296.0	GLAR	hba1c (change)		plasma	NR	hba1c_change_GLAR	0.0	week	0.0								percent	percent	dimensionless
-Blonde2015	GLAR	296.0	GLAR	hba1c (change)		plasma	NR	hba1c_change_GLAR	26.0	week	-1.41				1.2289036095775183	0.0714285714285714		adjusted mean (95% CI) of the text, sd = CI half-width / 1.96 x sqrt(n); the copy had 26 and 52 weeks swapped	percent	percent	dimensionless
-Blonde2015	GLAR	296.0	GLAR	hba1c (change)		plasma	NR	hba1c_change_GLAR	52.0	week	-1.23				1.4044612680885915	0.0816326530612244		adjusted mean (95% CI) of the text, sd = CI half-width / 1.96 x sqrt(n); the copy had 26 and 52 weeks swapped	percent	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Blonde2015	GLAR		296	dimensionless	GLAR	hba1c (change)	sample mean			plasma	NR	hba1c_change_GLAR	0.0	week		percent	0.0			percent		percent					percent		dimensionless		
+Blonde2015	GLAR		296	dimensionless	GLAR	hba1c (change)	sample mean			plasma	NR	hba1c_change_GLAR	26.0	week		percent	-1.41			percent		percent					percent		dimensionless		adjusted mean change (95% CI -1.55 to -1.27 %) of the text and the label of Fig 2A
+Blonde2015	GLAR		296	dimensionless	GLAR	hba1c (change)	sample mean			plasma	NR	hba1c_change_GLAR	52.0	week		percent	-1.23			percent		percent					percent		dimensionless		adjusted mean change (95% CI -1.39 to -1.07 %) of the text and the label of Fig 2A

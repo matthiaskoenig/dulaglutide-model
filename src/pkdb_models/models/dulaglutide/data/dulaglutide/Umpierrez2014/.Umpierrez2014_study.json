@@ -1,0 +1,19 @@
+{
+  "study": "Umpierrez2014",
+  "collected": "2026-01-30",
+  "dating": "git",
+  "dating_commit": "ce1d3c8bfcfae24ae3f3b734b0f49b38bb8dbe1a",
+  "updated": "2026-10-25",
+  "released": "2026-01-23",
+  "pkdb_id": "PKDB01124",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Umpierrez2014_Fig2.tsv": "08425c6240a732124d79c5436a0dcc8241f2349ba31e1ad6a6d960802f8aad9a",
+    ".Umpierrez2014_TabGroups.tsv": "e8b0e5ea50944c3af91531eeec70e237782a20aeff572bd87c372bb4b3613084",
+    ".Umpierrez2014_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Umpierrez2014_TabInterventions.tsv": "6cdaa1666762fad6d12bad1e238e086cdce8b9164d00dea409e4716f8686f82b"
+  },
+  "versions": {}
+}

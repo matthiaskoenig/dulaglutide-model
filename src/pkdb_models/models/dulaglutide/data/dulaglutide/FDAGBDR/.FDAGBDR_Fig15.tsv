@@ -1,26 +1,26 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	sd	se	cv	unit	comments
-FDAGBDR	DUL01IV	22.0	DUL01IV	concentration	dulaglutide	plasma	NR	dulaglutide_DUL01IV	0.0	hr	0.0	NA	NA	NA	NA	NA	NA	ng/ml	NA
-FDAGBDR	DUL01IV	22.0	DUL01IV	concentration	dulaglutide	plasma	NR	dulaglutide_DUL01IV	0.5	hr	18.167708541024	NA	NA	NA	NA	NA	NA	ng/ml	NA
-FDAGBDR	DUL01IV	22.0	DUL01IV	concentration	dulaglutide	plasma	NR	dulaglutide_DUL01IV	1.0	hr	35.4037187610953	NA	NA	NA	7.9192402544853	NA	NA	ng/ml	NA
-FDAGBDR	DUL01IV	22.0	DUL01IV	concentration	dulaglutide	plasma	NR	dulaglutide_DUL01IV	2.0	hr	35.4037187610953	NA	NA	NA	7.9192402544853	NA	NA	ng/ml	NA
-FDAGBDR	DUL01IV	22.0	DUL01IV	concentration	dulaglutide	plasma	NR	dulaglutide_DUL01IV	4.0	hr	30.7	NA	NA	NA	5.5900655334173	NA	NA	ng/ml	NA
-FDAGBDR	DUL01IV	22.0	DUL01IV	concentration	dulaglutide	plasma	NR	dulaglutide_DUL01IV	8.0	hr	28.6	NA	NA	NA	8.3850894149617	NA	NA	ng/ml	NA
-FDAGBDR	DUL01IV	22.0	DUL01IV	concentration	dulaglutide	plasma	NR	dulaglutide_DUL01IV	12.0	hr	23.75	NA	NA	NA	8.8509385754381	NA	NA	ng/ml	NA
-FDAGBDR	DUL01IV	22.0	DUL01IV	concentration	dulaglutide	plasma	NR	dulaglutide_DUL01IV	24.0	hr	15.65	NA	NA	NA	3.2608730420207	NA	NA	ng/ml	NA
-FDAGBDR	DUL01IV	22.0	DUL01IV	concentration	dulaglutide	plasma	NR	dulaglutide_DUL01IV	36.0	hr	12.2	NA	NA	NA	2.79502388154444	NA	NA	ng/ml	NA
-FDAGBDR	DUL01IV	22.0	DUL01IV	concentration	dulaglutide	plasma	NR	dulaglutide_DUL01IV	48.0	hr	11.2	NA	NA	NA	3.2608730420207	NA	NA	ng/ml	NA
-FDAGBDR	DUL01IV	22.0	DUL01IV	concentration	dulaglutide	plasma	NR	dulaglutide_DUL01IV	72.0	hr	9.4	NA	NA	NA	1.86336110124857	NA	NA	ng/ml	NA
-FDAGBDR	DUL01IV	22.0	DUL01IV	concentration	dulaglutide	plasma	NR	dulaglutide_DUL01IV	120.0	hr	6.72	NA	NA	NA	1.8633433309201	NA	NA	ng/ml	NA
-FDAGBDR	DUL15SC	16.0	DUL15SC	concentration	dulaglutide	plasma	NR	dulaglutide_DUL15SC	0.0	hr	0.0	NA	NA	NA	NA	NA	NA	ng/ml	NA
-FDAGBDR	DUL15SC	16.0	DUL15SC	concentration	dulaglutide	plasma	NR	dulaglutide_DUL15SC	1.0	hr	3.55	NA	NA	NA	7.9192580248137	NA	NA	ng/ml	NA
-FDAGBDR	DUL15SC	16.0	DUL15SC	concentration	dulaglutide	plasma	NR	dulaglutide_DUL15SC	2.0	hr	9.4	NA	NA	NA	19.0993890916483	NA	NA	ng/ml	NA
-FDAGBDR	DUL15SC	16.0	DUL15SC	concentration	dulaglutide	plasma	NR	dulaglutide_DUL15SC	4.0	hr	19.5652204817962	NA	NA	NA	27.0186293461337	NA	NA	ng/ml	NA
-FDAGBDR	DUL15SC	16.0	DUL15SC	concentration	dulaglutide	plasma	NR	dulaglutide_DUL15SC	8.0	hr	35.8695679215717	NA	NA	NA	31.6770143289266	NA	NA	ng/ml	NA
-FDAGBDR	DUL15SC	16.0	DUL15SC	concentration	dulaglutide	plasma	NR	dulaglutide_DUL15SC	12.0	hr	46.5838498279299	NA	NA	NA	36.801248472196	NA	NA	ng/ml	NA
-FDAGBDR	DUL15SC	16.0	DUL15SC	concentration	dulaglutide	plasma	NR	dulaglutide_DUL15SC	24.0	hr	67.0807508603504	NA	NA	NA	32.1428457190746	NA	NA	ng/ml	NA
-FDAGBDR	DUL15SC	16.0	DUL15SC	concentration	dulaglutide	plasma	NR	dulaglutide_DUL15SC	36.0	hr	75.4658402753121	NA	NA	NA	29.3478218375299	NA	NA	ng/ml	NA
-FDAGBDR	DUL15SC	16.0	DUL15SC	concentration	dulaglutide	plasma	NR	dulaglutide_DUL15SC	48.0	hr	78.2608641568565	NA	NA	NA	24.6894368547365	NA	NA	ng/ml	NA
-FDAGBDR	DUL15SC	16.0	DUL15SC	concentration	dulaglutide	plasma	NR	dulaglutide_DUL15SC	72.0	hr	69.8757747418948	NA	NA	NA	16.7701788299234	NA	NA	ng/ml	NA
-FDAGBDR	DUL15SC	16.0	DUL15SC	concentration	dulaglutide	plasma	NR	dulaglutide_DUL15SC	120.0	hr	51.2422348107229	NA	NA	NA	9.7826013557339	NA	NA	ng/ml	NA
-FDAGBDR	DUL15SC	16.0	DUL15SC	concentration	dulaglutide	plasma	NR	dulaglutide_DUL15SC	168.0	hr	36.3353993117196	NA	NA	NA	7.4534266346659	NA	NA	ng/ml	NA
-FDAGBDR	DUL15SC	16.0	DUL15SC	concentration	dulaglutide	plasma	NR	dulaglutide_DUL15SC	336.0	hr	11.6459624569825	NA	NA	NA	5.5900655334172	NA	NA	ng/ml	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+FDAGBDR	DUL01IV	NA	22	DUL01IV	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DUL01IV	0.0	hr	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+FDAGBDR	DUL01IV	NA	22	DUL01IV	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DUL01IV	0.5	hr	NA	18.55	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+FDAGBDR	DUL01IV	NA	22	DUL01IV	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DUL01IV	1.0	hr	NA	35.79	NA	7.9192402544853	1.6883876952484524	0.22126963549833192	NA	NA	NA	NA	NA	ng/ml	NA
+FDAGBDR	DUL01IV	NA	22	DUL01IV	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DUL01IV	2.0	hr	NA	35.79	NA	7.9192402544853	1.6883876952484524	0.22126963549833192	NA	NA	NA	NA	NA	ng/ml	NA
+FDAGBDR	DUL01IV	NA	22	DUL01IV	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DUL01IV	4.0	hr	NA	30.53	NA	5.5900655334173	1.1918059761993758	0.18310073807459218	NA	NA	NA	NA	NA	ng/ml	NA
+FDAGBDR	DUL01IV	NA	22	DUL01IV	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DUL01IV	8.0	hr	NA	29.15	NA	8.3850894149617	1.7877070699756807	0.28765315317192797	NA	NA	NA	NA	NA	ng/ml	NA
+FDAGBDR	DUL01IV	NA	22	DUL01IV	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DUL01IV	12.0	hr	NA	23.92	NA	8.8509385754381	1.887026444702909	0.3700225156955727	NA	NA	NA	NA	NA	ng/ml	NA
+FDAGBDR	DUL01IV	NA	22	DUL01IV	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DUL01IV	24.0	hr	NA	15.78	NA	3.2608730420207	0.6952204685035117	0.20664594689611535	NA	NA	NA	NA	NA	ng/ml	NA
+FDAGBDR	DUL01IV	NA	22	DUL01IV	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DUL01IV	36.0	hr	NA	12.2	NA	2.79502388154444	0.5959010937763135	0.22910031815938034	NA	NA	NA	NA	NA	ng/ml	NA
+FDAGBDR	DUL01IV	NA	22	DUL01IV	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DUL01IV	48.0	hr	NA	11.26	NA	3.2608730420207	0.6952204685035117	0.2895979611030817	NA	NA	NA	NA	NA	ng/ml	NA
+FDAGBDR	DUL01IV	NA	22	DUL01IV	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DUL01IV	72.0	hr	NA	9.429	NA	1.86336110124857	0.3972699216153743	0.197620224970683	NA	NA	NA	NA	NA	ng/ml	NA
+FDAGBDR	DUL01IV	NA	22	DUL01IV	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DUL01IV	120.0	hr	NA	6.735	NA	1.8633433309201	0.39726613296861457	0.2766656764543578	NA	NA	NA	NA	NA	ng/ml	NA
+FDAGBDR	DUL15SC	NA	16	DUL15SC	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DUL15SC	0.0	hr	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	NA
+FDAGBDR	DUL15SC	NA	16	DUL15SC	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DUL15SC	1.0	hr	NA	3.59	NA	7.9192580248137	1.979814506203425	2.2059214553798605	NA	NA	NA	NA	NA	ng/ml	NA
+FDAGBDR	DUL15SC	NA	16	DUL15SC	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DUL15SC	2.0	hr	NA	9.407	NA	19.0993890916483	4.774847272912075	2.0303379495746037	NA	NA	NA	NA	NA	ng/ml	NA
+FDAGBDR	DUL15SC	NA	16	DUL15SC	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DUL15SC	4.0	hr	NA	20.2	NA	27.0186293461337	6.754657336533425	1.3375559082244406	NA	NA	NA	NA	NA	ng/ml	NA
+FDAGBDR	DUL15SC	NA	16	DUL15SC	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DUL15SC	8.0	hr	NA	36.68	NA	31.6770143289266	7.91925358223165	0.8636045345945093	NA	NA	NA	NA	NA	ng/ml	NA
+FDAGBDR	DUL15SC	NA	16	DUL15SC	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DUL15SC	12.0	hr	NA	46.84	NA	36.801248472196	9.200312118049	0.7856799417633646	NA	NA	NA	NA	NA	ng/ml	NA
+FDAGBDR	DUL15SC	NA	16	DUL15SC	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DUL15SC	24.0	hr	NA	65.57	NA	32.1428457190746	8.03571142976865	0.49020658409447315	NA	NA	NA	NA	NA	ng/ml	NA
+FDAGBDR	DUL15SC	NA	16	DUL15SC	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DUL15SC	36.0	hr	NA	74.11	NA	29.3478218375299	7.336955459382475	0.3960035330931035	NA	NA	NA	NA	NA	ng/ml	NA
+FDAGBDR	DUL15SC	NA	16	DUL15SC	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DUL15SC	48.0	hr	NA	76.99	NA	24.6894368547365	6.172359213684125	0.32068368430622807	NA	NA	NA	NA	NA	ng/ml	NA
+FDAGBDR	DUL15SC	NA	16	DUL15SC	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DUL15SC	72.0	hr	NA	68.65	NA	16.7701788299234	4.19254470748085	0.2442851978138878	NA	NA	NA	NA	NA	ng/ml	NA
+FDAGBDR	DUL15SC	NA	16	DUL15SC	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DUL15SC	120.0	hr	NA	50.95	NA	9.7826013557339	2.445650338933475	0.19200395202618056	NA	NA	NA	NA	NA	ng/ml	NA
+FDAGBDR	DUL15SC	NA	16	DUL15SC	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DUL15SC	168.0	hr	NA	36.4	NA	7.4534266346659	1.863356658666475	0.20476446798532694	NA	NA	NA	NA	NA	ng/ml	NA
+FDAGBDR	DUL15SC	NA	16	DUL15SC	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DUL15SC	336.0	hr	NA	12.67	NA	5.5900655334172	1.3975163833543	0.44120485662329917	NA	NA	NA	NA	NA	ng/ml	NA

@@ -1,5 +1,5 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Umpierrez2011	DUL1010	65.0	DUL10W16	hba1c (change)		plasma	NR	hba1c_change_lsmean_DUL1010	0.0	week	0.0									percent	percent	dimensionless
-Umpierrez2011	DUL1010	61.0	DUL10W16	hba1c (change)		plasma	NR	hba1c_change_lsmean_DUL1010	4.0	week	-0.780582591331988				0.5459587035687211		0.0699028489771479			percent	percent	dimensionless
-Umpierrez2011	DUL1010	60.0	DUL10W16	hba1c (change)		plasma	NR	hba1c_change_lsmean_DUL1010	8.0	week	-1.16504853847552				0.6768329309662388		0.0873787556598999			percent	percent	dimensionless
-Umpierrez2011	DUL1010	59.0	DUL10W16	hba1c (change)		plasma	NR	hba1c_change_lsmean_DUL1010	16.0	week	-1.32				0.9217374897442328		0.12			percent	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Umpierrez2011	DUL1010		65	dimensionless	DUL10W16	hba1c (change)	sample mean			plasma	NR	hba1c_change_lsmean_DUL1010	0.0	week		percent	0.0			percent		percent					percent		dimensionless		
+Umpierrez2011	DUL1010		61	dimensionless	DUL10W16	hba1c (change)	sample mean			plasma	NR	hba1c_change_lsmean_DUL1010	4.0	week		percent	-0.780582591331988	0.5459587035687211	0.0699028489771479	percent		percent	0.6994246472203484				percent		dimensionless		
+Umpierrez2011	DUL1010		60	dimensionless	DUL10W16	hba1c (change)	sample mean			plasma	NR	hba1c_change_lsmean_DUL1010	8.0	week		percent	-1.16504853847552	0.6768329309662388	0.0873787556598999	percent		percent	0.5809482683458689				percent		dimensionless		
+Umpierrez2011	DUL1010		59	dimensionless	DUL10W16	hba1c (change)	sample mean			plasma	NR	hba1c_change_lsmean_DUL1010	16.0	week		percent	-1.32	0.9217374897442329	0.12	percent		percent	0.6982859770789642				percent		dimensionless		Week 16 from the text (Results): -1.32 ± 0.12 % (LS mean ± SE).

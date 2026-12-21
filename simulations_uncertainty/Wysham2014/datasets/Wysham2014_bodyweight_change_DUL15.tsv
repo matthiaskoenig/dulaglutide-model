@@ -1,9 +1,9 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Wysham2014	DUL15	279.0	DUL15	weight (change)			NR	bodyweight_change_DUL15	0.0	week	0.0									kg	kg	dimensionless
-Wysham2014	DUL15	279.0	DUL15	weight (change)			NR	bodyweight_change_DUL15	2.0	week	-0.965079382187355				1.80289194512469		0.10793631744192			kg	kg	dimensionless
-Wysham2014	DUL15	279.0	DUL15	weight (change)			NR	bodyweight_change_DUL15	4.0	week	-1.33333331314974				2.01499806972396		0.12063477896538			kg	kg	dimensionless
-Wysham2014	DUL15	279.0	DUL15	weight (change)			NR	bodyweight_change_DUL15	8.0	week	-1.41587319195075				2.65131644352192		0.15873016353577			kg	kg	dimensionless
-Wysham2014	DUL15	279.0	DUL15	weight (change)			NR	bodyweight_change_DUL15	13.0	week	-1.44761922465791				3.39368181123798		0.20317441556339			kg	kg	dimensionless
-Wysham2014	DUL15	279.0	DUL15	weight (change)			NR	bodyweight_change_DUL15	26.0	week	-1.33968290721599				4.03000423062364		0.24127004233678			kg	kg	dimensionless
-Wysham2014	DUL15	279.0	DUL15	weight (change)			NR	bodyweight_change_DUL15	39.0	week	-0.907936668636281				4.77236959833958		0.285714294364393			kg	kg	dimensionless
-Wysham2014	DUL15	279.0	DUL15	weight (change)			NR	bodyweight_change_DUL15	52.0	week	-1.08571440335574				5.62079005114895		0.336507898255233			kg	kg	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Wysham2014	DUL15		279	dimensionless	DUL15	weight (change)	sample mean				NR	bodyweight_change_DUL15	0.0	week		kg	0.0			kg		kg					kg		dimensionless		
+Wysham2014	DUL15		279	dimensionless	DUL15	weight (change)	sample mean				NR	bodyweight_change_DUL15	2.0	week		kg	-0.965079382187355	1.80289194512469	0.10793631744192	kg		kg	1.868128133706919				kg		dimensionless		
+Wysham2014	DUL15		279	dimensionless	DUL15	weight (change)	sample mean				NR	bodyweight_change_DUL15	4.0	week		kg	-1.33333331314974	2.01499806972396	0.12063477896538	kg		kg	1.5112485751697897				kg		dimensionless		
+Wysham2014	DUL15		279	dimensionless	DUL15	weight (change)	sample mean				NR	bodyweight_change_DUL15	8.0	week		kg	-1.41587319195075	2.65131644352192	0.15873016353577	kg		kg	1.8725663135616062				kg		dimensionless		
+Wysham2014	DUL15		279	dimensionless	DUL15	weight (change)	sample mean				NR	bodyweight_change_DUL15	13.0	week		kg	-1.44761922465791	3.39368181123798	0.20317441556339	kg		kg	2.3443193855345132				kg		dimensionless		
+Wysham2014	DUL15		279	dimensionless	DUL15	weight (change)	sample mean				NR	bodyweight_change_DUL15	26.0	week		kg	-1.33968290721599	4.03000423062364	0.24127004233678	kg		kg	3.008177688105641				kg		dimensionless		
+Wysham2014	DUL15		279	dimensionless	DUL15	weight (change)	sample mean				NR	bodyweight_change_DUL15	39.0	week		kg	-0.907936668636281	4.77236959833958	0.285714294364393	kg		kg	5.256280270635693				kg		dimensionless		
+Wysham2014	DUL15		279	dimensionless	DUL15	weight (change)	sample mean				NR	bodyweight_change_DUL15	52.0	week		kg	-1.08571440335574	5.62079005114895	0.336507898255233	kg		kg	5.17704290721035				kg		dimensionless		

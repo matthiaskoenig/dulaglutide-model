@@ -2,7 +2,7 @@
 
 AWARD-CHN2, an open-label, randomized 52-week trial of once weekly dulaglutide
 0.75 mg or 1.5 mg SC against insulin glargine (not simulated) in mainly Asian
-patients with type 2 diabetes (78 % from China, BMI 27) on a stable background
+patients with type 2 diabetes (78 % from China, BODYWEIGHT__BMI 27) on a stable background
 of metformin and/or a sulphonylurea (1.5 mg: metformin only 41.9 %,
 sulphonylurea only 11.5 %, both 46.6 %). The data are least squares means with
 their standard errors of the change of the HbA1c over time (Fig 2B, MMRM), of
@@ -69,26 +69,26 @@ class Wang2019(DulaglutideSimulationExperiment):
     #: observable: data, the absolute series (first row of the figure) and
     #: the changes from baseline of the same measurements (second row)
     info: ClassVar[dict[str, str]] = {
-        "[fpg]": "fpg",  # Fig2d
-        "hba1c": "hba1c",  # Fig2b
+        "[HBA1C__fpg]": "fpg",  # Fig2d
+        "HBA1C__hba1c": "hba1c",  # Fig2b
         "BW": "bodyweight",  # Fig2f
-        "fpg_change": "fpg_change",  # Fig2d
-        "hba1c_change": "hba1c_change",  # Fig2b
-        "BW_change": "bodyweight_change",  # Fig2f
+        "HBA1C__fpg_change": "fpg_change",  # Fig2d
+        "HBA1C__hba1c_change": "hba1c_change",  # Fig2b
+        "BODYWEIGHT__BW_change": "bodyweight_change",  # Fig2f
     }
     tissues: ClassVar[Mapping[str, Tissue]] = {
-        "[fpg]": Tissue.SERUM,
-        "hba1c": Tissue.BLOOD,
+        "[HBA1C__fpg]": Tissue.SERUM,
+        "HBA1C__hba1c": Tissue.BLOOD,
         "BW": Tissue.NONE,
-        "fpg_change": Tissue.SERUM,
-        "hba1c_change": Tissue.BLOOD,
-        "BW_change": Tissue.NONE,
+        "HBA1C__fpg_change": Tissue.SERUM,
+        "HBA1C__hba1c_change": Tissue.BLOOD,
+        "BODYWEIGHT__BW_change": Tissue.NONE,
     }
 
     @override
     def datasets(self) -> dict[str, DataSet]:
         dsets = {}
-        for fig_id in ["Fig2b", "Fig2d", "Fig2f"]:
+        for fig_id in ["Fig2"]:
             df = self.load_dataframe(fig_id)
             for label, df_label in df.groupby("label"):
                 dsets[str(label)] = DataSet.from_df(df_label, self.ureg)
@@ -109,10 +109,10 @@ class Wang2019(DulaglutideSimulationExperiment):
                     **self.default_changes(),
                     **self.baseline_changes(
                         bodyweight,
-                        hba1c=self.hba1cs[intervention],
-                        fpg=Q(self.fpgs[intervention], "mM"),
+                        HBA1C__hba1c=self.hba1cs[intervention],
+                        HBA1C__fpg=Q(self.fpgs[intervention], "mM"),
                     ),
-                    # height from body weight and BMI
+                    # height from body weight and BODYWEIGHT__BMI
                     "HEIGHT": Q(
                         100 * (bodyweight / self.bmis[intervention]) ** 0.5, "cm"
                     ),

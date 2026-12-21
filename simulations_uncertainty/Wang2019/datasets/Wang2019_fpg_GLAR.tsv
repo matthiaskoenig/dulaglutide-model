@@ -1,4 +1,4 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Wang2019	GLAR	250.0	GLAR	concentration	glucose	plasma	NR	fpg_GLAR	0.0	week	9.62									mmol/l	mmol/l	dimensionless
-Wang2019	GLAR	250.0	GLAR	concentration	glucose	plasma	NR	fpg_GLAR	26.0	week	7.03				2.53729331668104		0.1604725194527			mmol/l	mmol/l	dimensionless
-Wang2019	GLAR	250.0	GLAR	concentration	glucose	plasma	NR	fpg_GLAR	52.0	week	7.27				2.74532240120567		0.17362943398585			mmol/l	mmol/l	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Wang2019	GLAR		250	dimensionless	GLAR	concentration	sample mean		glucose	serum	NR	fpg_GLAR	0.0	week		mmol/l	9.69	2.36	0.1492595055599475	mmol/l		mmol/l	0.2435500515995872				mmol/l		dimensionless		baseline of Table 1 (mean (SD))
+Wang2019	GLAR		250	dimensionless	GLAR	concentration	sample mean		glucose	serum	NR	fpg_GLAR	26.0	week		mmol/l	7.1			mmol/l		mmol/l					mmol/l		dimensionless		derived: baseline of Table 1 (9.69) + LS mean change of the text (-2.59); no spread printed for the absolute value (SE of the change 0.161 mmol/l)
+Wang2019	GLAR		250	dimensionless	GLAR	concentration	sample mean		glucose	serum	NR	fpg_GLAR	52.0	week		mmol/l	7.34			mmol/l		mmol/l					mmol/l		dimensionless		derived: baseline of Table 1 (9.69) + LS mean change of Fig. 2D (-2.35); no spread printed for the absolute value (SE of the change 0.174 mmol/l)

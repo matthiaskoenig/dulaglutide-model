@@ -1,0 +1,77 @@
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Gerstein2019	DUL15	NA	4949	DUL15	weight (change)	sample mean	NA	NA	NA	NR	bodyweight_change_DUL15	0.0	month	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Gerstein2019	DUL15	NA	4949	DUL15	weight (change)	sample mean	NA	NA	NA	NR	bodyweight_change_DUL15	12.0	month	NA	-2.50950570342201	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Gerstein2019	DUL15	NA	4949	DUL15	weight (change)	sample mean	NA	NA	NA	NR	bodyweight_change_DUL15	24.0	month	NA	-2.36121673003801	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Gerstein2019	DUL15	NA	4949	DUL15	weight (change)	sample mean	NA	NA	NA	NR	bodyweight_change_DUL15	36.0	month	NA	-2.4866920152091	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Gerstein2019	DUL15	NA	4949	DUL15	weight (change)	sample mean	NA	NA	NA	NR	bodyweight_change_DUL15	48.0	month	NA	-2.5323193916349	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Gerstein2019	DUL15	NA	4949	DUL15	weight (change)	sample mean	NA	NA	NA	NR	bodyweight_change_DUL15	60.0	month	NA	-3.3079847908745	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Gerstein2019	PLAC	NA	4952	PLAC	weight (change)	sample mean	NA	NA	NA	NR	bodyweight_change_PLAC	0.0	month	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Gerstein2019	PLAC	NA	4952	PLAC	weight (change)	sample mean	NA	NA	NA	NR	bodyweight_change_PLAC	12.0	month	NA	-1.36882129277571	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Gerstein2019	PLAC	NA	4952	PLAC	weight (change)	sample mean	NA	NA	NA	NR	bodyweight_change_PLAC	24.0	month	NA	-1.0380228136882	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Gerstein2019	PLAC	NA	4952	PLAC	weight (change)	sample mean	NA	NA	NA	NR	bodyweight_change_PLAC	36.0	month	NA	-1.3003802281369	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Gerstein2019	PLAC	NA	4952	PLAC	weight (change)	sample mean	NA	NA	NA	NR	bodyweight_change_PLAC	48.0	month	NA	-1.6083650190114	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Gerstein2019	PLAC	NA	4952	PLAC	weight (change)	sample mean	NA	NA	NA	NR	bodyweight_change_PLAC	60.0	month	NA	-2.20152091254751	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Gerstein2019	DUL15	NA	4949	DUL15	weight	sample mean	NA	NA	NA	NR	bodyweight_DUL15	0.0	month	NA	88.4790874524714	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Gerstein2019	DUL15	NA	4949	DUL15	weight	sample mean	NA	NA	NA	NR	bodyweight_DUL15	12.0	month	NA	85.9695817490494	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Gerstein2019	DUL15	NA	4949	DUL15	weight	sample mean	NA	NA	NA	NR	bodyweight_DUL15	24.0	month	NA	86.1178707224334	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Gerstein2019	DUL15	NA	4949	DUL15	weight	sample mean	NA	NA	NA	NR	bodyweight_DUL15	36.0	month	NA	85.9923954372623	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Gerstein2019	DUL15	NA	4949	DUL15	weight	sample mean	NA	NA	NA	NR	bodyweight_DUL15	48.0	month	NA	85.9467680608365	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Gerstein2019	DUL15	NA	4949	DUL15	weight	sample mean	NA	NA	NA	NR	bodyweight_DUL15	60.0	month	NA	85.1711026615969	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Gerstein2019	PLAC	NA	4952	PLAC	weight	sample mean	NA	NA	NA	NR	bodyweight_PLAC	0.0	month	NA	88.93536121673	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Gerstein2019	PLAC	NA	4952	PLAC	weight	sample mean	NA	NA	NA	NR	bodyweight_PLAC	12.0	month	NA	87.5665399239543	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Gerstein2019	PLAC	NA	4952	PLAC	weight	sample mean	NA	NA	NA	NR	bodyweight_PLAC	24.0	month	NA	87.8973384030418	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Gerstein2019	PLAC	NA	4952	PLAC	weight	sample mean	NA	NA	NA	NR	bodyweight_PLAC	36.0	month	NA	87.6349809885931	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Gerstein2019	PLAC	NA	4952	PLAC	weight	sample mean	NA	NA	NA	NR	bodyweight_PLAC	48.0	month	NA	87.3269961977186	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Gerstein2019	PLAC	NA	4952	PLAC	weight	sample mean	NA	NA	NA	NR	bodyweight_PLAC	60.0	month	NA	86.7338403041825	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Gerstein2019	DUL15	NA	4949	DUL15	blood pressure systolic	sample mean	NA	NA	plasma	NR	bp_DUL15	0.0	month	NA	137.039603960396	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+Gerstein2019	DUL15	NA	4949	DUL15	blood pressure systolic	sample mean	NA	NA	plasma	NR	bp_DUL15	12.0	month	NA	133.990099009901	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+Gerstein2019	DUL15	NA	4949	DUL15	blood pressure systolic	sample mean	NA	NA	plasma	NR	bp_DUL15	24.0	month	NA	135.089108910891	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+Gerstein2019	DUL15	NA	4949	DUL15	blood pressure systolic	sample mean	NA	NA	plasma	NR	bp_DUL15	36.0	month	NA	134.653465346534	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+Gerstein2019	DUL15	NA	4949	DUL15	blood pressure systolic	sample mean	NA	NA	plasma	NR	bp_DUL15	48.0	month	NA	134.217821782178	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+Gerstein2019	DUL15	NA	4949	DUL15	blood pressure systolic	sample mean	NA	NA	plasma	NR	bp_DUL15	60.0	month	NA	134.831683168316	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+Gerstein2019	PLAC	NA	4952	PLAC	blood pressure systolic	sample mean	NA	NA	plasma	NR	bp_PLAC	0.0	month	NA	137.287128712871	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+Gerstein2019	PLAC	NA	4952	PLAC	blood pressure systolic	sample mean	NA	NA	plasma	NR	bp_PLAC	12.0	month	NA	136.336633663366	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+Gerstein2019	PLAC	NA	4952	PLAC	blood pressure systolic	sample mean	NA	NA	plasma	NR	bp_PLAC	24.0	month	NA	136.633663366336	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+Gerstein2019	PLAC	NA	4952	PLAC	blood pressure systolic	sample mean	NA	NA	plasma	NR	bp_PLAC	36.0	month	NA	135.950495049504	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+Gerstein2019	PLAC	NA	4952	PLAC	blood pressure systolic	sample mean	NA	NA	plasma	NR	bp_PLAC	48.0	month	NA	136.019801980198	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+Gerstein2019	PLAC	NA	4952	PLAC	blood pressure systolic	sample mean	NA	NA	plasma	NR	bp_PLAC	60.0	month	NA	135.960396039603	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmHg	NA
+Gerstein2019	DUL15	NA	4949	DUL15	heart rate	sample mean	NA	NA	plasma	NR	dulaglutide_DUL15_hr	0.0	month	NA	71.3598820058994	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Gerstein2019	DUL15	NA	4949	DUL15	heart rate	sample mean	NA	NA	plasma	NR	dulaglutide_DUL15_hr	12.0	month	NA	74.457227138643	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Gerstein2019	DUL15	NA	4949	DUL15	heart rate	sample mean	NA	NA	plasma	NR	dulaglutide_DUL15_hr	24.0	month	NA	73.641101278269	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Gerstein2019	DUL15	NA	4949	DUL15	heart rate	sample mean	NA	NA	plasma	NR	dulaglutide_DUL15_hr	36.0	month	NA	73.641101278269	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Gerstein2019	DUL15	NA	4949	DUL15	heart rate	sample mean	NA	NA	plasma	NR	dulaglutide_DUL15_hr	48.0	month	NA	73.6804326450342	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Gerstein2019	DUL15	NA	4949	DUL15	heart rate	sample mean	NA	NA	plasma	NR	dulaglutide_DUL15_hr	60.0	month	NA	72.9429695181906	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Gerstein2019	PLAC	NA	4952	PLAC	heart rate	sample mean	NA	NA	plasma	NR	dulaglutide_PLAC_hr	0.0	month	NA	72.9429695181906	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Gerstein2019	PLAC	NA	4952	PLAC	heart rate	sample mean	NA	NA	plasma	NR	dulaglutide_PLAC_hr	12.0	month	NA	72.097345132743	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Gerstein2019	PLAC	NA	4952	PLAC	heart rate	sample mean	NA	NA	plasma	NR	dulaglutide_PLAC_hr	24.0	month	NA	71.497541789577	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Gerstein2019	PLAC	NA	4952	PLAC	heart rate	sample mean	NA	NA	plasma	NR	dulaglutide_PLAC_hr	36.0	month	NA	72.087512291052	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Gerstein2019	PLAC	NA	4952	PLAC	heart rate	sample mean	NA	NA	plasma	NR	dulaglutide_PLAC_hr	48.0	month	NA	72.0580137659778	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Gerstein2019	PLAC	NA	4952	PLAC	heart rate	sample mean	NA	NA	plasma	NR	dulaglutide_PLAC_hr	60.0	month	NA	71.497541789577	NA	NA	NA	NA	NA	NA	NA	NA	NA	1/min	NA
+Gerstein2019	DUL15	NA	4949	DUL15	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_DUL15	0.0	month	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	DUL15	NA	4949	DUL15	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_DUL15	3.0	month	NA	-0.759941109788501	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	DUL15	NA	4949	DUL15	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_DUL15	12.0	month	NA	-0.67157593114993	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	DUL15	NA	4949	DUL15	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_DUL15	24.0	month	NA	-0.5360823671931	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	DUL15	NA	4949	DUL15	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_DUL15	36.0	month	NA	-0.480117780423011	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	DUL15	NA	4949	DUL15	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_DUL15	48.0	month	NA	-0.41826209604875	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	DUL15	NA	4949	DUL15	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_DUL15	60.0	month	NA	-0.35935200991596	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	PLAC	NA	4952	PLAC	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_PLAC	0.0	month	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	PLAC	NA	4952	PLAC	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_PLAC	3.0	month	NA	0.0706921824623592	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	PLAC	NA	4952	PLAC	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_PLAC	12.0	month	NA	0.0412370899565797	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	PLAC	NA	4952	PLAC	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_PLAC	24.0	month	NA	0.10603827369354	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	PLAC	NA	4952	PLAC	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_PLAC	36.0	month	NA	0.135493366199309	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	PLAC	NA	4952	PLAC	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_PLAC	48.0	month	NA	0.14580266340815	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	PLAC	NA	4952	PLAC	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_PLAC	60.0	month	NA	0.19145800240879	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	DUL15	NA	4949	DUL15	hba1c	sample mean	NA	NA	plasma	NR	hba1c_DUL15	0.0	month	NA	7.35198816263044	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	DUL15	NA	4949	DUL15	hba1c	sample mean	NA	NA	plasma	NR	hba1c_DUL15	3.0	month	NA	6.59204705284194	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	DUL15	NA	4949	DUL15	hba1c	sample mean	NA	NA	plasma	NR	hba1c_DUL15	12.0	month	NA	6.68041223148051	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	DUL15	NA	4949	DUL15	hba1c	sample mean	NA	NA	plasma	NR	hba1c_DUL15	24.0	month	NA	6.81590579543734	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	DUL15	NA	4949	DUL15	hba1c	sample mean	NA	NA	plasma	NR	hba1c_DUL15	36.0	month	NA	6.87187038220743	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	DUL15	NA	4949	DUL15	hba1c	sample mean	NA	NA	plasma	NR	hba1c_DUL15	48.0	month	NA	6.93372606658169	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	DUL15	NA	4949	DUL15	hba1c	sample mean	NA	NA	plasma	NR	hba1c_DUL15	60.0	month	NA	6.99263615271448	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	PLAC	NA	4952	PLAC	hba1c	sample mean	NA	NA	plasma	NR	hba1c_PLAC	0.0	month	NA	7.35346096175117	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	PLAC	NA	4952	PLAC	hba1c	sample mean	NA	NA	plasma	NR	hba1c_PLAC	3.0	month	NA	7.42415314421353	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	PLAC	NA	4952	PLAC	hba1c	sample mean	NA	NA	plasma	NR	hba1c_PLAC	12.0	month	NA	7.39469805170775	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	PLAC	NA	4952	PLAC	hba1c	sample mean	NA	NA	plasma	NR	hba1c_PLAC	24.0	month	NA	7.45949923544471	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	PLAC	NA	4952	PLAC	hba1c	sample mean	NA	NA	plasma	NR	hba1c_PLAC	36.0	month	NA	7.48895432795048	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	PLAC	NA	4952	PLAC	hba1c	sample mean	NA	NA	plasma	NR	hba1c_PLAC	48.0	month	NA	7.49926362515932	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Gerstein2019	PLAC	NA	4952	PLAC	hba1c	sample mean	NA	NA	plasma	NR	hba1c_PLAC	60.0	month	NA	7.54491896415996	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA

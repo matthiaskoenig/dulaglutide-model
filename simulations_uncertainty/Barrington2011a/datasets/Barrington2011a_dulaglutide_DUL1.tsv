@@ -1,15 +1,15 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Barrington2011a	DUL1	5.0	DUL1	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL1	0.0	hr	0.0								mole/meter^3	ng/ml	dimensionless
-Barrington2011a	DUL1	5.0	DUL1	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL1	12.0	hr	2.5340257029053795e-07								mole/meter^3	ng/ml	dimensionless
-Barrington2011a	DUL1	5.0	DUL1	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL1	24.0	hr	4.704004327930032e-07								mole/meter^3	ng/ml	dimensionless
-Barrington2011a	DUL1	5.0	DUL1	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL1	48.0	hr	5.781227749242619e-07								mole/meter^3	ng/ml	dimensionless
-Barrington2011a	DUL1	5.0	DUL1	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL1	72.0	hr	5.942378908294269e-07								mole/meter^3	ng/ml	dimensionless
-Barrington2011a	DUL1	5.0	DUL1	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL1	168.0	hr	3.2232100529337524e-07								mole/meter^3	ng/ml	dimensionless
-Barrington2011a	DUL1	5.0	DUL1	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL1	336.0	hr	4.2724480980725827e-07								mole/meter^3	ng/ml	dimensionless
-Barrington2011a	DUL1	5.0	DUL1	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL1	504.0	hr	4.6080015482897937e-07								mole/meter^3	ng/ml	dimensionless
-Barrington2011a	DUL1	5.0	DUL1	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL1	672.0	hr	4.3915421716597453e-07								mole/meter^3	ng/ml	dimensionless
-Barrington2011a	DUL1	5.0	DUL1	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL1	696.0	hr	8.208405828631389e-07								mole/meter^3	ng/ml	dimensionless
-Barrington2011a	DUL1	5.0	DUL1	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL1	720.0	hr	8.853085139732379e-07								mole/meter^3	ng/ml	dimensionless
-Barrington2011a	DUL1	5.0	DUL1	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL1	744.0	hr	8.208405828631389e-07								mole/meter^3	ng/ml	dimensionless
-Barrington2011a	DUL1	5.0	DUL1	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL1	816.0	hr	5.108444731594504e-07								mole/meter^3	ng/ml	dimensionless
-Barrington2011a	DUL1	5.0	DUL1	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL1	840.0	hr	3.8012845580892405e-07								mole/meter^3	ng/ml	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Barrington2011a	DUL1		5	dimensionless	DUL1	concentration	sample mean		dulaglutide	plasma	RIA	dulaglutide_DUL1	0.0	hr		ng/ml	0.0			mole/meter^3		ng/ml					ng/ml		dimensionless		
+Barrington2011a	DUL1		5	dimensionless	DUL1	concentration	sample mean		dulaglutide	plasma	RIA	dulaglutide_DUL1	12.0	hr		ng/ml	2.5340257029053795e-07			mole/meter^3		ng/ml					ng/ml		dimensionless		
+Barrington2011a	DUL1		5	dimensionless	DUL1	concentration	sample mean		dulaglutide	plasma	RIA	dulaglutide_DUL1	24.0	hr		ng/ml	4.704004327930032e-07			mole/meter^3		ng/ml					ng/ml		dimensionless		
+Barrington2011a	DUL1		5	dimensionless	DUL1	concentration	sample mean		dulaglutide	plasma	RIA	dulaglutide_DUL1	48.0	hr		ng/ml	5.781227749242619e-07			mole/meter^3		ng/ml					ng/ml		dimensionless		
+Barrington2011a	DUL1		5	dimensionless	DUL1	concentration	sample mean		dulaglutide	plasma	RIA	dulaglutide_DUL1	72.0	hr		ng/ml	5.942378908294269e-07			mole/meter^3		ng/ml					ng/ml		dimensionless		
+Barrington2011a	DUL1		5	dimensionless	DUL1	concentration	sample mean		dulaglutide	plasma	RIA	dulaglutide_DUL1	168.0	hr		ng/ml	3.2232100529337524e-07			mole/meter^3		ng/ml					ng/ml		dimensionless		
+Barrington2011a	DUL1		5	dimensionless	DUL1	concentration	sample mean		dulaglutide	plasma	RIA	dulaglutide_DUL1	336.0	hr		ng/ml	4.2724480980725827e-07			mole/meter^3		ng/ml					ng/ml		dimensionless		
+Barrington2011a	DUL1		5	dimensionless	DUL1	concentration	sample mean		dulaglutide	plasma	RIA	dulaglutide_DUL1	504.0	hr		ng/ml	4.6080015482897937e-07			mole/meter^3		ng/ml					ng/ml		dimensionless		
+Barrington2011a	DUL1		5	dimensionless	DUL1	concentration	sample mean		dulaglutide	plasma	RIA	dulaglutide_DUL1	672.0	hr		ng/ml	4.3915421716597453e-07			mole/meter^3		ng/ml					ng/ml		dimensionless		
+Barrington2011a	DUL1		5	dimensionless	DUL1	concentration	sample mean		dulaglutide	plasma	RIA	dulaglutide_DUL1	696.0	hr		ng/ml	8.208405828631389e-07			mole/meter^3		ng/ml					ng/ml		dimensionless		
+Barrington2011a	DUL1		5	dimensionless	DUL1	concentration	sample mean		dulaglutide	plasma	RIA	dulaglutide_DUL1	720.0	hr		ng/ml	8.853085139732379e-07			mole/meter^3		ng/ml					ng/ml		dimensionless		
+Barrington2011a	DUL1		5	dimensionless	DUL1	concentration	sample mean		dulaglutide	plasma	RIA	dulaglutide_DUL1	744.0	hr		ng/ml	8.208405828631389e-07			mole/meter^3		ng/ml					ng/ml		dimensionless		
+Barrington2011a	DUL1		5	dimensionless	DUL1	concentration	sample mean		dulaglutide	plasma	RIA	dulaglutide_DUL1	816.0	hr		ng/ml	5.108444731594504e-07			mole/meter^3		ng/ml					ng/ml		dimensionless		
+Barrington2011a	DUL1		5	dimensionless	DUL1	concentration	sample mean		dulaglutide	plasma	RIA	dulaglutide_DUL1	840.0	hr		ng/ml	3.8012845580892405e-07			mole/meter^3		ng/ml					ng/ml		dimensionless		

@@ -1,4 +1,4 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Xu2022	B05	11.0	DUL05M	hba1c		plasma	NR	hba1c_DUL05M	0.0	day	6.92								percent	percent	dimensionless
-Xu2022	B05	11.0	DUL05M	hba1c		plasma	NR	hba1c_DUL05M	28.0	day	6.37				0.491555760708045		0.58098178231643		percent	percent	dimensionless
-Xu2022	B05	11.0	DUL05M	hba1c		plasma	NR	hba1c_DUL05M	42.0	day	6.37				0.507127743885499		0.59938669029189		percent	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Xu2022	B05		11	dimensionless	DUL05M	hba1c	sample mean			plasma	NR	hba1c_DUL05M	0.0	day		percent	6.92			percent		percent					percent		dimensionless		
+Xu2022	B05		11	dimensionless	DUL05M	hba1c	sample mean			plasma	NR	hba1c_DUL05M	28.0	day		percent	6.37	0.491555760708045	0.14820963834602807	percent		percent	0.07716730937331946				percent		dimensionless		
+Xu2022	B05		11	dimensionless	DUL05M	hba1c	sample mean			plasma	NR	hba1c_DUL05M	42.0	day		percent	6.37	0.507127743885499	0.15290476793160454	percent		percent	0.07961189071985855				percent		dimensionless		

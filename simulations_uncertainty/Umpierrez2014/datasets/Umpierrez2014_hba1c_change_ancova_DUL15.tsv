@@ -1,4 +1,4 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Umpierrez2014	DUL15	269.0	DUL15	hba1c (change)		plasma	NR	hba1c_change_ancova_DUL15	0.0	week	0.0									percent	percent	dimensionless
-Umpierrez2014	DUL15	269.0	DUL15	hba1c (change)		plasma	NR	hba1c_change_ancova_DUL15	26.0	week	-0.78				0.991052569655045		0.060425541628642			percent	percent	dimensionless
-Umpierrez2014	DUL15	269.0	DUL15	hba1c (change)		plasma	NR	hba1c_change_ancova_DUL15	52.0	week	-0.7				1.15157414831227		0.0702127150142311			percent	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Umpierrez2014	DUL15		269	dimensionless	DUL15	hba1c (change)	sample mean			plasma	NR	hba1c_change_ancova_DUL15	0.0	week		percent	0.0			percent		percent					percent		dimensionless		
+Umpierrez2014	DUL15		269	dimensionless	DUL15	hba1c (change)	sample mean			plasma	NR	hba1c_change_ancova_DUL15	26.0	week		percent	-0.78	0.991052569655045	0.060425541628642	percent		percent	1.2705802175064678				percent		dimensionless		
+Umpierrez2014	DUL15		269	dimensionless	DUL15	hba1c (change)	sample mean			plasma	NR	hba1c_change_ancova_DUL15	52.0	week		percent	-0.7	1.15157414831227	0.0702127150142311	percent		percent	1.6451059261603858				percent		dimensionless		

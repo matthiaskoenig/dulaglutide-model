@@ -1,8 +1,8 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Gerstein2019	DUL15	4949.0	DUL15	hba1c		plasma	NR	hba1c_DUL15	0.0	month	7.35198816263044								percent	percent	dimensionless
-Gerstein2019	DUL15	4949.0	DUL15	hba1c		plasma	NR	hba1c_DUL15	3.0	month	6.59204705284194								percent	percent	dimensionless
-Gerstein2019	DUL15	4949.0	DUL15	hba1c		plasma	NR	hba1c_DUL15	12.0	month	6.68041223148051								percent	percent	dimensionless
-Gerstein2019	DUL15	4949.0	DUL15	hba1c		plasma	NR	hba1c_DUL15	24.0	month	6.81590579543734								percent	percent	dimensionless
-Gerstein2019	DUL15	4949.0	DUL15	hba1c		plasma	NR	hba1c_DUL15	36.0	month	6.87187038220743								percent	percent	dimensionless
-Gerstein2019	DUL15	4949.0	DUL15	hba1c		plasma	NR	hba1c_DUL15	48.0	month	6.93372606658169								percent	percent	dimensionless
-Gerstein2019	DUL15	4949.0	DUL15	hba1c		plasma	NR	hba1c_DUL15	60.0	month	6.99263615271448								percent	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Gerstein2019	DUL15		4949	dimensionless	DUL15	hba1c	sample mean			plasma	NR	hba1c_DUL15	0.0	month		percent	7.35198816263044			percent		percent					percent		dimensionless		
+Gerstein2019	DUL15		4949	dimensionless	DUL15	hba1c	sample mean			plasma	NR	hba1c_DUL15	3.0	month		percent	6.59204705284194			percent		percent					percent		dimensionless		
+Gerstein2019	DUL15		4949	dimensionless	DUL15	hba1c	sample mean			plasma	NR	hba1c_DUL15	12.0	month		percent	6.68041223148051			percent		percent					percent		dimensionless		
+Gerstein2019	DUL15		4949	dimensionless	DUL15	hba1c	sample mean			plasma	NR	hba1c_DUL15	24.0	month		percent	6.81590579543734			percent		percent					percent		dimensionless		
+Gerstein2019	DUL15		4949	dimensionless	DUL15	hba1c	sample mean			plasma	NR	hba1c_DUL15	36.0	month		percent	6.87187038220743			percent		percent					percent		dimensionless		
+Gerstein2019	DUL15		4949	dimensionless	DUL15	hba1c	sample mean			plasma	NR	hba1c_DUL15	48.0	month		percent	6.93372606658169			percent		percent					percent		dimensionless		
+Gerstein2019	DUL15		4949	dimensionless	DUL15	hba1c	sample mean			plasma	NR	hba1c_DUL15	60.0	month		percent	6.99263615271448			percent		percent					percent		dimensionless		

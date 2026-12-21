@@ -1,5 +1,5 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Umpierrez2011	DUL1010	65.0	DUL10W16	weight (change)			NR	bodyweight_change_DUL1010	0.0	week	0.0									kg	kg	dimensionless
-Umpierrez2011	DUL1010	63.0	DUL10W16	weight (change)			NR	bodyweight_change_DUL1010	4.0	week	-1.08317217559906				1.8269508908770968		0.2301741768947			kg	kg	dimensionless
-Umpierrez2011	DUL1010	60.0	DUL10W16	weight (change)			NR	bodyweight_change_DUL1010	8.0	week	-1.67214706262509				2.4646260840111798		0.31818185926679			kg	kg	dimensionless
-Umpierrez2011	DUL1010	59.0	DUL10W16	weight (change)			NR	bodyweight_change_DUL1010	16.0	week	-1.34				2.995646841668757		0.39			kg	kg	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Umpierrez2011	DUL1010		65	dimensionless	DUL10W16	weight (change)	sample mean				NR	bodyweight_change_DUL1010	0.0	week		kg	0.0			kg		kg					kg		dimensionless		
+Umpierrez2011	DUL1010		63	dimensionless	DUL10W16	weight (change)	sample mean				NR	bodyweight_change_DUL1010	4.0	week		kg	-1.08317217559906	1.8269508908770966	0.2301741768947	kg		kg	1.6866671172260144				kg		dimensionless		
+Umpierrez2011	DUL1010		60	dimensionless	DUL10W16	weight (change)	sample mean				NR	bodyweight_change_DUL1010	8.0	week		kg	-1.67214706262509	2.4646260840111793	0.31818185926679	kg		kg	1.473929021614871				kg		dimensionless		
+Umpierrez2011	DUL1010		59	dimensionless	DUL10W16	weight (change)	sample mean				NR	bodyweight_change_DUL1010	16.0	week		kg	-1.34	2.995646841668757	0.39	kg		kg	2.235557344528923				kg		dimensionless		Week 16 from the text (Results): -1.34 ± 0.39 kg (LS mean ± SE).

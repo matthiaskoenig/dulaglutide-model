@@ -1,5 +1,5 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Umpierrez2011	PLAC	66.0	PLAC	hba1c (change)		plasma	NR	hba1c_change_lsmean_PLAC	0.0	week	8.05									percent	percent	dimensionless
-Umpierrez2011	PLAC	64.0	PLAC	hba1c (change)		plasma	NR	hba1c_change_lsmean_PLAC	4.0	week	7.7529126418548175				0.466019437611744		0.058252429701468			percent	percent	dimensionless
-Umpierrez2011	PLAC	63.0	PLAC	hba1c (change)		plasma	NR	hba1c_change_lsmean_PLAC	8.0	week	7.613106832792832				0.6473107629844806		0.08155349046821			percent	percent	dimensionless
-Umpierrez2011	PLAC	59.0	PLAC	hba1c (change)		plasma	NR	hba1c_change_lsmean_PLAC	16.0	week	7.805339806364602				0.8948908054089072		0.116504859402938			percent	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Umpierrez2011	PLAC		66	dimensionless	PLAC	hba1c	sample mean			plasma	NR	hba1c_lsmean_PLAC	0.0	week		percent	8.05			percent		percent					percent		dimensionless		
+Umpierrez2011	PLAC		64	dimensionless	PLAC	hba1c	sample mean			plasma	NR	hba1c_lsmean_PLAC	4.0	week		percent	7.752912642	0.466019437611744	0.058252429701468	percent		percent	0.060108949904474365				percent		dimensionless		
+Umpierrez2011	PLAC		63	dimensionless	PLAC	hba1c	sample mean			plasma	NR	hba1c_lsmean_PLAC	8.0	week		percent	7.613106833	0.6473107629844806	0.08155349046821	percent		percent	0.08502583468008464				percent		dimensionless		
+Umpierrez2011	PLAC		59	dimensionless	PLAC	hba1c	sample mean			plasma	NR	hba1c_lsmean_PLAC	16.0	week		percent	7.81	0.9217374897442329	0.12	percent		percent	0.11802016514010664				percent		dimensionless		Table 1 baseline 8.05 % plus the week 16 LS mean change of the text -0.24 ± 0.12 %.

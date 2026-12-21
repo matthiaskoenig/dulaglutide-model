@@ -1,7 +1,7 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	mean	median	cv	se	min	max	sd	unit	comments
-Zhang2023	DULP	12	DULP	cmax	dulaglutide	plasma	NR	NA	NA	55.85	NA	21.5	NA	NA	NA	12.0066	ng/ml	NA
-Zhang2023	DULP	12	DULP	auc_end	dulaglutide	plasma	NR	360.0	hr	7290.0	NA	16.9	NA	NA	NA	1230.0	ng/ml*hr	NA
-Zhang2023	DULP	12	DULP	auc_inf	dulaglutide	plasma	NR	672.0	hr	7860.0	NA	15.3	NA	NA	NA	1200.0	ng/ml*hr	NA
-Zhang2023	DULP	12	DULP	thalf	dulaglutide	plasma	NR	NA	NA	71.058	NA	9.2	NA	NA	NA	6.5309	hr	NA
-Zhang2023	DULP	12	DULP	clearance	dulaglutide	plasma	NR	NA	NA	0.09770000000000001	NA	17.4	NA	NA	NA	0.0174	l/hr	NA
-Zhang2023	DULP	12	DULP	tmax	dulaglutide	plasma	NR	NA	NA	NA	36.0	NA	NA	23.98	72.0	NA	hr	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Zhang2023	DULP	NA	11	DULP	auc_end	sample mean	NA	dulaglutide	plasma	NR	auc_end_dulaglutide_plasma_DULP_DULP	360.0	hr	NA	7290.0	NA	1230.0	370.8589538306493	0.16899999999999998	NA	NA	NA	NA	NA	ng/ml*hr	NA
+Zhang2023	DULP	NA	11	DULP	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DULP_DULP	672.0	hr	NA	7860.0	NA	1200.0	361.8136134933163	0.153	NA	NA	NA	NA	NA	ng/ml*hr	NA
+Zhang2023	DULP	NA	11	DULP	clearance	sample mean	NA	dulaglutide	plasma	NR	clearance_dulaglutide_plasma_DULP_DULP	NA	NA	NA	0.0977	NA	0.017	0.005125692857821982	0.174	NA	NA	NA	NA	NA	l/hr	NA
+Zhang2023	DULP	NA	11	DULP	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DULP_DULP	NA	NA	NA	55.85	NA	12.0066	3.620126109807377	0.215	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULP	NA	11	DULP	thalf	sample mean	NA	dulaglutide	plasma	NR	thalf_dulaglutide_plasma_DULP_DULP	NA	NA	NA	71.058	NA	6.5309	1.9691404403029165	0.092	NA	NA	NA	NA	NA	hr	NA
+Zhang2023	DULP	NA	11	DULP	tmax	sample mean	NA	dulaglutide	plasma	NR	tmax_dulaglutide_plasma_DULP_DULP	NA	NA	NA	NA	36.0	NA	NA	NA	23.98	72.0	NA	NA	NA	hr	NA

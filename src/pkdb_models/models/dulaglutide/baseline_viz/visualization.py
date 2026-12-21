@@ -2,12 +2,11 @@
 
 from pathlib import Path
 
-import matplotlib.colors as mcolors
-import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-from matplotlib.lines import Line2D
 from pymetadata.console import console
+from sbmlsim.engine import import_core
+from sbmlsim.plot.chart import Chart, ChartAxis, ChartPlot
 
 from pkdb_models.models.dulaglutide.baseline_viz.fit_curves import (
     fit_weighted_linear_regression,
@@ -30,8 +29,8 @@ AXIS_LABELS = {
 }
 
 UNITS = {
-    "fpg": "mM",
-    "hba1c": "%",
+    "HBA1C__fpg": "mM",
+    "HBA1C__hba1c": "%",
     "bw": "kg",
     "dose_mg": "mg",
 }
@@ -43,7 +42,7 @@ def _label_with_unit(var: str) -> str:
     return f"{label} ({unit})" if unit else label
 
 
-MARKERS = {"T2DM": "o", "Healthy": "s"}
+MARKERS = {"T2DM": "circle", "Healthy": "square"}
 
 AXIS_LIMITS = {
     "fpg_delta": (-5, 1),
@@ -53,6 +52,15 @@ AXIS_LIMITS = {
 
 # marker area (points^2) mapped to sample size n
 MARKER_SIZE_RANGE = (20, 300)
+
+#: the colormap of the doses and the dose of its upper end [mg]; a higher dose
+#: has the color of the upper end
+DOSE_COLORMAP = "viridis"
+DOSE_MAX = 2.00
+
+#: the margins of an axis without limits, a share of its data range on each
+#: side
+MARGIN = 0.05
 
 
 def n_to_size(n: float, n_min: float, n_max: float) -> float:
@@ -96,108 +104,174 @@ def _prepare_pair_df(
     return df.dropna(subset=[x, y]).reset_index(drop=True)
 
 
-def scatter_on_ax(
-    ax: plt.Axes,
-    df: pd.DataFrame,
-    x: str,
-    y: str,
-    norm: mcolors.Normalize,
-    cmap: mcolors.Colormap,
-    n_min: float,
-    n_max: float,
-    error_key: str,
-    annotate_points: bool = True,
-) -> None:
-    """Draw the scatter of y against x on ax, colored by dose and sized by n."""
-    # zero lines only make sense as a reference when zero is a meaningful value
-    # for that axis (dose=0 is placebo, delta=0 is no change); baseline values
-    # (e.g. fpg_init, hba1c_init) are never near zero, so skip them there and
-    # let the axes frame the actual data range instead.
-    if x == "dose_mg" or x.endswith("_delta"):
-        ax.axvline(x=0, color="black", linestyle="--", linewidth=1)
-    if y == "dose_mg" or y.endswith("_delta"):
-        ax.axhline(y=0, color="black", linestyle="--", linewidth=1)
-
-    for _, row in df.iterrows():
-        color = "grey" if row["dose_mg"] == 0 else cmap(norm(min(row["dose_mg"], 2.00)))
-        marker = MARKERS[row["health"]]
-        ax.scatter(
-            row[x],
-            row[y],
-            c=[color],
-            marker=marker,
-            s=n_to_size(row["n"], n_min, n_max),
-            edgecolors="k",
-            linewidths=0.5,
-            zorder=3,
-        )
-        xerr = row[f"{x}_{error_key}"] if pd.notna(row[f"{x}_{error_key}"]) else None
-        yerr = row[f"{y}_{error_key}"] if pd.notna(row[f"{y}_{error_key}"]) else None
-        if xerr is not None or yerr is not None:
-            ax.errorbar(
-                row[x],
-                row[y],
-                xerr=xerr,
-                yerr=yerr,
-                fmt="none",
-                ecolor=color,
-                elinewidth=0.8,
-                capsize=3,
-                zorder=2,
-            )
-        if annotate_points:
-            ax.annotate(
-                f"{row['study']}\n({row['intervention']})",
-                xy=(row[x], row[y]),
-                xytext=(3, 3),
-                textcoords="offset points",
-                fontsize=5.5,
-                ha="left",
-                va="bottom",
-            )
-
-    same_endpoint = (
+def _same_endpoint(x: str, y: str) -> bool:
+    """Get whether x and y are values of one endpoint, none of them a change."""
+    return (
         x.split("_")[0] == y.split("_")[0]
         and x.split("_")[1] != "delta"
         and y.split("_")[1] != "delta"
     )
 
-    if same_endpoint:
+
+def _range(values: pd.Series, errors: pd.Series) -> tuple[float, float]:
+    """Get the range of values with their errors."""
+    errors = pd.to_numeric(errors, errors="coerce").fillna(0.0)
+    values = pd.to_numeric(values, errors="coerce")
+    return float((values - errors).min()), float((values + errors).max())
+
+
+def _with_margins(low: float, high: float) -> tuple[float, float]:
+    """Get the limits of an axis of a range with the margins."""
+    margin = MARGIN * (high - low) if high > low else 0.5
+    return low - margin, high + margin
+
+
+def axis_limits(
+    df: pd.DataFrame, x: str, y: str, error_key: str
+) -> tuple[tuple[float, float], tuple[float, float]]:
+    """Get the limits of the axes of a scatter of y against x.
+
+    The limits of `AXIS_LIMITS`, for the values of one endpoint the range of
+    both with 0.5 on each side, else the range of the values with their errors
+    and the margins.
+    """
+    limits = {
+        name: _with_margins(*_range(df[name], df[f"{name}_{error_key}"]))
+        for name in (x, y)
+    }
+    if _same_endpoint(x, y):
         all_vals = pd.concat([df[x], df[y]])
-        lim = (all_vals.min() - 0.5, all_vals.max() + 0.5)
-        ax.plot(lim, lim, "k--", lw=1, alpha=0.6, zorder=1)
-        ax.set_xlim(lim)
-        ax.set_ylim(lim)
+        lim = (float(all_vals.min()) - 0.5, float(all_vals.max()) + 0.5)
+        limits = {x: lim, y: lim}
+    for name in (x, y):
+        if name in AXIS_LIMITS:
+            limits[name] = AXIS_LIMITS[name]
+    return limits[x], limits[y]
 
-    if x in AXIS_LIMITS:
-        ax.set_xlim(AXIS_LIMITS[x])
-    if y in AXIS_LIMITS:
-        ax.set_ylim(AXIS_LIMITS[y])
 
-    x_label = _label_with_unit(x)
-    y_label = _label_with_unit(y)
+def dose_color(dose: float, low: float) -> str | None:
+    """Get the color of a dose: grey for placebo, `None` for an unknown dose."""
+    if dose == 0:
+        return "grey"
+    if not np.isfinite(dose):
+        return None
+    (color,) = import_core().color_scale(
+        DOSE_COLORMAP, low, DOSE_MAX, [min(float(dose), DOSE_MAX)]
+    )
+    return color
 
-    ax.set_xlabel(x_label, fontsize=12, fontweight="bold")
-    ax.set_ylabel(y_label, fontsize=12, fontweight="bold")
-    # ax.set_title(f"{x_label} vs {y_label}", fontsize=10)
-    # ax.grid(True, alpha=0.25)
 
-    if same_endpoint:
-        ax.legend(
-            handles=[
-                Line2D(
-                    [0], [0], linestyle="--", color="k", alpha=0.6, label="no change"
-                )
-            ],
-            loc="upper left",
-            fontsize=9,
+def scatter_on_ax(
+    plot: ChartPlot,
+    df: pd.DataFrame,
+    x: str,
+    y: str,
+    low: float,
+    n_min: float,
+    n_max: float,
+    error_key: str,
+    per_pixel: tuple[float, float] | None = None,
+) -> None:
+    """Draw the scatter of y against x into a plot, colored by dose and sized by n.
+
+    Args:
+        plot: the plot of a chart.
+        df: the pairs of the values.
+        x: the variable of the x axis.
+        y: the variable of the y axis.
+        low: the lowest dose above zero, the lower end of the colors.
+        n_min: the smallest count, the smallest marker.
+        n_max: the largest count, the largest marker.
+        error_key: the column suffix of the errors.
+        per_pixel: the units of x and y in a pixel of the plot, which places
+            the study and the intervention right above every point; `None` for
+            no annotation.
+    """
+    # zero lines only make sense as a reference when zero is a meaningful value
+    # for that axis (dose=0 is placebo, delta=0 is no change); baseline values
+    # (e.g. fpg_init, hba1c_init) are never near zero, so skip them there and
+    # let the axes frame the actual data range instead.
+    if x == "dose_mg" or x.endswith("_delta"):
+        plot.rule(0, orientation="vertical", color="black", line="dashed", width=1)
+    if y == "dose_mg" or y.endswith("_delta"):
+        plot.rule(0, color="black", line="dashed", width=1)
+
+    if _same_endpoint(x, y):
+        all_vals = pd.concat([df[x], df[y]])
+        lim = [float(all_vals.min()) - 0.5, float(all_vals.max()) + 0.5]
+        plot.curve(lim, lim, color="black", line="dashed", width=1, opacity=0.6)
+
+    colors = [dose_color(dose, low) for dose in df["dose_mg"]]
+    # the error bars below the markers; an unknown dose has no color, its
+    # error bars are not drawn
+    for (_, row), color in zip(df.iterrows(), colors, strict=True):
+        xerr = row[f"{x}_{error_key}"] if pd.notna(row[f"{x}_{error_key}"]) else None
+        yerr = row[f"{y}_{error_key}"] if pd.notna(row[f"{y}_{error_key}"]) else None
+        if color is not None and (xerr is not None or yerr is not None):
+            plot.curve(
+                [row[x]],
+                [row[y]],
+                xerr=None if xerr is None else [xerr],
+                yerr=None if yerr is None else [yerr],
+                line="none",
+                color=color,
+                error_width=0.8,
+                error_cap=3,
+            )
+    for (_, row), color in zip(df.iterrows(), colors, strict=True):
+        plot.curve(
+            [row[x]],
+            [row[y]],
+            line="none",
+            marker=MARKERS[row["health"]],
+            size=float(np.sqrt(n_to_size(row["n"], n_min, n_max))),
+            color="black" if color is None else color,
+            marker_fill="none" if color is None else color,
+            marker_edge="black",
+            marker_edge_width=0.5,
         )
+        if per_pixel is not None:
+            # 3 pixels right of and above the point, the two lines of 5.5
+            # pixels from their start and their bottom
+            plot.text(
+                row[x] + 3 * per_pixel[0],
+                row[y] + (3 + 1.2 * 5.5) * per_pixel[1],
+                f"{row['study']}\n({row['intervention']})",
+                size=5.5,
+                color="black",
+            )
 
 
-def dose_norm(df: pd.DataFrame) -> mcolors.Normalize:
-    """Normalize the doses above zero to the color scale, up to 2 mg."""
+def dose_range(df: pd.DataFrame) -> tuple[float, float]:
+    """Get the doses of the color scale: the lowest dose above zero up to 2 mg."""
     nonzero_doses = [d for d in df["dose_mg"].unique() if d > 0]
-    return mcolors.Normalize(vmin=min(nonzero_doses), vmax=2.00)
+    return float(min(nonzero_doses)), DOSE_MAX
+
+
+def dose_colorbar(
+    plot: ChartPlot,
+    low: float,
+    length: float | None = None,
+    rows: int | None = None,
+) -> None:
+    """Add the color bar of the doses right of a plot.
+
+    A dose above 2 mg has the color of 2 mg, the triangle at the upper end
+    (`extend="max"`); the bar spans `rows` rows of the grid from the row of
+    the plot.
+    """
+    ticks = [t for t in np.arange(0.25, DOSE_MAX + 0.01, 0.25) if t >= low]
+    plot.colorbar(
+        DOSE_COLORMAP,
+        low,
+        DOSE_MAX,
+        label="Dulaglutide dose (mg)",
+        ticks=ticks,
+        tick_labels=[f"{t:.2f}" for t in ticks],
+        length=length,
+        extend="max",
+        rows=rows,
+    )
 
 
 def plot_scatter(
@@ -208,7 +282,7 @@ def plot_scatter(
     error_key: str = "sd",
     weighted_fit: bool = False,
     fit_intercept: bool = False,
-) -> None:
+) -> Chart:
     """Scatter: initial FPG (x) vs lowest FPG achieved (y).
 
     Parameters
@@ -223,14 +297,17 @@ def plot_scatter(
     fit_intercept: bool
         if True, fit y = m*x + c (with intercept c). If False (default),
         fit the zero-intercept model y = m*x. Only used when weighted_fit=True.
+
+    Returns:
+    -------
+    The figure, a chart of sbmlsim, which is written to
+    `<x>_vs_<y>_scatter.svg` of the output directory.
     """
     n_min, n_max = df["n"].min(), df["n"].max()
 
     fit = None
     if weighted_fit:
-        fit = fit_weighted_linear_regression(
-            df, x, y, plot=False, fit_intercept=fit_intercept
-        )
+        fit = fit_weighted_linear_regression(df, x, y, fit_intercept=fit_intercept)
         m, m_se = fit.params[0], fit.bse[0]
         if fit_intercept:
             c, c_se = fit.params[1], fit.bse[1]
@@ -247,69 +324,58 @@ def plot_scatter(
     df = _prepare_pair_df(df, x, y, error_key=error_key)
     console.print(df.to_string())
 
-    norm = dose_norm(df)
-    cmap = plt.cm.viridis
-
-    fig, ax = plt.subplots(figsize=(11, 9))
-    scatter_on_ax(ax, df, x, y, norm, cmap, n_min, n_max, error_key=error_key)
-    # ax.set_title(
-    #     f"{_label_with_unit(x)} vs {_label_with_unit(y)} across dulaglutide studies",
-    #     fontsize=12,
-    # )
+    low, _ = dose_range(df)
+    xlim, ylim = axis_limits(df, x, y, error_key)
+    width, height = 11 * 72, 9 * 72
+    chart = Chart(
+        width,
+        height,
+        fonts={
+            "label": 12,
+            "label_weight": "bold",
+            "tick": 10,
+            "legend": 10,
+            "colorbar_label": 11,
+        },
+    )
+    plot = chart.plot(
+        x=ChartAxis(label=_label_with_unit(x), min=xlim[0], max=xlim[1]),
+        y=ChartAxis(label=_label_with_unit(y), min=ylim[0], max=ylim[1]),
+        legend_loc="upper left",
+    )
+    # the health of the studies and the fit in the legend
+    for health, marker in MARKERS.items():
+        plot.curve(
+            [],
+            [],
+            line="none",
+            marker=marker,
+            size=9.0,
+            color="gray",
+            marker_edge="black",
+            label=health,
+        )
+    # the panel takes about 0.8 of the width (the color bar the rest) and 0.9
+    # of the height
+    per_pixel = (
+        (xlim[1] - xlim[0]) / (0.8 * width),
+        (ylim[1] - ylim[0]) / (0.9 * height),
+    )
+    scatter_on_ax(plot, df, x, y, low, n_min, n_max, error_key, per_pixel)
 
     if fit is not None:
         xeval = np.linspace(df[x].min(), df[x].max(), 100)
         fit_func = linear_func_intercept if fit_intercept else linear_func
         yeval = fit_func(xeval, *fit.params)
-        ax.plot(xeval, yeval, color="tab:red", lw=2, zorder=4, label="weighted fit")
+        plot.curve(xeval, yeval, color="tab:red", width=2, label="weighted fit")
 
     # Colorbar for dose
-    sm = plt.cm.ScalarMappable(cmap=cmap, norm=norm)
-    sm.set_array([])
-    cbar = fig.colorbar(sm, ax=ax, pad=0.01, extend="max")
-    # the gradient as vector cells: matplotlib rasterizes it into an
-    # embedded image, which some SVG viewers do not show; the edges of
-    # the cells in their color close the seams between them
-    if cbar.solids is not None:
-        cbar.solids.set_rasterized(False)
-        cbar.solids.set_edgecolor("face")
-    cbar.set_label("Dulaglutide dose (mg)", fontsize=11)
+    dose_colorbar(plot, low)
 
-    legend_elements = [
-        Line2D(
-            [0],
-            [0],
-            marker="o",
-            color="w",
-            markerfacecolor="gray",
-            markeredgecolor="k",
-            markersize=9,
-            label="T2DM",
-        ),
-        Line2D(
-            [0],
-            [0],
-            marker="s",
-            color="w",
-            markerfacecolor="gray",
-            markeredgecolor="k",
-            markersize=9,
-            label="Healthy",
-        ),
-    ]
-    if fit is not None:
-        legend_elements.append(
-            Line2D([0], [0], color="tab:red", lw=2, label="weighted fit")
-        )
-    ax.legend(handles=legend_elements, loc="upper left", fontsize=10)
-
-    fig.tight_layout()
-
-    out_path = output_dir / f"{x}_vs_{y}_scatter.png"
-    fig.savefig(out_path, dpi=150)
-    plt.show()
-    plt.close(fig)
+    out_path = output_dir / f"{x}_vs_{y}_scatter.svg"
+    chart.save(out_path)
     print(f"Saved: {out_path}")
+    return chart
 
 
 def plot_scatter_grid(
@@ -317,13 +383,13 @@ def plot_scatter_grid(
     output_dir: Path,
     pairs: list[tuple[str, str]],
     ncols: int = 3,
-    filename: str = "scatter_grid.png",
+    filename: str = "scatter_grid.svg",
     dose_fits: dict[str, np.ndarray] | None = None,
     weighted_dose_fits: dict[str, np.ndarray] | None = None,
     delta_fits: dict[tuple[str, str], np.ndarray] | None = None,
     weighted_delta_fits: dict[tuple[str, str], np.ndarray] | None = None,
     error_key: str = "sd",
-) -> None:
+) -> Chart:
     """Lay out multiple (x, y) scatter panels on a shared figure.
 
     Parameters
@@ -342,52 +408,61 @@ def plot_scatter_grid(
         to the (m,) popt from fit_curves.fit_linear_dependency; drawn as a
         zero-intercept regression line on the matching panel
     weighted_delta_fits: dict mapping of delta_fits with weighted regression
+
+    Returns:
+    -------
+    The figure, a chart of sbmlsim, which is written to `filename` of the
+    output directory; the color bar of the doses is right of the grid.
     """
     nrows = -(-len(pairs) // ncols)  # ceil div
-    cmap = plt.cm.viridis
-    norm = dose_norm(df)
+    low, _ = dose_range(df)
     n_min, n_max = df["n"].min(), df["n"].max()
 
-    fig, axes = plt.subplots(
-        nrows, ncols, figsize=(6 * ncols, 5.5 * nrows), constrained_layout=True
+    chart = Chart(
+        6 * 72 * ncols,
+        5.5 * 72 * nrows,
+        rows=nrows,
+        columns=ncols,
+        fonts={
+            "label": 12,
+            "label_weight": "bold",
+            "tick": 10,
+            "legend": 9,
+            "colorbar_label": 11,
+        },
     )
-    axes = axes.reshape(nrows, ncols)
 
     for idx, (x, y) in enumerate(pairs):
-        ax = axes[idx // ncols, idx % ncols]
         pair_df = _prepare_pair_df(df, x, y, error_key=error_key)
-        # scatter plot
-        scatter_on_ax(
-            ax,
-            pair_df,
-            x,
-            y,
-            norm,
-            cmap,
-            n_min,
-            n_max,
-            annotate_points=False,
-            error_key=error_key,
+        xlim, ylim = (
+            AXIS_LIMITS.get(x, (None, None)),
+            AXIS_LIMITS.get(y, (None, None)),
         )
-        # ax.xaxis.set_major_locator(mticker.MultipleLocator(1.0))
-        # ax.yaxis.set_major_locator(mticker.MultipleLocator(0.5))
+        if _same_endpoint(x, y):
+            xlim, ylim = axis_limits(pair_df, x, y, error_key)
+        plot = chart.plot(
+            idx // ncols,
+            idx % ncols,
+            x=ChartAxis(label=_label_with_unit(x), min=xlim[0], max=xlim[1]),
+            y=ChartAxis(label=_label_with_unit(y), min=ylim[0], max=ylim[1]),
+            legend_loc="lower left",
+        )
+        # scatter plot
+        scatter_on_ax(plot, pair_df, x, y, low, n_min, n_max, error_key)
 
+        fits: list[tuple[np.ndarray, str, str]] = []
         if x == "dose_mg" and (dose_fits or weighted_dose_fits):
             xeval = np.linspace(0, pair_df[x].max(), 100)
             if dose_fits and y in dose_fits:
-                yeval = saturation_func(xeval, *dose_fits[y])
-                ax.plot(xeval, yeval, color="black", lw=2, zorder=4, label="fit")
+                fits.append((saturation_func(xeval, *dose_fits[y]), "black", "fit"))
             if weighted_dose_fits and y in weighted_dose_fits:
-                yeval = saturation_func(xeval, *weighted_dose_fits[y])
-                ax.plot(
-                    xeval,
-                    yeval,
-                    color="tab:red",
-                    lw=2,
-                    zorder=4,
-                    label="weighted fit",
+                fits.append(
+                    (
+                        saturation_func(xeval, *weighted_dose_fits[y]),
+                        "tab:red",
+                        "weighted fit",
+                    )
                 )
-            ax.legend(fontsize=9, loc="lower left")
         elif (delta_fits and (x, y) in delta_fits) or (
             weighted_delta_fits and (x, y) in weighted_delta_fits
         ):
@@ -395,71 +470,25 @@ def plot_scatter_grid(
             xmax = max(0, pair_df[x].max())
             xeval = np.linspace(xmin, xmax, 100)
             if delta_fits and (x, y) in delta_fits:
-                yeval = linear_func(xeval, *delta_fits[(x, y)])
-                ax.plot(xeval, yeval, color="black", lw=2, zorder=4, label="fit")
+                fits.append((linear_func(xeval, *delta_fits[(x, y)]), "black", "fit"))
             if weighted_delta_fits and (x, y) in weighted_delta_fits:
-                yeval = linear_func(xeval, *weighted_delta_fits[(x, y)])
-                ax.plot(
-                    xeval,
-                    yeval,
-                    color="tab:red",
-                    lw=2,
-                    zorder=4,
-                    label="weighted fit",
+                fits.append(
+                    (
+                        linear_func(xeval, *weighted_delta_fits[(x, y)]),
+                        "tab:red",
+                        "weighted fit",
+                    )
                 )
-            ax.legend(fontsize=9, loc="lower left")
-
-    for idx in range(len(pairs), nrows * ncols):
-        axes[idx // ncols, idx % ncols].axis("off")
-
-    # Healthy/T2DM
-    # legend_elements = [
-    #     Line2D(
-    #         [0],
-    #         [0],
-    #         marker="o",
-    #         color="w",
-    #         markerfacecolor="gray",
-    #         markeredgecolor="k",
-    #         markersize=9,
-    #         label="T2DM",
-    #     ),
-    #     Line2D(
-    #         [0],
-    #         [0],
-    #         marker="s",
-    #         color="w",
-    #         markerfacecolor="gray",
-    #         markeredgecolor="k",
-    #         markersize=9,
-    #         label="Healthy",
-    #     ),
-    # ]
-    # fig.legend(
-    #     handles=legend_elements,
-    #     loc="outside upper center",
-    #     ncol=2,
-    #     fontsize=10,
-    # )
-
-    sm = plt.cm.ScalarMappable(cmap=cmap, norm=norm)
-    sm.set_array([])
-    cbar = fig.colorbar(
-        sm, ax=axes.ravel().tolist(), pad=0.01, extend="max", shrink=0.8
-    )
-    # the gradient as vector cells: matplotlib rasterizes it into an
-    # embedded image, which some SVG viewers do not show; the edges of
-    # the cells in their color close the seams between them
-    if cbar.solids is not None:
-        cbar.solids.set_rasterized(False)
-        cbar.solids.set_edgecolor("face")
-    cbar.set_label("Dulaglutide dose (mg)", fontsize=11)
+        for yeval, color, label in fits:
+            plot.curve(xeval, yeval, color=color, width=2, label=label)
+        if idx == ncols - 1:
+            # right of the panels of all rows, 0.8 of their height
+            dose_colorbar(plot, low, length=0.8, rows=nrows)
 
     out_path = output_dir / filename
-    fig.savefig(out_path, dpi=150)
-    plt.show()
-    plt.close(fig)
+    chart.save(out_path)
     print(f"Saved: {out_path}")
+    return chart
 
 
 def save_fpg_change_table(df: pd.DataFrame, output_dir: Path) -> None:
@@ -467,7 +496,7 @@ def save_fpg_change_table(df: pd.DataFrame, output_dir: Path) -> None:
     table = df[
         ["study", "intervention", "health", "dose_mg", "fpg_init", "fpg_low"]
     ].copy()
-    table["fpg_change"] = (table["fpg_low"] - table["fpg_init"]).round(2)
+    table["HBA1C__fpg_change"] = (table["fpg_low"] - table["fpg_init"]).round(2)
     table["fpg_init"] = table["fpg_init"].round(2)
     table["fpg_low"] = table["fpg_low"].round(2)
     table = table.sort_values(["dose_mg", "study", "intervention"]).reset_index(
@@ -487,7 +516,7 @@ def save_fpg_change_table(df: pd.DataFrame, output_dir: Path) -> None:
     print("\n=== FPG change from baseline (initial - lowest) ===")
     print(table.to_string(index=False))
 
-    csv_path = output_dir / "fpg_change.csv"
+    csv_path = output_dir / "HBA1C__fpg_change.csv"
     table.to_csv(csv_path, index=False)
     print(f"\nSaved: {csv_path}")
 
@@ -529,21 +558,17 @@ if __name__ == "__main__":
     plot_scatter(df, output_dir, y="bw_delta", x="dose_mg", error_key=error_key)
 
     dose_fits = {
-        "fpg_delta": fit_dose_dependency(df, "fpg"),
-        "hba1c_delta": fit_dose_dependency(df, "hba1c"),
+        "fpg_delta": fit_dose_dependency(df, "HBA1C__fpg"),
+        "hba1c_delta": fit_dose_dependency(df, "HBA1C__hba1c"),
         "bw_delta": fit_dose_dependency(df, "bw"),
     }
 
     weighted_dose_fits = {
-        "fpg_delta": fit_weighted_pd_dose_dependency_function(
-            df, "fpg", plot=False
-        ).params,
+        "fpg_delta": fit_weighted_pd_dose_dependency_function(df, "HBA1C__fpg").params,
         "hba1c_delta": fit_weighted_pd_dose_dependency_function(
-            df, "hba1c", plot=False
+            df, "HBA1C__hba1c"
         ).params,
-        "bw_delta": fit_weighted_pd_dose_dependency_function(
-            df, "bw", plot=False
-        ).params,
+        "bw_delta": fit_weighted_pd_dose_dependency_function(df, "bw").params,
     }
 
     delta_fits = {
@@ -558,13 +583,13 @@ if __name__ == "__main__":
 
     weighted_delta_fits = {
         ("fpg_delta", "hba1c_delta"): fit_weighted_linear_regression(
-            df, "fpg_delta", "hba1c_delta", plot=False
+            df, "fpg_delta", "hba1c_delta"
         ).params,
         ("fpg_delta", "bw_delta"): fit_weighted_linear_regression(
-            df, "fpg_delta", "bw_delta", plot=False
+            df, "fpg_delta", "bw_delta"
         ).params,
         ("hba1c_delta", "bw_delta"): fit_weighted_linear_regression(
-            df, "hba1c_delta", "bw_delta", plot=False
+            df, "hba1c_delta", "bw_delta"
         ).params,
     }
 
@@ -582,7 +607,7 @@ if __name__ == "__main__":
             ("hba1c_delta", "bw_delta"),
         ],
         ncols=3,
-        filename="delta_scatter_grid.png",
+        filename="delta_scatter_grid.svg",
         dose_fits=dose_fits,
         weighted_dose_fits=weighted_dose_fits,
         delta_fits=delta_fits,

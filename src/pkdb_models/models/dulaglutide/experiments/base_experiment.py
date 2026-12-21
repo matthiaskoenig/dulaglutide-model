@@ -2,14 +2,14 @@
 
 The conventions of the experiments:
 
-- The model starts healthy: `hba1c0` 5 %, `fpg0` 5 mM, `BW0` 75 kg, male
-  (`SEX` 0), 170 cm (`HEIGHT`). An experiment sets the baselines of its
-  subjects only by `BW0`, `hba1c0` and `fpg0` (and `HEIGHT`, `SEX` where the
+- The model starts healthy: `HBA1C__hba1c0` 5 %, `HBA1C__fpg0` 5 mM, `BODYWEIGHT__BW0` 75 kg, male
+  (`BODYWEIGHT__SEX` 0), 170 cm (`HEIGHT`). An experiment sets the baselines of its
+  subjects only by `BODYWEIGHT__BW0`, `HBA1C__hba1c0` and `HBA1C__fpg0` (and `HEIGHT`, `BODYWEIGHT__SEX` where the
   study reports them), see `baseline_changes`: the HbA1c, the hemoglobin and
   the FPG start at their baselines and the HbA1c is at steady state at them
-  (initial assignments), so the states `hba1c`, `hb`, `[fpg]` and the
-  assigned `hb0` are not set.
-- The trial effect on the FPG (`f_trial_fpg`, diet, exercise and adherence) is
+  (initial assignments), so the states `HBA1C__hba1c`, `HBA1C__hb`, `[HBA1C__fpg]` and the
+  assigned `HBA1C__hb0` are not set.
+- The trial effect on the FPG (`HBA1C__f_trial_fpg`, diet, exercise and adherence) is
   a parameter of the model and acts in every arm of a trial, placebo included;
   the subjects at the normal FPG (healthy, 5 mM) have no trial or drug effect.
 - A subcutaneous dose is `SCDOSE_dul` (repeated doses add to the depot), an
@@ -52,29 +52,27 @@ class DulaglutideSimulationExperiment(PKPDSimulationExperiment):
         "IVDOSE_dul",
         "Ri_dul",
         "SCDOSE_dul",
-        "SCDEPOT_dul",
+        "Asc_dul",
         # venous plasma
-        "[Cvep_dul]",
+        "Carm_dul",
         # mass balance [mmole]
-        "Abody_dul",
-        "Acat_dul",
-        "Asc_deg_dul",
+        "Aloss_sc_dul",
         # pharmacodynamics
-        "BW0",
+        "BODYWEIGHT__BW0",
         "BW",
-        "BW_change",
-        "BW_ratio",
-        "LBW0",
-        "FAT",
-        "SAT",
-        "hba1c0",
-        "hba1c",
-        "hba1c_change",
-        "hba1c_ratio",
-        "fpg0",
-        "[fpg]",
-        "fpg_change",
-        "fpg_ratio",
+        "BODYWEIGHT__BW_change",
+        "BODYWEIGHT__BW_ratio",
+        "BODYWEIGHT__LBW0",
+        "BODYWEIGHT__FAT",
+        "BODYWEIGHT__SAT",
+        "HBA1C__hba1c0",
+        "HBA1C__hba1c",
+        "HBA1C__hba1c_change",
+        "HBA1C__hba1c_ratio",
+        "HBA1C__fpg0",
+        "[HBA1C__fpg]",
+        "HBA1C__fpg_change",
+        "HBA1C__fpg_ratio",
     )
 
     font: ClassVar[dict[str, Any]] = {"weight": "bold", "size": 22}
@@ -99,25 +97,23 @@ class DulaglutideSimulationExperiment(PKPDSimulationExperiment):
 
     labels: ClassVar[Mapping[str, str]] = {
         "time": "time",
-        "[Cvep_dul]": label_dul,
-        "Abody_dul": "dulaglutide body",
-        "Acat_dul": "dulaglutide catabolized",
-        "Asc_deg_dul": "dulaglutide degraded SC",
+        "Carm_dul": label_dul,
+        "Aloss_sc_dul": "dulaglutide degraded SC",
         "BW": label_bodyweight,
-        "BW_change": label_bodyweight_change,
-        "BW_ratio": label_bodyweight_ratio,
-        "LBW0": "lean body weight",
-        "FAT": "fat weight",
-        "SAT": "subcutaneous fat",
-        "hba1c": label_hba1c,
-        "hba1c_change": label_hba1c_change,
-        "hba1c_ratio": label_hba1c_ratio,
-        "[fpg]": label_fpg,
-        "fpg_change": label_fpg_change,
-        "fpg_ratio": label_fpg_ratio,
+        "BODYWEIGHT__BW_change": label_bodyweight_change,
+        "BODYWEIGHT__BW_ratio": label_bodyweight_ratio,
+        "BODYWEIGHT__LBW0": "lean body weight",
+        "BODYWEIGHT__FAT": "fat weight",
+        "BODYWEIGHT__SAT": "subcutaneous fat",
+        "HBA1C__hba1c": label_hba1c,
+        "HBA1C__hba1c_change": label_hba1c_change,
+        "HBA1C__hba1c_ratio": label_hba1c_ratio,
+        "[HBA1C__fpg]": label_fpg,
+        "HBA1C__fpg_change": label_fpg_change,
+        "HBA1C__fpg_ratio": label_fpg_ratio,
         "IVDOSE_dul": "IV dose dulaglutide",
         "SCDOSE_dul": "SC dose dulaglutide",
-        "SCDEPOT_dul": "SC depot dulaglutide",
+        "Asc_dul": "SC depot dulaglutide",
     }
 
     # units
@@ -130,37 +126,38 @@ class DulaglutideSimulationExperiment(PKPDSimulationExperiment):
 
     units: ClassVar[Mapping[str, str]] = {
         "time": unit_time,
-        "[Cvep_dul]": unit_dul,
-        "Abody_dul": unit_amount,
-        "Acat_dul": unit_amount,
-        "Asc_deg_dul": unit_amount,
+        "Carm_dul": unit_dul,
+        "Aloss_sc_dul": unit_amount,
         "BW": unit_bodyweight,
-        "BW_change": unit_bodyweight,
-        "BW_ratio": "dimensionless",
-        "LBW0": unit_bodyweight,
-        "FAT": unit_bodyweight,
-        "SAT": unit_bodyweight,
-        "hba1c": unit_hba1c,
-        "hba1c_change": unit_hba1c,
-        "hba1c_ratio": "dimensionless",
-        "[fpg]": unit_fpg,
-        "fpg_change": unit_fpg,
-        "fpg_ratio": "dimensionless",
+        "BODYWEIGHT__BW_change": unit_bodyweight,
+        "BODYWEIGHT__BW_ratio": "dimensionless",
+        "BODYWEIGHT__LBW0": unit_bodyweight,
+        "BODYWEIGHT__FAT": unit_bodyweight,
+        "BODYWEIGHT__SAT": unit_bodyweight,
+        "HBA1C__hba1c": unit_hba1c,
+        "HBA1C__hba1c_change": unit_hba1c,
+        "HBA1C__hba1c_ratio": "dimensionless",
+        "[HBA1C__fpg]": unit_fpg,
+        "HBA1C__fpg_change": unit_fpg,
+        "HBA1C__fpg_ratio": "dimensionless",
         "IVDOSE_dul": "mg",
         "SCDOSE_dul": "mg",
-        "SCDEPOT_dul": "mg",
+        # the amount of the depot is a substance in the model, as every amount
+        # of the PBPK library, and the figures show it in nmole, the unit of
+        # the pharmacokinetic parameters of this peptide
+        "Asc_dul": "nmole",
     }
 
     #: the tissues of the data of the observables, the tissue of the metadata
     #: of a fit mapping; a study with serum data overrides it
     tissues: ClassVar[Mapping[str, Tissue]] = {
-        "[Cvep_dul]": Tissue.PLASMA,
-        "[fpg]": Tissue.PLASMA,
-        "fpg_change": Tissue.PLASMA,
-        "hba1c": Tissue.BLOOD,
-        "hba1c_change": Tissue.BLOOD,
+        "Carm_dul": Tissue.PLASMA,
+        "[HBA1C__fpg]": Tissue.PLASMA,
+        "HBA1C__fpg_change": Tissue.PLASMA,
+        "HBA1C__hba1c": Tissue.BLOOD,
+        "HBA1C__hba1c_change": Tissue.BLOOD,
         "BW": Tissue.NONE,
-        "BW_change": Tissue.NONE,
+        "BODYWEIGHT__BW_change": Tissue.NONE,
     }
 
     # ----------- Healthy subjects (the defaults of the model) --------------
@@ -168,47 +165,47 @@ class DulaglutideSimulationExperiment(PKPDSimulationExperiment):
     fpg_healthy: ClassVar[float] = 5.0  # [mM]
 
     @staticmethod
-    def apg_from_hba1c(hba1c: float) -> float:
+    def apg_from_hba1c(HBA1C__hba1c: float) -> float:
         """Calculate estimated mean glucose in [mM] from HBA1c in [percent]."""
         # Nathan2008: AG [mg/dl] = 28.7 * A1C - 46.7; other relations are
-        # 1.75 * hba1c - 3.81 (Nathan2007) and 1.98 * hba1c - 4.29 (Rohlfing2002)
-        return 1.59 * hba1c - 2.59
+        # 1.75 * HBA1C__hba1c - 3.81 (Nathan2007) and 1.98 * HBA1C__hba1c - 4.29 (Rohlfing2002)
+        return 1.59 * HBA1C__hba1c - 2.59
 
     @staticmethod
-    def fpg_from_hba1c(hba1c: float) -> float:
+    def fpg_from_hba1c(HBA1C__hba1c: float) -> float:
         """Calculate estimated fasting plasma glucose in [mM] from HBA1c in [percent]."""
-        # fit to our data; Al-Lawati2007 has hba1c = 0.419 * fpg + 4.66, i.e.
-        # fpg = 2.386 * hba1c - 11.1
-        return 1.11 * hba1c + 0.2605
+        # fit to our data; Al-Lawati2007 has HBA1C__hba1c = 0.419 * HBA1C__fpg + 4.66, i.e.
+        # HBA1C__fpg = 2.386 * HBA1C__hba1c - 11.1
+        return 1.11 * HBA1C__hba1c + 0.2605
 
     def baseline_changes(
         self,
         bodyweight: float,
-        hba1c: float | None = None,
-        fpg: Quantity | None = None,
+        HBA1C__hba1c: float | None = None,
+        HBA1C__fpg: Quantity | None = None,
     ) -> dict[str, Quantity]:
         """Get the changes of the baselines of the subjects of a simulation.
 
         Args:
             bodyweight: body weight [kg].
-            hba1c: HbA1c [percent], healthy (5 %) if `None`.
-            fpg: fasting plasma glucose, estimated from the HbA1c with
+            HBA1C__hba1c: HbA1c [percent], healthy (5 %) if `None`.
+            HBA1C__fpg: fasting plasma glucose, estimated from the HbA1c with
                 `fpg_from_hba1c` if `None` and the HbA1c is given, healthy
                 (5 mM) if both are `None`.
 
         Returns:
-            The changes of `BW0`, `hba1c0` and `fpg0`.
+            The changes of `BODYWEIGHT__BW0`, `HBA1C__hba1c0` and `HBA1C__fpg0`.
         """
-        if hba1c is None:
-            hba1c = 100 * self.hba1c_healthy
-            if fpg is None:
-                fpg = Q(self.fpg_healthy, "mM")
-        elif fpg is None:
-            fpg = Q(self.fpg_from_hba1c(hba1c), "mM")
+        if HBA1C__hba1c is None:
+            HBA1C__hba1c = 100 * self.hba1c_healthy
+            if HBA1C__fpg is None:
+                HBA1C__fpg = Q(self.fpg_healthy, "mM")
+        elif HBA1C__fpg is None:
+            HBA1C__fpg = Q(self.fpg_from_hba1c(HBA1C__hba1c), "mM")
         return {
-            "BW0": Q(bodyweight, "kg"),
-            "hba1c0": Q(hba1c, "percent"),
-            "fpg0": fpg,
+            "BODYWEIGHT__BW0": Q(bodyweight, "kg"),
+            "HBA1C__hba1c0": Q(HBA1C__hba1c, "percent"),
+            "HBA1C__fpg0": HBA1C__fpg,
         }
 
     # molecular weights of dulaglutide and glucose

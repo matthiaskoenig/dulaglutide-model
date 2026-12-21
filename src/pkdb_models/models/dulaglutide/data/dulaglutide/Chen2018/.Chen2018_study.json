@@ -1,0 +1,20 @@
+{
+  "study": "Chen2018",
+  "collected": "2025-07-23",
+  "dating": "git",
+  "dating_commit": "0413d74bfd71a86bf5996a6fb9329d0576dc11ce",
+  "updated": "2026-10-25",
+  "released": "2025-08-06",
+  "pkdb_id": "PKDB01010",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Chen2018_Fig2.tsv": "b00a266ee34de1b28b88371a8560da55510df7c8f5aee82814b164541ebc417e",
+    ".Chen2018_TabGroups.tsv": "88f8ef5d5ae67eb2c310e61f0a31aca9986a8442d89cb63fb6ca08feb3b09cb2",
+    ".Chen2018_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Chen2018_TabInterventions.tsv": "574aeec0c8c4d05687e0641b0fd281202e06670e59f4544e23a34c44d2552158",
+    ".Chen2018_TabText1.tsv": "cb436f6bf80d26bec2e581326cc4e737bc7aae31a5d92729473df0763ff79343"
+  },
+  "versions": {}
+}

@@ -1,10 +1,10 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	mean	median	cv	se	min	max	sd	ci	unit	comments
-FDAGBCN	all	43.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	14959.0	NA	NA	NA	NA	NA	2999.67932494666	1505.0	ng/ml*hr	geometric mean/abdomen
-FDAGBCN	all	40.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	14557.0	NA	NA	NA	NA	NA	2854.70050173255	1485.0	ng/ml*hr	geometric mean/arm
-FDAGBCN	all	39.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	14800.0	NA	NA	NA	NA	NA	1841.23041290166	970.0	ng/ml*hr	geometric mean/thigh
-FDAGBCN	all	43.0	DUL15	auc_end	dulaglutide	plasma	NR	168.0	hr	9317.0	NA	NA	NA	NA	NA	1831.69787350563	919.0	ng/ml*hr	geometric mean/abdomen
-FDAGBCN	all	40.0	DUL15	auc_end	dulaglutide	plasma	NR	168.0	hr	9129.0	NA	NA	NA	NA	NA	1782.02516168759	927.0	ng/ml*hr	geometric mean/arm
-FDAGBCN	all	39.0	DUL15	auc_end	dulaglutide	plasma	NR	168.0	hr	8580.0	NA	NA	NA	NA	NA	1596.36574974257	841.0	ng/ml*hr	geometric mean/thigh
-FDAGBCN	all	43.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	76.0	NA	NA	NA	NA	NA	17.3403389548412	8.7	ng/ml	geometric mean/abdomen
-FDAGBCN	all	40.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	74.8	NA	NA	NA	NA	NA	17.1089794379931	8.9	ng/ml	geometric mean/arm
-FDAGBCN	all	39.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	67.7	NA	NA	NA	NA	NA	14.615952762209	7.7	ng/ml	geometric mean/thigh
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+FDAGBCN	all	NA	40	DUL15	auc_end	geometric mean	NA	dulaglutide	plasma	NR	auc_end_dulaglutide_plasma_DUL15_all_Tab11	168.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	9129.0	NA	NA	ng/ml*hr	geometric LS mean, 90% CI 8678-9605 (arm)
+FDAGBCN	all	NA	43	DUL15	auc_end	geometric mean	NA	dulaglutide	plasma	NR	auc_end_dulaglutide_plasma_DUL15_all_Tab11	168.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	9317.0	NA	NA	ng/ml*hr	geometric LS mean, 90% CI 8869-9788 (abdomen)
+FDAGBCN	all	NA	44	DUL15	auc_end	geometric mean	NA	dulaglutide	plasma	NR	auc_end_dulaglutide_plasma_DUL15_all_Tab11	168.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	8580.0	NA	NA	ng/ml*hr	geometric LS mean, 90% CI 8169-9010 (thigh)
+FDAGBCN	all	NA	39	DUL15	auc_inf	geometric mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_all_Tab11	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	14800.0	NA	NA	ng/ml*hr	geometric LS mean, 90% CI 14064-15574 (thigh)
+FDAGBCN	all	NA	40	DUL15	auc_inf	geometric mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_all_Tab11	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	14557.0	NA	NA	ng/ml*hr	geometric LS mean, 90% CI 13834-15319 (arm)
+FDAGBCN	all	NA	43	DUL15	auc_inf	geometric mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_all_Tab11	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	14959.0	NA	NA	ng/ml*hr	geometric LS mean, 90% CI 14225-15730 (abdomen)
+FDAGBCN	all	NA	40	DUL15	cmax	geometric mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_all_Tab11	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	74.8	NA	NA	ng/ml	geometric LS mean, 90% CI 70.5-79.4 (arm)
+FDAGBCN	all	NA	43	DUL15	cmax	geometric mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_all_Tab11	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	76.0	NA	NA	ng/ml	geometric LS mean, 90% CI 71.8-80.5 (abdomen)
+FDAGBCN	all	NA	44	DUL15	cmax	geometric mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_all_Tab11	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	67.7	NA	NA	ng/ml	geometric LS mean, 90% CI 63.9-71.6 (thigh)

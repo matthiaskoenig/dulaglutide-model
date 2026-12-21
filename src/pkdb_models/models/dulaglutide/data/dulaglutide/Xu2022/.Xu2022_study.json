@@ -1,0 +1,23 @@
+{
+  "study": "Xu2022",
+  "collected": "2025-06-18",
+  "dating": "git",
+  "dating_commit": "8f1f9cf78e5270a35e5348e70a917168874cdd16",
+  "updated": "2026-10-25",
+  "released": "2025-08-06",
+  "pkdb_id": "PKDB01020",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Xu2022_Fig1.tsv": "ea6f9bf96ef811ec05386414178f6b1b9334de5fed6c4bb36604adb659cdd7e9",
+    ".Xu2022_Fig2.tsv": "2602e17feb9bf9713fb0d7eae16130db92f5a7685ce36d3aec11a7b1fa1fe3ee",
+    ".Xu2022_Fig3.tsv": "1f0240d129b73b1c64b64d2391e6c9d869b096c4ed984d8861fe66bd7d4fea4d",
+    ".Xu2022_Tab2.tsv": "aba9de213e0c80b4dd6f0db3666940675ae55d6900163c61284ad84c3caa4512",
+    ".Xu2022_Tab4.tsv": "50fa17a9996c6a24b463c3713208eb6c7b12307567e7e62ce24eb6550a10bd94",
+    ".Xu2022_TabGroups.tsv": "4c3cc092ad9709c714232a148d56039df4b49e1593a3978434944050afa50806",
+    ".Xu2022_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Xu2022_TabInterventions.tsv": "196021bdc470786af53931011330004ccb1f9c51efa10c0b2e69ae9ae90cbe55"
+  },
+  "versions": {}
+}

@@ -1,11 +1,11 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	mean_se	cv	comments	mean_unit	median_unit	count_unit
-FDAGBCN	all	43.0	DUL15	concentration	dulaglutide	plasma	NR	dulaglutide_abdomen	0.0	hr	0.0								mole/meter^3	ng/ml	dimensionless
-FDAGBCN	all	43.0	DUL15	concentration	dulaglutide	plasma	NR	dulaglutide_abdomen	8.0	hr	5.824385034816089e-07				3.901237351949472e-07				mole/meter^3	ng/ml	dimensionless
-FDAGBCN	all	43.0	DUL15	concentration	dulaglutide	plasma	NR	dulaglutide_abdomen	12.0	hr	7.582687894472986e-07				4.450709615670186e-07				mole/meter^3	ng/ml	dimensionless
-FDAGBCN	all	43.0	DUL15	concentration	dulaglutide	plasma	NR	dulaglutide_abdomen	24.0	hr	1.1209192258655606e-06				4.2256913021618904e-07				mole/meter^3	ng/ml	dimensionless
-FDAGBCN	all	43.0	DUL15	concentration	dulaglutide	plasma	NR	dulaglutide_abdomen	36.0	hr	1.2253184319569115e-06				4.4218535277358814e-07				mole/meter^3	ng/ml	dimensionless
-FDAGBCN	all	43.0	DUL15	concentration	dulaglutide	plasma	NR	dulaglutide_abdomen	48.0	hr	1.3022443392715755e-06				3.7531590413943355e-07				mole/meter^3	ng/ml	dimensionless
-FDAGBCN	all	43.0	DUL15	concentration	dulaglutide	plasma	NR	dulaglutide_abdomen	72.0	hr	1.197844923573992e-06				3.0039550863080283e-07				mole/meter^3	ng/ml	dimensionless
-FDAGBCN	all	43.0	DUL15	concentration	dulaglutide	plasma	NR	dulaglutide_abdomen	120.0	hr	9.066257766363047e-07				2.47219708396179e-07				mole/meter^3	ng/ml	dimensionless
-FDAGBCN	all	43.0	DUL15	concentration	dulaglutide	plasma	NR	dulaglutide_abdomen	168.0	hr	6.538695833559495e-07				1.3736754191459192e-07				mole/meter^3	ng/ml	dimensionless
-FDAGBCN	all	43.0	DUL15	concentration	dulaglutide	plasma	NR	dulaglutide_abdomen	336.0	hr	2.0879862178893246e-07				8.791535258907826e-08				mole/meter^3	ng/ml	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+FDAGBCN	all		43	dimensionless	DUL15	concentration	sample mean		dulaglutide	plasma	NR	dulaglutide_abdomen	0.0	hr		ng/ml	0.0			mole/meter^3		ng/ml					ng/ml		dimensionless		
+FDAGBCN	all		43	dimensionless	DUL15	concentration	sample mean		dulaglutide	plasma	NR	dulaglutide_abdomen	8.0	hr		ng/ml	5.824385034816089e-07	3.901237351949472e-07	5.94933118700451e-08	mole/meter^3		ng/ml	0.6698110321740874				ng/ml		dimensionless		
+FDAGBCN	all		43	dimensionless	DUL15	concentration	sample mean		dulaglutide	plasma	NR	dulaglutide_abdomen	12.0	hr		ng/ml	7.582687894472986e-07	4.450709615670186e-07	6.787268533552799e-08	mole/meter^3		ng/ml	0.5869567200457115				ng/ml		dimensionless		
+FDAGBCN	all		43	dimensionless	DUL15	concentration	sample mean		dulaglutide	plasma	NR	dulaglutide_abdomen	24.0	hr		ng/ml	1.1209192258655606e-06	4.2256913021618904e-07	6.44411882246611e-08	mole/meter^3		ng/ml	0.3769844610256249				ng/ml		dimensionless		
+FDAGBCN	all		43	dimensionless	DUL15	concentration	sample mean		dulaglutide	plasma	NR	dulaglutide_abdomen	36.0	hr		ng/ml	1.2253184319569115e-06	4.4218535277358814e-07	6.743263411999062e-08	mole/meter^3		ng/ml	0.3608738277668687				ng/ml		dimensionless		
+FDAGBCN	all		43	dimensionless	DUL15	concentration	sample mean		dulaglutide	plasma	NR	dulaglutide_abdomen	48.0	hr		ng/ml	1.3022443392715755e-06	3.7531590413943355e-07	5.7235138804352526e-08	mole/meter^3		ng/ml	0.28820697684842356				ng/ml		dimensionless		
+FDAGBCN	all		43	dimensionless	DUL15	concentration	sample mean		dulaglutide	plasma	NR	dulaglutide_abdomen	72.0	hr		ng/ml	1.197844923573992e-06	3.0039550863080283e-07	4.5809885600533036e-08	mole/meter^3		ng/ml	0.25077996551883963				ng/ml		dimensionless		
+FDAGBCN	all		43	dimensionless	DUL15	concentration	sample mean		dulaglutide	plasma	NR	dulaglutide_abdomen	120.0	hr		ng/ml	9.066257766363047e-07	2.47219708396179e-07	3.7700652088460716e-08	mole/meter^3		ng/ml	0.2726810937511562				ng/ml		dimensionless		
+FDAGBCN	all		43	dimensionless	DUL15	concentration	sample mean		dulaglutide	plasma	NR	dulaglutide_abdomen	168.0	hr		ng/ml	6.538695833559495e-07	1.3736754191459192e-07	2.0948353752079416e-08	mole/meter^3		ng/ml	0.21008400667539942				ng/ml		dimensionless		
+FDAGBCN	all		43	dimensionless	DUL15	concentration	sample mean		dulaglutide	plasma	NR	dulaglutide_abdomen	336.0	hr		ng/ml	2.0879862178893246e-07	8.791535258907826e-08	1.3406965580121288e-08	mole/meter^3		ng/ml	0.4210533184359279				ng/ml		dimensionless		

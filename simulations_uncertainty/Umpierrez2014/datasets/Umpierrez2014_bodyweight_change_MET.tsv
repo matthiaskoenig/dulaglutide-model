@@ -1,8 +1,8 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Umpierrez2014	MET	268.0	MET	weight (change)			NR	bodyweight_change_MET	0.0	week	0.0									kg	kg	dimensionless
-Umpierrez2014	MET	268.0	MET	weight (change)			NR	bodyweight_change_MET	2.0	week	-0.297912837605459				1.49107209303774		0.091081724550807			kg	kg	dimensionless
-Umpierrez2014	MET	268.0	MET	weight (change)			NR	bodyweight_change_MET	4.0	week	-0.531309336028232				1.58426254354543		0.0967742373297261			kg	kg	dimensionless
-Umpierrez2014	MET	268.0	MET	weight (change)			NR	bodyweight_change_MET	13.0	week	-1.27134728937075				2.79575617508448		0.17077798923289			kg	kg	dimensionless
-Umpierrez2014	MET	268.0	MET	weight (change)			NR	bodyweight_change_MET	26.0	week	-2.01707797264764				3.54129399909734		0.21631896008602			kg	kg	dimensionless
-Umpierrez2014	MET	268.0	MET	weight (change)			NR	bodyweight_change_MET	39.0	week	-2.01138545986872				4.19363781761457		0.25616720100478			kg	kg	dimensionless
-Umpierrez2014	MET	268.0	MET	weight (change)			NR	bodyweight_change_MET	52.0	week	-2.10246696726408				4.56640317463299		0.27893746927589			kg	kg	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Umpierrez2014	MET		268	dimensionless	MET	weight (change)	sample mean				NR	bodyweight_change_MET	0.0	week		kg	0.0			kg		kg					kg		dimensionless		
+Umpierrez2014	MET		268	dimensionless	MET	weight (change)	sample mean				NR	bodyweight_change_MET	2.0	week		kg	-0.297912837605459	1.49107209303774	0.091081724550807	kg		kg	5.0050615643909975				kg		dimensionless		
+Umpierrez2014	MET		268	dimensionless	MET	weight (change)	sample mean				NR	bodyweight_change_MET	4.0	week		kg	-0.531309336028232	1.58426254354543	0.0967742373297261	kg		kg	2.9818082162615105				kg		dimensionless		
+Umpierrez2014	MET		268	dimensionless	MET	weight (change)	sample mean				NR	bodyweight_change_MET	13.0	week		kg	-1.27134728937075	2.79575617508448	0.17077798923289	kg		kg	2.1990499358111917				kg		dimensionless		
+Umpierrez2014	MET		268	dimensionless	MET	weight (change)	sample mean				NR	bodyweight_change_MET	26.0	week		kg	-2.01707797264764	3.54129399909734	0.21631896008602	kg		kg	1.7556554814036247				kg		dimensionless		
+Umpierrez2014	MET		268	dimensionless	MET	weight (change)	sample mean				NR	bodyweight_change_MET	39.0	week		kg	-2.01138545986872	4.19363781761457	0.25616720100478	kg		kg	2.0849498523710523				kg		dimensionless		
+Umpierrez2014	MET		268	dimensionless	MET	weight (change)	sample mean				NR	bodyweight_change_MET	52.0	week		kg	-2.10246696726408	4.56640317463299	0.27893746927589	kg		kg	2.1719262398567936				kg		dimensionless		

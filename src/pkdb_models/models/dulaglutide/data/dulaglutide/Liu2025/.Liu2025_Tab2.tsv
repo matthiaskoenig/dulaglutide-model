@@ -1,7 +1,7 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	sd	se	cv	unit	comments
-Liu2025	LY05008	222.0	LY05008	hba1c (change)	NA	plasma	NR	hba1c_change_LY05008	0.0	week	0.0	NA	NA	NA	NA	NA	NA	percent	NA
-Liu2025	LY05008	222.0	LY05008	hba1c (change)	NA	plasma	NR	hba1c_change_LY05008	12.0	week	-1.47	NA	NA	NA	0.781064947714724	NA	NA	percent	NA
-Liu2025	LY05008	222.0	LY05008	hba1c (change)	NA	plasma	NR	hba1c_change_LY05008	24.0	week	-1.44	NA	NA	NA	0.871	NA	NA	percent	NA
-Liu2025	DUL15	218.0	DUL15	hba1c (change)	NA	plasma	NR	hba1c_change_DUL15	0.0	week	0.0	NA	NA	NA	NA	NA	NA	percent	NA
-Liu2025	DUL15	218.0	DUL15	hba1c (change)	NA	plasma	NR	hba1c_change_DUL15	12.0	week	-1.39	NA	NA	NA	0.89940794103354	NA	NA	percent	NA
-Liu2025	DUL15	218.0	DUL15	hba1c (change)	NA	plasma	NR	hba1c_change_DUL15	24.0	week	-1.41	NA	NA	NA	0.901	NA	NA	percent	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Liu2025	DUL15	NA	218	DUL15	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_plasma_DUL15_DUL15	24.0	week	NA	-1.41	NA	0.901	0.061023420079221534	0.6390070921985816	NA	NA	NA	NA	NA	percent	Mean (SD) of the change from baseline to week 24. LS mean (SE) of the ANCOVA -1.44 (0.05) %.
+Liu2025	LY05008	NA	222	LY05008	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_plasma_LY05008_LY05008	24.0	week	NA	-1.44	NA	0.871	0.05845769240914152	0.6048611111111112	NA	NA	NA	NA	NA	percent	Mean (SD) of the change from baseline to week 24. LS mean (SE) of the ANCOVA -1.38 (0.05) %.
+Liu2025	DUL15	NA	218	DUL15	hba1c	sample mean	NA	NA	plasma	NR	hba1c_DUL15	0.0	week	NA	8.09	NA	0.976	0.06610306104031101	0.12064276885043264	NA	NA	NA	NA	NA	percent	Baseline, the last non-missing value before the first dose.
+Liu2025	DUL15	NA	218	DUL15	hba1c	sample mean	NA	NA	plasma	NR	hba1c_DUL15	24.0	week	NA	6.68	NA	0.796	0.05391192273369627	0.1191616766467066	NA	NA	NA	NA	NA	percent	NA
+Liu2025	LY05008	NA	222	LY05008	hba1c	sample mean	NA	NA	plasma	NR	hba1c_LY05008	0.0	week	NA	8.23	NA	0.931	0.062484628740425666	0.11312272174969623	NA	NA	NA	NA	NA	percent	Baseline, the last non-missing value before the first dose.
+Liu2025	LY05008	NA	222	LY05008	hba1c	sample mean	NA	NA	plasma	NR	hba1c_LY05008	24.0	week	NA	6.79	NA	0.825	0.055370374555157004	0.12150220913107511	NA	NA	NA	NA	NA	percent	NA

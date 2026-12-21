@@ -1,29 +1,29 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	sd	se	cv	unit	comments
-Zhang2023	DULP	12.0	DULP	concentration	dulaglutide	plasma	NR	dulaglutide_DULP	0.0	hr	0.0	NA	NA	NA	0.0	NA	NA	ng/ml	NA
-Zhang2023	DULP	12.0	DULP	concentration	dulaglutide	plasma	NR	dulaglutide_DULP	4.0	hr	16.5666658240424	NA	NA	NA	9.76110942784071	NA	NA	ng/ml	NA
-Zhang2023	DULP	12.0	DULP	concentration	dulaglutide	plasma	NR	dulaglutide_DULP	12.0	hr	38.8111115106653	NA	NA	NA	13.61111101221155	NA	NA	ng/ml	NA
-Zhang2023	DULP	12.0	DULP	concentration	dulaglutide	plasma	NR	dulaglutide_DULP	24.0	hr	54.4444440488462	NA	NA	NA	14.077777655142345	NA	NA	ng/ml	NA
-Zhang2023	DULP	12.0	DULP	concentration	dulaglutide	plasma	NR	dulaglutide_DULP	36.0	hr	54.988890839188	NA	NA	NA	12.327777744151952	NA	NA	ng/ml	NA
-Zhang2023	DULP	12.0	DULP	concentration	dulaglutide	plasma	NR	dulaglutide_DULP	48.0	hr	53.9000008188883	NA	NA	NA	10.383332805209701	NA	NA	ng/ml	NA
-Zhang2023	DULP	12.0	DULP	concentration	dulaglutide	plasma	NR	dulaglutide_DULP	60.0	hr	49.9333343539767	NA	NA	NA	9.683332840813549	NA	NA	ng/ml	NA
-Zhang2023	DULP	12.0	DULP	concentration	dulaglutide	plasma	NR	dulaglutide_DULP	72.0	hr	47.2888912308303	NA	NA	NA	9.372222932321002	NA	NA	ng/ml	NA
-Zhang2023	DULP	12.0	DULP	concentration	dulaglutide	plasma	NR	dulaglutide_DULP	96.0	hr	36.1666683875189	NA	NA	NA	6.222223092538298	NA	NA	ng/ml	NA
-Zhang2023	DULP	12.0	DULP	concentration	dulaglutide	plasma	NR	dulaglutide_DULP	120.0	hr	29.2444453305844	NA	NA	NA	5.638889788874851	NA	NA	ng/ml	NA
-Zhang2023	DULP	12.0	DULP	concentration	dulaglutide	plasma	NR	dulaglutide_DULP	168.0	hr	18.2777792217112	NA	NA	NA	5.016666411505799	NA	NA	ng/ml	NA
-Zhang2023	DULP	12.0	DULP	concentration	dulaglutide	plasma	NR	dulaglutide_DULP	216.0	hr	11.3555597251607	NA	NA	NA	3.92777639120602	NA	NA	ng/ml	NA
-Zhang2023	DULP	12.0	DULP	concentration	dulaglutide	plasma	NR	dulaglutide_DULP	288.0	hr	6.22222665292222	NA	NA	NA	2.955553031638945	NA	NA	ng/ml	NA
-Zhang2023	DULP	12.0	DULP	concentration	dulaglutide	plasma	NR	dulaglutide_DULP	360.0	hr	7.93333292982315	NA	NA	NA	6.0666663581000195	NA	NA	ng/ml	NA
-Zhang2023	DULF	41.0	DULF	concentration	dulaglutide	plasma	NR	dulaglutide_DULF	0.0	hr	0.0	NA	NA	NA	0.0	NA	NA	ng/ml	NA
-Zhang2023	DULF	41.0	DULF	concentration	dulaglutide	plasma	NR	dulaglutide_DULF	4.0	hr	16.2585851306164	NA	NA	NA	5.806637022891751	NA	NA	ng/ml	NA
-Zhang2023	DULF	41.0	DULF	concentration	dulaglutide	plasma	NR	dulaglutide_DULF	12.0	hr	39.8855847531186	NA	NA	NA	11.33295247467995	NA	NA	ng/ml	NA
-Zhang2023	DULF	41.0	DULF	concentration	dulaglutide	plasma	NR	dulaglutide_DULF	24.0	hr	50.938215656695	NA	NA	NA	11.733409505064	NA	NA	ng/ml	NA
-Zhang2023	DULF	41.0	DULF	concentration	dulaglutide	plasma	NR	dulaglutide_DULF	36.0	hr	52.1395885809968	NA	NA	NA	11.212815182249749	NA	NA	ng/ml	NA
-Zhang2023	DULF	41.0	DULF	concentration	dulaglutide	plasma	NR	dulaglutide_DULF	48.0	hr	56.0640722449496	NA	NA	NA	11.45308976711015	NA	NA	ng/ml	NA
-Zhang2023	DULF	41.0	DULF	concentration	dulaglutide	plasma	NR	dulaglutide_DULF	60.0	hr	46.1327239594879	NA	NA	NA	7.288329685147399	NA	NA	ng/ml	NA
-Zhang2023	DULF	41.0	DULF	concentration	dulaglutide	plasma	NR	dulaglutide_DULF	72.0	hr	49.9771173172536	NA	NA	NA	6.967962960950402	NA	NA	ng/ml	NA
-Zhang2023	DULF	41.0	DULF	concentration	dulaglutide	plasma	NR	dulaglutide_DULF	96.0	hr	41.4073225684678	NA	NA	NA	6.167048900182248	NA	NA	ng/ml	NA
-Zhang2023	DULF	41.0	DULF	concentration	dulaglutide	plasma	NR	dulaglutide_DULF	120.0	hr	31.6361585616793	NA	NA	NA	4.364989513729601	NA	NA	ng/ml	NA
-Zhang2023	DULF	41.0	DULF	concentration	dulaglutide	plasma	NR	dulaglutide_DULF	168.0	hr	21.2242574401977	NA	NA	NA	2.6830637534078505	NA	NA	ng/ml	NA
-Zhang2023	DULF	41.0	DULF	concentration	dulaglutide	plasma	NR	dulaglutide_DULF	216.0	hr	12.2540038278782	NA	NA	NA	2.3226555424165145	NA	NA	ng/ml	NA
-Zhang2023	DULF	41.0	DULF	concentration	dulaglutide	plasma	NR	dulaglutide_DULF	288.0	hr	6.72768837609002	NA	NA	NA	1.5217378153491947	NA	NA	ng/ml	NA
-Zhang2023	DULF	41.0	DULF	concentration	dulaglutide	plasma	NR	dulaglutide_DULF	360.0	hr	5.04576628206751	NA	NA	NA	1.0812356318716099	NA	NA	ng/ml	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Zhang2023	DULF	NA	41	DULF	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULF	0.0	hr	NA	0.0	NA	0.0	0.0	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULF	NA	41	DULF	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULF	4.0	hr	NA	16.2585851306164	NA	5.806637022891751	0.9068443477866608	0.35714282492867866	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULF	NA	41	DULF	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULF	12.0	hr	NA	39.8855847531186	NA	11.33295247467995	1.7699098212755553	0.2841365507069278	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULF	NA	41	DULF	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULF	24.0	hr	NA	50.938215656695	NA	11.733409505064	1.8324507021853722	0.23034590736634555	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULF	NA	41	DULF	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULF	36.0	hr	NA	52.1395885809968	NA	11.212815182249749	1.7511475283736193	0.21505377175792403	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULF	NA	41	DULF	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULF	48.0	hr	NA	56.0640722449496	NA	11.45308976711015	1.7886721141774913	0.20428572717783403	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULF	NA	41	DULF	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULF	60.0	hr	NA	46.1327239594879	NA	7.288329685147399	1.1382458648138691	0.1579861118009799	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULF	NA	41	DULF	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULF	72.0	hr	NA	49.9771173172536	NA	6.967962960950402	1.0882129883120946	0.1394230666950623	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULF	NA	41	DULF	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULF	96.0	hr	NA	41.4073225684678	NA	6.167048900182248	0.9631312264924523	0.14893619093542973	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULF	NA	41	DULF	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULF	120.0	hr	NA	31.6361585616793	NA	4.364989513729601	0.6816968329634691	0.13797470085438526	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULF	NA	41	DULF	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULF	168.0	hr	NA	21.2242574401977	NA	2.6830637534078505	0.41902415975666735	0.1264149646209181	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULF	NA	41	DULF	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULF	216.0	hr	NA	12.2540038278782	NA	2.3226555424165145	0.3627378536306079	0.1895425833907778	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULF	NA	41	DULF	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULF	288.0	hr	NA	6.72768837609002	NA	1.5217378153491947	0.23765551923123274	0.22619029453822506	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULF	NA	41	DULF	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULF	360.0	hr	NA	5.04576628206751	NA	1.0812356318716099	0.16886063611739333	0.21428571428571438	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULP	NA	12	DULP	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULP	0.0	hr	NA	0.0	NA	0.0	0.0	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULP	NA	12	DULP	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULP	4.0	hr	NA	16.5666658240424	NA	9.76110942784071	2.817789577876614	0.5892018062967677	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULP	NA	12	DULP	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULP	12.0	hr	NA	38.8111115106653	NA	13.61111101221155	3.929189303435109	0.35070139664696837	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULP	NA	12	DULP	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULP	24.0	hr	NA	54.4444440488462	NA	14.077777655142345	4.063904359394066	0.25857142819774437	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULP	NA	12	DULP	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULP	36.0	hr	NA	54.988890839188	NA	12.327777744151952	3.5587228995480036	0.22418669582195905	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULP	NA	12	DULP	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULP	48.0	hr	NA	53.9000008188883	NA	10.383332805209701	2.9974099950866466	0.19264067991574216	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULP	NA	12	DULP	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULP	60.0	hr	NA	49.9333343539767	NA	9.683332840813549	2.795337411148223	0.1939252198174578	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULP	NA	12	DULP	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULP	72.0	hr	NA	47.2888912308303	NA	9.372222932321002	2.7055277164403573	0.19819079467464273	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULP	NA	12	DULP	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULP	96.0	hr	NA	36.1666683875189	NA	6.222223092538298	1.7962010887174462	0.17204302663071905	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULP	NA	12	DULP	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULP	120.0	hr	NA	29.2444453305844	NA	5.638889788874851	1.6278072687687637	0.1928191738681257	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULP	NA	12	DULP	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULP	168.0	hr	NA	18.2777792217112	NA	5.016666411505799	1.4481868515587135	0.27446804946340353	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULP	NA	12	DULP	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULP	216.0	hr	NA	11.3555597251607	NA	3.92777639120602	1.1338513783897264	0.34589016184760857	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULP	NA	12	DULP	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULP	288.0	hr	NA	6.22222665292222	NA	2.955553031638945	0.8531946692104797	0.4749992561346013	NA	NA	NA	NA	NA	ng/ml	NA
+Zhang2023	DULP	NA	12	DULP	concentration	sample mean	NA	dulaglutide	plasma	NR	dulaglutide_DULP	360.0	hr	NA	7.93333292982315	NA	6.0666663581000195	1.7512957274663465	0.7647058823529366	NA	NA	NA	NA	NA	ng/ml	above the 288 hr mean (6.2 ng/ml) and with a large SD: the values below the LLOQ (4 ng/ml) after the first quantifiable value were treated as missing (Table 3 note), so this mean is likely biased upwards

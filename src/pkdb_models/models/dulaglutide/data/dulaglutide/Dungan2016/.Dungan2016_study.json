@@ -1,0 +1,20 @@
+{
+  "study": "Dungan2016",
+  "collected": "2025-06-27",
+  "dating": "git",
+  "dating_commit": "ec12f79c19c7c968b57b2714acb85c0928505717",
+  "updated": "2026-10-25",
+  "released": "2025-08-06",
+  "pkdb_id": "PKDB01012",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Dungan2016_Fig2.tsv": "c5ae2b11cc2cea684ec49df731b9e87a4c558616d0c7a42a638fe8a9ebddad13",
+    ".Dungan2016_TabGroups.tsv": "0c9fec639331e0f3c2e0c31afca8bc83dea9528bf498ed9e47b5752612b60ce7",
+    ".Dungan2016_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Dungan2016_TabInterventions.tsv": "4cd3827de7992d3482d637ec40af5c2aa539822b66062c395ad875cef40db277",
+    ".Dungan2016_TabText1.tsv": "d20767627ec916aa93c88c41383210e6bd83bd18897235fbf596a388f4eb8458"
+  },
+  "versions": {}
+}

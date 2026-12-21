@@ -1,57 +1,57 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	sd	se	cv	unit	comments
-Barrington2011a	PLAC	11.0	PLAC	hba1c (change)	NA	plasma	NR	hba1c_change_PLAC	0.0	week	0.0	NA	NA	NA	NA	NA	NA	percent	NA
-Barrington2011a	PLAC	11.0	PLAC	hba1c (change)	NA	plasma	NR	hba1c_change_PLAC	5.0	week	0.148644555473952	NA	NA	NA	0.432570893063703	0.130425031592841	NA	percent	NA
-Barrington2011a	DUL005	3.0	DUL005	hba1c (change)	NA	plasma	NR	hba1c_change_DUL005	0.0	week	0.0	NA	NA	NA	NA	NA	NA	percent	NA
-Barrington2011a	DUL005	3.0	DUL005	hba1c (change)	NA	plasma	NR	hba1c_change_DUL005	5.0	week	-0.663027500449756	NA	NA	NA	0.440615566703409	0.254389516045353	NA	percent	NA
-Barrington2011a	DUL03	6.0	DUL03	hba1c (change)	NA	plasma	NR	hba1c_change_DUL03	0.0	week	0.0	NA	NA	NA	NA	NA	NA	percent	NA
-Barrington2011a	DUL03	6.0	DUL03	hba1c (change)	NA	plasma	NR	hba1c_change_DUL03	5.0	week	-0.215878793403141	NA	NA	NA	0.455552340457879	0.185978464208741	NA	percent	NA
-Barrington2011a	DUL1	5.0	DUL1	hba1c (change)	NA	plasma	NR	hba1c_change_DUL1	0.0	week	0.0	NA	NA	NA	NA	NA	NA	percent	NA
-Barrington2011a	DUL1	5.0	DUL1	hba1c (change)	NA	plasma	NR	hba1c_change_DUL1	5.0	week	-0.546379966512622	NA	NA	NA	0.530864500808861	0.237409822130021	NA	percent	NA
-Barrington2011a	DUL3	3.0	DUL3	hba1c (change)	NA	plasma	NR	hba1c_change_DUL3	0.0	week	0.0	NA	NA	NA	NA	NA	NA	percent	NA
-Barrington2011a	DUL3	3.0	DUL3	hba1c (change)	NA	plasma	NR	hba1c_change_DUL3	5.0	week	-1.19280130609729	NA	NA	NA	0.555482930024155	0.320708219179688	NA	percent	NA
-Barrington2011a	DUL5	9.0	DUL5	hba1c (change)	NA	plasma	NR	hba1c_change_DUL5	0.0	week	0.0	NA	NA	NA	NA	NA	NA	percent	NA
-Barrington2011a	DUL5	9.0	DUL5	hba1c (change)	NA	plasma	NR	hba1c_change_DUL5	5.0	week	-0.915763477888745	NA	NA	NA	0.489815123246229	0.163271707748743	NA	percent	NA
-Barrington2011a	DUL8	6.0	DUL8	hba1c (change)	NA	plasma	NR	hba1c_change_DUL8	0.0	week	0.0	NA	NA	NA	NA	NA	NA	percent	NA
-Barrington2011a	DUL8	6.0	DUL8	hba1c (change)	NA	plasma	NR	hba1c_change_DUL8	5.0	week	-0.959506497791623	NA	NA	NA	0.494873879970126	0.202031415493023	NA	percent	NA
-Barrington2011a	PLAC	11.0	PLAC	hba1c	NA	plasma	NR	hba1c_PLAC	0.0	week	7.4	NA	NA	NA	NA	NA	NA	percent	NA
-Barrington2011a	PLAC	11.0	PLAC	hba1c	NA	plasma	NR	hba1c_PLAC	5.0	week	7.54864455547395	NA	NA	NA	0.432570893063703	0.130425031592841	NA	percent	NA
-Barrington2011a	DUL005	3.0	DUL005	hba1c	NA	plasma	NR	hba1c_DUL005	0.0	week	8.1	NA	NA	NA	NA	NA	NA	percent	NA
-Barrington2011a	DUL005	3.0	DUL005	hba1c	NA	plasma	NR	hba1c_DUL005	5.0	week	7.43697249955024	NA	NA	NA	0.440615566703409	0.254389516045353	NA	percent	NA
-Barrington2011a	DUL03	6.0	DUL03	hba1c	NA	plasma	NR	hba1c_DUL03	0.0	week	8.2	NA	NA	NA	NA	NA	NA	percent	NA
-Barrington2011a	DUL03	6.0	DUL03	hba1c	NA	plasma	NR	hba1c_DUL03	5.0	week	7.2210937061471	NA	NA	NA	0.455552340457879	0.185978464208741	NA	percent	NA
-Barrington2011a	DUL1	5.0	DUL1	hba1c	NA	plasma	NR	hba1c_DUL1	0.0	week	8.4	NA	NA	NA	NA	NA	NA	percent	NA
-Barrington2011a	DUL1	5.0	DUL1	hba1c	NA	plasma	NR	hba1c_DUL1	5.0	week	7.85362003348738	NA	NA	NA	0.530864500808861	0.237409822130021	NA	percent	NA
-Barrington2011a	DUL3	3.0	DUL3	hba1c	NA	plasma	NR	hba1c_DUL3	0.0	week	7.0	NA	NA	NA	NA	NA	NA	percent	NA
-Barrington2011a	DUL3	3.0	DUL3	hba1c	NA	plasma	NR	hba1c_DUL3	5.0	week	5.80719869390271	NA	NA	NA	0.555482930024155	0.320708219179688	NA	percent	NA
-Barrington2011a	DUL5	9.0	DUL5	hba1c	NA	plasma	NR	hba1c_DUL5	0.0	week	7.4	NA	NA	NA	NA	NA	NA	percent	NA
-Barrington2011a	DUL5	9.0	DUL5	hba1c	NA	plasma	NR	hba1c_DUL5	5.0	week	6.48423652211126	NA	NA	NA	0.489815123246229	0.163271707748743	NA	percent	NA
-Barrington2011a	DUL8	6.0	DUL8	hba1c	NA	plasma	NR	hba1c_DUL8	0.0	week	7.3	NA	NA	NA	NA	NA	NA	percent	NA
-Barrington2011a	DUL8	6.0	DUL8	hba1c	NA	plasma	NR	hba1c_DUL8	5.0	week	6.34049350220838	NA	NA	NA	0.494873879970126	0.202031415493023	NA	percent	NA
-Barrington2011a	PLAC	11.0	PLAC	weight (change)	NA	NA	NR	bodyweight_change_PLAC	0.0	week	0.0	NA	NA	NA	NA	NA	NA	kg	NA
-Barrington2011a	PLAC	11.0	PLAC	weight (change)	NA	NA	NR	bodyweight_change_PLAC	5.0	week	0.717314580226646	NA	NA	NA	1.18553341803477	0.357451774913534	NA	kg	NA
-Barrington2011a	DUL005	3.0	DUL005	weight (change)	NA	NA	NR	bodyweight_change_DUL005	0.0	week	0.0	NA	NA	NA	NA	NA	NA	kg	NA
-Barrington2011a	DUL005	3.0	DUL005	weight (change)	NA	NA	NR	bodyweight_change_DUL005	5.0	week	0.674911751085248	NA	NA	NA	1.21056499306165	0.698920024615682	NA	kg	NA
-Barrington2011a	DUL03	6.0	DUL03	weight (change)	NA	NA	NR	bodyweight_change_DUL03	0.0	week	0.0	NA	NA	NA	NA	NA	NA	kg	NA
-Barrington2011a	DUL03	6.0	DUL03	weight (change)	NA	NA	NR	bodyweight_change_DUL03	5.0	week	0.250883459671261	NA	NA	NA	1.22448947977582	0.499895736809463	NA	kg	NA
-Barrington2011a	DUL1	5.0	DUL1	weight (change)	NA	NA	NR	bodyweight_change_DUL1	0.0	week	0.0	NA	NA	NA	NA	NA	NA	kg	NA
-Barrington2011a	DUL1	5.0	DUL1	weight (change)	NA	NA	NR	bodyweight_change_DUL1	5.0	week	-0.342756471816233	NA	NA	NA	1.38639619898398	0.620015228935099	NA	kg	NA
-Barrington2011a	DUL3	3.0	DUL3	weight (change)	NA	NA	NR	bodyweight_change_DUL3	0.0	week	0.0	NA	NA	NA	NA	NA	NA	kg	NA
-Barrington2011a	DUL3	3.0	DUL3	weight (change)	NA	NA	NR	bodyweight_change_DUL3	5.0	week	0.349823502170495	NA	NA	NA	1.40672082602685	0.812170647581255	NA	kg	NA
-Barrington2011a	DUL5	9.0	DUL5	weight (change)	NA	NA	NR	bodyweight_change_DUL5	0.0	week	0.0	NA	NA	NA	NA	NA	NA	kg	NA
-Barrington2011a	DUL5	9.0	DUL5	weight (change)	NA	NA	NR	bodyweight_change_DUL5	5.0	week	-2.49116605030321	NA	NA	NA	1.27723646866665	0.42574548955555	NA	kg	NA
-Barrington2011a	DUL8	6.0	DUL8	weight (change)	NA	NA	NR	bodyweight_change_DUL8	0.0	week	0.0	NA	NA	NA	NA	NA	NA	kg	NA
-Barrington2011a	DUL8	6.0	DUL8	weight (change)	NA	NA	NR	bodyweight_change_DUL8	5.0	week	-1.99646680833078	NA	NA	NA	1.35726078998584	0.55409939722535	NA	kg	NA
-Barrington2011a	PLAC	11.0	PLAC	weight	NA	NA	NR	bodyweight_PLAC	0.0	week	83.2	NA	NA	NA	NA	NA	NA	kg	NA
-Barrington2011a	PLAC	11.0	PLAC	weight	NA	NA	NR	bodyweight_PLAC	5.0	week	83.9173145802266	NA	NA	NA	1.18553341803477	0.357451774913534	NA	kg	NA
-Barrington2011a	DUL005	3.0	DUL005	weight	NA	NA	NR	bodyweight_DUL005	0.0	week	81.4	NA	NA	NA	NA	NA	NA	kg	NA
-Barrington2011a	DUL005	3.0	DUL005	weight	NA	NA	NR	bodyweight_DUL005	5.0	week	82.0749117510853	NA	NA	NA	1.21056499306165	0.698920024615682	NA	kg	NA
-Barrington2011a	DUL03	6.0	DUL03	weight	NA	NA	NR	bodyweight_DUL03	0.0	week	85.7	NA	NA	NA	NA	NA	NA	kg	NA
-Barrington2011a	DUL03	6.0	DUL03	weight	NA	NA	NR	bodyweight_DUL03	5.0	week	85.9508834596713	NA	NA	NA	1.22448947977582	0.499895736809463	NA	kg	NA
-Barrington2011a	DUL1	5.0	DUL1	weight	NA	NA	NR	bodyweight_DUL1	0.0	week	89.5	NA	NA	NA	NA	NA	NA	kg	NA
-Barrington2011a	DUL1	5.0	DUL1	weight	NA	NA	NR	bodyweight_DUL1	5.0	week	89.1572435281838	NA	NA	NA	1.38639619898398	0.620015228935099	NA	kg	NA
-Barrington2011a	DUL3	3.0	DUL3	weight	NA	NA	NR	bodyweight_DUL3	0.0	week	67.0	NA	NA	NA	NA	NA	NA	kg	NA
-Barrington2011a	DUL3	3.0	DUL3	weight	NA	NA	NR	bodyweight_DUL3	5.0	week	67.3498235021705	NA	NA	NA	1.40672082602685	0.812170647581255	NA	kg	NA
-Barrington2011a	DUL5	9.0	DUL5	weight	NA	NA	NR	bodyweight_DUL5	0.0	week	88.6	NA	NA	NA	NA	NA	NA	kg	NA
-Barrington2011a	DUL5	9.0	DUL5	weight	NA	NA	NR	bodyweight_DUL5	5.0	week	86.1088339496968	NA	NA	NA	1.27723646866665	0.42574548955555	NA	kg	NA
-Barrington2011a	DUL8	6.0	DUL8	weight	NA	NA	NR	bodyweight_DUL8	0.0	week	76.8	NA	NA	NA	NA	NA	NA	kg	NA
-Barrington2011a	DUL8	6.0	DUL8	weight	NA	NA	NR	bodyweight_DUL8	5.0	week	74.8035331916692	NA	NA	NA	1.35726078998584	0.55409939722535	NA	kg	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Barrington2011a	DUL1	NA	5	DUL1	weight (change)	sample mean	NA	NA	NA	NA	bodyweight_change_DUL1	0.0	day	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	baseline, change 0 by definition
+Barrington2011a	DUL1	NA	5	DUL1	weight (change)	sample mean	NA	NA	NA	NA	bodyweight_change_DUL1	35.0	day	NA	-0.3371	NA	1.4127477481843673	0.6318	4.19088623015238	NA	NA	NA	NA	NA	kg	Fig3, LS mean (SEM) change from baseline after 5 weeks (study day 36, 35 days after the first dose)
+Barrington2011a	DUL03	NA	6	DUL03	weight (change)	sample mean	NA	NA	NA	NA	bodyweight_change_DUL03	0.0	day	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	baseline, change 0 by definition
+Barrington2011a	DUL03	NA	6	DUL03	weight (change)	sample mean	NA	NA	NA	NA	bodyweight_change_DUL03	35.0	day	NA	0.2551	NA	1.227194361134372	0.501	4.810640380769785	NA	NA	NA	NA	NA	kg	Fig3, LS mean (SEM) change from baseline after 5 weeks (study day 36, 35 days after the first dose)
+Barrington2011a	DUL3	NA	3	DUL3	weight (change)	sample mean	NA	NA	NA	NA	bodyweight_change_DUL3	0.0	day	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	baseline, change 0 by definition
+Barrington2011a	DUL3	NA	3	DUL3	weight (change)	sample mean	NA	NA	NA	NA	bodyweight_change_DUL3	35.0	day	NA	0.3412	NA	1.4199352520449657	0.8198000000000001	4.16159218067106	NA	NA	NA	NA	NA	kg	Fig3, LS mean (SEM) change from baseline after 5 weeks (study day 36, 35 days after the first dose)
+Barrington2011a	DUL005	NA	3	DUL005	weight (change)	sample mean	NA	NA	NA	NA	bodyweight_change_DUL005	0.0	day	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	baseline, change 0 by definition
+Barrington2011a	DUL005	NA	3	DUL005	weight (change)	sample mean	NA	NA	NA	NA	bodyweight_change_DUL005	35.0	day	NA	0.662	NA	1.2228278701436275	0.7060000000000001	1.847172009280404	NA	NA	NA	NA	NA	kg	Fig3, LS mean (SEM) change from baseline after 5 weeks (study day 36, 35 days after the first dose)
+Barrington2011a	DUL5	NA	9	DUL5	weight (change)	sample mean	NA	NA	NA	NA	bodyweight_change_DUL5	0.0	day	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	baseline, change 0 by definition
+Barrington2011a	DUL5	NA	9	DUL5	weight (change)	sample mean	NA	NA	NA	NA	bodyweight_change_DUL5	35.0	day	NA	-2.492	NA	1.2839999999999998	0.42799999999999994	0.5152487961476725	NA	NA	NA	NA	NA	kg	Fig3, LS mean (SEM) change from baseline after 5 weeks (study day 36, 35 days after the first dose)
+Barrington2011a	DUL8	NA	6	DUL8	weight (change)	sample mean	NA	NA	NA	NA	bodyweight_change_DUL8	0.0	day	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	baseline, change 0 by definition
+Barrington2011a	DUL8	NA	6	DUL8	weight (change)	sample mean	NA	NA	NA	NA	bodyweight_change_DUL8	35.0	day	NA	-1.995	NA	1.3643657867302306	0.5570000000000002	0.6838926249274339	NA	NA	NA	NA	NA	kg	Fig3, LS mean (SEM) change from baseline after 5 weeks (study day 36, 35 days after the first dose)
+Barrington2011a	PLAC	NA	11	PLAC	weight (change)	sample mean	NA	NA	NA	NA	bodyweight_change_PLAC	0.0	day	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	baseline, change 0 by definition
+Barrington2011a	PLAC	NA	11	PLAC	weight (change)	sample mean	NA	NA	NA	NA	bodyweight_change_PLAC	35.0	day	NA	0.7113	NA	1.226156184994391	0.3696999999999999	1.723824244333461	NA	NA	NA	NA	NA	kg	Fig3, LS mean (SEM) change from baseline after 5 weeks (study day 36, 35 days after the first dose)
+Barrington2011a	DUL1	NA	5	DUL1	weight	sample mean	NA	NA	NA	NA	bodyweight_DUL1	0.0	day	NA	89.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	baseline of Tab1
+Barrington2011a	DUL1	NA	5	DUL1	weight	sample mean	NA	NA	NA	NA	bodyweight_DUL1	35.0	day	NA	89.163	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	derived: baseline of Tab1 89.5 + change of Fig3 -0.3371 after 5 weeks; no SD or SE printed
+Barrington2011a	DUL03	NA	6	DUL03	weight	sample mean	NA	NA	NA	NA	bodyweight_DUL03	0.0	day	NA	85.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	baseline of Tab1
+Barrington2011a	DUL03	NA	6	DUL03	weight	sample mean	NA	NA	NA	NA	bodyweight_DUL03	35.0	day	NA	85.955	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	derived: baseline of Tab1 85.7 + change of Fig3 0.2551 after 5 weeks; no SD or SE printed
+Barrington2011a	DUL3	NA	3	DUL3	weight	sample mean	NA	NA	NA	NA	bodyweight_DUL3	0.0	day	NA	67.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	baseline of Tab1
+Barrington2011a	DUL3	NA	3	DUL3	weight	sample mean	NA	NA	NA	NA	bodyweight_DUL3	35.0	day	NA	67.341	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	derived: baseline of Tab1 67 + change of Fig3 0.3412 after 5 weeks; no SD or SE printed
+Barrington2011a	DUL005	NA	3	DUL005	weight	sample mean	NA	NA	NA	NA	bodyweight_DUL005	0.0	day	NA	81.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	baseline of Tab1
+Barrington2011a	DUL005	NA	3	DUL005	weight	sample mean	NA	NA	NA	NA	bodyweight_DUL005	35.0	day	NA	82.062	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	derived: baseline of Tab1 81.4 + change of Fig3 0.662 after 5 weeks; no SD or SE printed
+Barrington2011a	DUL5	NA	9	DUL5	weight	sample mean	NA	NA	NA	NA	bodyweight_DUL5	0.0	day	NA	88.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	baseline of Tab1
+Barrington2011a	DUL5	NA	9	DUL5	weight	sample mean	NA	NA	NA	NA	bodyweight_DUL5	35.0	day	NA	86.108	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	derived: baseline of Tab1 88.6 + change of Fig3 -2.492 after 5 weeks; no SD or SE printed
+Barrington2011a	DUL8	NA	6	DUL8	weight	sample mean	NA	NA	NA	NA	bodyweight_DUL8	0.0	day	NA	76.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	baseline of Tab1
+Barrington2011a	DUL8	NA	6	DUL8	weight	sample mean	NA	NA	NA	NA	bodyweight_DUL8	35.0	day	NA	74.805	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	derived: baseline of Tab1 76.8 + change of Fig3 -1.995 after 5 weeks; no SD or SE printed
+Barrington2011a	PLAC	NA	11	PLAC	weight	sample mean	NA	NA	NA	NA	bodyweight_PLAC	0.0	day	NA	83.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	baseline of Tab1
+Barrington2011a	PLAC	NA	11	PLAC	weight	sample mean	NA	NA	NA	NA	bodyweight_PLAC	35.0	day	NA	83.911	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	derived: baseline of Tab1 83.2 + change of Fig3 0.7113 after 5 weeks; no SD or SE printed
+Barrington2011a	DUL1	NA	5	DUL1	hba1c (change)	sample mean	NA	NA	plasma	NA	hba1c_change_DUL1	0.0	day	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	baseline, change 0 by definition
+Barrington2011a	DUL1	NA	4	DUL1	hba1c (change)	sample mean	NA	NA	plasma	NA	hba1c_change_DUL1	35.0	day	NA	-0.5475	NA	0.4748	0.2374	0.8672146118721461	NA	NA	NA	NA	NA	percent	Fig3, LS mean (SEM) change from baseline after 5 weeks (study day 36, 35 days after the first dose); HbA1c of the subjects that completed 5 weeks (text)
+Barrington2011a	DUL03	NA	6	DUL03	hba1c (change)	sample mean	NA	NA	plasma	NA	hba1c_change_DUL03	0.0	day	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	baseline, change 0 by definition
+Barrington2011a	DUL03	NA	6	DUL03	hba1c (change)	sample mean	NA	NA	plasma	NA	hba1c_change_DUL03	35.0	day	NA	-0.2178	NA	0.4560704952087999	0.18619	2.0939875813076214	NA	NA	NA	NA	NA	percent	Fig3, LS mean (SEM) change from baseline after 5 weeks (study day 36, 35 days after the first dose)
+Barrington2011a	DUL3	NA	3	DUL3	hba1c (change)	sample mean	NA	NA	plasma	NA	hba1c_change_DUL3	0.0	day	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	baseline, change 0 by definition
+Barrington2011a	DUL3	NA	2	DUL3	hba1c (change)	sample mean	NA	NA	plasma	NA	hba1c_change_DUL3	35.0	day	NA	-1.195	NA	0.4556596097966113	0.32220000000000004	0.38130511280051155	NA	NA	NA	NA	NA	percent	Fig3, LS mean (SEM) change from baseline after 5 weeks (study day 36, 35 days after the first dose); HbA1c of the subjects that completed 5 weeks (text)
+Barrington2011a	DUL005	NA	3	DUL005	hba1c (change)	sample mean	NA	NA	plasma	NA	hba1c_change_DUL005	0.0	day	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	baseline, change 0 by definition
+Barrington2011a	DUL005	NA	3	DUL005	hba1c (change)	sample mean	NA	NA	plasma	NA	hba1c_change_DUL005	35.0	day	NA	-0.6669	NA	0.46141833513634894	0.2664	0.6918853428345313	NA	NA	NA	NA	NA	percent	Fig3, LS mean (SEM) change from baseline after 5 weeks (study day 36, 35 days after the first dose)
+Barrington2011a	DUL5	NA	9	DUL5	hba1c (change)	sample mean	NA	NA	plasma	NA	hba1c_change_DUL5	0.0	day	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	baseline, change 0 by definition
+Barrington2011a	DUL5	NA	8	DUL5	hba1c (change)	sample mean	NA	NA	plasma	NA	hba1c_change_DUL5	35.0	day	NA	-0.9158	NA	0.4570738233589843	0.16159999999999997	0.49909786346252927	NA	NA	NA	NA	NA	percent	Fig3, LS mean (SEM) change from baseline after 5 weeks (study day 36, 35 days after the first dose); HbA1c of the subjects that completed 5 weeks (text)
+Barrington2011a	DUL8	NA	6	DUL8	hba1c (change)	sample mean	NA	NA	plasma	NA	hba1c_change_DUL8	0.0	day	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	baseline, change 0 by definition
+Barrington2011a	DUL8	NA	5	DUL8	hba1c (change)	sample mean	NA	NA	plasma	NA	hba1c_change_DUL8	35.0	day	NA	-0.9594	NA	0.4503440906684577	0.20140000000000002	0.46940180390708536	NA	NA	NA	NA	NA	percent	Fig3, LS mean (SEM) change from baseline after 5 weeks (study day 36, 35 days after the first dose); HbA1c of the subjects that completed 5 weeks (text)
+Barrington2011a	PLAC	NA	11	PLAC	hba1c (change)	sample mean	NA	NA	plasma	NA	hba1c_change_PLAC	0.0	day	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	baseline, change 0 by definition
+Barrington2011a	PLAC	NA	11	PLAC	hba1c (change)	sample mean	NA	NA	plasma	NA	hba1c_change_PLAC	35.0	day	NA	0.1451	NA	0.4500659840512277	0.1357	3.101764190566697	NA	NA	NA	NA	NA	percent	Fig3, LS mean (SEM) change from baseline after 5 weeks (study day 36, 35 days after the first dose)
+Barrington2011a	DUL1	NA	5	DUL1	hba1c	sample mean	NA	NA	plasma	NA	hba1c_DUL1	0.0	day	NA	8.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	baseline of Tab1
+Barrington2011a	DUL1	NA	4	DUL1	hba1c	sample mean	NA	NA	plasma	NA	hba1c_DUL1	35.0	day	NA	7.853	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	derived: baseline of Tab1 8.4 + change of Fig3 -0.5475 after 5 weeks; no SD or SE printed
+Barrington2011a	DUL03	NA	6	DUL03	hba1c	sample mean	NA	NA	plasma	NA	hba1c_DUL03	0.0	day	NA	8.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	baseline of Tab1
+Barrington2011a	DUL03	NA	6	DUL03	hba1c	sample mean	NA	NA	plasma	NA	hba1c_DUL03	35.0	day	NA	7.982	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	derived: baseline of Tab1 8.2 + change of Fig3 -0.2178 after 5 weeks; no SD or SE printed
+Barrington2011a	DUL3	NA	3	DUL3	hba1c	sample mean	NA	NA	plasma	NA	hba1c_DUL3	0.0	day	NA	7.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	baseline of Tab1
+Barrington2011a	DUL3	NA	2	DUL3	hba1c	sample mean	NA	NA	plasma	NA	hba1c_DUL3	35.0	day	NA	5.805	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	derived: baseline of Tab1 7 + change of Fig3 -1.195 after 5 weeks; no SD or SE printed
+Barrington2011a	DUL005	NA	3	DUL005	hba1c	sample mean	NA	NA	plasma	NA	hba1c_DUL005	0.0	day	NA	8.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	baseline of Tab1
+Barrington2011a	DUL005	NA	3	DUL005	hba1c	sample mean	NA	NA	plasma	NA	hba1c_DUL005	35.0	day	NA	7.433	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	derived: baseline of Tab1 8.1 + change of Fig3 -0.6669 after 5 weeks; no SD or SE printed
+Barrington2011a	DUL5	NA	9	DUL5	hba1c	sample mean	NA	NA	plasma	NA	hba1c_DUL5	0.0	day	NA	7.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	baseline of Tab1
+Barrington2011a	DUL5	NA	8	DUL5	hba1c	sample mean	NA	NA	plasma	NA	hba1c_DUL5	35.0	day	NA	6.484	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	derived: baseline of Tab1 7.4 + change of Fig3 -0.9158 after 5 weeks; no SD or SE printed
+Barrington2011a	DUL8	NA	6	DUL8	hba1c	sample mean	NA	NA	plasma	NA	hba1c_DUL8	0.0	day	NA	7.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	baseline of Tab1
+Barrington2011a	DUL8	NA	5	DUL8	hba1c	sample mean	NA	NA	plasma	NA	hba1c_DUL8	35.0	day	NA	6.341	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	derived: baseline of Tab1 7.3 + change of Fig3 -0.9594 after 5 weeks; no SD or SE printed
+Barrington2011a	PLAC	NA	11	PLAC	hba1c	sample mean	NA	NA	plasma	NA	hba1c_PLAC	0.0	day	NA	7.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	baseline of Tab1
+Barrington2011a	PLAC	NA	11	PLAC	hba1c	sample mean	NA	NA	plasma	NA	hba1c_PLAC	35.0	day	NA	7.545	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	derived: baseline of Tab1 7.4 + change of Fig3 0.1451 after 5 weeks; no SD or SE printed

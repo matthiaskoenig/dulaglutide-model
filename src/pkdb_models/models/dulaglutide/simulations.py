@@ -84,7 +84,7 @@ EXPERIMENTS: dict[str, list[type[SimulationExperiment]]] = {
     "renal_impairment": [
         FDAGBCM,
     ],
-    "fpg": [
+    "HBA1C__fpg": [
         Giorgino2015,
         Grunberger2012,
         Morioka2024,
@@ -97,7 +97,7 @@ EXPERIMENTS: dict[str, list[type[SimulationExperiment]]] = {
         Wysham2014,
         Xu2022,
     ],
-    "hba1c": [
+    "HBA1C__hba1c": [
         Barrington2011a,
         Blonde2015,
         Chen2018,

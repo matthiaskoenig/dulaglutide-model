@@ -1,25 +1,25 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	sd	ci	se	cv	unit	comments
-Morioka2024	DUL075	195.0	DUL075	weight (change)	NA	NA	NR	bodyweight_change_DUL075	0.0	week	0.0	NA	NA	NA	NA	NA	NA	NA	kg	NA
-Morioka2024	DUL075	195.0	DUL075	weight (change)	NA	NA	NR	bodyweight_change_DUL075	8.0	week	0.0	NA	NA	NA	1.32292901936284	0.094736914806413	NA	NA	kg	NA
-Morioka2024	DUL075	195.0	DUL075	weight (change)	NA	NA	NR	bodyweight_change_DUL075	16.0	week	0.2	NA	NA	NA	2.05788873835028	0.147368473465088	NA	NA	kg	NA
-Morioka2024	DUL075	195.0	DUL075	weight (change)	NA	NA	NR	bodyweight_change_DUL075	26.0	week	0.0	NA	NA	NA	2.20488095129814	0.157894804471081	NA	NA	kg	NA
-Morioka2024	DUL075	195.0	DUL075	weight (change)	NA	NA	NR	bodyweight_change_DUL075	38.0	week	-0.1	NA	NA	NA	2.30777500691931	0.165263200839137	NA	NA	kg	NA
-Morioka2024	DUL075	195.0	DUL075	weight (change)	NA	NA	NR	bodyweight_change_DUL075	52.0	week	-0.2	NA	NA	NA	2.58706124326333	0.185263303635182	NA	NA	kg	NA
-Morioka2024	DUL15	391.0	DUL15	weight (change)	NA	NA	NR	bodyweight_change_DUL15	0.0	week	0.0	NA	NA	NA	NA	NA	NA	NA	kg	NA
-Morioka2024	DUL15	391.0	DUL15	weight (change)	NA	NA	NR	bodyweight_change_DUL15	8.0	week	-0.4	NA	NA	NA	1.29049689054915	0.065263232962901	NA	NA	kg	NA
-Morioka2024	DUL15	391.0	DUL15	weight (change)	NA	NA	NR	bodyweight_change_DUL15	16.0	week	-0.2	NA	NA	NA	2.08144594196307	0.105263245812406	NA	NA	kg	NA
-Morioka2024	DUL15	391.0	DUL15	weight (change)	NA	NA	NR	bodyweight_change_DUL15	26.0	week	-0.3	NA	NA	NA	2.31040621517514	0.116842264529398	NA	NA	kg	NA
-Morioka2024	DUL15	391.0	DUL15	weight (change)	NA	NA	NR	bodyweight_change_DUL15	38.0	week	-0.3	NA	NA	NA	2.31040621517514	0.116842264529398	NA	NA	kg	NA
-Morioka2024	DUL15	391.0	DUL15	weight (change)	NA	NA	NR	bodyweight_change_DUL15	52.0	week	-0.5	NA	NA	NA	2.685063918495	0.135789518995625	NA	NA	kg	NA
-Morioka2024	DUL075	195.0	DUL075	weight 	NA	NA	NR	bodyweight_DUL075	0.0	week	71.1	NA	NA	NA	NA	NA	NA	NA	kg	NA
-Morioka2024	DUL075	195.0	DUL075	weight 	NA	NA	NR	bodyweight_DUL075	8.0	week	71.1	NA	NA	NA	1.32292901936284	0.094736914806413	NA	NA	kg	NA
-Morioka2024	DUL075	195.0	DUL075	weight 	NA	NA	NR	bodyweight_DUL075	16.0	week	71.3	NA	NA	NA	2.05788873835028	0.147368473465088	NA	NA	kg	NA
-Morioka2024	DUL075	195.0	DUL075	weight 	NA	NA	NR	bodyweight_DUL075	26.0	week	71.1	NA	NA	NA	2.20488095129814	0.157894804471081	NA	NA	kg	NA
-Morioka2024	DUL075	195.0	DUL075	weight 	NA	NA	NR	bodyweight_DUL075	38.0	week	71.0	NA	NA	NA	2.30777500691931	0.165263200839137	NA	NA	kg	NA
-Morioka2024	DUL075	195.0	DUL075	weight 	NA	NA	NR	bodyweight_DUL075	52.0	week	70.9	NA	NA	NA	2.58706124326333	0.185263303635182	NA	NA	kg	NA
-Morioka2024	DUL15	391.0	DUL15	weight 	NA	NA	NR	bodyweight_DUL15	0.0	week	72.7	NA	NA	NA	NA	NA	NA	NA	kg	NA
-Morioka2024	DUL15	391.0	DUL15	weight 	NA	NA	NR	bodyweight_DUL15	8.0	week	72.3	NA	NA	NA	1.29049689054915	0.065263232962901	NA	NA	kg	NA
-Morioka2024	DUL15	391.0	DUL15	weight 	NA	NA	NR	bodyweight_DUL15	16.0	week	72.5	NA	NA	NA	2.08144594196307	0.105263245812406	NA	NA	kg	NA
-Morioka2024	DUL15	391.0	DUL15	weight 	NA	NA	NR	bodyweight_DUL15	26.0	week	72.4	NA	NA	NA	2.31040621517514	0.116842264529398	NA	NA	kg	NA
-Morioka2024	DUL15	391.0	DUL15	weight 	NA	NA	NR	bodyweight_DUL15	38.0	week	72.4	NA	NA	NA	2.31040621517514	0.116842264529398	NA	NA	kg	NA
-Morioka2024	DUL15	391.0	DUL15	weight 	NA	NA	NR	bodyweight_DUL15	52.0	week	72.2	NA	NA	NA	2.685063918495	0.135789518995625	NA	NA	kg	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Morioka2024	DUL15	NA	391	DUL15	weight (change)	sample mean	NA	NA	NA	NR	bodyweight_change_DUL15	0.0	week	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	Change at baseline, 0 by definition.
+Morioka2024	DUL15	NA	391	DUL15	weight (change)	sample mean	NA	NA	NA	NR	bodyweight_change_DUL15	8.0	week	NA	-0.4	NA	1.2904329628461915	0.06526	3.2260824071154786	NA	NA	NA	NA	NA	kg	LS mean (MMRM) printed in the figure; SE from the drawn error bar (LS means ± SE).
+Morioka2024	DUL15	NA	391	DUL15	weight (change)	sample mean	NA	NA	NA	NR	bodyweight_change_DUL15	16.0	week	NA	-0.2	NA	2.0821727089749307	0.1053	10.410863544874653	NA	NA	NA	NA	NA	kg	LS mean (MMRM) printed in the figure; SE from the drawn error bar (LS means ± SE).
+Morioka2024	DUL15	NA	391	DUL15	weight (change)	sample mean	NA	NA	NA	NR	bodyweight_change_DUL15	26.0	week	NA	-0.3	NA	2.30957048820771	0.1168	7.6985682940257005	NA	NA	NA	NA	NA	kg	LS mean (MMRM) printed in the figure; SE from the drawn error bar (LS means ± SE).
+Morioka2024	DUL15	NA	391	DUL15	weight (change)	sample mean	NA	NA	NA	NR	bodyweight_change_DUL15	38.0	week	NA	-0.3	NA	2.30957048820771	0.1168	7.6985682940257005	NA	NA	NA	NA	NA	kg	LS mean (MMRM) printed in the figure; SE from the drawn error bar (LS means ± SE).
+Morioka2024	DUL15	NA	391	DUL15	weight (change)	sample mean	NA	NA	NA	NR	bodyweight_change_DUL15	52.0	week	NA	-0.5	NA	2.685271166940129	0.1358	5.370542333880258	NA	NA	NA	NA	NA	kg	LS mean (MMRM) printed in the figure; SE from the drawn error bar (LS means ± SE).
+Morioka2024	DUL075	NA	195	DUL075	weight (change)	sample mean	NA	NA	NA	NR	bodyweight_change_DUL075	0.0	week	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	Change at baseline, 0 by definition.
+Morioka2024	DUL075	NA	195	DUL075	weight (change)	sample mean	NA	NA	NA	NR	bodyweight_change_DUL075	8.0	week	NA	0.0	NA	1.3229721017466696	0.09474	NA	NA	NA	NA	NA	NA	kg	LS mean (MMRM) printed in the figure; SE from the drawn error bar (LS means ± SE).
+Morioka2024	DUL075	NA	195	DUL075	weight (change)	sample mean	NA	NA	NA	NR	bodyweight_change_DUL075	16.0	week	NA	0.2	NA	2.058328982451542	0.1474	10.29164491225771	NA	NA	NA	NA	NA	kg	LS mean (MMRM) printed in the figure; SE from the drawn error bar (LS means ± SE).
+Morioka2024	DUL075	NA	195	DUL075	weight (change)	sample mean	NA	NA	NA	NR	bodyweight_change_DUL075	26.0	week	NA	0.0	NA	2.204953502911116	0.1579	NA	NA	NA	NA	NA	NA	kg	LS mean (MMRM) printed in the figure; SE from the drawn error bar (LS means ± SE).
+Morioka2024	DUL075	NA	195	DUL075	weight (change)	sample mean	NA	NA	NA	NR	bodyweight_change_DUL075	38.0	week	NA	-0.1	NA	2.308288879235006	0.1653	23.082888792350058	NA	NA	NA	NA	NA	kg	LS mean (MMRM) printed in the figure; SE from the drawn error bar (LS means ± SE).
+Morioka2024	DUL075	NA	195	DUL075	weight (change)	sample mean	NA	NA	NA	NR	bodyweight_change_DUL075	52.0	week	NA	-0.2	NA	2.587573680110385	0.1853	12.937868400551924	NA	NA	NA	NA	NA	kg	LS mean (MMRM) printed in the figure; SE from the drawn error bar (LS means ± SE).
+Morioka2024	DUL15	NA	391	DUL15	weight	sample mean	NA	NA	NA	NR	bodyweight_DUL15	0.0	week	NA	72.8	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	Mean baseline body weight of the analysed arm (caption of Figure 3: 72.8 kg dulaglutide 1.5 mg, 71.3 kg dulaglutide 0.75 mg).
+Morioka2024	DUL15	NA	391	DUL15	weight	sample mean	NA	NA	NA	NR	bodyweight_DUL15	8.0	week	NA	72.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	Computed by the curator: baseline 72.8 kg (caption) plus the LS mean change of the figure; no spread.
+Morioka2024	DUL15	NA	391	DUL15	weight	sample mean	NA	NA	NA	NR	bodyweight_DUL15	16.0	week	NA	72.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	Computed by the curator: baseline 72.8 kg (caption) plus the LS mean change of the figure; no spread.
+Morioka2024	DUL15	NA	391	DUL15	weight	sample mean	NA	NA	NA	NR	bodyweight_DUL15	26.0	week	NA	72.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	Computed by the curator: baseline 72.8 kg (caption) plus the LS mean change of the figure; no spread.
+Morioka2024	DUL15	NA	391	DUL15	weight	sample mean	NA	NA	NA	NR	bodyweight_DUL15	38.0	week	NA	72.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	Computed by the curator: baseline 72.8 kg (caption) plus the LS mean change of the figure; no spread.
+Morioka2024	DUL15	NA	391	DUL15	weight	sample mean	NA	NA	NA	NR	bodyweight_DUL15	52.0	week	NA	72.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	Computed by the curator: baseline 72.8 kg (caption) plus the LS mean change of the figure; no spread.
+Morioka2024	DUL075	NA	195	DUL075	weight	sample mean	NA	NA	NA	NR	bodyweight_DUL075	0.0	week	NA	71.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	Mean baseline body weight of the analysed arm (caption of Figure 3: 72.8 kg dulaglutide 1.5 mg, 71.3 kg dulaglutide 0.75 mg).
+Morioka2024	DUL075	NA	195	DUL075	weight	sample mean	NA	NA	NA	NR	bodyweight_DUL075	8.0	week	NA	71.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	Computed by the curator: baseline 71.3 kg (caption) plus the LS mean change of the figure; no spread.
+Morioka2024	DUL075	NA	195	DUL075	weight	sample mean	NA	NA	NA	NR	bodyweight_DUL075	16.0	week	NA	71.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	Computed by the curator: baseline 71.3 kg (caption) plus the LS mean change of the figure; no spread.
+Morioka2024	DUL075	NA	195	DUL075	weight	sample mean	NA	NA	NA	NR	bodyweight_DUL075	26.0	week	NA	71.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	Computed by the curator: baseline 71.3 kg (caption) plus the LS mean change of the figure; no spread.
+Morioka2024	DUL075	NA	195	DUL075	weight	sample mean	NA	NA	NA	NR	bodyweight_DUL075	38.0	week	NA	71.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	Computed by the curator: baseline 71.3 kg (caption) plus the LS mean change of the figure; no spread.
+Morioka2024	DUL075	NA	195	DUL075	weight	sample mean	NA	NA	NA	NR	bodyweight_DUL075	52.0	week	NA	71.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	Computed by the curator: baseline 71.3 kg (caption) plus the LS mean change of the figure; no spread.

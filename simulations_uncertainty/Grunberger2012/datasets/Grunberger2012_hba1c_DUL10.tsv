@@ -1,5 +1,5 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Grunberger2012	DUL10	34.0	DUL10	hba1c		plasma	NR	hba1c_DUL10	0.0	week	7.76548677327647				0.7699116108533					percent	percent	dimensionless
-Grunberger2012	DUL10	34.0	DUL10	hba1c		plasma	NR	hba1c_DUL10	4.0	week	7.34734525569631				0.995575162423171					percent	percent	dimensionless
-Grunberger2012	DUL10	34.0	DUL10	hba1c		plasma	NR	hba1c_DUL10	8.0	week	6.94911519072704				0.67699116108533					percent	percent	dimensionless
-Grunberger2012	DUL10	34.0	DUL10	hba1c		plasma	NR	hba1c_DUL10	12.0	week	6.64380532233789				0.4778761286007					percent	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Grunberger2012	DUL10		34	dimensionless	DUL10	hba1c	sample mean			plasma	NR	hba1c_DUL10	0.0	week		percent	7.76548677327647	0.7699116108533	0.1320387519461308	percent		percent	0.09914531224273186				percent		dimensionless		
+Grunberger2012	DUL10		34	dimensionless	DUL10	hba1c	sample mean			plasma	NR	hba1c_DUL10	4.0	week		percent	7.34734525569631	0.995575162423171	0.17073973175859725	percent		percent	0.13550134474098835				percent		dimensionless		
+Grunberger2012	DUL10		34	dimensionless	DUL10	hba1c	sample mean			plasma	NR	hba1c_DUL10	8.0	week		percent	6.94911519072704	0.67699116108533	0.11610302628011837	percent		percent	0.09742120291641054				percent		dimensionless		
+Grunberger2012	DUL10		34	dimensionless	DUL10	hba1c	sample mean			plasma	NR	hba1c_DUL10	12.0	week		percent	6.64380532233789	0.4778761286007	0.08195507992839965	percent		percent	0.07192807516408986				percent		dimensionless		

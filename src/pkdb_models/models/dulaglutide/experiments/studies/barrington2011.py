@@ -36,8 +36,8 @@ class Barrington2011(DulaglutideSimulationExperiment):
     validation data of the doses.
     """
 
-    # the body weight is not reported (BMI 21-30 kg/m2): the reference subject
-    # of the model, 75 kg at 170 cm (BMI 26)
+    # the body weight is not reported (BODYWEIGHT__BMI 21-30 kg/m2): the reference subject
+    # of the model, 75 kg at 170 cm (BODYWEIGHT__BMI 26)
     bodyweight: ClassVar[float] = 75.0  # [kg]
 
     interventions: ClassVar[list[str]] = [
@@ -121,7 +121,7 @@ class Barrington2011(DulaglutideSimulationExperiment):
                     self,
                     task=f"task_dul_{intervention}",
                     xid="time",
-                    yid="[Cvep_dul]",
+                    yid="Carm_dul",
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.PLASMA,
@@ -159,7 +159,7 @@ class Barrington2011(DulaglutideSimulationExperiment):
                 plot.add_data(
                     task=f"task_dul_{intervention}",
                     xid="time",
-                    yid="[Cvep_dul]",
+                    yid="Carm_dul",
                     label=f"{self.doses[intervention]} mg",
                     color=self.colors[intervention],
                 )

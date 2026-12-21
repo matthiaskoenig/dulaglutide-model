@@ -1,5 +1,5 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Terauchi2014	DUL025	36.0	DUL025	hba1c (change)		plasma	NR	hba1c_change_DUL025	0.0	week	8.1									percent	percent	dimensionless
-Terauchi2014	DUL025	36.0	DUL025	hba1c (change)		plasma	NR	hba1c_change_DUL025	4.0	week	7.785446040780128									percent	percent	dimensionless
-Terauchi2014	DUL025	36.0	DUL025	hba1c (change)		plasma	NR	hba1c_change_DUL025	8.0	week	7.391079781376661									percent	percent	dimensionless
-Terauchi2014	DUL025	36.0	DUL025	hba1c (change)		plasma	NR	hba1c_change_DUL025	12.0	week	7.199999999999999				0.520408163265306	0.17				percent	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Terauchi2014	DUL025		36	dimensionless	DUL025	hba1c (change)	sample mean			plasma	NR	hba1c_change_DUL025	0.0	week		percent	8.1			percent		percent					percent		dimensionless		
+Terauchi2014	DUL025		36	dimensionless	DUL025	hba1c (change)	sample mean			plasma	NR	hba1c_change_DUL025	4.0	week		percent	7.785446040780128			percent		percent					percent		dimensionless		
+Terauchi2014	DUL025		36	dimensionless	DUL025	hba1c (change)	sample mean			plasma	NR	hba1c_change_DUL025	8.0	week		percent	7.391079781376661			percent		percent					percent		dimensionless		
+Terauchi2014	DUL025		36	dimensionless	DUL025	hba1c (change)	sample mean			plasma	NR	hba1c_change_DUL025	12.0	week		percent	7.199999999999999	0.520408163265306	0.086734693877551	percent		percent	0.5782312925170067				percent		dimensionless		95% CI -1.07 to -0.73 (Fig. 1a, endpoint)

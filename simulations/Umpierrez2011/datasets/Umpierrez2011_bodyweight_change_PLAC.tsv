@@ -1,5 +1,5 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Umpierrez2011	PLAC	66.0	PLAC	weight (change)			NR	bodyweight_change_PLAC	0.0	week	0.0									kg	kg	dimensionless
-Umpierrez2011	PLAC	65.0	PLAC	weight (change)			NR	bodyweight_change_PLAC	4.0	week	-0.0609284699830834				1.746562965402718		0.216634473857067			kg	kg	dimensionless
-Umpierrez2011	PLAC	64.0	PLAC	weight (change)			NR	bodyweight_change_PLAC	8.0	week	-0.128626726922894				2.382978437682672		0.297872304710334			kg	kg	dimensionless
-Umpierrez2011	PLAC	59.0	PLAC	weight (change)			NR	bodyweight_change_PLAC	16.0	week	-0.12				2.995646841668757		0.39			kg	kg	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Umpierrez2011	PLAC		66	dimensionless	PLAC	weight (change)	sample mean				NR	bodyweight_change_PLAC	0.0	week		kg	0.0			kg		kg					kg		dimensionless		
+Umpierrez2011	PLAC		65	dimensionless	PLAC	weight (change)	sample mean				NR	bodyweight_change_PLAC	4.0	week		kg	-0.0609284699830834	1.746562965402718	0.216634473857067	kg		kg	28.665793936523364				kg		dimensionless		
+Umpierrez2011	PLAC		64	dimensionless	PLAC	weight (change)	sample mean				NR	bodyweight_change_PLAC	8.0	week		kg	-0.128626726922894	2.382978437682672	0.297872304710334	kg		kg	18.526308603896616				kg		dimensionless		
+Umpierrez2011	PLAC		59	dimensionless	PLAC	weight (change)	sample mean				NR	bodyweight_change_PLAC	16.0	week		kg	-0.12	2.995646841668757	0.39	kg		kg	24.963723680572976				kg		dimensionless		Week 16 from the text (Results): -0.12 ± 0.39 kg (LS mean ± SE).

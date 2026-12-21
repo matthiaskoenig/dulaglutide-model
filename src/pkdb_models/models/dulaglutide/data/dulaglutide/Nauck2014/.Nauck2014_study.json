@@ -1,0 +1,19 @@
+{
+  "study": "Nauck2014",
+  "collected": "2025-08-13",
+  "dating": "git",
+  "dating_commit": "d0b11d37bb87e29f7464c5ad84bccede0560cb7a",
+  "updated": "2026-10-25",
+  "released": "2025-08-06",
+  "pkdb_id": "PKDB01018",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Nauck2014_Fig2.tsv": "ef58f300981533a44c8c54037776f50fcd6f887ddc3b6c938f2693528b3c3973",
+    ".Nauck2014_TabGroups.tsv": "685696402a2b0cedc053e106be80c028db1a20f25eb39f441be6eb5e4e1911b9",
+    ".Nauck2014_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Nauck2014_TabInterventions.tsv": "f12bf78efd45e177002b23ed50785747a7bfb82db334205f82b5f97b79bfb289"
+  },
+  "versions": {}
+}

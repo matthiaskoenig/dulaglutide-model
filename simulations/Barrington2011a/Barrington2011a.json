@@ -1,8 +1,9 @@
 {
   "experiment_id": "Barrington2011a",
-  "base_path": "/home/mkoenig/git/dulaglutide-model/src/pkdb_models/models/dulaglutide",
+  "engine": "core",
+  "base_path": "../../../src/pkdb_models/models/dulaglutide",
   "data_path": [
-    "/home/mkoenig/git/dulaglutide-model/src/pkdb_models/models/dulaglutide/data/dulaglutide"
+    "../../../src/pkdb_models/models/dulaglutide/data/dulaglutide"
   ],
   "models": {
     "model": {
@@ -11,36 +12,34 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/dulaglutide-model/src/pkdb_models/models/dulaglutide/models/output/models/dulaglutide_body.xml",
-        "path": "/home/mkoenig/git/dulaglutide-model/src/pkdb_models/models/dulaglutide/models/output/models/dulaglutide_body.xml",
+        "source": "../../../src/pkdb_models/models/dulaglutide/models/output/models/dulaglutide_body_flat.xml",
+        "path": "../../../src/pkdb_models/models/dulaglutide/models/output/models/dulaglutide_body_flat.xml",
         "content": null
       },
       "base_path": null,
       "changes": {},
       "selections": [
-        "Abody_dul",
-        "Acat_dul",
-        "Asc_deg_dul",
+        "Aloss_sc_dul",
+        "Asc_dul",
+        "BODYWEIGHT__BW0",
+        "BODYWEIGHT__BW_change",
+        "BODYWEIGHT__BW_ratio",
+        "BODYWEIGHT__FAT",
+        "BODYWEIGHT__LBW0",
+        "BODYWEIGHT__SAT",
         "BW",
-        "BW0",
-        "BW_change",
-        "BW_ratio",
-        "FAT",
+        "Carm_dul",
+        "HBA1C__fpg0",
+        "HBA1C__fpg_change",
+        "HBA1C__fpg_ratio",
+        "HBA1C__hba1c",
+        "HBA1C__hba1c0",
+        "HBA1C__hba1c_change",
+        "HBA1C__hba1c_ratio",
         "IVDOSE_dul",
-        "LBW0",
         "Ri_dul",
-        "SAT",
-        "SCDEPOT_dul",
         "SCDOSE_dul",
-        "[Cvep_dul]",
-        "[fpg]",
-        "fpg0",
-        "fpg_change",
-        "fpg_ratio",
-        "hba1c",
-        "hba1c0",
-        "hba1c_change",
-        "hba1c_ratio",
+        "[HBA1C__fpg]",
         "time"
       ],
       "parameters": {}
@@ -105,15 +104,15 @@
       "start": 0.0,
       "end": 1072,
       "preinit_changes": {
-        "BW0": {
+        "BODYWEIGHT__BW0": {
           "value": 83.2,
           "unit": "kilogram"
         },
-        "hba1c0": {
+        "HBA1C__hba1c0": {
           "value": 7.4,
           "unit": "percent"
         },
-        "fpg0": {
+        "HBA1C__fpg0": {
           "value": 0.8792184724689166,
           "unit": "milligram * mole / deciliter / gram"
         },
@@ -146,15 +145,15 @@
       "start": 0.0,
       "end": 1072,
       "preinit_changes": {
-        "BW0": {
+        "BODYWEIGHT__BW0": {
           "value": 81.4,
           "unit": "kilogram"
         },
-        "hba1c0": {
+        "HBA1C__hba1c0": {
           "value": 8.1,
           "unit": "percent"
         },
-        "fpg0": {
+        "HBA1C__fpg0": {
           "value": 0.9474911190053286,
           "unit": "milligram * mole / deciliter / gram"
         },
@@ -187,15 +186,15 @@
       "start": 0.0,
       "end": 1072,
       "preinit_changes": {
-        "BW0": {
+        "BODYWEIGHT__BW0": {
           "value": 85.7,
           "unit": "kilogram"
         },
-        "hba1c0": {
+        "HBA1C__hba1c0": {
           "value": 8.2,
           "unit": "percent"
         },
-        "fpg0": {
+        "HBA1C__fpg0": {
           "value": 1.0296403197158082,
           "unit": "milligram * mole / deciliter / gram"
         },
@@ -228,15 +227,15 @@
       "start": 0.0,
       "end": 1072,
       "preinit_changes": {
-        "BW0": {
+        "BODYWEIGHT__BW0": {
           "value": 89.5,
           "unit": "kilogram"
         },
-        "hba1c0": {
+        "HBA1C__hba1c0": {
           "value": 8.4,
           "unit": "percent"
         },
-        "fpg0": {
+        "HBA1C__fpg0": {
           "value": 1.1123445825932505,
           "unit": "milligram * mole / deciliter / gram"
         },
@@ -269,15 +268,15 @@
       "start": 0.0,
       "end": 1072,
       "preinit_changes": {
-        "BW0": {
+        "BODYWEIGHT__BW0": {
           "value": 67,
           "unit": "kilogram"
         },
-        "hba1c0": {
+        "HBA1C__hba1c0": {
           "value": 7.0,
           "unit": "percent"
         },
-        "fpg0": {
+        "HBA1C__fpg0": {
           "value": 0.8059502664298401,
           "unit": "milligram * mole / deciliter / gram"
         },
@@ -310,15 +309,15 @@
       "start": 0.0,
       "end": 1072,
       "preinit_changes": {
-        "BW0": {
+        "BODYWEIGHT__BW0": {
           "value": 88.6,
           "unit": "kilogram"
         },
-        "hba1c0": {
+        "HBA1C__hba1c0": {
           "value": 7.4,
           "unit": "percent"
         },
-        "fpg0": {
+        "HBA1C__fpg0": {
           "value": 0.7909635879218473,
           "unit": "milligram * mole / deciliter / gram"
         },
@@ -351,15 +350,15 @@
       "start": 0.0,
       "end": 1072,
       "preinit_changes": {
-        "BW0": {
+        "BODYWEIGHT__BW0": {
           "value": 76.8,
           "unit": "kilogram"
         },
-        "hba1c0": {
+        "HBA1C__hba1c0": {
           "value": 7.3,
           "unit": "percent"
         },
-        "fpg0": {
+        "HBA1C__fpg0": {
           "value": 0.9841252220248669,
           "unit": "milligram * mole / deciliter / gram"
         },
@@ -440,11 +439,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__SCDEPOT_dul": {
+    "task_dul_PLAC__Asc_dul": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__SCDEPOT_dul",
-      "index": "SCDEPOT_dul",
-      "selection": "SCDEPOT_dul",
+      "sid": "task_dul_PLAC__Asc_dul",
+      "index": "Asc_dul",
+      "selection": "Asc_dul",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -453,11 +452,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__conc__Cvep_dul": {
+    "task_dul_PLAC__Carm_dul": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__conc__Cvep_dul",
-      "index": "Cvep_dul",
-      "selection": "[Cvep_dul]",
+      "sid": "task_dul_PLAC__Carm_dul",
+      "index": "Carm_dul",
+      "selection": "Carm_dul",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -466,11 +465,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__Abody_dul": {
+    "task_dul_PLAC__Aloss_sc_dul": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__Abody_dul",
-      "index": "Abody_dul",
-      "selection": "Abody_dul",
+      "sid": "task_dul_PLAC__Aloss_sc_dul",
+      "index": "Aloss_sc_dul",
+      "selection": "Aloss_sc_dul",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -479,37 +478,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__Acat_dul": {
+    "task_dul_PLAC__BODYWEIGHT__BW0": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__Acat_dul",
-      "index": "Acat_dul",
-      "selection": "Acat_dul",
-      "unit": null,
-      "task": "task_dul_PLAC",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_PLAC__Asc_deg_dul": {
-      "type": "TASK",
-      "sid": "task_dul_PLAC__Asc_deg_dul",
-      "index": "Asc_deg_dul",
-      "selection": "Asc_deg_dul",
-      "unit": null,
-      "task": "task_dul_PLAC",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_PLAC__BW0": {
-      "type": "TASK",
-      "sid": "task_dul_PLAC__BW0",
-      "index": "BW0",
-      "selection": "BW0",
+      "sid": "task_dul_PLAC__BODYWEIGHT__BW0",
+      "index": "BODYWEIGHT__BW0",
+      "selection": "BODYWEIGHT__BW0",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -531,11 +504,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__BW_change": {
+    "task_dul_PLAC__BODYWEIGHT__BW_change": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__BW_change",
-      "index": "BW_change",
-      "selection": "BW_change",
+      "sid": "task_dul_PLAC__BODYWEIGHT__BW_change",
+      "index": "BODYWEIGHT__BW_change",
+      "selection": "BODYWEIGHT__BW_change",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -544,11 +517,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__BW_ratio": {
+    "task_dul_PLAC__BODYWEIGHT__BW_ratio": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__BW_ratio",
-      "index": "BW_ratio",
-      "selection": "BW_ratio",
+      "sid": "task_dul_PLAC__BODYWEIGHT__BW_ratio",
+      "index": "BODYWEIGHT__BW_ratio",
+      "selection": "BODYWEIGHT__BW_ratio",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -557,11 +530,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__LBW0": {
+    "task_dul_PLAC__BODYWEIGHT__LBW0": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__LBW0",
-      "index": "LBW0",
-      "selection": "LBW0",
+      "sid": "task_dul_PLAC__BODYWEIGHT__LBW0",
+      "index": "BODYWEIGHT__LBW0",
+      "selection": "BODYWEIGHT__LBW0",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -570,11 +543,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__FAT": {
+    "task_dul_PLAC__BODYWEIGHT__FAT": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__FAT",
-      "index": "FAT",
-      "selection": "FAT",
+      "sid": "task_dul_PLAC__BODYWEIGHT__FAT",
+      "index": "BODYWEIGHT__FAT",
+      "selection": "BODYWEIGHT__FAT",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -583,11 +556,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__SAT": {
+    "task_dul_PLAC__BODYWEIGHT__SAT": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__SAT",
-      "index": "SAT",
-      "selection": "SAT",
+      "sid": "task_dul_PLAC__BODYWEIGHT__SAT",
+      "index": "BODYWEIGHT__SAT",
+      "selection": "BODYWEIGHT__SAT",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -596,11 +569,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__hba1c0": {
+    "task_dul_PLAC__HBA1C__hba1c0": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__hba1c0",
-      "index": "hba1c0",
-      "selection": "hba1c0",
+      "sid": "task_dul_PLAC__HBA1C__hba1c0",
+      "index": "HBA1C__hba1c0",
+      "selection": "HBA1C__hba1c0",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -609,11 +582,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__hba1c": {
+    "task_dul_PLAC__HBA1C__hba1c": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__hba1c",
-      "index": "hba1c",
-      "selection": "hba1c",
+      "sid": "task_dul_PLAC__HBA1C__hba1c",
+      "index": "HBA1C__hba1c",
+      "selection": "HBA1C__hba1c",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -622,11 +595,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__hba1c_change": {
+    "task_dul_PLAC__HBA1C__hba1c_change": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__hba1c_change",
-      "index": "hba1c_change",
-      "selection": "hba1c_change",
+      "sid": "task_dul_PLAC__HBA1C__hba1c_change",
+      "index": "HBA1C__hba1c_change",
+      "selection": "HBA1C__hba1c_change",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -635,11 +608,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__hba1c_ratio": {
+    "task_dul_PLAC__HBA1C__hba1c_ratio": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__hba1c_ratio",
-      "index": "hba1c_ratio",
-      "selection": "hba1c_ratio",
+      "sid": "task_dul_PLAC__HBA1C__hba1c_ratio",
+      "index": "HBA1C__hba1c_ratio",
+      "selection": "HBA1C__hba1c_ratio",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -648,11 +621,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__fpg0": {
+    "task_dul_PLAC__HBA1C__fpg0": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__fpg0",
-      "index": "fpg0",
-      "selection": "fpg0",
+      "sid": "task_dul_PLAC__HBA1C__fpg0",
+      "index": "HBA1C__fpg0",
+      "selection": "HBA1C__fpg0",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -661,11 +634,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__conc__fpg": {
+    "task_dul_PLAC__conc__HBA1C__fpg": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__conc__fpg",
-      "index": "fpg",
-      "selection": "[fpg]",
+      "sid": "task_dul_PLAC__conc__HBA1C__fpg",
+      "index": "HBA1C__fpg",
+      "selection": "[HBA1C__fpg]",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -674,11 +647,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__fpg_change": {
+    "task_dul_PLAC__HBA1C__fpg_change": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__fpg_change",
-      "index": "fpg_change",
-      "selection": "fpg_change",
+      "sid": "task_dul_PLAC__HBA1C__fpg_change",
+      "index": "HBA1C__fpg_change",
+      "selection": "HBA1C__fpg_change",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -687,11 +660,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_PLAC__fpg_ratio": {
+    "task_dul_PLAC__HBA1C__fpg_ratio": {
       "type": "TASK",
-      "sid": "task_dul_PLAC__fpg_ratio",
-      "index": "fpg_ratio",
-      "selection": "fpg_ratio",
+      "sid": "task_dul_PLAC__HBA1C__fpg_ratio",
+      "index": "HBA1C__fpg_ratio",
+      "selection": "HBA1C__fpg_ratio",
       "unit": null,
       "task": "task_dul_PLAC",
       "dataset": null,
@@ -752,11 +725,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL005__SCDEPOT_dul": {
+    "task_dul_DUL005__Asc_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL005__SCDEPOT_dul",
-      "index": "SCDEPOT_dul",
-      "selection": "SCDEPOT_dul",
+      "sid": "task_dul_DUL005__Asc_dul",
+      "index": "Asc_dul",
+      "selection": "Asc_dul",
       "unit": null,
       "task": "task_dul_DUL005",
       "dataset": null,
@@ -765,11 +738,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL005__conc__Cvep_dul": {
+    "task_dul_DUL005__Carm_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL005__conc__Cvep_dul",
-      "index": "Cvep_dul",
-      "selection": "[Cvep_dul]",
+      "sid": "task_dul_DUL005__Carm_dul",
+      "index": "Carm_dul",
+      "selection": "Carm_dul",
       "unit": null,
       "task": "task_dul_DUL005",
       "dataset": null,
@@ -778,11 +751,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL005__Abody_dul": {
+    "task_dul_DUL005__Aloss_sc_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL005__Abody_dul",
-      "index": "Abody_dul",
-      "selection": "Abody_dul",
+      "sid": "task_dul_DUL005__Aloss_sc_dul",
+      "index": "Aloss_sc_dul",
+      "selection": "Aloss_sc_dul",
       "unit": null,
       "task": "task_dul_DUL005",
       "dataset": null,
@@ -791,37 +764,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL005__Acat_dul": {
+    "task_dul_DUL005__BODYWEIGHT__BW0": {
       "type": "TASK",
-      "sid": "task_dul_DUL005__Acat_dul",
-      "index": "Acat_dul",
-      "selection": "Acat_dul",
-      "unit": null,
-      "task": "task_dul_DUL005",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_DUL005__Asc_deg_dul": {
-      "type": "TASK",
-      "sid": "task_dul_DUL005__Asc_deg_dul",
-      "index": "Asc_deg_dul",
-      "selection": "Asc_deg_dul",
-      "unit": null,
-      "task": "task_dul_DUL005",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_DUL005__BW0": {
-      "type": "TASK",
-      "sid": "task_dul_DUL005__BW0",
-      "index": "BW0",
-      "selection": "BW0",
+      "sid": "task_dul_DUL005__BODYWEIGHT__BW0",
+      "index": "BODYWEIGHT__BW0",
+      "selection": "BODYWEIGHT__BW0",
       "unit": null,
       "task": "task_dul_DUL005",
       "dataset": null,
@@ -843,11 +790,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL005__BW_change": {
+    "task_dul_DUL005__BODYWEIGHT__BW_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL005__BW_change",
-      "index": "BW_change",
-      "selection": "BW_change",
+      "sid": "task_dul_DUL005__BODYWEIGHT__BW_change",
+      "index": "BODYWEIGHT__BW_change",
+      "selection": "BODYWEIGHT__BW_change",
       "unit": null,
       "task": "task_dul_DUL005",
       "dataset": null,
@@ -856,11 +803,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL005__BW_ratio": {
+    "task_dul_DUL005__BODYWEIGHT__BW_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL005__BW_ratio",
-      "index": "BW_ratio",
-      "selection": "BW_ratio",
+      "sid": "task_dul_DUL005__BODYWEIGHT__BW_ratio",
+      "index": "BODYWEIGHT__BW_ratio",
+      "selection": "BODYWEIGHT__BW_ratio",
       "unit": null,
       "task": "task_dul_DUL005",
       "dataset": null,
@@ -869,11 +816,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL005__LBW0": {
+    "task_dul_DUL005__BODYWEIGHT__LBW0": {
       "type": "TASK",
-      "sid": "task_dul_DUL005__LBW0",
-      "index": "LBW0",
-      "selection": "LBW0",
+      "sid": "task_dul_DUL005__BODYWEIGHT__LBW0",
+      "index": "BODYWEIGHT__LBW0",
+      "selection": "BODYWEIGHT__LBW0",
       "unit": null,
       "task": "task_dul_DUL005",
       "dataset": null,
@@ -882,11 +829,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL005__FAT": {
+    "task_dul_DUL005__BODYWEIGHT__FAT": {
       "type": "TASK",
-      "sid": "task_dul_DUL005__FAT",
-      "index": "FAT",
-      "selection": "FAT",
+      "sid": "task_dul_DUL005__BODYWEIGHT__FAT",
+      "index": "BODYWEIGHT__FAT",
+      "selection": "BODYWEIGHT__FAT",
       "unit": null,
       "task": "task_dul_DUL005",
       "dataset": null,
@@ -895,11 +842,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL005__SAT": {
+    "task_dul_DUL005__BODYWEIGHT__SAT": {
       "type": "TASK",
-      "sid": "task_dul_DUL005__SAT",
-      "index": "SAT",
-      "selection": "SAT",
+      "sid": "task_dul_DUL005__BODYWEIGHT__SAT",
+      "index": "BODYWEIGHT__SAT",
+      "selection": "BODYWEIGHT__SAT",
       "unit": null,
       "task": "task_dul_DUL005",
       "dataset": null,
@@ -908,11 +855,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL005__hba1c0": {
+    "task_dul_DUL005__HBA1C__hba1c0": {
       "type": "TASK",
-      "sid": "task_dul_DUL005__hba1c0",
-      "index": "hba1c0",
-      "selection": "hba1c0",
+      "sid": "task_dul_DUL005__HBA1C__hba1c0",
+      "index": "HBA1C__hba1c0",
+      "selection": "HBA1C__hba1c0",
       "unit": null,
       "task": "task_dul_DUL005",
       "dataset": null,
@@ -921,11 +868,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL005__hba1c": {
+    "task_dul_DUL005__HBA1C__hba1c": {
       "type": "TASK",
-      "sid": "task_dul_DUL005__hba1c",
-      "index": "hba1c",
-      "selection": "hba1c",
+      "sid": "task_dul_DUL005__HBA1C__hba1c",
+      "index": "HBA1C__hba1c",
+      "selection": "HBA1C__hba1c",
       "unit": null,
       "task": "task_dul_DUL005",
       "dataset": null,
@@ -934,11 +881,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL005__hba1c_change": {
+    "task_dul_DUL005__HBA1C__hba1c_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL005__hba1c_change",
-      "index": "hba1c_change",
-      "selection": "hba1c_change",
+      "sid": "task_dul_DUL005__HBA1C__hba1c_change",
+      "index": "HBA1C__hba1c_change",
+      "selection": "HBA1C__hba1c_change",
       "unit": null,
       "task": "task_dul_DUL005",
       "dataset": null,
@@ -947,11 +894,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL005__hba1c_ratio": {
+    "task_dul_DUL005__HBA1C__hba1c_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL005__hba1c_ratio",
-      "index": "hba1c_ratio",
-      "selection": "hba1c_ratio",
+      "sid": "task_dul_DUL005__HBA1C__hba1c_ratio",
+      "index": "HBA1C__hba1c_ratio",
+      "selection": "HBA1C__hba1c_ratio",
       "unit": null,
       "task": "task_dul_DUL005",
       "dataset": null,
@@ -960,11 +907,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL005__fpg0": {
+    "task_dul_DUL005__HBA1C__fpg0": {
       "type": "TASK",
-      "sid": "task_dul_DUL005__fpg0",
-      "index": "fpg0",
-      "selection": "fpg0",
+      "sid": "task_dul_DUL005__HBA1C__fpg0",
+      "index": "HBA1C__fpg0",
+      "selection": "HBA1C__fpg0",
       "unit": null,
       "task": "task_dul_DUL005",
       "dataset": null,
@@ -973,11 +920,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL005__conc__fpg": {
+    "task_dul_DUL005__conc__HBA1C__fpg": {
       "type": "TASK",
-      "sid": "task_dul_DUL005__conc__fpg",
-      "index": "fpg",
-      "selection": "[fpg]",
+      "sid": "task_dul_DUL005__conc__HBA1C__fpg",
+      "index": "HBA1C__fpg",
+      "selection": "[HBA1C__fpg]",
       "unit": null,
       "task": "task_dul_DUL005",
       "dataset": null,
@@ -986,11 +933,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL005__fpg_change": {
+    "task_dul_DUL005__HBA1C__fpg_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL005__fpg_change",
-      "index": "fpg_change",
-      "selection": "fpg_change",
+      "sid": "task_dul_DUL005__HBA1C__fpg_change",
+      "index": "HBA1C__fpg_change",
+      "selection": "HBA1C__fpg_change",
       "unit": null,
       "task": "task_dul_DUL005",
       "dataset": null,
@@ -999,11 +946,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL005__fpg_ratio": {
+    "task_dul_DUL005__HBA1C__fpg_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL005__fpg_ratio",
-      "index": "fpg_ratio",
-      "selection": "fpg_ratio",
+      "sid": "task_dul_DUL005__HBA1C__fpg_ratio",
+      "index": "HBA1C__fpg_ratio",
+      "selection": "HBA1C__fpg_ratio",
       "unit": null,
       "task": "task_dul_DUL005",
       "dataset": null,
@@ -1064,11 +1011,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL03__SCDEPOT_dul": {
+    "task_dul_DUL03__Asc_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL03__SCDEPOT_dul",
-      "index": "SCDEPOT_dul",
-      "selection": "SCDEPOT_dul",
+      "sid": "task_dul_DUL03__Asc_dul",
+      "index": "Asc_dul",
+      "selection": "Asc_dul",
       "unit": null,
       "task": "task_dul_DUL03",
       "dataset": null,
@@ -1077,11 +1024,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL03__conc__Cvep_dul": {
+    "task_dul_DUL03__Carm_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL03__conc__Cvep_dul",
-      "index": "Cvep_dul",
-      "selection": "[Cvep_dul]",
+      "sid": "task_dul_DUL03__Carm_dul",
+      "index": "Carm_dul",
+      "selection": "Carm_dul",
       "unit": null,
       "task": "task_dul_DUL03",
       "dataset": null,
@@ -1090,11 +1037,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL03__Abody_dul": {
+    "task_dul_DUL03__Aloss_sc_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL03__Abody_dul",
-      "index": "Abody_dul",
-      "selection": "Abody_dul",
+      "sid": "task_dul_DUL03__Aloss_sc_dul",
+      "index": "Aloss_sc_dul",
+      "selection": "Aloss_sc_dul",
       "unit": null,
       "task": "task_dul_DUL03",
       "dataset": null,
@@ -1103,37 +1050,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL03__Acat_dul": {
+    "task_dul_DUL03__BODYWEIGHT__BW0": {
       "type": "TASK",
-      "sid": "task_dul_DUL03__Acat_dul",
-      "index": "Acat_dul",
-      "selection": "Acat_dul",
-      "unit": null,
-      "task": "task_dul_DUL03",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_DUL03__Asc_deg_dul": {
-      "type": "TASK",
-      "sid": "task_dul_DUL03__Asc_deg_dul",
-      "index": "Asc_deg_dul",
-      "selection": "Asc_deg_dul",
-      "unit": null,
-      "task": "task_dul_DUL03",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_DUL03__BW0": {
-      "type": "TASK",
-      "sid": "task_dul_DUL03__BW0",
-      "index": "BW0",
-      "selection": "BW0",
+      "sid": "task_dul_DUL03__BODYWEIGHT__BW0",
+      "index": "BODYWEIGHT__BW0",
+      "selection": "BODYWEIGHT__BW0",
       "unit": null,
       "task": "task_dul_DUL03",
       "dataset": null,
@@ -1155,11 +1076,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL03__BW_change": {
+    "task_dul_DUL03__BODYWEIGHT__BW_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL03__BW_change",
-      "index": "BW_change",
-      "selection": "BW_change",
+      "sid": "task_dul_DUL03__BODYWEIGHT__BW_change",
+      "index": "BODYWEIGHT__BW_change",
+      "selection": "BODYWEIGHT__BW_change",
       "unit": null,
       "task": "task_dul_DUL03",
       "dataset": null,
@@ -1168,11 +1089,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL03__BW_ratio": {
+    "task_dul_DUL03__BODYWEIGHT__BW_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL03__BW_ratio",
-      "index": "BW_ratio",
-      "selection": "BW_ratio",
+      "sid": "task_dul_DUL03__BODYWEIGHT__BW_ratio",
+      "index": "BODYWEIGHT__BW_ratio",
+      "selection": "BODYWEIGHT__BW_ratio",
       "unit": null,
       "task": "task_dul_DUL03",
       "dataset": null,
@@ -1181,11 +1102,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL03__LBW0": {
+    "task_dul_DUL03__BODYWEIGHT__LBW0": {
       "type": "TASK",
-      "sid": "task_dul_DUL03__LBW0",
-      "index": "LBW0",
-      "selection": "LBW0",
+      "sid": "task_dul_DUL03__BODYWEIGHT__LBW0",
+      "index": "BODYWEIGHT__LBW0",
+      "selection": "BODYWEIGHT__LBW0",
       "unit": null,
       "task": "task_dul_DUL03",
       "dataset": null,
@@ -1194,11 +1115,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL03__FAT": {
+    "task_dul_DUL03__BODYWEIGHT__FAT": {
       "type": "TASK",
-      "sid": "task_dul_DUL03__FAT",
-      "index": "FAT",
-      "selection": "FAT",
+      "sid": "task_dul_DUL03__BODYWEIGHT__FAT",
+      "index": "BODYWEIGHT__FAT",
+      "selection": "BODYWEIGHT__FAT",
       "unit": null,
       "task": "task_dul_DUL03",
       "dataset": null,
@@ -1207,11 +1128,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL03__SAT": {
+    "task_dul_DUL03__BODYWEIGHT__SAT": {
       "type": "TASK",
-      "sid": "task_dul_DUL03__SAT",
-      "index": "SAT",
-      "selection": "SAT",
+      "sid": "task_dul_DUL03__BODYWEIGHT__SAT",
+      "index": "BODYWEIGHT__SAT",
+      "selection": "BODYWEIGHT__SAT",
       "unit": null,
       "task": "task_dul_DUL03",
       "dataset": null,
@@ -1220,11 +1141,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL03__hba1c0": {
+    "task_dul_DUL03__HBA1C__hba1c0": {
       "type": "TASK",
-      "sid": "task_dul_DUL03__hba1c0",
-      "index": "hba1c0",
-      "selection": "hba1c0",
+      "sid": "task_dul_DUL03__HBA1C__hba1c0",
+      "index": "HBA1C__hba1c0",
+      "selection": "HBA1C__hba1c0",
       "unit": null,
       "task": "task_dul_DUL03",
       "dataset": null,
@@ -1233,11 +1154,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL03__hba1c": {
+    "task_dul_DUL03__HBA1C__hba1c": {
       "type": "TASK",
-      "sid": "task_dul_DUL03__hba1c",
-      "index": "hba1c",
-      "selection": "hba1c",
+      "sid": "task_dul_DUL03__HBA1C__hba1c",
+      "index": "HBA1C__hba1c",
+      "selection": "HBA1C__hba1c",
       "unit": null,
       "task": "task_dul_DUL03",
       "dataset": null,
@@ -1246,11 +1167,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL03__hba1c_change": {
+    "task_dul_DUL03__HBA1C__hba1c_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL03__hba1c_change",
-      "index": "hba1c_change",
-      "selection": "hba1c_change",
+      "sid": "task_dul_DUL03__HBA1C__hba1c_change",
+      "index": "HBA1C__hba1c_change",
+      "selection": "HBA1C__hba1c_change",
       "unit": null,
       "task": "task_dul_DUL03",
       "dataset": null,
@@ -1259,11 +1180,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL03__hba1c_ratio": {
+    "task_dul_DUL03__HBA1C__hba1c_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL03__hba1c_ratio",
-      "index": "hba1c_ratio",
-      "selection": "hba1c_ratio",
+      "sid": "task_dul_DUL03__HBA1C__hba1c_ratio",
+      "index": "HBA1C__hba1c_ratio",
+      "selection": "HBA1C__hba1c_ratio",
       "unit": null,
       "task": "task_dul_DUL03",
       "dataset": null,
@@ -1272,11 +1193,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL03__fpg0": {
+    "task_dul_DUL03__HBA1C__fpg0": {
       "type": "TASK",
-      "sid": "task_dul_DUL03__fpg0",
-      "index": "fpg0",
-      "selection": "fpg0",
+      "sid": "task_dul_DUL03__HBA1C__fpg0",
+      "index": "HBA1C__fpg0",
+      "selection": "HBA1C__fpg0",
       "unit": null,
       "task": "task_dul_DUL03",
       "dataset": null,
@@ -1285,11 +1206,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL03__conc__fpg": {
+    "task_dul_DUL03__conc__HBA1C__fpg": {
       "type": "TASK",
-      "sid": "task_dul_DUL03__conc__fpg",
-      "index": "fpg",
-      "selection": "[fpg]",
+      "sid": "task_dul_DUL03__conc__HBA1C__fpg",
+      "index": "HBA1C__fpg",
+      "selection": "[HBA1C__fpg]",
       "unit": null,
       "task": "task_dul_DUL03",
       "dataset": null,
@@ -1298,11 +1219,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL03__fpg_change": {
+    "task_dul_DUL03__HBA1C__fpg_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL03__fpg_change",
-      "index": "fpg_change",
-      "selection": "fpg_change",
+      "sid": "task_dul_DUL03__HBA1C__fpg_change",
+      "index": "HBA1C__fpg_change",
+      "selection": "HBA1C__fpg_change",
       "unit": null,
       "task": "task_dul_DUL03",
       "dataset": null,
@@ -1311,11 +1232,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL03__fpg_ratio": {
+    "task_dul_DUL03__HBA1C__fpg_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL03__fpg_ratio",
-      "index": "fpg_ratio",
-      "selection": "fpg_ratio",
+      "sid": "task_dul_DUL03__HBA1C__fpg_ratio",
+      "index": "HBA1C__fpg_ratio",
+      "selection": "HBA1C__fpg_ratio",
       "unit": null,
       "task": "task_dul_DUL03",
       "dataset": null,
@@ -1376,11 +1297,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1__SCDEPOT_dul": {
+    "task_dul_DUL1__Asc_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL1__SCDEPOT_dul",
-      "index": "SCDEPOT_dul",
-      "selection": "SCDEPOT_dul",
+      "sid": "task_dul_DUL1__Asc_dul",
+      "index": "Asc_dul",
+      "selection": "Asc_dul",
       "unit": null,
       "task": "task_dul_DUL1",
       "dataset": null,
@@ -1389,11 +1310,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1__conc__Cvep_dul": {
+    "task_dul_DUL1__Carm_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL1__conc__Cvep_dul",
-      "index": "Cvep_dul",
-      "selection": "[Cvep_dul]",
+      "sid": "task_dul_DUL1__Carm_dul",
+      "index": "Carm_dul",
+      "selection": "Carm_dul",
       "unit": null,
       "task": "task_dul_DUL1",
       "dataset": null,
@@ -1402,11 +1323,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1__Abody_dul": {
+    "task_dul_DUL1__Aloss_sc_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL1__Abody_dul",
-      "index": "Abody_dul",
-      "selection": "Abody_dul",
+      "sid": "task_dul_DUL1__Aloss_sc_dul",
+      "index": "Aloss_sc_dul",
+      "selection": "Aloss_sc_dul",
       "unit": null,
       "task": "task_dul_DUL1",
       "dataset": null,
@@ -1415,37 +1336,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1__Acat_dul": {
+    "task_dul_DUL1__BODYWEIGHT__BW0": {
       "type": "TASK",
-      "sid": "task_dul_DUL1__Acat_dul",
-      "index": "Acat_dul",
-      "selection": "Acat_dul",
-      "unit": null,
-      "task": "task_dul_DUL1",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_DUL1__Asc_deg_dul": {
-      "type": "TASK",
-      "sid": "task_dul_DUL1__Asc_deg_dul",
-      "index": "Asc_deg_dul",
-      "selection": "Asc_deg_dul",
-      "unit": null,
-      "task": "task_dul_DUL1",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_DUL1__BW0": {
-      "type": "TASK",
-      "sid": "task_dul_DUL1__BW0",
-      "index": "BW0",
-      "selection": "BW0",
+      "sid": "task_dul_DUL1__BODYWEIGHT__BW0",
+      "index": "BODYWEIGHT__BW0",
+      "selection": "BODYWEIGHT__BW0",
       "unit": null,
       "task": "task_dul_DUL1",
       "dataset": null,
@@ -1467,11 +1362,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1__BW_change": {
+    "task_dul_DUL1__BODYWEIGHT__BW_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL1__BW_change",
-      "index": "BW_change",
-      "selection": "BW_change",
+      "sid": "task_dul_DUL1__BODYWEIGHT__BW_change",
+      "index": "BODYWEIGHT__BW_change",
+      "selection": "BODYWEIGHT__BW_change",
       "unit": null,
       "task": "task_dul_DUL1",
       "dataset": null,
@@ -1480,11 +1375,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1__BW_ratio": {
+    "task_dul_DUL1__BODYWEIGHT__BW_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL1__BW_ratio",
-      "index": "BW_ratio",
-      "selection": "BW_ratio",
+      "sid": "task_dul_DUL1__BODYWEIGHT__BW_ratio",
+      "index": "BODYWEIGHT__BW_ratio",
+      "selection": "BODYWEIGHT__BW_ratio",
       "unit": null,
       "task": "task_dul_DUL1",
       "dataset": null,
@@ -1493,11 +1388,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1__LBW0": {
+    "task_dul_DUL1__BODYWEIGHT__LBW0": {
       "type": "TASK",
-      "sid": "task_dul_DUL1__LBW0",
-      "index": "LBW0",
-      "selection": "LBW0",
+      "sid": "task_dul_DUL1__BODYWEIGHT__LBW0",
+      "index": "BODYWEIGHT__LBW0",
+      "selection": "BODYWEIGHT__LBW0",
       "unit": null,
       "task": "task_dul_DUL1",
       "dataset": null,
@@ -1506,11 +1401,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1__FAT": {
+    "task_dul_DUL1__BODYWEIGHT__FAT": {
       "type": "TASK",
-      "sid": "task_dul_DUL1__FAT",
-      "index": "FAT",
-      "selection": "FAT",
+      "sid": "task_dul_DUL1__BODYWEIGHT__FAT",
+      "index": "BODYWEIGHT__FAT",
+      "selection": "BODYWEIGHT__FAT",
       "unit": null,
       "task": "task_dul_DUL1",
       "dataset": null,
@@ -1519,11 +1414,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1__SAT": {
+    "task_dul_DUL1__BODYWEIGHT__SAT": {
       "type": "TASK",
-      "sid": "task_dul_DUL1__SAT",
-      "index": "SAT",
-      "selection": "SAT",
+      "sid": "task_dul_DUL1__BODYWEIGHT__SAT",
+      "index": "BODYWEIGHT__SAT",
+      "selection": "BODYWEIGHT__SAT",
       "unit": null,
       "task": "task_dul_DUL1",
       "dataset": null,
@@ -1532,11 +1427,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1__hba1c0": {
+    "task_dul_DUL1__HBA1C__hba1c0": {
       "type": "TASK",
-      "sid": "task_dul_DUL1__hba1c0",
-      "index": "hba1c0",
-      "selection": "hba1c0",
+      "sid": "task_dul_DUL1__HBA1C__hba1c0",
+      "index": "HBA1C__hba1c0",
+      "selection": "HBA1C__hba1c0",
       "unit": null,
       "task": "task_dul_DUL1",
       "dataset": null,
@@ -1545,11 +1440,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1__hba1c": {
+    "task_dul_DUL1__HBA1C__hba1c": {
       "type": "TASK",
-      "sid": "task_dul_DUL1__hba1c",
-      "index": "hba1c",
-      "selection": "hba1c",
+      "sid": "task_dul_DUL1__HBA1C__hba1c",
+      "index": "HBA1C__hba1c",
+      "selection": "HBA1C__hba1c",
       "unit": null,
       "task": "task_dul_DUL1",
       "dataset": null,
@@ -1558,11 +1453,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1__hba1c_change": {
+    "task_dul_DUL1__HBA1C__hba1c_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL1__hba1c_change",
-      "index": "hba1c_change",
-      "selection": "hba1c_change",
+      "sid": "task_dul_DUL1__HBA1C__hba1c_change",
+      "index": "HBA1C__hba1c_change",
+      "selection": "HBA1C__hba1c_change",
       "unit": null,
       "task": "task_dul_DUL1",
       "dataset": null,
@@ -1571,11 +1466,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1__hba1c_ratio": {
+    "task_dul_DUL1__HBA1C__hba1c_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL1__hba1c_ratio",
-      "index": "hba1c_ratio",
-      "selection": "hba1c_ratio",
+      "sid": "task_dul_DUL1__HBA1C__hba1c_ratio",
+      "index": "HBA1C__hba1c_ratio",
+      "selection": "HBA1C__hba1c_ratio",
       "unit": null,
       "task": "task_dul_DUL1",
       "dataset": null,
@@ -1584,11 +1479,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1__fpg0": {
+    "task_dul_DUL1__HBA1C__fpg0": {
       "type": "TASK",
-      "sid": "task_dul_DUL1__fpg0",
-      "index": "fpg0",
-      "selection": "fpg0",
+      "sid": "task_dul_DUL1__HBA1C__fpg0",
+      "index": "HBA1C__fpg0",
+      "selection": "HBA1C__fpg0",
       "unit": null,
       "task": "task_dul_DUL1",
       "dataset": null,
@@ -1597,11 +1492,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1__conc__fpg": {
+    "task_dul_DUL1__conc__HBA1C__fpg": {
       "type": "TASK",
-      "sid": "task_dul_DUL1__conc__fpg",
-      "index": "fpg",
-      "selection": "[fpg]",
+      "sid": "task_dul_DUL1__conc__HBA1C__fpg",
+      "index": "HBA1C__fpg",
+      "selection": "[HBA1C__fpg]",
       "unit": null,
       "task": "task_dul_DUL1",
       "dataset": null,
@@ -1610,11 +1505,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1__fpg_change": {
+    "task_dul_DUL1__HBA1C__fpg_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL1__fpg_change",
-      "index": "fpg_change",
-      "selection": "fpg_change",
+      "sid": "task_dul_DUL1__HBA1C__fpg_change",
+      "index": "HBA1C__fpg_change",
+      "selection": "HBA1C__fpg_change",
       "unit": null,
       "task": "task_dul_DUL1",
       "dataset": null,
@@ -1623,11 +1518,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL1__fpg_ratio": {
+    "task_dul_DUL1__HBA1C__fpg_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL1__fpg_ratio",
-      "index": "fpg_ratio",
-      "selection": "fpg_ratio",
+      "sid": "task_dul_DUL1__HBA1C__fpg_ratio",
+      "index": "HBA1C__fpg_ratio",
+      "selection": "HBA1C__fpg_ratio",
       "unit": null,
       "task": "task_dul_DUL1",
       "dataset": null,
@@ -1688,11 +1583,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL3__SCDEPOT_dul": {
+    "task_dul_DUL3__Asc_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL3__SCDEPOT_dul",
-      "index": "SCDEPOT_dul",
-      "selection": "SCDEPOT_dul",
+      "sid": "task_dul_DUL3__Asc_dul",
+      "index": "Asc_dul",
+      "selection": "Asc_dul",
       "unit": null,
       "task": "task_dul_DUL3",
       "dataset": null,
@@ -1701,11 +1596,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL3__conc__Cvep_dul": {
+    "task_dul_DUL3__Carm_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL3__conc__Cvep_dul",
-      "index": "Cvep_dul",
-      "selection": "[Cvep_dul]",
+      "sid": "task_dul_DUL3__Carm_dul",
+      "index": "Carm_dul",
+      "selection": "Carm_dul",
       "unit": null,
       "task": "task_dul_DUL3",
       "dataset": null,
@@ -1714,11 +1609,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL3__Abody_dul": {
+    "task_dul_DUL3__Aloss_sc_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL3__Abody_dul",
-      "index": "Abody_dul",
-      "selection": "Abody_dul",
+      "sid": "task_dul_DUL3__Aloss_sc_dul",
+      "index": "Aloss_sc_dul",
+      "selection": "Aloss_sc_dul",
       "unit": null,
       "task": "task_dul_DUL3",
       "dataset": null,
@@ -1727,37 +1622,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL3__Acat_dul": {
+    "task_dul_DUL3__BODYWEIGHT__BW0": {
       "type": "TASK",
-      "sid": "task_dul_DUL3__Acat_dul",
-      "index": "Acat_dul",
-      "selection": "Acat_dul",
-      "unit": null,
-      "task": "task_dul_DUL3",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_DUL3__Asc_deg_dul": {
-      "type": "TASK",
-      "sid": "task_dul_DUL3__Asc_deg_dul",
-      "index": "Asc_deg_dul",
-      "selection": "Asc_deg_dul",
-      "unit": null,
-      "task": "task_dul_DUL3",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_DUL3__BW0": {
-      "type": "TASK",
-      "sid": "task_dul_DUL3__BW0",
-      "index": "BW0",
-      "selection": "BW0",
+      "sid": "task_dul_DUL3__BODYWEIGHT__BW0",
+      "index": "BODYWEIGHT__BW0",
+      "selection": "BODYWEIGHT__BW0",
       "unit": null,
       "task": "task_dul_DUL3",
       "dataset": null,
@@ -1779,11 +1648,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL3__BW_change": {
+    "task_dul_DUL3__BODYWEIGHT__BW_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL3__BW_change",
-      "index": "BW_change",
-      "selection": "BW_change",
+      "sid": "task_dul_DUL3__BODYWEIGHT__BW_change",
+      "index": "BODYWEIGHT__BW_change",
+      "selection": "BODYWEIGHT__BW_change",
       "unit": null,
       "task": "task_dul_DUL3",
       "dataset": null,
@@ -1792,11 +1661,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL3__BW_ratio": {
+    "task_dul_DUL3__BODYWEIGHT__BW_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL3__BW_ratio",
-      "index": "BW_ratio",
-      "selection": "BW_ratio",
+      "sid": "task_dul_DUL3__BODYWEIGHT__BW_ratio",
+      "index": "BODYWEIGHT__BW_ratio",
+      "selection": "BODYWEIGHT__BW_ratio",
       "unit": null,
       "task": "task_dul_DUL3",
       "dataset": null,
@@ -1805,11 +1674,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL3__LBW0": {
+    "task_dul_DUL3__BODYWEIGHT__LBW0": {
       "type": "TASK",
-      "sid": "task_dul_DUL3__LBW0",
-      "index": "LBW0",
-      "selection": "LBW0",
+      "sid": "task_dul_DUL3__BODYWEIGHT__LBW0",
+      "index": "BODYWEIGHT__LBW0",
+      "selection": "BODYWEIGHT__LBW0",
       "unit": null,
       "task": "task_dul_DUL3",
       "dataset": null,
@@ -1818,11 +1687,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL3__FAT": {
+    "task_dul_DUL3__BODYWEIGHT__FAT": {
       "type": "TASK",
-      "sid": "task_dul_DUL3__FAT",
-      "index": "FAT",
-      "selection": "FAT",
+      "sid": "task_dul_DUL3__BODYWEIGHT__FAT",
+      "index": "BODYWEIGHT__FAT",
+      "selection": "BODYWEIGHT__FAT",
       "unit": null,
       "task": "task_dul_DUL3",
       "dataset": null,
@@ -1831,11 +1700,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL3__SAT": {
+    "task_dul_DUL3__BODYWEIGHT__SAT": {
       "type": "TASK",
-      "sid": "task_dul_DUL3__SAT",
-      "index": "SAT",
-      "selection": "SAT",
+      "sid": "task_dul_DUL3__BODYWEIGHT__SAT",
+      "index": "BODYWEIGHT__SAT",
+      "selection": "BODYWEIGHT__SAT",
       "unit": null,
       "task": "task_dul_DUL3",
       "dataset": null,
@@ -1844,11 +1713,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL3__hba1c0": {
+    "task_dul_DUL3__HBA1C__hba1c0": {
       "type": "TASK",
-      "sid": "task_dul_DUL3__hba1c0",
-      "index": "hba1c0",
-      "selection": "hba1c0",
+      "sid": "task_dul_DUL3__HBA1C__hba1c0",
+      "index": "HBA1C__hba1c0",
+      "selection": "HBA1C__hba1c0",
       "unit": null,
       "task": "task_dul_DUL3",
       "dataset": null,
@@ -1857,11 +1726,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL3__hba1c": {
+    "task_dul_DUL3__HBA1C__hba1c": {
       "type": "TASK",
-      "sid": "task_dul_DUL3__hba1c",
-      "index": "hba1c",
-      "selection": "hba1c",
+      "sid": "task_dul_DUL3__HBA1C__hba1c",
+      "index": "HBA1C__hba1c",
+      "selection": "HBA1C__hba1c",
       "unit": null,
       "task": "task_dul_DUL3",
       "dataset": null,
@@ -1870,11 +1739,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL3__hba1c_change": {
+    "task_dul_DUL3__HBA1C__hba1c_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL3__hba1c_change",
-      "index": "hba1c_change",
-      "selection": "hba1c_change",
+      "sid": "task_dul_DUL3__HBA1C__hba1c_change",
+      "index": "HBA1C__hba1c_change",
+      "selection": "HBA1C__hba1c_change",
       "unit": null,
       "task": "task_dul_DUL3",
       "dataset": null,
@@ -1883,11 +1752,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL3__hba1c_ratio": {
+    "task_dul_DUL3__HBA1C__hba1c_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL3__hba1c_ratio",
-      "index": "hba1c_ratio",
-      "selection": "hba1c_ratio",
+      "sid": "task_dul_DUL3__HBA1C__hba1c_ratio",
+      "index": "HBA1C__hba1c_ratio",
+      "selection": "HBA1C__hba1c_ratio",
       "unit": null,
       "task": "task_dul_DUL3",
       "dataset": null,
@@ -1896,11 +1765,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL3__fpg0": {
+    "task_dul_DUL3__HBA1C__fpg0": {
       "type": "TASK",
-      "sid": "task_dul_DUL3__fpg0",
-      "index": "fpg0",
-      "selection": "fpg0",
+      "sid": "task_dul_DUL3__HBA1C__fpg0",
+      "index": "HBA1C__fpg0",
+      "selection": "HBA1C__fpg0",
       "unit": null,
       "task": "task_dul_DUL3",
       "dataset": null,
@@ -1909,11 +1778,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL3__conc__fpg": {
+    "task_dul_DUL3__conc__HBA1C__fpg": {
       "type": "TASK",
-      "sid": "task_dul_DUL3__conc__fpg",
-      "index": "fpg",
-      "selection": "[fpg]",
+      "sid": "task_dul_DUL3__conc__HBA1C__fpg",
+      "index": "HBA1C__fpg",
+      "selection": "[HBA1C__fpg]",
       "unit": null,
       "task": "task_dul_DUL3",
       "dataset": null,
@@ -1922,11 +1791,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL3__fpg_change": {
+    "task_dul_DUL3__HBA1C__fpg_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL3__fpg_change",
-      "index": "fpg_change",
-      "selection": "fpg_change",
+      "sid": "task_dul_DUL3__HBA1C__fpg_change",
+      "index": "HBA1C__fpg_change",
+      "selection": "HBA1C__fpg_change",
       "unit": null,
       "task": "task_dul_DUL3",
       "dataset": null,
@@ -1935,11 +1804,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL3__fpg_ratio": {
+    "task_dul_DUL3__HBA1C__fpg_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL3__fpg_ratio",
-      "index": "fpg_ratio",
-      "selection": "fpg_ratio",
+      "sid": "task_dul_DUL3__HBA1C__fpg_ratio",
+      "index": "HBA1C__fpg_ratio",
+      "selection": "HBA1C__fpg_ratio",
       "unit": null,
       "task": "task_dul_DUL3",
       "dataset": null,
@@ -2000,11 +1869,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL5__SCDEPOT_dul": {
+    "task_dul_DUL5__Asc_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL5__SCDEPOT_dul",
-      "index": "SCDEPOT_dul",
-      "selection": "SCDEPOT_dul",
+      "sid": "task_dul_DUL5__Asc_dul",
+      "index": "Asc_dul",
+      "selection": "Asc_dul",
       "unit": null,
       "task": "task_dul_DUL5",
       "dataset": null,
@@ -2013,11 +1882,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL5__conc__Cvep_dul": {
+    "task_dul_DUL5__Carm_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL5__conc__Cvep_dul",
-      "index": "Cvep_dul",
-      "selection": "[Cvep_dul]",
+      "sid": "task_dul_DUL5__Carm_dul",
+      "index": "Carm_dul",
+      "selection": "Carm_dul",
       "unit": null,
       "task": "task_dul_DUL5",
       "dataset": null,
@@ -2026,11 +1895,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL5__Abody_dul": {
+    "task_dul_DUL5__Aloss_sc_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL5__Abody_dul",
-      "index": "Abody_dul",
-      "selection": "Abody_dul",
+      "sid": "task_dul_DUL5__Aloss_sc_dul",
+      "index": "Aloss_sc_dul",
+      "selection": "Aloss_sc_dul",
       "unit": null,
       "task": "task_dul_DUL5",
       "dataset": null,
@@ -2039,37 +1908,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL5__Acat_dul": {
+    "task_dul_DUL5__BODYWEIGHT__BW0": {
       "type": "TASK",
-      "sid": "task_dul_DUL5__Acat_dul",
-      "index": "Acat_dul",
-      "selection": "Acat_dul",
-      "unit": null,
-      "task": "task_dul_DUL5",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_DUL5__Asc_deg_dul": {
-      "type": "TASK",
-      "sid": "task_dul_DUL5__Asc_deg_dul",
-      "index": "Asc_deg_dul",
-      "selection": "Asc_deg_dul",
-      "unit": null,
-      "task": "task_dul_DUL5",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_DUL5__BW0": {
-      "type": "TASK",
-      "sid": "task_dul_DUL5__BW0",
-      "index": "BW0",
-      "selection": "BW0",
+      "sid": "task_dul_DUL5__BODYWEIGHT__BW0",
+      "index": "BODYWEIGHT__BW0",
+      "selection": "BODYWEIGHT__BW0",
       "unit": null,
       "task": "task_dul_DUL5",
       "dataset": null,
@@ -2091,11 +1934,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL5__BW_change": {
+    "task_dul_DUL5__BODYWEIGHT__BW_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL5__BW_change",
-      "index": "BW_change",
-      "selection": "BW_change",
+      "sid": "task_dul_DUL5__BODYWEIGHT__BW_change",
+      "index": "BODYWEIGHT__BW_change",
+      "selection": "BODYWEIGHT__BW_change",
       "unit": null,
       "task": "task_dul_DUL5",
       "dataset": null,
@@ -2104,11 +1947,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL5__BW_ratio": {
+    "task_dul_DUL5__BODYWEIGHT__BW_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL5__BW_ratio",
-      "index": "BW_ratio",
-      "selection": "BW_ratio",
+      "sid": "task_dul_DUL5__BODYWEIGHT__BW_ratio",
+      "index": "BODYWEIGHT__BW_ratio",
+      "selection": "BODYWEIGHT__BW_ratio",
       "unit": null,
       "task": "task_dul_DUL5",
       "dataset": null,
@@ -2117,11 +1960,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL5__LBW0": {
+    "task_dul_DUL5__BODYWEIGHT__LBW0": {
       "type": "TASK",
-      "sid": "task_dul_DUL5__LBW0",
-      "index": "LBW0",
-      "selection": "LBW0",
+      "sid": "task_dul_DUL5__BODYWEIGHT__LBW0",
+      "index": "BODYWEIGHT__LBW0",
+      "selection": "BODYWEIGHT__LBW0",
       "unit": null,
       "task": "task_dul_DUL5",
       "dataset": null,
@@ -2130,11 +1973,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL5__FAT": {
+    "task_dul_DUL5__BODYWEIGHT__FAT": {
       "type": "TASK",
-      "sid": "task_dul_DUL5__FAT",
-      "index": "FAT",
-      "selection": "FAT",
+      "sid": "task_dul_DUL5__BODYWEIGHT__FAT",
+      "index": "BODYWEIGHT__FAT",
+      "selection": "BODYWEIGHT__FAT",
       "unit": null,
       "task": "task_dul_DUL5",
       "dataset": null,
@@ -2143,11 +1986,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL5__SAT": {
+    "task_dul_DUL5__BODYWEIGHT__SAT": {
       "type": "TASK",
-      "sid": "task_dul_DUL5__SAT",
-      "index": "SAT",
-      "selection": "SAT",
+      "sid": "task_dul_DUL5__BODYWEIGHT__SAT",
+      "index": "BODYWEIGHT__SAT",
+      "selection": "BODYWEIGHT__SAT",
       "unit": null,
       "task": "task_dul_DUL5",
       "dataset": null,
@@ -2156,11 +1999,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL5__hba1c0": {
+    "task_dul_DUL5__HBA1C__hba1c0": {
       "type": "TASK",
-      "sid": "task_dul_DUL5__hba1c0",
-      "index": "hba1c0",
-      "selection": "hba1c0",
+      "sid": "task_dul_DUL5__HBA1C__hba1c0",
+      "index": "HBA1C__hba1c0",
+      "selection": "HBA1C__hba1c0",
       "unit": null,
       "task": "task_dul_DUL5",
       "dataset": null,
@@ -2169,11 +2012,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL5__hba1c": {
+    "task_dul_DUL5__HBA1C__hba1c": {
       "type": "TASK",
-      "sid": "task_dul_DUL5__hba1c",
-      "index": "hba1c",
-      "selection": "hba1c",
+      "sid": "task_dul_DUL5__HBA1C__hba1c",
+      "index": "HBA1C__hba1c",
+      "selection": "HBA1C__hba1c",
       "unit": null,
       "task": "task_dul_DUL5",
       "dataset": null,
@@ -2182,11 +2025,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL5__hba1c_change": {
+    "task_dul_DUL5__HBA1C__hba1c_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL5__hba1c_change",
-      "index": "hba1c_change",
-      "selection": "hba1c_change",
+      "sid": "task_dul_DUL5__HBA1C__hba1c_change",
+      "index": "HBA1C__hba1c_change",
+      "selection": "HBA1C__hba1c_change",
       "unit": null,
       "task": "task_dul_DUL5",
       "dataset": null,
@@ -2195,11 +2038,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL5__hba1c_ratio": {
+    "task_dul_DUL5__HBA1C__hba1c_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL5__hba1c_ratio",
-      "index": "hba1c_ratio",
-      "selection": "hba1c_ratio",
+      "sid": "task_dul_DUL5__HBA1C__hba1c_ratio",
+      "index": "HBA1C__hba1c_ratio",
+      "selection": "HBA1C__hba1c_ratio",
       "unit": null,
       "task": "task_dul_DUL5",
       "dataset": null,
@@ -2208,11 +2051,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL5__fpg0": {
+    "task_dul_DUL5__HBA1C__fpg0": {
       "type": "TASK",
-      "sid": "task_dul_DUL5__fpg0",
-      "index": "fpg0",
-      "selection": "fpg0",
+      "sid": "task_dul_DUL5__HBA1C__fpg0",
+      "index": "HBA1C__fpg0",
+      "selection": "HBA1C__fpg0",
       "unit": null,
       "task": "task_dul_DUL5",
       "dataset": null,
@@ -2221,11 +2064,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL5__conc__fpg": {
+    "task_dul_DUL5__conc__HBA1C__fpg": {
       "type": "TASK",
-      "sid": "task_dul_DUL5__conc__fpg",
-      "index": "fpg",
-      "selection": "[fpg]",
+      "sid": "task_dul_DUL5__conc__HBA1C__fpg",
+      "index": "HBA1C__fpg",
+      "selection": "[HBA1C__fpg]",
       "unit": null,
       "task": "task_dul_DUL5",
       "dataset": null,
@@ -2234,11 +2077,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL5__fpg_change": {
+    "task_dul_DUL5__HBA1C__fpg_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL5__fpg_change",
-      "index": "fpg_change",
-      "selection": "fpg_change",
+      "sid": "task_dul_DUL5__HBA1C__fpg_change",
+      "index": "HBA1C__fpg_change",
+      "selection": "HBA1C__fpg_change",
       "unit": null,
       "task": "task_dul_DUL5",
       "dataset": null,
@@ -2247,11 +2090,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL5__fpg_ratio": {
+    "task_dul_DUL5__HBA1C__fpg_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL5__fpg_ratio",
-      "index": "fpg_ratio",
-      "selection": "fpg_ratio",
+      "sid": "task_dul_DUL5__HBA1C__fpg_ratio",
+      "index": "HBA1C__fpg_ratio",
+      "selection": "HBA1C__fpg_ratio",
       "unit": null,
       "task": "task_dul_DUL5",
       "dataset": null,
@@ -2312,11 +2155,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL8__SCDEPOT_dul": {
+    "task_dul_DUL8__Asc_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL8__SCDEPOT_dul",
-      "index": "SCDEPOT_dul",
-      "selection": "SCDEPOT_dul",
+      "sid": "task_dul_DUL8__Asc_dul",
+      "index": "Asc_dul",
+      "selection": "Asc_dul",
       "unit": null,
       "task": "task_dul_DUL8",
       "dataset": null,
@@ -2325,11 +2168,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL8__conc__Cvep_dul": {
+    "task_dul_DUL8__Carm_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL8__conc__Cvep_dul",
-      "index": "Cvep_dul",
-      "selection": "[Cvep_dul]",
+      "sid": "task_dul_DUL8__Carm_dul",
+      "index": "Carm_dul",
+      "selection": "Carm_dul",
       "unit": null,
       "task": "task_dul_DUL8",
       "dataset": null,
@@ -2338,11 +2181,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL8__Abody_dul": {
+    "task_dul_DUL8__Aloss_sc_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL8__Abody_dul",
-      "index": "Abody_dul",
-      "selection": "Abody_dul",
+      "sid": "task_dul_DUL8__Aloss_sc_dul",
+      "index": "Aloss_sc_dul",
+      "selection": "Aloss_sc_dul",
       "unit": null,
       "task": "task_dul_DUL8",
       "dataset": null,
@@ -2351,37 +2194,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL8__Acat_dul": {
+    "task_dul_DUL8__BODYWEIGHT__BW0": {
       "type": "TASK",
-      "sid": "task_dul_DUL8__Acat_dul",
-      "index": "Acat_dul",
-      "selection": "Acat_dul",
-      "unit": null,
-      "task": "task_dul_DUL8",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_DUL8__Asc_deg_dul": {
-      "type": "TASK",
-      "sid": "task_dul_DUL8__Asc_deg_dul",
-      "index": "Asc_deg_dul",
-      "selection": "Asc_deg_dul",
-      "unit": null,
-      "task": "task_dul_DUL8",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_DUL8__BW0": {
-      "type": "TASK",
-      "sid": "task_dul_DUL8__BW0",
-      "index": "BW0",
-      "selection": "BW0",
+      "sid": "task_dul_DUL8__BODYWEIGHT__BW0",
+      "index": "BODYWEIGHT__BW0",
+      "selection": "BODYWEIGHT__BW0",
       "unit": null,
       "task": "task_dul_DUL8",
       "dataset": null,
@@ -2403,11 +2220,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL8__BW_change": {
+    "task_dul_DUL8__BODYWEIGHT__BW_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL8__BW_change",
-      "index": "BW_change",
-      "selection": "BW_change",
+      "sid": "task_dul_DUL8__BODYWEIGHT__BW_change",
+      "index": "BODYWEIGHT__BW_change",
+      "selection": "BODYWEIGHT__BW_change",
       "unit": null,
       "task": "task_dul_DUL8",
       "dataset": null,
@@ -2416,11 +2233,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL8__BW_ratio": {
+    "task_dul_DUL8__BODYWEIGHT__BW_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL8__BW_ratio",
-      "index": "BW_ratio",
-      "selection": "BW_ratio",
+      "sid": "task_dul_DUL8__BODYWEIGHT__BW_ratio",
+      "index": "BODYWEIGHT__BW_ratio",
+      "selection": "BODYWEIGHT__BW_ratio",
       "unit": null,
       "task": "task_dul_DUL8",
       "dataset": null,
@@ -2429,11 +2246,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL8__LBW0": {
+    "task_dul_DUL8__BODYWEIGHT__LBW0": {
       "type": "TASK",
-      "sid": "task_dul_DUL8__LBW0",
-      "index": "LBW0",
-      "selection": "LBW0",
+      "sid": "task_dul_DUL8__BODYWEIGHT__LBW0",
+      "index": "BODYWEIGHT__LBW0",
+      "selection": "BODYWEIGHT__LBW0",
       "unit": null,
       "task": "task_dul_DUL8",
       "dataset": null,
@@ -2442,11 +2259,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL8__FAT": {
+    "task_dul_DUL8__BODYWEIGHT__FAT": {
       "type": "TASK",
-      "sid": "task_dul_DUL8__FAT",
-      "index": "FAT",
-      "selection": "FAT",
+      "sid": "task_dul_DUL8__BODYWEIGHT__FAT",
+      "index": "BODYWEIGHT__FAT",
+      "selection": "BODYWEIGHT__FAT",
       "unit": null,
       "task": "task_dul_DUL8",
       "dataset": null,
@@ -2455,11 +2272,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL8__SAT": {
+    "task_dul_DUL8__BODYWEIGHT__SAT": {
       "type": "TASK",
-      "sid": "task_dul_DUL8__SAT",
-      "index": "SAT",
-      "selection": "SAT",
+      "sid": "task_dul_DUL8__BODYWEIGHT__SAT",
+      "index": "BODYWEIGHT__SAT",
+      "selection": "BODYWEIGHT__SAT",
       "unit": null,
       "task": "task_dul_DUL8",
       "dataset": null,
@@ -2468,11 +2285,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL8__hba1c0": {
+    "task_dul_DUL8__HBA1C__hba1c0": {
       "type": "TASK",
-      "sid": "task_dul_DUL8__hba1c0",
-      "index": "hba1c0",
-      "selection": "hba1c0",
+      "sid": "task_dul_DUL8__HBA1C__hba1c0",
+      "index": "HBA1C__hba1c0",
+      "selection": "HBA1C__hba1c0",
       "unit": null,
       "task": "task_dul_DUL8",
       "dataset": null,
@@ -2481,11 +2298,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL8__hba1c": {
+    "task_dul_DUL8__HBA1C__hba1c": {
       "type": "TASK",
-      "sid": "task_dul_DUL8__hba1c",
-      "index": "hba1c",
-      "selection": "hba1c",
+      "sid": "task_dul_DUL8__HBA1C__hba1c",
+      "index": "HBA1C__hba1c",
+      "selection": "HBA1C__hba1c",
       "unit": null,
       "task": "task_dul_DUL8",
       "dataset": null,
@@ -2494,11 +2311,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL8__hba1c_change": {
+    "task_dul_DUL8__HBA1C__hba1c_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL8__hba1c_change",
-      "index": "hba1c_change",
-      "selection": "hba1c_change",
+      "sid": "task_dul_DUL8__HBA1C__hba1c_change",
+      "index": "HBA1C__hba1c_change",
+      "selection": "HBA1C__hba1c_change",
       "unit": null,
       "task": "task_dul_DUL8",
       "dataset": null,
@@ -2507,11 +2324,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL8__hba1c_ratio": {
+    "task_dul_DUL8__HBA1C__hba1c_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL8__hba1c_ratio",
-      "index": "hba1c_ratio",
-      "selection": "hba1c_ratio",
+      "sid": "task_dul_DUL8__HBA1C__hba1c_ratio",
+      "index": "HBA1C__hba1c_ratio",
+      "selection": "HBA1C__hba1c_ratio",
       "unit": null,
       "task": "task_dul_DUL8",
       "dataset": null,
@@ -2520,11 +2337,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL8__fpg0": {
+    "task_dul_DUL8__HBA1C__fpg0": {
       "type": "TASK",
-      "sid": "task_dul_DUL8__fpg0",
-      "index": "fpg0",
-      "selection": "fpg0",
+      "sid": "task_dul_DUL8__HBA1C__fpg0",
+      "index": "HBA1C__fpg0",
+      "selection": "HBA1C__fpg0",
       "unit": null,
       "task": "task_dul_DUL8",
       "dataset": null,
@@ -2533,11 +2350,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL8__conc__fpg": {
+    "task_dul_DUL8__conc__HBA1C__fpg": {
       "type": "TASK",
-      "sid": "task_dul_DUL8__conc__fpg",
-      "index": "fpg",
-      "selection": "[fpg]",
+      "sid": "task_dul_DUL8__conc__HBA1C__fpg",
+      "index": "HBA1C__fpg",
+      "selection": "[HBA1C__fpg]",
       "unit": null,
       "task": "task_dul_DUL8",
       "dataset": null,
@@ -2546,11 +2363,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL8__fpg_change": {
+    "task_dul_DUL8__HBA1C__fpg_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL8__fpg_change",
-      "index": "fpg_change",
-      "selection": "fpg_change",
+      "sid": "task_dul_DUL8__HBA1C__fpg_change",
+      "index": "HBA1C__fpg_change",
+      "selection": "HBA1C__fpg_change",
       "unit": null,
       "task": "task_dul_DUL8",
       "dataset": null,
@@ -2559,11 +2376,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL8__fpg_ratio": {
+    "task_dul_DUL8__HBA1C__fpg_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL8__fpg_ratio",
-      "index": "fpg_ratio",
-      "selection": "fpg_ratio",
+      "sid": "task_dul_DUL8__HBA1C__fpg_ratio",
+      "index": "HBA1C__fpg_ratio",
+      "selection": "HBA1C__fpg_ratio",
       "unit": null,
       "task": "task_dul_DUL8",
       "dataset": null,
@@ -2584,6 +2401,7 @@
       "settings": {
         "legend_scope": "row"
       },
+      "caption": "Dulaglutide plasma [nM] over time [week]. Lines are the simulations of the model and markers the measured data.",
       "subplots": [
         {
           "sid": null,
@@ -2624,7 +2442,7 @@
                 "sid": "Fig1_pk__plot0_curve0",
                 "name": "placebo",
                 "x": "task_dul_PLAC__time",
-                "y": "task_dul_PLAC__conc__Cvep_dul",
+                "y": "task_dul_PLAC__Carm_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2650,13 +2468,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig1_pk__plot0_curve1",
                 "name": "0.05 mg",
                 "x": "task_dul_DUL005__time",
-                "y": "task_dul_DUL005__conc__Cvep_dul",
+                "y": "task_dul_DUL005__Carm_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2682,13 +2502,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig1_pk__plot0_curve2",
                 "name": "0.3 mg",
                 "x": "task_dul_DUL03__time",
-                "y": "task_dul_DUL03__conc__Cvep_dul",
+                "y": "task_dul_DUL03__Carm_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2714,6 +2536,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
@@ -2746,13 +2570,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig1_pk__plot0_curve4",
                 "name": "1 mg",
                 "x": "task_dul_DUL1__time",
-                "y": "task_dul_DUL1__conc__Cvep_dul",
+                "y": "task_dul_DUL1__Carm_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2778,6 +2604,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
@@ -2810,13 +2638,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               },
               {
                 "sid": "Fig1_pk__plot0_curve6",
                 "name": "3 mg",
                 "x": "task_dul_DUL3__time",
-                "y": "task_dul_DUL3__conc__Cvep_dul",
+                "y": "task_dul_DUL3__Carm_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2842,6 +2672,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 6
               },
               {
@@ -2874,13 +2706,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 7
               },
               {
                 "sid": "Fig1_pk__plot0_curve8",
                 "name": "5 mg",
                 "x": "task_dul_DUL5__time",
-                "y": "task_dul_DUL5__conc__Cvep_dul",
+                "y": "task_dul_DUL5__Carm_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2906,6 +2740,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 8
               },
               {
@@ -2938,13 +2774,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 9
               },
               {
                 "sid": "Fig1_pk__plot0_curve10",
                 "name": "8 mg",
                 "x": "task_dul_DUL8__time",
-                "y": "task_dul_DUL8__conc__Cvep_dul",
+                "y": "task_dul_DUL8__Carm_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2970,6 +2808,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 10
               },
               {
@@ -3002,18 +2842,23 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 11
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     },
     "Fig2_Fig3_pd": {
       "sid": "Fig2_Fig3_pd",
@@ -3025,6 +2870,7 @@
       "settings": {
         "legend_scope": "row"
       },
+      "caption": "FPG [mM], HbA1c [percent], bodyweight [kg], FPG change [mM], HbA1c change [percent] and bodyweight change [kg] over time [week] in 6 panels. Lines are the simulations of the model and markers the measured data with their error bars.",
       "subplots": [
         {
           "sid": null,
@@ -3065,7 +2911,7 @@
                 "sid": "Fig2_Fig3_pd__plot0_curve0",
                 "name": "placebo",
                 "x": "task_dul_PLAC__time",
-                "y": "task_dul_PLAC__conc__fpg",
+                "y": "task_dul_PLAC__conc__HBA1C__fpg",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3091,11 +2937,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig2_Fig3_pd__plot0_curve1",
-                "name": "placebo\u00b1SD (n=11)",
+                "name": "placebo \u00b1 SD (n=11)",
                 "x": "fpg_PLAC__time",
                 "y": "fpg_PLAC__mean",
                 "xerr": null,
@@ -3123,13 +2971,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig2_Fig3_pd__plot0_curve2",
                 "name": "0.05 mg",
                 "x": "task_dul_DUL005__time",
-                "y": "task_dul_DUL005__conc__fpg",
+                "y": "task_dul_DUL005__conc__HBA1C__fpg",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3155,11 +3005,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig2_Fig3_pd__plot0_curve3",
-                "name": "0.05 mg\u00b1SD (n=3)",
+                "name": "0.05 mg \u00b1 SD (n=3)",
                 "x": "fpg_DUL005__time",
                 "y": "fpg_DUL005__mean",
                 "xerr": null,
@@ -3187,13 +3039,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig2_Fig3_pd__plot0_curve4",
                 "name": "0.3 mg",
                 "x": "task_dul_DUL03__time",
-                "y": "task_dul_DUL03__conc__fpg",
+                "y": "task_dul_DUL03__conc__HBA1C__fpg",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3219,11 +3073,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig2_Fig3_pd__plot0_curve5",
-                "name": "0.3 mg\u00b1SD (n=6)",
+                "name": "0.3 mg \u00b1 SD (n=6)",
                 "x": "fpg_DUL03__time",
                 "y": "fpg_DUL03__mean",
                 "xerr": null,
@@ -3251,13 +3107,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               },
               {
                 "sid": "Fig2_Fig3_pd__plot0_curve6",
                 "name": "1 mg",
                 "x": "task_dul_DUL1__time",
-                "y": "task_dul_DUL1__conc__fpg",
+                "y": "task_dul_DUL1__conc__HBA1C__fpg",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3283,11 +3141,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 6
               },
               {
                 "sid": "Fig2_Fig3_pd__plot0_curve7",
-                "name": "1 mg\u00b1SD (n=5)",
+                "name": "1 mg \u00b1 SD (n=5)",
                 "x": "fpg_DUL1__time",
                 "y": "fpg_DUL1__mean",
                 "xerr": null,
@@ -3315,13 +3175,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 7
               },
               {
                 "sid": "Fig2_Fig3_pd__plot0_curve8",
                 "name": "3 mg",
                 "x": "task_dul_DUL3__time",
-                "y": "task_dul_DUL3__conc__fpg",
+                "y": "task_dul_DUL3__conc__HBA1C__fpg",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3347,11 +3209,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 8
               },
               {
                 "sid": "Fig2_Fig3_pd__plot0_curve9",
-                "name": "3 mg\u00b1SD (n=3)",
+                "name": "3 mg \u00b1 SD (n=3)",
                 "x": "fpg_DUL3__time",
                 "y": "fpg_DUL3__mean",
                 "xerr": null,
@@ -3379,13 +3243,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 9
               },
               {
                 "sid": "Fig2_Fig3_pd__plot0_curve10",
                 "name": "5 mg",
                 "x": "task_dul_DUL5__time",
-                "y": "task_dul_DUL5__conc__fpg",
+                "y": "task_dul_DUL5__conc__HBA1C__fpg",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3411,11 +3277,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 10
               },
               {
                 "sid": "Fig2_Fig3_pd__plot0_curve11",
-                "name": "5 mg\u00b1SD (n=9)",
+                "name": "5 mg \u00b1 SD (n=9)",
                 "x": "fpg_DUL5__time",
                 "y": "fpg_DUL5__mean",
                 "xerr": null,
@@ -3443,13 +3311,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 11
               },
               {
                 "sid": "Fig2_Fig3_pd__plot0_curve12",
                 "name": "8 mg",
                 "x": "task_dul_DUL8__time",
-                "y": "task_dul_DUL8__conc__fpg",
+                "y": "task_dul_DUL8__conc__HBA1C__fpg",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3475,11 +3345,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 12
               },
               {
                 "sid": "Fig2_Fig3_pd__plot0_curve13",
-                "name": "8 mg\u00b1SD (n=6)",
+                "name": "8 mg \u00b1 SD (n=6)",
                 "x": "fpg_DUL8__time",
                 "y": "fpg_DUL8__mean",
                 "xerr": null,
@@ -3507,11 +3379,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 13
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
@@ -3557,7 +3433,7 @@
                 "sid": "Fig2_Fig3_pd__plot1_curve0",
                 "name": "placebo",
                 "x": "task_dul_PLAC__time",
-                "y": "task_dul_PLAC__hba1c",
+                "y": "task_dul_PLAC__HBA1C__hba1c",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3583,11 +3459,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig2_Fig3_pd__plot1_curve1",
-                "name": "placebo\u00b1SD (n=11)",
+                "name": "placebo \u00b1 SD (n=11)",
                 "x": "hba1c_PLAC__time",
                 "y": "hba1c_PLAC__mean",
                 "xerr": null,
@@ -3615,13 +3493,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig2_Fig3_pd__plot1_curve2",
                 "name": "0.05 mg",
                 "x": "task_dul_DUL005__time",
-                "y": "task_dul_DUL005__hba1c",
+                "y": "task_dul_DUL005__HBA1C__hba1c",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3647,11 +3527,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig2_Fig3_pd__plot1_curve3",
-                "name": "0.05 mg\u00b1SD (n=3)",
+                "name": "0.05 mg \u00b1 SD (n=3)",
                 "x": "hba1c_DUL005__time",
                 "y": "hba1c_DUL005__mean",
                 "xerr": null,
@@ -3679,13 +3561,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig2_Fig3_pd__plot1_curve4",
                 "name": "0.3 mg",
                 "x": "task_dul_DUL03__time",
-                "y": "task_dul_DUL03__hba1c",
+                "y": "task_dul_DUL03__HBA1C__hba1c",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3711,11 +3595,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig2_Fig3_pd__plot1_curve5",
-                "name": "0.3 mg\u00b1SD (n=6)",
+                "name": "0.3 mg \u00b1 SD (n=6)",
                 "x": "hba1c_DUL03__time",
                 "y": "hba1c_DUL03__mean",
                 "xerr": null,
@@ -3743,13 +3629,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               },
               {
                 "sid": "Fig2_Fig3_pd__plot1_curve6",
                 "name": "1 mg",
                 "x": "task_dul_DUL1__time",
-                "y": "task_dul_DUL1__hba1c",
+                "y": "task_dul_DUL1__HBA1C__hba1c",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3775,11 +3663,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 6
               },
               {
                 "sid": "Fig2_Fig3_pd__plot1_curve7",
-                "name": "1 mg\u00b1SD (n=5)",
+                "name": "1 mg \u00b1 SD (n=4)",
                 "x": "hba1c_DUL1__time",
                 "y": "hba1c_DUL1__mean",
                 "xerr": null,
@@ -3807,13 +3697,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 7
               },
               {
                 "sid": "Fig2_Fig3_pd__plot1_curve8",
                 "name": "3 mg",
                 "x": "task_dul_DUL3__time",
-                "y": "task_dul_DUL3__hba1c",
+                "y": "task_dul_DUL3__HBA1C__hba1c",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3839,11 +3731,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 8
               },
               {
                 "sid": "Fig2_Fig3_pd__plot1_curve9",
-                "name": "3 mg\u00b1SD (n=3)",
+                "name": "3 mg \u00b1 SD (n=2)",
                 "x": "hba1c_DUL3__time",
                 "y": "hba1c_DUL3__mean",
                 "xerr": null,
@@ -3871,13 +3765,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 9
               },
               {
                 "sid": "Fig2_Fig3_pd__plot1_curve10",
                 "name": "5 mg",
                 "x": "task_dul_DUL5__time",
-                "y": "task_dul_DUL5__hba1c",
+                "y": "task_dul_DUL5__HBA1C__hba1c",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3903,11 +3799,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 10
               },
               {
                 "sid": "Fig2_Fig3_pd__plot1_curve11",
-                "name": "5 mg\u00b1SD (n=9)",
+                "name": "5 mg \u00b1 SD (n=8)",
                 "x": "hba1c_DUL5__time",
                 "y": "hba1c_DUL5__mean",
                 "xerr": null,
@@ -3935,13 +3833,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 11
               },
               {
                 "sid": "Fig2_Fig3_pd__plot1_curve12",
                 "name": "8 mg",
                 "x": "task_dul_DUL8__time",
-                "y": "task_dul_DUL8__hba1c",
+                "y": "task_dul_DUL8__HBA1C__hba1c",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3967,11 +3867,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 12
               },
               {
                 "sid": "Fig2_Fig3_pd__plot1_curve13",
-                "name": "8 mg\u00b1SD (n=6)",
+                "name": "8 mg \u00b1 SD (n=5)",
                 "x": "hba1c_DUL8__time",
                 "y": "hba1c_DUL8__mean",
                 "xerr": null,
@@ -3999,11 +3901,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 13
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 2,
@@ -4075,11 +3981,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig2_Fig3_pd__plot2_curve1",
-                "name": "placebo\u00b1SD (n=11)",
+                "name": "placebo \u00b1 SD (n=11)",
                 "x": "bodyweight_PLAC__time",
                 "y": "bodyweight_PLAC__mean",
                 "xerr": null,
@@ -4107,6 +4015,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
@@ -4139,11 +4049,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig2_Fig3_pd__plot2_curve3",
-                "name": "0.05 mg\u00b1SD (n=3)",
+                "name": "0.05 mg \u00b1 SD (n=3)",
                 "x": "bodyweight_DUL005__time",
                 "y": "bodyweight_DUL005__mean",
                 "xerr": null,
@@ -4171,6 +4083,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
@@ -4203,11 +4117,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig2_Fig3_pd__plot2_curve5",
-                "name": "0.3 mg\u00b1SD (n=6)",
+                "name": "0.3 mg \u00b1 SD (n=6)",
                 "x": "bodyweight_DUL03__time",
                 "y": "bodyweight_DUL03__mean",
                 "xerr": null,
@@ -4235,6 +4151,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               },
               {
@@ -4267,11 +4185,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 6
               },
               {
                 "sid": "Fig2_Fig3_pd__plot2_curve7",
-                "name": "1 mg\u00b1SD (n=5)",
+                "name": "1 mg \u00b1 SD (n=5)",
                 "x": "bodyweight_DUL1__time",
                 "y": "bodyweight_DUL1__mean",
                 "xerr": null,
@@ -4299,6 +4219,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 7
               },
               {
@@ -4331,11 +4253,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 8
               },
               {
                 "sid": "Fig2_Fig3_pd__plot2_curve9",
-                "name": "3 mg\u00b1SD (n=3)",
+                "name": "3 mg \u00b1 SD (n=3)",
                 "x": "bodyweight_DUL3__time",
                 "y": "bodyweight_DUL3__mean",
                 "xerr": null,
@@ -4363,6 +4287,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 9
               },
               {
@@ -4395,11 +4321,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 10
               },
               {
                 "sid": "Fig2_Fig3_pd__plot2_curve11",
-                "name": "5 mg\u00b1SD (n=9)",
+                "name": "5 mg \u00b1 SD (n=9)",
                 "x": "bodyweight_DUL5__time",
                 "y": "bodyweight_DUL5__mean",
                 "xerr": null,
@@ -4427,6 +4355,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 11
               },
               {
@@ -4459,11 +4389,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 12
               },
               {
                 "sid": "Fig2_Fig3_pd__plot2_curve13",
-                "name": "8 mg\u00b1SD (n=6)",
+                "name": "8 mg \u00b1 SD (n=6)",
                 "x": "bodyweight_DUL8__time",
                 "y": "bodyweight_DUL8__mean",
                 "xerr": null,
@@ -4491,11 +4423,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 13
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 3,
@@ -4541,7 +4477,7 @@
                 "sid": "Fig2_Fig3_pd__plot3_curve0",
                 "name": "placebo",
                 "x": "task_dul_PLAC__time",
-                "y": "task_dul_PLAC__fpg_change",
+                "y": "task_dul_PLAC__HBA1C__fpg_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -4567,11 +4503,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig2_Fig3_pd__plot3_curve1",
-                "name": "placebo\u00b1SD (n=11)",
+                "name": "placebo \u00b1 SD (n=11)",
                 "x": "fpg_change_PLAC__time",
                 "y": "fpg_change_PLAC__mean",
                 "xerr": null,
@@ -4599,13 +4537,49 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig2_Fig3_pd__plot3_curve2",
+                "name": "placebo (week 5) \u00b1 SD (n=11)",
+                "x": "fpg_change_week5_PLAC__time",
+                "y": "fpg_change_week5_PLAC__mean",
+                "xerr": null,
+                "yerr": "fpg_change_week5_PLAC__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#000000ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "DIAMOND",
+                    "fill": "#000000ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#000000ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 2
+              },
+              {
+                "sid": "Fig2_Fig3_pd__plot3_curve3",
                 "name": "0.05 mg",
                 "x": "task_dul_DUL005__time",
-                "y": "task_dul_DUL005__fpg_change",
+                "y": "task_dul_DUL005__HBA1C__fpg_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -4631,11 +4605,13 @@
                     "second_color": null
                   }
                 },
-                "order": 2
+                "band": null,
+                "capsize": null,
+                "order": 3
               },
               {
-                "sid": "Fig2_Fig3_pd__plot3_curve3",
-                "name": "0.05 mg\u00b1SD (n=3)",
+                "sid": "Fig2_Fig3_pd__plot3_curve4",
+                "name": "0.05 mg \u00b1 SD (n=3)",
                 "x": "fpg_change_DUL005__time",
                 "y": "fpg_change_DUL005__mean",
                 "xerr": null,
@@ -4663,13 +4639,49 @@
                     "second_color": null
                   }
                 },
-                "order": 3
+                "band": null,
+                "capsize": null,
+                "order": 4
               },
               {
-                "sid": "Fig2_Fig3_pd__plot3_curve4",
+                "sid": "Fig2_Fig3_pd__plot3_curve5",
+                "name": "0.05 mg (week 5) \u00b1 SD (n=3)",
+                "x": "fpg_change_week5_DUL005__time",
+                "y": "fpg_change_week5_DUL005__mean",
+                "xerr": null,
+                "yerr": "fpg_change_week5_DUL005__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#ff7f0eff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "DIAMOND",
+                    "fill": "#ff7f0eff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#ff7f0eff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 5
+              },
+              {
+                "sid": "Fig2_Fig3_pd__plot3_curve6",
                 "name": "0.3 mg",
                 "x": "task_dul_DUL03__time",
-                "y": "task_dul_DUL03__fpg_change",
+                "y": "task_dul_DUL03__HBA1C__fpg_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -4695,11 +4707,13 @@
                     "second_color": null
                   }
                 },
-                "order": 4
+                "band": null,
+                "capsize": null,
+                "order": 6
               },
               {
-                "sid": "Fig2_Fig3_pd__plot3_curve5",
-                "name": "0.3 mg\u00b1SD (n=6)",
+                "sid": "Fig2_Fig3_pd__plot3_curve7",
+                "name": "0.3 mg \u00b1 SD (n=6)",
                 "x": "fpg_change_DUL03__time",
                 "y": "fpg_change_DUL03__mean",
                 "xerr": null,
@@ -4727,13 +4741,49 @@
                     "second_color": null
                   }
                 },
-                "order": 5
+                "band": null,
+                "capsize": null,
+                "order": 7
               },
               {
-                "sid": "Fig2_Fig3_pd__plot3_curve6",
+                "sid": "Fig2_Fig3_pd__plot3_curve8",
+                "name": "0.3 mg (week 5) \u00b1 SD (n=6)",
+                "x": "fpg_change_week5_DUL03__time",
+                "y": "fpg_change_week5_DUL03__mean",
+                "xerr": null,
+                "yerr": "fpg_change_week5_DUL03__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#d62728ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "DIAMOND",
+                    "fill": "#d62728ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#d62728ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 8
+              },
+              {
+                "sid": "Fig2_Fig3_pd__plot3_curve9",
                 "name": "1 mg",
                 "x": "task_dul_DUL1__time",
-                "y": "task_dul_DUL1__fpg_change",
+                "y": "task_dul_DUL1__HBA1C__fpg_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -4759,11 +4809,13 @@
                     "second_color": null
                   }
                 },
-                "order": 6
+                "band": null,
+                "capsize": null,
+                "order": 9
               },
               {
-                "sid": "Fig2_Fig3_pd__plot3_curve7",
-                "name": "1 mg\u00b1SD (n=5)",
+                "sid": "Fig2_Fig3_pd__plot3_curve10",
+                "name": "1 mg \u00b1 SD (n=5)",
                 "x": "fpg_change_DUL1__time",
                 "y": "fpg_change_DUL1__mean",
                 "xerr": null,
@@ -4791,13 +4843,49 @@
                     "second_color": null
                   }
                 },
-                "order": 7
+                "band": null,
+                "capsize": null,
+                "order": 10
               },
               {
-                "sid": "Fig2_Fig3_pd__plot3_curve8",
+                "sid": "Fig2_Fig3_pd__plot3_curve11",
+                "name": "1 mg (week 5) \u00b1 SD (n=5)",
+                "x": "fpg_change_week5_DUL1__time",
+                "y": "fpg_change_week5_DUL1__mean",
+                "xerr": null,
+                "yerr": "fpg_change_week5_DUL1__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#1f77b4ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "DIAMOND",
+                    "fill": "#1f77b4ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#1f77b4ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 11
+              },
+              {
+                "sid": "Fig2_Fig3_pd__plot3_curve12",
                 "name": "3 mg",
                 "x": "task_dul_DUL3__time",
-                "y": "task_dul_DUL3__fpg_change",
+                "y": "task_dul_DUL3__HBA1C__fpg_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -4823,11 +4911,13 @@
                     "second_color": null
                   }
                 },
-                "order": 8
+                "band": null,
+                "capsize": null,
+                "order": 12
               },
               {
-                "sid": "Fig2_Fig3_pd__plot3_curve9",
-                "name": "3 mg\u00b1SD (n=3)",
+                "sid": "Fig2_Fig3_pd__plot3_curve13",
+                "name": "3 mg \u00b1 SD (n=3)",
                 "x": "fpg_change_DUL3__time",
                 "y": "fpg_change_DUL3__mean",
                 "xerr": null,
@@ -4855,13 +4945,49 @@
                     "second_color": null
                   }
                 },
-                "order": 9
+                "band": null,
+                "capsize": null,
+                "order": 13
               },
               {
-                "sid": "Fig2_Fig3_pd__plot3_curve10",
+                "sid": "Fig2_Fig3_pd__plot3_curve14",
+                "name": "3 mg (week 5) \u00b1 SD (n=3)",
+                "x": "fpg_change_week5_DUL3__time",
+                "y": "fpg_change_week5_DUL3__mean",
+                "xerr": null,
+                "yerr": "fpg_change_week5_DUL3__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#e377c2ff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "DIAMOND",
+                    "fill": "#e377c2ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#e377c2ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 14
+              },
+              {
+                "sid": "Fig2_Fig3_pd__plot3_curve15",
                 "name": "5 mg",
                 "x": "task_dul_DUL5__time",
-                "y": "task_dul_DUL5__fpg_change",
+                "y": "task_dul_DUL5__HBA1C__fpg_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -4887,11 +5013,13 @@
                     "second_color": null
                   }
                 },
-                "order": 10
+                "band": null,
+                "capsize": null,
+                "order": 15
               },
               {
-                "sid": "Fig2_Fig3_pd__plot3_curve11",
-                "name": "5 mg\u00b1SD (n=9)",
+                "sid": "Fig2_Fig3_pd__plot3_curve16",
+                "name": "5 mg \u00b1 SD (n=9)",
                 "x": "fpg_change_DUL5__time",
                 "y": "fpg_change_DUL5__mean",
                 "xerr": null,
@@ -4919,13 +5047,49 @@
                     "second_color": null
                   }
                 },
-                "order": 11
+                "band": null,
+                "capsize": null,
+                "order": 16
               },
               {
-                "sid": "Fig2_Fig3_pd__plot3_curve12",
+                "sid": "Fig2_Fig3_pd__plot3_curve17",
+                "name": "5 mg (week 5) \u00b1 SD (n=9)",
+                "x": "fpg_change_week5_DUL5__time",
+                "y": "fpg_change_week5_DUL5__mean",
+                "xerr": null,
+                "yerr": "fpg_change_week5_DUL5__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#17becfff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "DIAMOND",
+                    "fill": "#17becfff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#17becfff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 17
+              },
+              {
+                "sid": "Fig2_Fig3_pd__plot3_curve18",
                 "name": "8 mg",
                 "x": "task_dul_DUL8__time",
-                "y": "task_dul_DUL8__fpg_change",
+                "y": "task_dul_DUL8__HBA1C__fpg_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -4951,11 +5115,13 @@
                     "second_color": null
                   }
                 },
-                "order": 12
+                "band": null,
+                "capsize": null,
+                "order": 18
               },
               {
-                "sid": "Fig2_Fig3_pd__plot3_curve13",
-                "name": "8 mg\u00b1SD (n=6)",
+                "sid": "Fig2_Fig3_pd__plot3_curve19",
+                "name": "8 mg \u00b1 SD (n=6)",
                 "x": "fpg_change_DUL8__time",
                 "y": "fpg_change_DUL8__mean",
                 "xerr": null,
@@ -4983,11 +5149,49 @@
                     "second_color": null
                   }
                 },
-                "order": 13
+                "band": null,
+                "capsize": null,
+                "order": 19
+              },
+              {
+                "sid": "Fig2_Fig3_pd__plot3_curve20",
+                "name": "8 mg (week 5) \u00b1 SD (n=6)",
+                "x": "fpg_change_week5_DUL8__time",
+                "y": "fpg_change_week5_DUL8__mean",
+                "xerr": null,
+                "yerr": "fpg_change_week5_DUL8__mean_sd",
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "NONE",
+                    "color": "#8c564bff",
+                    "thickness": 1.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "DIAMOND",
+                    "fill": "#8c564bff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#8c564bff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 20
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 1,
@@ -5033,7 +5237,7 @@
                 "sid": "Fig2_Fig3_pd__plot4_curve0",
                 "name": "placebo",
                 "x": "task_dul_PLAC__time",
-                "y": "task_dul_PLAC__hba1c_change",
+                "y": "task_dul_PLAC__HBA1C__hba1c_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -5059,11 +5263,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig2_Fig3_pd__plot4_curve1",
-                "name": "placebo\u00b1SD (n=11)",
+                "name": "placebo \u00b1 SD (n=11)",
                 "x": "hba1c_change_PLAC__time",
                 "y": "hba1c_change_PLAC__mean",
                 "xerr": null,
@@ -5091,13 +5297,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig2_Fig3_pd__plot4_curve2",
                 "name": "0.05 mg",
                 "x": "task_dul_DUL005__time",
-                "y": "task_dul_DUL005__hba1c_change",
+                "y": "task_dul_DUL005__HBA1C__hba1c_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -5123,11 +5331,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig2_Fig3_pd__plot4_curve3",
-                "name": "0.05 mg\u00b1SD (n=3)",
+                "name": "0.05 mg \u00b1 SD (n=3)",
                 "x": "hba1c_change_DUL005__time",
                 "y": "hba1c_change_DUL005__mean",
                 "xerr": null,
@@ -5155,13 +5365,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig2_Fig3_pd__plot4_curve4",
                 "name": "0.3 mg",
                 "x": "task_dul_DUL03__time",
-                "y": "task_dul_DUL03__hba1c_change",
+                "y": "task_dul_DUL03__HBA1C__hba1c_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -5187,11 +5399,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig2_Fig3_pd__plot4_curve5",
-                "name": "0.3 mg\u00b1SD (n=6)",
+                "name": "0.3 mg \u00b1 SD (n=6)",
                 "x": "hba1c_change_DUL03__time",
                 "y": "hba1c_change_DUL03__mean",
                 "xerr": null,
@@ -5219,13 +5433,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               },
               {
                 "sid": "Fig2_Fig3_pd__plot4_curve6",
                 "name": "1 mg",
                 "x": "task_dul_DUL1__time",
-                "y": "task_dul_DUL1__hba1c_change",
+                "y": "task_dul_DUL1__HBA1C__hba1c_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -5251,11 +5467,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 6
               },
               {
                 "sid": "Fig2_Fig3_pd__plot4_curve7",
-                "name": "1 mg\u00b1SD (n=5)",
+                "name": "1 mg \u00b1 SD (n=4)",
                 "x": "hba1c_change_DUL1__time",
                 "y": "hba1c_change_DUL1__mean",
                 "xerr": null,
@@ -5283,13 +5501,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 7
               },
               {
                 "sid": "Fig2_Fig3_pd__plot4_curve8",
                 "name": "3 mg",
                 "x": "task_dul_DUL3__time",
-                "y": "task_dul_DUL3__hba1c_change",
+                "y": "task_dul_DUL3__HBA1C__hba1c_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -5315,11 +5535,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 8
               },
               {
                 "sid": "Fig2_Fig3_pd__plot4_curve9",
-                "name": "3 mg\u00b1SD (n=3)",
+                "name": "3 mg \u00b1 SD (n=2)",
                 "x": "hba1c_change_DUL3__time",
                 "y": "hba1c_change_DUL3__mean",
                 "xerr": null,
@@ -5347,13 +5569,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 9
               },
               {
                 "sid": "Fig2_Fig3_pd__plot4_curve10",
                 "name": "5 mg",
                 "x": "task_dul_DUL5__time",
-                "y": "task_dul_DUL5__hba1c_change",
+                "y": "task_dul_DUL5__HBA1C__hba1c_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -5379,11 +5603,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 10
               },
               {
                 "sid": "Fig2_Fig3_pd__plot4_curve11",
-                "name": "5 mg\u00b1SD (n=9)",
+                "name": "5 mg \u00b1 SD (n=8)",
                 "x": "hba1c_change_DUL5__time",
                 "y": "hba1c_change_DUL5__mean",
                 "xerr": null,
@@ -5411,13 +5637,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 11
               },
               {
                 "sid": "Fig2_Fig3_pd__plot4_curve12",
                 "name": "8 mg",
                 "x": "task_dul_DUL8__time",
-                "y": "task_dul_DUL8__hba1c_change",
+                "y": "task_dul_DUL8__HBA1C__hba1c_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -5443,11 +5671,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 12
               },
               {
                 "sid": "Fig2_Fig3_pd__plot4_curve13",
-                "name": "8 mg\u00b1SD (n=6)",
+                "name": "8 mg \u00b1 SD (n=5)",
                 "x": "hba1c_change_DUL8__time",
                 "y": "hba1c_change_DUL8__mean",
                 "xerr": null,
@@ -5475,11 +5705,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 13
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 2,
@@ -5525,7 +5759,7 @@
                 "sid": "Fig2_Fig3_pd__plot5_curve0",
                 "name": "placebo",
                 "x": "task_dul_PLAC__time",
-                "y": "task_dul_PLAC__BW_change",
+                "y": "task_dul_PLAC__BODYWEIGHT__BW_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -5551,11 +5785,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig2_Fig3_pd__plot5_curve1",
-                "name": "placebo\u00b1SD (n=11)",
+                "name": "placebo \u00b1 SD (n=11)",
                 "x": "bodyweight_change_PLAC__time",
                 "y": "bodyweight_change_PLAC__mean",
                 "xerr": null,
@@ -5583,13 +5819,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig2_Fig3_pd__plot5_curve2",
                 "name": "0.05 mg",
                 "x": "task_dul_DUL005__time",
-                "y": "task_dul_DUL005__BW_change",
+                "y": "task_dul_DUL005__BODYWEIGHT__BW_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -5615,11 +5853,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig2_Fig3_pd__plot5_curve3",
-                "name": "0.05 mg\u00b1SD (n=3)",
+                "name": "0.05 mg \u00b1 SD (n=3)",
                 "x": "bodyweight_change_DUL005__time",
                 "y": "bodyweight_change_DUL005__mean",
                 "xerr": null,
@@ -5647,13 +5887,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig2_Fig3_pd__plot5_curve4",
                 "name": "0.3 mg",
                 "x": "task_dul_DUL03__time",
-                "y": "task_dul_DUL03__BW_change",
+                "y": "task_dul_DUL03__BODYWEIGHT__BW_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -5679,11 +5921,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig2_Fig3_pd__plot5_curve5",
-                "name": "0.3 mg\u00b1SD (n=6)",
+                "name": "0.3 mg \u00b1 SD (n=6)",
                 "x": "bodyweight_change_DUL03__time",
                 "y": "bodyweight_change_DUL03__mean",
                 "xerr": null,
@@ -5711,13 +5955,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               },
               {
                 "sid": "Fig2_Fig3_pd__plot5_curve6",
                 "name": "1 mg",
                 "x": "task_dul_DUL1__time",
-                "y": "task_dul_DUL1__BW_change",
+                "y": "task_dul_DUL1__BODYWEIGHT__BW_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -5743,11 +5989,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 6
               },
               {
                 "sid": "Fig2_Fig3_pd__plot5_curve7",
-                "name": "1 mg\u00b1SD (n=5)",
+                "name": "1 mg \u00b1 SD (n=5)",
                 "x": "bodyweight_change_DUL1__time",
                 "y": "bodyweight_change_DUL1__mean",
                 "xerr": null,
@@ -5775,13 +6023,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 7
               },
               {
                 "sid": "Fig2_Fig3_pd__plot5_curve8",
                 "name": "3 mg",
                 "x": "task_dul_DUL3__time",
-                "y": "task_dul_DUL3__BW_change",
+                "y": "task_dul_DUL3__BODYWEIGHT__BW_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -5807,11 +6057,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 8
               },
               {
                 "sid": "Fig2_Fig3_pd__plot5_curve9",
-                "name": "3 mg\u00b1SD (n=3)",
+                "name": "3 mg \u00b1 SD (n=3)",
                 "x": "bodyweight_change_DUL3__time",
                 "y": "bodyweight_change_DUL3__mean",
                 "xerr": null,
@@ -5839,13 +6091,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 9
               },
               {
                 "sid": "Fig2_Fig3_pd__plot5_curve10",
                 "name": "5 mg",
                 "x": "task_dul_DUL5__time",
-                "y": "task_dul_DUL5__BW_change",
+                "y": "task_dul_DUL5__BODYWEIGHT__BW_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -5871,11 +6125,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 10
               },
               {
                 "sid": "Fig2_Fig3_pd__plot5_curve11",
-                "name": "5 mg\u00b1SD (n=9)",
+                "name": "5 mg \u00b1 SD (n=9)",
                 "x": "bodyweight_change_DUL5__time",
                 "y": "bodyweight_change_DUL5__mean",
                 "xerr": null,
@@ -5903,13 +6159,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 11
               },
               {
                 "sid": "Fig2_Fig3_pd__plot5_curve12",
                 "name": "8 mg",
                 "x": "task_dul_DUL8__time",
-                "y": "task_dul_DUL8__BW_change",
+                "y": "task_dul_DUL8__BODYWEIGHT__BW_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -5935,11 +6193,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 12
               },
               {
                 "sid": "Fig2_Fig3_pd__plot5_curve13",
-                "name": "8 mg\u00b1SD (n=6)",
+                "name": "8 mg \u00b1 SD (n=6)",
                 "x": "bodyweight_change_DUL8__time",
                 "y": "bodyweight_change_DUL8__mean",
                 "xerr": null,
@@ -5967,18 +6227,23 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 13
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 3,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     }
   }
 }

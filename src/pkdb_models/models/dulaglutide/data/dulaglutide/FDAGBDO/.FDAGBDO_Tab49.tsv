@@ -1,17 +1,17 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	mean	median	cv	se	min	max	sd	ci	unit	comments
-FDAGBDO	control	11.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	16084.0	NA	NA	NA	NA	NA	3366.02132978623	3339.0	ng/ml*hr	geometric mean
-FDAGBDO	mildH	6.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	12446.0	NA	NA	NA	NA	NA	2611.79635795848	3508.0	ng/ml*hr	geometric mean
-FDAGBDO	modH	5.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	10763.0	NA	NA	NA	NA	NA	2281.60492415404	3357.0	ng/ml*hr	geometric mean
-FDAGBDO	sevH	3.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	12722.0	NA	NA	NA	NA	NA	2664.93653128075	5062.0	ng/ml*hr	geometric mean
-FDAGBDO	control	11.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	82.5	NA	NA	NA	NA	NA	18.7505231308846	18.6	ng/ml	geometric mean
-FDAGBDO	mildH	6.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	65.2	NA	NA	NA	NA	NA	14.8905151536971	20.0	ng/ml	geometric mean
-FDAGBDO	modH	5.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	57.9	NA	NA	NA	NA	NA	12.0299097877648	17.7	ng/ml	geometric mean
-FDAGBDO	sevH	3.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	62.8	NA	NA	NA	NA	NA	14.3196905671348	27.2	ng/ml	geometric mean
-FDAGBDO	control	11.0	DUL15	clearance	dulaglutide	plasma	NR	NA	NA	0.0933	NA	NA	NA	NA	NA	0.0190529509233183	0.0189	l/hr	geometric mean
-FDAGBDO	mildH	6.0	DUL15	clearance	dulaglutide	plasma	NR	NA	NA	0.121	NA	NA	NA	NA	NA	0.0253138757612851	0.034	l/hr	geometric mean
-FDAGBDO	modH	6.0	DUL15	clearance	dulaglutide	plasma	NR	NA	NA	0.139	NA	NA	NA	NA	NA	0.0327591333381337	0.044	l/hr	geometric mean
-FDAGBDO	sevH	3.0	DUL15	clearance	dulaglutide	plasma	NR	NA	NA	0.118	NA	NA	NA	NA	NA	0.0248488748076751	0.0472	l/hr	geometric mean
-FDAGBDO	control	11.0	DUL15	vd	dulaglutide	plasma	NR	NA	NA	14.1	NA	NA	NA	NA	NA	3.02427792433623	3.0	l	geometric mean
-FDAGBDO	mildH	6.0	DUL15	vd	dulaglutide	plasma	NR	NA	NA	17.3	NA	NA	NA	NA	NA	3.72262878842428	5.0	l	geometric mean
-FDAGBDO	modH	5.0	DUL15	vd	dulaglutide	plasma	NR	NA	NA	18.1	NA	NA	NA	NA	NA	3.94200433723367	5.8	l	geometric mean
-FDAGBDO	sevH	3.0	DUL15	vd	dulaglutide	plasma	NR	NA	NA	16.7	NA	NA	NA	NA	NA	3.5799226417837	6.8	l	geometric mean
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+FDAGBDO	control	NA	11	DUL15	auc_inf	geometric mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_control_Tab49	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	16084.0	NA	NA	ng/ml*hr	Table 49: geometric LS mean at the arithmetic mean weight (90% CI 14501, 17840); model log(PK) = group + weight + random error
+FDAGBDO	control	NA	11	DUL15	clearance	geometric mean	NA	dulaglutide	plasma	NR	clearance_dulaglutide_plasma_DUL15_control_Tab49	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.0933	NA	NA	l/hr	Table 49: geometric LS mean at the arithmetic mean weight (90% CI 0.0841, 0.103); model log(PK) = group + weight + random error
+FDAGBDO	control	NA	11	DUL15	cmax	geometric mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_control_Tab49	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	82.5	NA	NA	ng/ml	Table 49: geometric LS mean at the arithmetic mean weight (90% CI 73.7, 92.3); model log(PK) = group + weight + random error
+FDAGBDO	control	NA	11	DUL15	vd	geometric mean	NA	dulaglutide	plasma	NR	vd_dulaglutide_plasma_DUL15_control_Tab49	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	14.1	NA	NA	l	Table 49: geometric LS mean at the arithmetic mean weight (90% CI 12.7, 15.7); model log(PK) = group + weight + random error
+FDAGBDO	mildH	NA	6	DUL15	auc_inf	geometric mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_mildH_Tab49	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	12446.0	NA	NA	ng/ml*hr	Table 49: geometric LS mean at the arithmetic mean weight (90% CI 10815, 14323); model log(PK) = group + weight + random error
+FDAGBDO	mildH	NA	6	DUL15	clearance	geometric mean	NA	dulaglutide	plasma	NR	clearance_dulaglutide_plasma_DUL15_mildH_Tab49	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.121	NA	NA	l/hr	Table 49: geometric LS mean at the arithmetic mean weight (90% CI 0.105, 0.139); model log(PK) = group + weight + random error
+FDAGBDO	mildH	NA	6	DUL15	cmax	geometric mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_mildH_Tab49	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	65.2	NA	NA	ng/ml	Table 49: geometric LS mean at the arithmetic mean weight (90% CI 56.0, 76.0); model log(PK) = group + weight + random error
+FDAGBDO	mildH	NA	6	DUL15	vd	geometric mean	NA	dulaglutide	plasma	NR	vd_dulaglutide_plasma_DUL15_mildH_Tab49	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	17.3	NA	NA	l	Table 49: geometric LS mean at the arithmetic mean weight (90% CI 15.0, 20.0); model log(PK) = group + weight + random error
+FDAGBDO	modH	NA	5	DUL15	auc_inf	geometric mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_modH_Tab49	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	10763.0	NA	NA	ng/ml*hr	Table 49: geometric LS mean at the arithmetic mean weight (90% CI 9215, 12572); model log(PK) = group + weight + random error
+FDAGBDO	modH	NA	5	DUL15	clearance	geometric mean	NA	dulaglutide	plasma	NR	clearance_dulaglutide_plasma_DUL15_modH_Tab49	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.139	NA	NA	l/hr	Table 49: geometric LS mean at the arithmetic mean weight (90% CI 0.119, 0.163); model log(PK) = group + weight + random error
+FDAGBDO	modH	NA	6	DUL15	cmax	geometric mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_modH_Tab49	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	57.9	NA	NA	ng/ml	Table 49: geometric LS mean at the arithmetic mean weight (90% CI 49.8, 67.5); model log(PK) = group + weight + random error
+FDAGBDO	modH	NA	5	DUL15	vd	geometric mean	NA	dulaglutide	plasma	NR	vd_dulaglutide_plasma_DUL15_modH_Tab49	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	18.1	NA	NA	l	Table 49: geometric LS mean at the arithmetic mean weight (90% CI 15.4, 21.2); model log(PK) = group + weight + random error
+FDAGBDO	sevH	NA	3	DUL15	auc_inf	geometric mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_sevH_Tab49	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	12722.0	NA	NA	ng/ml*hr	Table 49: geometric LS mean at the arithmetic mean weight (90% CI 10441, 15503); model log(PK) = group + weight + random error
+FDAGBDO	sevH	NA	3	DUL15	clearance	geometric mean	NA	dulaglutide	plasma	NR	clearance_dulaglutide_plasma_DUL15_sevH_Tab49	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.118	NA	NA	l/hr	Table 49: geometric LS mean at the arithmetic mean weight (90% CI 0.0968, 0.144); model log(PK) = group + weight + random error
+FDAGBDO	sevH	NA	3	DUL15	cmax	geometric mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_sevH_Tab49	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	62.8	NA	NA	ng/ml	Table 49: geometric LS mean at the arithmetic mean weight (90% CI 50.6, 77.8); model log(PK) = group + weight + random error
+FDAGBDO	sevH	NA	3	DUL15	vd	geometric mean	NA	dulaglutide	plasma	NR	vd_dulaglutide_plasma_DUL15_sevH_Tab49	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	16.7	NA	NA	l	Table 49: geometric LS mean at the arithmetic mean weight (90% CI 13.7, 20.5); model log(PK) = group + weight + random error

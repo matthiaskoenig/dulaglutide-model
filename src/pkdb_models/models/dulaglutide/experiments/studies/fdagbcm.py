@@ -121,7 +121,7 @@ class FDAGBCM(DulaglutideSimulationExperiment):
                     self,
                     task=f"task_dul_{group}",
                     xid="time",
-                    yid="[Cvep_dul]",
+                    yid="Carm_dul",
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.PLASMA,
@@ -154,7 +154,7 @@ class FDAGBCM(DulaglutideSimulationExperiment):
             plots[0].add_data(
                 task=f"task_dul_{group}",
                 xid="time",
-                yid="[Cvep_dul]",
+                yid="Carm_dul",
                 label=group,
                 color=self.colors[group],
             )

@@ -1,11 +1,11 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	mean_se	ci	cv	comments	mean_unit	median_unit	count_unit
-Blonde2015	GLAR	296.0	GLAR	weight (change)			NR	bodyweight_change_GLAR	0.0	week	0.0									kg	kg	dimensionless
-Blonde2015	GLAR	296.0	GLAR	weight (change)			NR	bodyweight_change_GLAR	2.0	week	0.316666349229367				1.75557653727508		0.399999989100866			kg	kg	dimensionless
-Blonde2015	GLAR	296.0	GLAR	weight (change)			NR	bodyweight_change_GLAR	4.0	week	0.708333513850252				1.97502360443446		0.449999987738474			kg	kg	dimensionless
-Blonde2015	GLAR	296.0	GLAR	weight (change)			NR	bodyweight_change_GLAR	6.0	week	1.27499991076333				2.41391773875319		0.54999998501368			kg	kg	dimensionless
-Blonde2015	GLAR	296.0	GLAR	weight (change)			NR	bodyweight_change_GLAR	8.0	week	1.633333488646				2.77966061835452		0.63333280745008			kg	kg	dimensionless
-Blonde2015	GLAR	296.0	GLAR	weight (change)			NR	bodyweight_change_GLAR	13.0	week	2.03333347774686				3.36485391361175		0.76666639146352			kg	kg	dimensionless
-Blonde2015	GLAR	296.0	GLAR	weight (change)			NR	bodyweight_change_GLAR	19.0	week	2.39166667415982				3.80374804793045		0.866666388738721			kg	kg	dimensionless
-Blonde2015	GLAR	296.0	GLAR	weight (change)			NR	bodyweight_change_GLAR	26.0	week	2.79999986921038				4.24264553074578		0.966667148953381			kg	kg	dimensionless
-Blonde2015	GLAR	296.0	GLAR	weight (change)			NR	bodyweight_change_GLAR	39.0	week	3.55833343619391				4.75468422278901		1.08333279518856			kg	kg	dimensionless
-Blonde2015	GLAR	296.0	GLAR	weight (change)			NR	bodyweight_change_GLAR	52.0	week	3.64166664010002				5.33987751804624		1.216666379202			kg	kg	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Blonde2015	GLAR		296	dimensionless	GLAR	weight (change)	sample mean				NR	bodyweight_change_GLAR	0.0	week		kg	0.0			kg		kg					kg		dimensionless		
+Blonde2015	GLAR		296	dimensionless	GLAR	weight (change)	sample mean				NR	bodyweight_change_GLAR	2.0	week		kg	0.316666349229367	1.75557653727508	0.10204081354613935	kg		kg	5.5439314646075175				kg		dimensionless		
+Blonde2015	GLAR		296	dimensionless	GLAR	weight (change)	sample mean				NR	bodyweight_change_GLAR	4.0	week		kg	0.708333513850252	1.97502360443446	0.11479591523940647	kg		kg	2.7882679074422527				kg		dimensionless		
+Blonde2015	GLAR		296	dimensionless	GLAR	weight (change)	sample mean				NR	bodyweight_change_GLAR	6.0	week		kg	1.27499991076333	2.41391773875319	0.14030611862593897	kg		kg	1.8932689472174165				kg		dimensionless		
+Blonde2015	GLAR		296	dimensionless	GLAR	weight (change)	sample mean				NR	bodyweight_change_GLAR	8.0	week		kg	1.633333488646	2.77966061835452	0.16156449169644876	kg		kg	1.7018328698193788				kg		dimensionless		
+Blonde2015	GLAR		296	dimensionless	GLAR	weight (change)	sample mean				NR	bodyweight_change_GLAR	13.0	week		kg	2.03333347774686	3.36485391361175	0.1955781610876326	kg		kg	1.6548460694899636				kg		dimensionless		
+Blonde2015	GLAR		296	dimensionless	GLAR	weight (change)	sample mean				NR	bodyweight_change_GLAR	19.0	week		kg	2.39166667415982	3.80374804793045	0.22108836447416336	kg		kg	1.590417297287753				kg		dimensionless		
+Blonde2015	GLAR		296	dimensionless	GLAR	weight (change)	sample mean				NR	bodyweight_change_GLAR	26.0	week		kg	2.79999986921038	4.24264553074578	0.24659876248810744	kg		kg	1.5152306174722203				kg		dimensionless		
+Blonde2015	GLAR		296	dimensionless	GLAR	weight (change)	sample mean				NR	bodyweight_change_GLAR	39.0	week		kg	3.55833343619391	4.75468422278901	0.27636040693585695	kg		kg	1.336210984172059				kg		dimensionless		
+Blonde2015	GLAR		296	dimensionless	GLAR	weight (change)	sample mean				NR	bodyweight_change_GLAR	52.0	week		kg	3.64166664010002	5.33987751804624	0.31037407632704084	kg		kg	1.4663279332727661				kg		dimensionless		

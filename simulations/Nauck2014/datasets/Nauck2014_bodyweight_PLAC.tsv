@@ -1,7 +1,7 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Nauck2014	PLAC	177.0	PLAC	weight (change)			NR	bodyweight_change_PLAC	0.0	week	87.0								kg	kg	dimensionless
-Nauck2014	PLAC	177.0	PLAC	weight (change)			NR	bodyweight_change_PLAC	2.0	week	86.63982437960793				1.28561092427684	0.096632434478973			kg	kg	dimensionless
-Nauck2014	PLAC	177.0	PLAC	weight (change)			NR	bodyweight_change_PLAC	4.0	week	86.32796487592158				1.63623232862771	0.122986753070284			kg	kg	dimensionless
-Nauck2014	PLAC	177.0	PLAC	weight (change)			NR	bodyweight_change_PLAC	8.0	week	85.94582725634758				2.04529241705634	0.15373359213847			kg	kg	dimensionless
-Nauck2014	PLAC	177.0	PLAC	weight (change)			NR	bodyweight_change_PLAC	12.0	week	85.77452418550406				2.45434983045604	0.18448023013917			kg	kg	dimensionless
-Nauck2014	PLAC	177.0	PLAC	weight (change)			NR	bodyweight_change_PLAC	26.0	week	85.41874088452138				3.50621404350863	0.2635431859131			kg	kg	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Nauck2014	PLAC		177	dimensionless	PLAC	weight (change)	sample mean				NR	bodyweight_change_PLAC	0.0	week		kg	87.0			kg		kg					kg		dimensionless		
+Nauck2014	PLAC		177	dimensionless	PLAC	weight (change)	sample mean				NR	bodyweight_change_PLAC	2.0	week		kg	86.63982437960793	1.2856109242768368	0.096632434478973	kg		kg	3.5694001800492687				kg		dimensionless		
+Nauck2014	PLAC		177	dimensionless	PLAC	weight (change)	sample mean				NR	bodyweight_change_PLAC	4.0	week		kg	86.32796487592158	1.6362323286277132	0.122986753070284	kg		kg	2.4347422776027297				kg		dimensionless		
+Nauck2014	PLAC		177	dimensionless	PLAC	weight (change)	sample mean				NR	bodyweight_change_PLAC	8.0	week		kg	85.94582725634758	2.0452924170563356	0.15373359213847	kg		kg	1.9401871556363492				kg		dimensionless		
+Nauck2014	PLAC		177	dimensionless	PLAC	weight (change)	sample mean				NR	bodyweight_change_PLAC	12.0	week		kg	85.77452418550406	2.4543498304560414	0.18448023013917	kg		kg	2.0027729649365456				kg		dimensionless		
+Nauck2014	PLAC		177	dimensionless	PLAC	weight (change)	sample mean				NR	bodyweight_change_PLAC	26.0	week		kg	85.41874088452138	3.5062140435086304	0.2635431859131	kg		kg	2.217355782608317				kg		dimensionless		

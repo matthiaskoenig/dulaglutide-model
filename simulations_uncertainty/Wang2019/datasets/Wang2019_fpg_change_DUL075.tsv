@@ -1,4 +1,4 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Wang2019	DUL075	252.0	DUL075	concentration change absolute	glucose	plasma	NR	fpg_change_DUL075	0.0	week	0.0									mmol/l	mmol/l	dimensionless
-Wang2019	DUL075	252.0	DUL075	concentration change absolute	glucose	plasma	NR	fpg_change_DUL075	26.0	week	-1.71				2.56302760918054		0.16145556326867			mmol/l	mmol/l	dimensionless
-Wang2019	DUL075	252.0	DUL075	concentration change absolute	glucose	plasma	NR	fpg_change_DUL075	52.0	week	-1.53				2.62964464748251		0.16565204223121			mmol/l	mmol/l	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Wang2019	DUL075		252	dimensionless	DUL075	concentration change absolute	sample mean		glucose	serum	NR	fpg_change_DUL075	0.0	week		mmol/l	0.0			mmol/l		mmol/l					mmol/l		dimensionless		
+Wang2019	DUL075		252	dimensionless	DUL075	concentration change absolute	sample mean		glucose	serum	NR	fpg_change_DUL075	26.0	week		mmol/l	-1.71	2.555795766488395	0.161	mmol/l		mmol/l	1.4946174073031548				mmol/l		dimensionless		LS mean (SE) printed in the text (3.1 Efficacy): -1.71 (0.161) mmol/l
+Wang2019	DUL075		252	dimensionless	DUL075	concentration change absolute	sample mean		glucose	serum	NR	fpg_change_DUL075	52.0	week		mmol/l	-1.53	2.629644647482505	0.16565204223121	mmol/l		mmol/l	1.7187219918186305				mmol/l		dimensionless		

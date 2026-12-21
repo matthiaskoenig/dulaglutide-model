@@ -1,6 +1,6 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Wysham2014	EXEN	276.0	EXEN	hba1c		plasma	NR	hba1c_EXEN	0.0	week	8.1				1.3					percent	percent	dimensionless
-Wysham2014	EXEN	276.0	EXEN	hba1c		plasma	NR	hba1c_EXEN	13.0	week	6.98408299725388				0.885274384784649	0.0532872560136397				percent	percent	dimensionless
-Wysham2014	EXEN	276.0	EXEN	hba1c		plasma	NR	hba1c_EXEN	26.0	week	6.99169548314098				0.822039121769363	0.0494809404720407				percent	percent	dimensionless
-Wysham2014	EXEN	276.0	EXEN	hba1c		plasma	NR	hba1c_EXEN	39.0	week	7.11349482174638				1.13820820031002	0.06851208259177				percent	percent	dimensionless
-Wysham2014	EXEN	276.0	EXEN	hba1c		plasma	NR	hba1c_EXEN	52.0	week	7.18200690433815				1.201443463325	0.0723183981333504				percent	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Wysham2014	EXEN		276	dimensionless	EXEN	hba1c	sample mean			plasma	NR	hba1c_EXEN	0.0	week		percent	8.1	1.3	0.07825080450574998	percent		percent	0.16049382716049385				percent		dimensionless		
+Wysham2014	EXEN		276	dimensionless	EXEN	hba1c	sample mean			plasma	NR	hba1c_EXEN	13.0	week		percent	6.98408299725388	0.885274384784649	0.05328725601363973	percent		percent	0.1267559943277788				percent		dimensionless		SE 0.0533
+Wysham2014	EXEN		276	dimensionless	EXEN	hba1c	sample mean			plasma	NR	hba1c_EXEN	26.0	week		percent	6.99169548314098	0.822039121769363	0.04948094047204064	percent		percent	0.11757364486933669				percent		dimensionless		SE 0.0495
+Wysham2014	EXEN		276	dimensionless	EXEN	hba1c	sample mean			plasma	NR	hba1c_EXEN	39.0	week		percent	7.11349482174638	1.13820820031002	0.06851208259176991	percent		percent	0.1600068923689168				percent		dimensionless		SE 0.0685
+Wysham2014	EXEN		276	dimensionless	EXEN	hba1c	sample mean			plasma	NR	hba1c_EXEN	52.0	week		percent	7.18200690433815	1.201443463325	0.07231839813335059	percent		percent	0.16728520026892368				percent		dimensionless		SE 0.0723

@@ -1,0 +1,21 @@
+{
+  "study": "Gao2024",
+  "collected": "2025-06-16",
+  "dating": "git",
+  "dating_commit": "90bec6911665f646f2de511bbee74b74e2a252ea",
+  "updated": "2026-10-25",
+  "released": "2025-08-06",
+  "pkdb_id": "PKDB01014",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Gao2024_Fig2.tsv": "e8b891ab7d77d51a7cb84d48555c51bcb1dced22302dbc72d9005b6a6484e1af",
+    ".Gao2024_Tab2.tsv": "b8fa0dd99170dacfb164794e5923bf4a13549ba565b3fb6a71936b3bd89c4863",
+    ".Gao2024_Tab3.tsv": "6f67f7ad3fe3bb7853cb382fbd0f41b707f1342c7e35d9193c3710c40a5b9b7f",
+    ".Gao2024_TabGroups.tsv": "863c6cd556569fc3ca288c6a9f81a6e22b18e71cf1724380891de3557c6916e8",
+    ".Gao2024_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Gao2024_TabInterventions.tsv": "309041607721f8c3dbf714283700d916f9e674bd553e927da162f2c5c805585d"
+  },
+  "versions": {}
+}

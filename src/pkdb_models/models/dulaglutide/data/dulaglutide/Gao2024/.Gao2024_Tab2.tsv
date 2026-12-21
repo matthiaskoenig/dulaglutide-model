@@ -1,5 +1,5 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	mean	se	min	max	sd	ci	unit	comments
-Gao2024	all	33.0	DUL075	auc_inf	dulaglutide	plasma	ELISA	400.0	hr	6475.0	NA	NA	NA	1951.40523214921	1117.6	ng/ml*hr	mean is geometric mean
-Gao2024	all	33.0	DUL075	cmax	dulaglutide	plasma	ELISA	NA	NA	48.9	NA	NA	NA	13.6193278550142	7.8	ng/ml	mean is geometric mean
-Gao2024	all	35.0	HEC14028	auc_inf	HEC14028	plasma	ELISA	400.0	hr	6898.7	NA	NA	NA	2051.74681839412	1141.0	ng/ml*hr	mean is geometric mean
-Gao2024	all	35.0	HEC14028	cmax	HEC14028	plasma	ELISA	NA	NA	54.8	NA	NA	NA	15.1048845525948	8.4	ng/ml	mean is geometric mean
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Gao2024	DUL075	NA	32	DUL075,FAST	auc_inf	geometric mean	NA	dulaglutide	serum	ELISA	auc_inf_dulaglutide_serum_DUL075_FAST_DUL075_Tab2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	6475.0	NA	NA	ng/ml*hr	geometric least-squares mean, 90% CI 5940.3-7057.9
+Gao2024	DUL075	NA	33	DUL075,FAST	cmax	geometric mean	NA	dulaglutide	serum	ELISA	cmax_dulaglutide_serum_DUL075_FAST_DUL075_Tab2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	48.9	NA	NA	ng/ml	geometric least-squares mean, 90% CI 45.2-53.0
+Gao2024	HEC14028	NA	35	FAST,HEC14028	auc_inf	geometric mean	NA	HEC14028	serum	ELISA	auc_inf_HEC14028_serum_FAST_HEC14028_HEC14028_Tab2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	6898.7	NA	NA	ng/ml*hr	geometric least-squares mean, 90% CI 6351.7-7492.7
+Gao2024	HEC14028	NA	35	FAST,HEC14028	cmax	geometric mean	NA	HEC14028	serum	ELISA	cmax_HEC14028_serum_FAST_HEC14028_HEC14028_Tab2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	54.8	NA	NA	ng/ml	geometric least-squares mean, 90% CI 50.8-59.2

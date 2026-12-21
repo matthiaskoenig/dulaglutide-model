@@ -1,9 +1,9 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Nauck2014	DUL075	302.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	0.0	week	86.0								kg	kg	dimensionless
-Nauck2014	DUL075	302.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	2.0	week	85.48169846806006				1.67929616455889	0.096632635546467			kg	kg	dimensionless
-Nauck2014	DUL075	302.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	4.0	week	84.89311861916497				1.83195691102386	0.10541727436524			kg	kg	dimensionless
-Nauck2014	DUL075	302.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	8.0	week	84.30014645086048				2.1372818981343	0.12298675307028			kg	kg	dimensionless
-Nauck2014	DUL075	302.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	12.0	week	83.86969251351324				2.44260688524491	0.14055623177533			kg	kg	dimensionless
-Nauck2014	DUL075	302.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	26.0	week	83.3250364619145				3.35858534075667	0.19326486895794			kg	kg	dimensionless
-Nauck2014	DUL075	302.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	39.0	week	83.09224011506959				4.12190304980368	0.23718886732179			kg	kg	dimensionless
-Nauck2014	DUL075	302.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	52.0	week	83.30746718427696				4.35089766368175	0.25036602661745			kg	kg	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Nauck2014	DUL075		302	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	0.0	week		kg	86.0			kg		kg					kg		dimensionless		
+Nauck2014	DUL075		302	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	2.0	week		kg	85.48169846806006	1.6792961645588929	0.096632635546467	kg		kg	3.2399984585681048				kg		dimensionless		
+Nauck2014	DUL075		302	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	4.0	week		kg	84.89311861916497	1.8319569110238587	0.10541727436524	kg		kg	1.6550616378078675				kg		dimensionless		
+Nauck2014	DUL075		302	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	8.0	week		kg	84.30014645086048	2.137281898134298	0.12298675307028	kg		kg	1.2573329621344191				kg		dimensionless		
+Nauck2014	DUL075		302	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	12.0	week		kg	83.86969251351324	2.442606885244911	0.14055623177533	kg		kg	1.1465982731315456				kg		dimensionless		
+Nauck2014	DUL075		302	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	26.0	week		kg	83.3250364619145	3.358585340756667	0.19326486895794	kg		kg	1.2555630358836376				kg		dimensionless		
+Nauck2014	DUL075		302	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	39.0	week		kg	83.09224011506959	4.121903049803683	0.23718886732179	kg		kg	1.4175527598291804				kg		dimensionless		
+Nauck2014	DUL075		302	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	52.0	week		kg	83.30746718427696	4.350897663681751	0.25036602661745	kg		kg	1.6159125854565979				kg		dimensionless		

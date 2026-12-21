@@ -1,0 +1,29 @@
+{
+  "sets": [
+    {
+      "sid": "PD_20261220_120731__b302b_0",
+      "values": {
+        "HBA1C__Emax_glp1_fpg": 0.622034100410192,
+        "HBA1C__EC50_glp1_fpg": 3.6583428801685805e-07,
+        "HBA1C__k_fpg": 0.0002666259864461704,
+        "HBA1C__f_trial_fpg": 0.042743766664103185,
+        "HBA1C__k_hb_deg": 2.2640640040096345e-05,
+        "BODYWEIGHT__Emax_SAT_glp1": 0.3553227203621235,
+        "BODYWEIGHT__EC50_SAT_glp1": 1.207270089847456e-06,
+        "BODYWEIGHT__k_SAT_glp1": 1.6549951824406602e-05
+      },
+      "units": {
+        "HBA1C__Emax_glp1_fpg": "dimensionless",
+        "HBA1C__EC50_glp1_fpg": "mmol/l",
+        "HBA1C__k_fpg": "l/min",
+        "HBA1C__f_trial_fpg": "dimensionless",
+        "HBA1C__k_hb_deg": "mmol/min",
+        "BODYWEIGHT__Emax_SAT_glp1": "dimensionless",
+        "BODYWEIGHT__EC50_SAT_glp1": "mmol/l",
+        "BODYWEIGHT__k_SAT_glp1": "1/min"
+      },
+      "cost": 35.40996532204343,
+      "provenance": "optimization 'PD_20261220_120731__b302b', run '12'"
+    }
+  ]
+}

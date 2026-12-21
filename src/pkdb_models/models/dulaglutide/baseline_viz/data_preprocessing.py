@@ -48,7 +48,7 @@ def normalize_fpg_to_mmol(fig_df: pd.DataFrame) -> pd.DataFrame:
     """Convert FPG rows with unit mg/dl to mmol/l in fig data."""
     if fig_df.empty or "unit" not in fig_df.columns:
         return fig_df
-    mask = fig_df["label"].str.startswith("fpg", na=False) & (
+    mask = fig_df["label"].str.startswith("HBA1C__fpg", na=False) & (
         fig_df["unit"].str.lower() == "mg/dl"
     )
     if not mask.any():
@@ -236,7 +236,9 @@ def build_dataset() -> pd.DataFrame:
                 fpg_init_sd = (
                     _mg_dl_to_mM(fpg_init_sd) if pd.notna(fpg_init_sd) else fpg_init_sd
                 )
-            hba1c_init, hba1c_init_sd, _ = tab_lookup(TabGroups, subgroup, "hba1c")
+            hba1c_init, hba1c_init_sd, _ = tab_lookup(
+                TabGroups, subgroup, "HBA1C__hba1c"
+            )
             bw_init, bw_init_sd, _ = tab_lookup(TabGroups, subgroup, "weight")
 
             newrow[6], newrow[7] = fpg_init, fpg_init_sd

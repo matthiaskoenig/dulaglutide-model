@@ -1,0 +1,20 @@
+{
+  "study": "Weinstock2015",
+  "collected": "2026-01-30",
+  "dating": "git",
+  "dating_commit": "ce1d3c8bfcfae24ae3f3b734b0f49b38bb8dbe1a",
+  "updated": "2026-10-25",
+  "released": "2026-01-30",
+  "pkdb_id": "PKDB01131",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Weinstock2015_Fig2.tsv": "181c8dffb4324617cf179b9c1802b603e71d7210c307d2f3ce4df0537ade6641",
+    ".Weinstock2015_Fig2A.tsv": "4444ea87eb2f3379924743e23a8fa64e7090dcea6c83bba6dbb95df834b0948c",
+    ".Weinstock2015_TabGroups.tsv": "ca83e303c783cfc24a7673bea17b673db25b64c92957d7ef5553bcd29033b446",
+    ".Weinstock2015_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Weinstock2015_TabInterventions.tsv": "2d82eabbc7303788fa5d321d0625c09dea70003d1c2b74966db98e32c8c69b02"
+  },
+  "versions": {}
+}

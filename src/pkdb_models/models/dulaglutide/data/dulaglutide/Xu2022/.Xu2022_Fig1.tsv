@@ -1,61 +1,61 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	sd	se	cv	unit	comments
-Xu2022	B05	11.0	DUL05M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL05M	0.0	hr	0.0	NA	NA	NA	0.0	NA	NA	ng/ml	NA
-Xu2022	B05	11.0	DUL05M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL05M	12.0	hr	4.68799001544809	NA	NA	NA	7.14360347620961	NA	NA	ng/ml	NA
-Xu2022	B05	11.0	DUL05M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL05M	24.0	hr	17.6357680374803	NA	NA	NA	4.0182792972234	NA	NA	ng/ml	NA
-Xu2022	B05	11.0	DUL05M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL05M	48.0	hr	20.8727144164728	NA	NA	NA	3.4601832850673	NA	NA	ng/ml	NA
-Xu2022	B05	11.0	DUL05M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL05M	72.0	hr	18.8635747678611	NA	NA	NA	3.0137094729175	NA	NA	ng/ml	NA
-Xu2022	B05	11.0	DUL05M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL05M	96.0	hr	16.6311982131745	NA	NA	NA	1.5626658364619	NA	NA	ng/ml	NA
-Xu2022	B075	11.0	DUL075M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL075M	0.0	hr	0.0	NA	NA	NA	0.0	NA	NA	ng/ml	NA
-Xu2022	B075	11.0	DUL075M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL075M	12.0	hr	18.0822493435677	NA	NA	NA	8.483024912659	NA	NA	ng/ml	NA
-Xu2022	B075	11.0	DUL075M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL075M	24.0	hr	27.5698440805326	NA	NA	NA	7.3668403822845	NA	NA	ng/ml	NA
-Xu2022	B075	11.0	DUL075M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL075M	48.0	hr	31.3648789777435	NA	NA	NA	6.4738927579849	NA	NA	ng/ml	NA
-Xu2022	B075	11.0	DUL075M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL075M	72.0	hr	28.5744139048384	NA	NA	NA	6.9203665701348	NA	NA	ng/ml	NA
-Xu2022	B075	11.0	DUL075M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL075M	96.0	hr	25.5607044319209	NA	NA	NA	6.5855074640536	NA	NA	ng/ml	NA
-Xu2022	B075	11.0	DUL075M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL075M	168.0	hr	15.9614874949497	NA	NA	NA	4.353130909367	NA	NA	ng/ml	NA
-Xu2022	B15	10.0	DUL15M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15M	0.0	hr	0.0	NA	NA	NA	0.0	NA	NA	ng/ml	NA
-Xu2022	B15	10.0	DUL15M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15M	12.0	hr	28.1637735465883	NA	NA	NA	16.6253096052825	NA	NA	ng/ml	NA
-Xu2022	B15	10.0	DUL15M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15M	24.0	hr	42.9280424616286	NA	NA	NA	17.9900738887747	NA	NA	ng/ml	NA
-Xu2022	B15	10.0	DUL15M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15M	48.0	hr	50.8684857942773	NA	NA	NA	15.1364762201028	NA	NA	ng/ml	NA
-Xu2022	B15	10.0	DUL15M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15M	72.0	hr	50.7444166925898	NA	NA	NA	10.4218378611885	NA	NA	ng/ml	NA
-Xu2022	B15	10.0	DUL15M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15M	96.0	hr	44.5409449484958	NA	NA	NA	7.8163783958914	NA	NA	ng/ml	NA
-Xu2022	B15	10.0	DUL15M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15M	168.0	hr	27.5434238732208	NA	NA	NA	4.7146425238443	NA	NA	ng/ml	NA
-Xu2022	B05	11.0	DUL05M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL05M	504.0	hr	6.20348007395415	NA	NA	NA	6.32753668085145	NA	NA	ng/ml	NA
-Xu2022	B05	11.0	DUL05M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL05M	528.0	hr	20.5955375190019	NA	NA	NA	9.4292767178286	NA	NA	ng/ml	NA
-Xu2022	B05	11.0	DUL05M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL05M	540.0	hr	25.1861067762287	NA	NA	NA	7.8163742309613	NA	NA	ng/ml	NA
-Xu2022	B05	11.0	DUL05M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL05M	552.0	hr	26.4267977931035	NA	NA	NA	5.5831304005867	NA	NA	ng/ml	NA
-Xu2022	B05	11.0	DUL05M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL05M	576.0	hr	22.5806431460015	NA	NA	NA	3.846154647102	NA	NA	ng/ml	NA
-Xu2022	B05	11.0	DUL05M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL05M	600.0	hr	18.8585617655171	NA	NA	NA	2.9776667703596	NA	NA	ng/ml	NA
-Xu2022	B075	11.0	DUL075M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL075M	504.0	hr	20.5955375190019	NA	NA	NA	4.2183577872343	NA	NA	ng/ml	NA
-Xu2022	B075	11.0	DUL075M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL075M	528.0	hr	31.6377167236977	NA	NA	NA	5.2109189305942	NA	NA	ng/ml	NA
-Xu2022	B075	11.0	DUL075M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL075M	540.0	hr	40.4466520980189	NA	NA	NA	7.1960287225239	NA	NA	ng/ml	NA
-Xu2022	B075	11.0	DUL075M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL075M	552.0	hr	41.1910667081438	NA	NA	NA	7.5682401925164	NA	NA	ng/ml	NA
-Xu2022	B075	11.0	DUL075M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL075M	576.0	hr	37.3449120610418	NA	NA	NA	8.0645207641964	NA	NA	ng/ml	NA
-Xu2022	B075	11.0	DUL075M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL075M	600.0	hr	32.2580663970651	NA	NA	NA	6.3275450107116	NA	NA	ng/ml	NA
-Xu2022	B075	11.0	DUL075M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL075M	624.0	hr	19.1066999688921	NA	NA	NA	4.2183661170944	NA	NA	ng/ml	NA
-Xu2022	B15	10.0	DUL15M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15M	504.0	hr	36.7245707175345	NA	NA	NA	6.5756748842264	NA	NA	ng/ml	NA
-Xu2022	B15	10.0	DUL15M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15M	528.0	hr	51.8610427727072	NA	NA	NA	11.6625330429933	NA	NA	ng/ml	NA
-Xu2022	B15	10.0	DUL15M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15M	540.0	hr	65.1364783025677	NA	NA	NA	16.0049599319151	NA	NA	ng/ml	NA
-Xu2022	B15	10.0	DUL15M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15M	552.0	hr	68.7344905813646	NA	NA	NA	13.1513664281731	NA	NA	ng/ml	NA
-Xu2022	B15	10.0	DUL15M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15M	576.0	hr	64.3920595275128	NA	NA	NA	10.4218378611884	NA	NA	ng/ml	NA
-Xu2022	B15	10.0	DUL15M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15M	600.0	hr	56.5756852965515	NA	NA	NA	8.8089312093912	NA	NA	ng/ml	NA
-Xu2022	B15	10.0	DUL15M	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15M	624.0	hr	34.3672452906823	NA	NA	NA	6.0794068073366	NA	NA	ng/ml	NA
-Xu2022	A	10.0	DUL05S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL05S	0.0	hr	0.0	NA	NA	NA	0.0	NA	NA	ng/ml	NA
-Xu2022	A	10.0	DUL05S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL05S	12.0	hr	22.8287896792366	NA	NA	NA	9.305203451211	NA	NA	ng/ml	NA
-Xu2022	A	10.0	DUL05S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL05S	24.0	hr	29.1563263600881	NA	NA	NA	13.399504631548	NA	NA	ng/ml	NA
-Xu2022	A	10.0	DUL05S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL05S	48.0	hr	28.5359850165808	NA	NA	NA	7.6923009643437	NA	NA	ng/ml	NA
-Xu2022	A	10.0	DUL05S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL05S	72.0	hr	22.4565782092441	NA	NA	NA	5.5831220707266	NA	NA	ng/ml	NA
-Xu2022	A	10.0	DUL05S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL05S	96.0	hr	18.3622853587672	NA	NA	NA	5.2109189305943	NA	NA	ng/ml	NA
-Xu2022	A	11.0	DUL075S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL075S	0.0	hr	0.0	NA	NA	NA	0.0	NA	NA	ng/ml	NA
-Xu2022	A	11.0	DUL075S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL075S	12.0	hr	32.5062046004401	NA	NA	NA	7.4441710908289	NA	NA	ng/ml	NA
-Xu2022	A	11.0	DUL075S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL075S	24.0	hr	41.8114163815112	NA	NA	NA	7.4441669258989	NA	NA	ng/ml	NA
-Xu2022	A	11.0	DUL075S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL075S	48.0	hr	43.6724570717534	NA	NA	NA	4.8387116255318	NA	NA	ng/ml	NA
-Xu2022	A	11.0	DUL075S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL075S	72.0	hr	35.8560828407921	NA	NA	NA	5.8312602741016	NA	NA	ng/ml	NA
-Xu2022	A	11.0	DUL075S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL075S	96.0	hr	28.1637735465883	NA	NA	NA	4.7146425238443	NA	NA	ng/ml	NA
-Xu2022	A	11.0	DUL075S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL075S	168.0	hr	15.2605453217902	NA	NA	NA	2.4813903636096	NA	NA	ng/ml	NA
-Xu2022	A	11.0	DUL15S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15S	0.0	hr	0.0	NA	NA	NA	0.0	NA	NA	ng/ml	NA
-Xu2022	A	11.0	DUL15S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15S	12.0	hr	64.8883400991928	NA	NA	NA	19.2307669881145	NA	NA	ng/ml	NA
-Xu2022	A	11.0	DUL15S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15S	24.0	hr	78.9081902391782	NA	NA	NA	21.2158799037408	NA	NA	ng/ml	NA
-Xu2022	A	11.0	DUL15S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15S	48.0	hr	80.148885420983	NA	NA	NA	13.6476407524579	NA	NA	ng/ml	NA
-Xu2022	A	11.0	DUL15S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15S	72.0	hr	66.2531043826851	NA	NA	NA	9.9255572895084	NA	NA	ng/ml	NA
-Xu2022	A	11.0	DUL15S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15S	96.0	hr	51.7369736710197	NA	NA	NA	5.4590571339692	NA	NA	ng/ml	NA
-Xu2022	A	11.0	DUL15S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15S	168.0	hr	28.2878468132058	NA	NA	NA	3.3498699104919	NA	NA	ng/ml	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Xu2022	B05	NA	11	DUL05M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL05M	0.0	hr	NA	0.0	NA	0.0	0.0	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B05	NA	11	DUL05M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL05M	12.0	hr	NA	4.68799001544809	NA	7.14360347620961	2.153877489242346	1.5238094476885968	NA	NA	NA	NA	NA	ng/ml	mean below the LLOQ of 10 ng/ml; the paper does not report how values below the LLOQ entered the mean
+Xu2022	B05	NA	11	DUL05M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL05M	24.0	hr	NA	17.6357680374803	NA	4.0182792972234	1.2115567937948184	0.22784827338869384	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B05	NA	11	DUL05M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL05M	48.0	hr	NA	20.8727144164728	NA	3.4601832850673	1.043284514766145	0.1657754337086371	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B05	NA	11	DUL05M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL05M	72.0	hr	NA	18.8635747678611	NA	3.0137094729175	0.9086675953460986	0.15976343349576141	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B05	NA	11	DUL05M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL05M	96.0	hr	NA	16.6311982131745	NA	1.5626658364619	0.47116147747736314	0.09395990694308634	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B05	NA	11	DUL05M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL05M	504.0	hr	NA	6.20348007395415	NA	6.32753668085145	1.9078240925086403	1.019997905275486	NA	NA	NA	NA	NA	ng/ml	mean below the LLOQ of 10 ng/ml; the paper does not report how values below the LLOQ entered the mean
+Xu2022	B05	NA	11	DUL05M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL05M	528.0	hr	NA	20.5955375190019	NA	9.4292767178286	2.843033901588303	0.45783105729233525	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B05	NA	11	DUL05M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL05M	540.0	hr	NA	25.1861067762287	NA	7.8163742309613	2.3567255041001247	0.31034467932688176	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B05	NA	11	DUL05M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL05M	552.0	hr	NA	26.4267977931035	NA	5.5831304005867	1.683377154033884	0.21126776101657344	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B05	NA	11	DUL05M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL05M	576.0	hr	NA	22.5806431460015	NA	3.846154647102	1.1596592591017378	0.17032972100190438	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B05	NA	11	DUL05M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL05M	600.0	hr	NA	18.8585617655171	NA	2.9776667703596	0.8978003116356499	0.1578946903471858	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	A	NA	10	DUL05S	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL05S	0.0	hr	NA	0.0	NA	0.0	0.0	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	A	NA	10	DUL05S	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL05S	12.0	hr	NA	22.8287896792366	NA	9.305203451211	2.9425636997086246	0.40760826929315197	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	A	NA	10	DUL05S	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL05S	24.0	hr	NA	29.1563263600881	NA	13.399504631548	4.237295415366697	0.459574517930026	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	A	NA	10	DUL05S	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL05S	48.0	hr	NA	28.5359850165808	NA	7.6923009643437	2.4325191494835763	0.269564935637375	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	A	NA	10	DUL05S	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL05S	72.0	hr	NA	22.4565782092441	NA	5.5831220707266	1.7655382198251748	0.24861855705284366	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	A	NA	10	DUL05S	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL05S	96.0	hr	NA	18.3622853587672	NA	5.2109189305943	1.6478372523166855	0.28378378991405395	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B15	NA	10	DUL15M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL15M	0.0	hr	NA	0.0	NA	0.0	0.0	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B15	NA	10	DUL15M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL15M	12.0	hr	NA	28.1637735465883	NA	16.6253096052825	5.257384515816762	0.5903083114122133	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B15	NA	10	DUL15M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL15M	24.0	hr	NA	42.9280424616286	NA	17.9900738887747	5.688960876325071	0.41907510469072046	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B15	NA	10	DUL15M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL15M	48.0	hr	NA	50.8684857942773	NA	15.1364762201028	4.786574060450099	0.29756097481096344	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B15	NA	10	DUL15M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL15M	72.0	hr	NA	50.7444166925898	NA	10.4218378611885	3.2956745046333396	0.20537900601605297	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B15	NA	10	DUL15M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL15M	96.0	hr	NA	44.5409449484958	NA	7.8163783958914	2.4717558784750127	0.17548748471613573	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B15	NA	10	DUL15M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL15M	168.0	hr	NA	27.5434238732208	NA	4.7146425238443	1.4909008728832696	0.17117125835717648	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B15	NA	10	DUL15M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL15M	504.0	hr	NA	36.7245707175345	NA	6.5756748842264	2.0794109786919437	0.17905382570167883	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B15	NA	10	DUL15M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL15M	528.0	hr	NA	51.8610427727072	NA	11.6625330429933	3.6880167702833258	0.22488041927940014	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B15	NA	10	DUL15M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL15M	540.0	hr	NA	65.1364783025677	NA	16.0049599319151	5.061212724458514	0.24571423492639424	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B15	NA	10	DUL15M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL15M	552.0	hr	NA	68.7344905813646	NA	13.1513664281731	4.15882722565002	0.19133576632251523	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B15	NA	10	DUL15M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL15M	576.0	hr	NA	64.3920595275128	NA	10.4218378611884	3.295674504633308	0.16184973640632602	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B15	NA	10	DUL15M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL15M	600.0	hr	NA	56.5756852965515	NA	8.8089312093912	2.7856286373417816	0.15570171467155233	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B15	NA	10	DUL15M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL15M	624.0	hr	NA	34.3672452906823	NA	6.0794068073366	1.92247723339161	0.17689537686003767	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	A	NA	11	DUL15S	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL15S	0.0	hr	NA	0.0	NA	0.0	0.0	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	A	NA	11	DUL15S	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL15S	12.0	hr	NA	64.8883400991928	NA	19.2307669881145	5.798294411848072	0.29636706623589104	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	A	NA	11	DUL15S	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL15S	24.0	hr	NA	78.9081902391782	NA	21.2158799037408	6.396828476177243	0.26886790635336405	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	A	NA	11	DUL15S	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL15S	48.0	hr	NA	80.148885420983	NA	13.6476407524579	4.114918513587863	0.1702786093752084	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	A	NA	11	DUL15S	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL15S	72.0	hr	NA	66.2531043826851	NA	9.9255572895084	2.992668124043301	0.14981271265686372	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	A	NA	11	DUL15S	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL15S	96.0	hr	NA	51.7369736710197	NA	5.4590571339692	1.6459676565898862	0.105515586757775	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	A	NA	11	DUL15S	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL15S	168.0	hr	NA	28.2878468132058	NA	3.3498699104919	1.0100237808730055	0.11842081628242057	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B075	NA	11	DUL075M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL075M	0.0	hr	NA	0.0	NA	0.0	0.0	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B075	NA	11	DUL075M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL075M	12.0	hr	NA	18.0822493435677	NA	8.483024912659	2.5577282475024807	0.46913549036290775	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B075	NA	11	DUL075M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL075M	24.0	hr	NA	27.5698440805326	NA	7.3668403822845	2.2211859489523658	0.2672064579243056	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B075	NA	11	DUL075M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL075M	48.0	hr	NA	31.3648789777435	NA	6.4738927579849	1.9519521101122737	0.20640579428279543	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B075	NA	11	DUL075M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL075M	72.0	hr	NA	28.5744139048384	NA	6.9203665701348	2.08656902953235	0.24218752458691725	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B075	NA	11	DUL075M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL075M	96.0	hr	NA	25.5607044319209	NA	6.5855074640536	1.9856052102136992	0.25764186122466326	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B075	NA	11	DUL075M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL075M	168.0	hr	NA	15.9614874949497	NA	4.353130909367	1.312518353606267	0.2727271446814937	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B075	NA	11	DUL075M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL075M	504.0	hr	NA	20.5955375190019	NA	4.2183577872343	1.2718827283390937	0.2048190188453372	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B075	NA	11	DUL075M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL075M	528.0	hr	NA	31.6377167236977	NA	5.2109189305942	1.5711511732491794	0.16470591023059034	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B075	NA	11	DUL075M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL075M	540.0	hr	NA	40.4466520980189	NA	7.1960287225239	2.1696842957483877	0.17791407568381576	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B075	NA	11	DUL075M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL075M	552.0	hr	NA	41.1910667081438	NA	7.5682401925164	2.2819102765330923	0.18373498909704367	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B075	NA	11	DUL075M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL075M	576.0	hr	NA	37.3449120610418	NA	8.0645207641964	2.4315444989881505	0.21594697427629786	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B075	NA	11	DUL075M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL075M	600.0	hr	NA	32.2580663970651	NA	6.3275450107116	1.9078266040559744	0.19615388389451924	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	B075	NA	11	DUL075M	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL075M	624.0	hr	NA	19.1066999688921	NA	4.2183661170944	1.2718852398864122	0.2207794189453115	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	A	NA	11	DUL075S	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL075S	0.0	hr	NA	0.0	NA	0.0	0.0	NA	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	A	NA	11	DUL075S	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL075S	12.0	hr	NA	32.5062046004401	NA	7.4441710908289	2.244502034862739	0.2290076981404379	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	A	NA	11	DUL075S	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL075S	24.0	hr	NA	41.8114163815112	NA	7.4441669258989	2.2445007790890945	0.17804149129926805	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	A	NA	11	DUL075S	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL075S	48.0	hr	NA	43.6724570717534	NA	4.8387116255318	1.4589264482381492	0.11079549789428715	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	A	NA	11	DUL075S	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL075S	72.0	hr	NA	35.8560828407921	NA	5.8312602741016	1.758191125827272	0.16262959621087214	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	A	NA	11	DUL075S	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL075S	96.0	hr	NA	28.1637735465883	NA	4.7146425238443	1.4215182065677958	0.16740095271840524	NA	NA	NA	NA	NA	ng/ml	NA
+Xu2022	A	NA	11	DUL075S	concentration	sample mean	NA	dulaglutide	plasma	RIA	dulaglutide_DUL075S	168.0	hr	NA	15.2605453217902	NA	2.4813903636096	0.7481673449542363	0.16260168370696929	NA	NA	NA	NA	NA	ng/ml	NA

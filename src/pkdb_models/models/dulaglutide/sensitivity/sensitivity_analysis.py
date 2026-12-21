@@ -6,44 +6,45 @@ dulaglutide after a single subcutaneous dose of 1.5 mg in a healthy subject
 doses (`multi`, 26 weekly doses of 1.5 mg in type 2 diabetes, HbA1c 8 %) the
 extremes of the pharmacodynamics: the minima of the changes of the fasting
 plasma glucose, the HbA1c and the body weight. The parameters are the
-parameters of the model with bounds of +-15 % around their value. The analyses are run as a script, the local analysis of the single dose
+parameters of the model with bounds of +-15 % around their value. The analyses are run with run_sensitivity, the local analysis of the single dose
 by default; the names of the arguments select the analyses and the simulations:
 
-    python -m pkdb_models.models.dulaglutide.sensitivity.sensitivity_analysis
-    python -m pkdb_models.models.dulaglutide.sensitivity.sensitivity_analysis local sampling multi
+    run_sensitivity pkdb_models.models.dulaglutide
+    run_sensitivity pkdb_models.models.dulaglutide local sampling --subfolders multi
 
-The analyses run on `pkpdsim.sensitivity.SensitivityRunner`, a runner per
+The analyses run on `sbmlsim.sensitivity.runner.SensitivityRunner`, a runner per
 simulation (`run_subfolders`), which writes the table of the parameters into
 `results/sensitivity` of the model and the tables and figures of sbmlsim 0.8.5
 of an analysis into `results/sensitivity/<simulation>/<analysis>`. An analysis
 does not vary a parameter which one of its groups sets
-(`pkpdsim.sensitivity.free_parameters`): `sampling`, over the three groups of
-the body weight, leaves out `BW0`. The model has no renal or hepatic mechanism
+(`sbmlsim.sensitivity.parameters.free_parameters`): `sampling`, over the three groups of
+the body weight, leaves out `BODYWEIGHT__BW0`. The model has no renal or hepatic mechanism
 of the elimination of dulaglutide, so there are no groups of an impaired renal
 or hepatic function. The environment variable
-`PKPDSIM_SENSITIVITY_N` replaces the numbers of samples of the global analyses
-for a quick run, see `pkpdsim.sensitivity.sample_size`.
+`SBMLSIM_SENSITIVITY_N` replaces the numbers of samples of the global analyses
+for a quick run, see `sbmlsim.sensitivity.runner.sample_size`.
 """
 
-from collections.abc import Mapping, Sequence
+from collections.abc import Mapping
 
 import numpy as np
-from pkpdsim.sensitivity import (
-    FastAnalysis,
-    LocalAnalysis,
+from sbmlsim import Q
+from sbmlsim.sensitivity.parameters import (
     ParameterType,
-    SamplingAnalysis,
-    SensitivityGroup,
-    SensitivityOutput,
     SensitivityParameter,
-    SensitivityRunner,
-    SobolAnalysis,
     parameters_from_sbml,
-    run_subfolders,
     set_bounds,
     set_relative_bounds,
 )
-from sbmlsim import Q
+from sbmlsim.sensitivity.runner import (
+    FastAnalysis,
+    LocalAnalysis,
+    SamplingAnalysis,
+    SensitivityGroup,
+    SensitivityOutput,
+    SensitivityRunner,
+    SobolAnalysis,
+)
 from sbmlsim.simulation import PK, Change, Formula, Observable, Simulation
 
 from pkdb_models.models.dulaglutide import MODEL, MODEL_PATH
@@ -57,13 +58,13 @@ DOSE_DULAGLUTIDE = 1.5
 N_DOSES = 26
 #: the baselines of `multi`: type 2 diabetes, HbA1c 8 % and the FPG of
 #: `fpg_from_hba1c` (1.11 * 8 + 0.2605 mM)
-T2DM_CHANGES: dict[str, float] = {"hba1c0": 0.08, "fpg0": 9.1405}
+T2DM_CHANGES: dict[str, float] = {"HBA1C__hba1c0": 0.08, "HBA1C__fpg0": 9.1405}
 #: fraction of the bounds of a parameter relative to its value
 BOUNDS_FRACTION = 0.15
 
 #: outputs of the non-compartmental analysis of pkpdutils -> unit of the output
 PK_OUTPUTS: dict[str, dict[str, str]] = {
-    "[Cvep_dul]": {
+    "Carm_dul": {
         "auc_inf_obs": "mM*min",
         "cmax": "mM",
         "tmax": "min",
@@ -73,7 +74,7 @@ PK_OUTPUTS: dict[str, dict[str, str]] = {
     },
 }
 #: names of the substances and of the pharmacokinetic parameters in the outputs
-PK_SUBSTANCE_NAMES: dict[str, str] = {"[Cvep_dul]": "DUL"}
+PK_SUBSTANCE_NAMES: dict[str, str] = {"Carm_dul": "DUL"}
 PK_PARAMETER_NAMES: dict[str, str] = {
     "auc_inf_obs": "AUC∞",
     "cmax": "Cmax",
@@ -90,9 +91,13 @@ PK_PER_DOSE_MASS: frozenset[str] = frozenset({"vz_f", "cl_f"})
 #: outputs of the pharmacodynamics, the minima of the changes from baseline
 #: -> name, formula, unit
 PD_OUTPUTS: dict[str, tuple[str, str, str]] = {
-    "fpg_change_min": ("min FPG change", "min(fpg_change)", "mM"),
-    "hba1c_change_min": ("min HbA1c change", "min(hba1c_change)", "dimensionless"),
-    "BW_change_min": ("min BW change", "min(BW_change)", "kg"),
+    "fpg_change_min": ("min FPG change", "min(HBA1C__fpg_change)", "mM"),
+    "hba1c_change_min": (
+        "min HbA1c change",
+        "min(HBA1C__hba1c_change)",
+        "dimensionless",
+    ),
+    "BW_change_min": ("min BW change", "min(BODYWEIGHT__BW_change)", "kg"),
 }
 
 
@@ -113,8 +118,8 @@ OUTPUTS_MULTI: list[SensitivityOutput] = [
     SensitivityOutput(uid, name) for uid, (name, _, _) in PD_OUTPUTS.items()
 ]
 #: the outputs of the single dose: the id of a pharmacokinetic output names the
-#: concentration with its brackets (`[Cvep_dul]_cmax`), as the tables of
-#: sbmlsim 0.8.5, its observable has the id without them (`Cvep_dul_cmax`)
+#: concentration with its brackets (`Carm_dul_cmax`), as the tables of
+#: sbmlsim 0.8.5, its observable has the id without them (`Carm_dul_cmax`)
 OUTPUTS_SINGLE: list[SensitivityOutput] = [
     SensitivityOutput(
         f"{sid}_{key}",
@@ -181,8 +186,8 @@ def sensitivity_simulation(
 #: high body weight, the covariate of the clearance -> name, changes, color
 GROUPS: dict[str, tuple[str, dict[str, float], str]] = {
     "control": ("Control (75 kg)", {}, "dimgrey"),
-    "lowBW": ("Body weight 55 kg", {"BW0": 55.0}, "#74a9cf"),
-    "highBW": ("Body weight 110 kg", {"BW0": 110.0}, "#045a8d"),
+    "lowBW": ("Body weight 55 kg", {"BODYWEIGHT__BW0": 55.0}, "#74a9cf"),
+    "highBW": ("Body weight 110 kg", {"BODYWEIGHT__BW0": 110.0}, "#045a8d"),
 }
 
 
@@ -252,7 +257,8 @@ def _runner(
 ) -> SensitivityRunner:
     """Get the runner of a simulation, with the analyses and sizes of sbmlsim 0.8.5."""
     return SensitivityRunner(
-        model=MODEL,
+        project=MODEL,
+        out=MODEL.results_dir / "sensitivity",
         parameters=sensitivity_parameters,
         outputs=outputs,
         observables=observables,
@@ -299,26 +305,3 @@ SIMULATIONS: dict[str, SensitivityRunner] = {
         OBSERVABLES_MULTI,
     ),
 }
-
-
-def main(argv: Sequence[str] | None = None) -> None:
-    """Run the analyses of the simulations named on the command line.
-
-    Args:
-        argv: the arguments, those of the process if `None`: the names of the
-            analyses (`local` without one) and of the simulations (`single`
-            without one), in any order, and `--workers N`, the processes of
-            the pool.
-    """
-    runner = SIMULATIONS["single"]
-    words = runner.parse_command_line(argv, choices=list(SIMULATIONS))
-    run_subfolders(
-        SIMULATIONS,
-        words.analyses,
-        subfolders=words.choices or ("single",),
-        simulator=runner.simulator_settings(words.workers),
-    )
-
-
-if __name__ == "__main__":
-    main()

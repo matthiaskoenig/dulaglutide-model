@@ -6,22 +6,40 @@ pharmacodynamics, so they get tolerances of their own scale.
 
 from sbmlsim.model.tolerances import AbsoluteTolerance
 
-#: the vessels and the organs of the body model
-_VESSELS: tuple[str, ...] = ("ar", "ve", "po", "hv")
-_ORGANS: tuple[str, ...] = ("ki", "li", "lu", "ad", "gu", "re")
+#: the pools and the organs of the library
+_POOLS: tuple[str, ...] = ("ar", "ve", "po")
+_ORGANS: tuple[str, ...] = (
+    "LU",
+    "HE",
+    "BR",
+    "LI",
+    "KI",
+    "ST",
+    "GU",
+    "SP",
+    "PA",
+    "MU",
+    "SK",
+    "AD",
+    "BO",
+    "GO",
+)
 
-#: the species of dulaglutide: the plasma of the vessels and the organs, the
-#: interstitial space of the tissues and the amounts catabolized and degraded
-#: at the injection site. A dose of 0.75 mg is 1.3e-5 mmole (59.7 kDa), the
+#: the species of dulaglutide: the plasma of the pools and the organs, the
+#: interstitial space of the tissues, the depot and the amounts which left
+#: the body. A dose of 0.75 mg is 1.3e-5 mmole (59.7 kDa), the
 #: amounts in the plasma of the small organs go down to 1e-12 mmole at the end
 #: of the studies, far below the default tolerance of 1e-10 and the states of
 #: the pharmacodynamics (glucose up to 10 mmole, body fat in kg)
 DULAGLUTIDE_STATES: tuple[str, ...] = (
-    *(f"C{cid}_dul" for cid in _VESSELS),
-    *(f"C{cid}_plasma_dul" for cid in _ORGANS),
-    *(f"C{cid}_dul" for cid in _ORGANS),
-    "Acat_dul",
-    "Asc_deg_dul",
+    *(f"C{cid}_dul" for cid in _POOLS),
+    *(f"{organ}__Cpl_dul" for organ in _ORGANS),
+    *(f"{organ}__Cti_dul" for organ in _ORGANS),
+    "Asc_dul",
+    "Aloss_sc_dul",
+    "Aurine_dul",
+    "Afeces_dul",
+    "Ainfused_dul",
 )
 
 

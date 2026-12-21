@@ -21,8 +21,8 @@ class DoseDependencyExperiment(DulaglutideSimulationExperiment):
     #: the names of the substances and the routes in the titles of the figures
     names: ClassVar[dict[str, str]] = {"dul": "dulaglutide", "SC": "s.c."}
     bodyweight: ClassVar[int] = 90  # [kg]
-    hba1c: ClassVar[float] = 8.0  # [percent], T2DM
-    fpg: ClassVar[float] = 9.14  # [mM], `fpg_from_hba1c`
+    HBA1C__hba1c: ClassVar[float] = 8.0  # [percent], T2DM
+    HBA1C__fpg: ClassVar[float] = 9.14  # [mM], `fpg_from_hba1c`
     doses: ClassVar[list[float]] = [0, 0.25, 0.5, 0.75, 1.5]  # [mg]
     n_doses: ClassVar[int] = 26
     colors: ClassVar[list[str]] = [
@@ -50,7 +50,9 @@ class DoseDependencyExperiment(DulaglutideSimulationExperiment):
                             preinit_changes={
                                 **self.default_changes(),
                                 **self.baseline_changes(
-                                    self.bodyweight, self.hba1c, Q(self.fpg, "mM")
+                                    self.bodyweight,
+                                    self.HBA1C__hba1c,
+                                    Q(self.HBA1C__fpg, "mM"),
                                 ),
                                 # week 0
                                 f"{route}DOSE_{substance}": Q(dose, "mg"),
@@ -75,18 +77,17 @@ class DoseDependencyExperiment(DulaglutideSimulationExperiment):
                 kind="pk",
                 sids=[
                     # plasma
-                    "[Cvep_dul]",
+                    "Carm_dul",
                     # subcutaneous depot
-                    "SCDEPOT_dul",
+                    "Asc_dul",
                     # mass balance
-                    "Acat_dul",
-                    "Asc_deg_dul",
+                    "Aloss_sc_dul",
                     "BW",
-                    "BW_change",
-                    "hba1c",
-                    "hba1c_change",
-                    "[fpg]",
-                    "fpg_change",
+                    "BODYWEIGHT__BW_change",
+                    "HBA1C__hba1c",
+                    "HBA1C__hba1c_change",
+                    "[HBA1C__fpg]",
+                    "HBA1C__fpg_change",
                 ],
                 num_rows=5,
                 num_cols=2,
@@ -96,10 +97,10 @@ class DoseDependencyExperiment(DulaglutideSimulationExperiment):
                 kind="bodyweight",
                 sids=[
                     # plasma
-                    "[Cvep_dul]",
-                    "LBW0",
+                    "Carm_dul",
+                    "BODYWEIGHT__LBW0",
                     "BW",
-                    "FAT",
+                    "BODYWEIGHT__FAT",
                 ],
                 num_rows=2,
                 num_cols=2,

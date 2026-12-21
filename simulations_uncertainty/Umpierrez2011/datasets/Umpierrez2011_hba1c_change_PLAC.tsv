@@ -1,5 +1,5 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Umpierrez2011	PLAC	66.0	PLAC	hba1c (change)		plasma	NR	hba1c_change_lsmean_PLAC	0.0	week	0.0									percent	percent	dimensionless
-Umpierrez2011	PLAC	64.0	PLAC	hba1c (change)		plasma	NR	hba1c_change_lsmean_PLAC	4.0	week	-0.297087358145183				0.466019437611744		0.058252429701468			percent	percent	dimensionless
-Umpierrez2011	PLAC	63.0	PLAC	hba1c (change)		plasma	NR	hba1c_change_lsmean_PLAC	8.0	week	-0.436893167207169				0.6473107629844806		0.08155349046821			percent	percent	dimensionless
-Umpierrez2011	PLAC	59.0	PLAC	hba1c (change)		plasma	NR	hba1c_change_lsmean_PLAC	16.0	week	-0.244660193635399				0.8948908054089072		0.116504859402938			percent	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Umpierrez2011	PLAC		66	dimensionless	PLAC	hba1c (change)	sample mean			plasma	NR	hba1c_change_lsmean_PLAC	0.0	week		percent	0.0			percent		percent					percent		dimensionless		
+Umpierrez2011	PLAC		64	dimensionless	PLAC	hba1c (change)	sample mean			plasma	NR	hba1c_change_lsmean_PLAC	4.0	week		percent	-0.297087358145183	0.466019437611744	0.058252429701468	percent		percent	1.5686276269756518				percent		dimensionless		
+Umpierrez2011	PLAC		63	dimensionless	PLAC	hba1c (change)	sample mean			plasma	NR	hba1c_change_lsmean_PLAC	8.0	week		percent	-0.436893167207169	0.6473107629844806	0.08155349046821	percent		percent	1.4816225374326681				percent		dimensionless		
+Umpierrez2011	PLAC		59	dimensionless	PLAC	hba1c (change)	sample mean			plasma	NR	hba1c_change_lsmean_PLAC	16.0	week		percent	-0.24	0.9217374897442329	0.12	percent		percent	3.840572873934304				percent		dimensionless		Week 16 from the text (Results): -0.24 ± 0.12 % (LS mean ± SE).

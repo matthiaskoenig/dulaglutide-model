@@ -10,7 +10,7 @@ package of the model:
 
 The pharmacokinetics are fitted first, the pharmacodynamics (the fasting
 plasma glucose, the HbA1c and the body weight) on the adopted values of the
-pharmacokinetics (`MODEL.fits`).
+pharmacokinetics (`MODEL.adopted_fits()`).
 
 The results, figures and the HTML report are written into the fit folder of the
 model (`MODEL.fit_dir`), unless `--output_dir` is given. The identifiability of
@@ -22,8 +22,11 @@ the `run_report` command:
     run_report pkdb_models.models.dulaglutide --subset=PK results/fit/PK_<fit id>/parameters.json
 """
 
+from dataclasses import replace
+
 from pkpdsim.fit import default_fit_settings
 from sbmlsim.fit.cli import FitDefinition
+from sbmlsim.fit.options import CountWeightingType, ObjectiveType
 
 from pkdb_models.models.dulaglutide import DATA_PATHS, DULAGLUTIDE_PATH
 from pkdb_models.models.dulaglutide.fitting.mapping_collections import (
@@ -42,6 +45,22 @@ FIT_SETTINGS = default_fit_settings(
     absolute_tolerance=absolute_tolerance(1e-6, dulaglutide=1e-14)
 )
 
+#: the count weighting of the adopted PD fit: the smallest count of a mapping
+#: whose count differs per row, the rule of sbmlsim 0.59 the fit ran with; the
+#: owner decided (2026-12-01) that an adopted fit whose cost depends on the count
+#: weighting keeps its rule until the next refit
+FIT_SETTINGS_SMALLEST = replace(
+    FIT_SETTINGS, count_weighting=CountWeightingType.SMALLEST
+)
+
+#: the settings of the fits of the pharmacodynamics: the weighted least
+#: squares, since the noise of an effect is not the log-normal one of the
+#: pharmacokinetics, and an effect, e.g. a change of a baseline, can be 0 or
+#: negative, which a log-normal noise does not take (sbmlsim#921)
+FIT_SETTINGS_PD = replace(
+    FIT_SETTINGS_SMALLEST, objective=ObjectiveType.LEAST_SQUARES, error_model=None
+)
+
 #: the fit problems of the dulaglutide model, the keys are the `--subset` argument
 FIT_DEFINITIONS: dict[str, FitDefinition] = {
     # the pharmacokinetics of dulaglutide (IV and SC)
@@ -58,6 +77,6 @@ FIT_DEFINITIONS: dict[str, FitDefinition] = {
         parameters=parameters_pd,
         base_path=DULAGLUTIDE_PATH,
         data_path=DATA_PATHS,
-        settings=FIT_SETTINGS,
+        settings=FIT_SETTINGS_PD,
     ),
 }

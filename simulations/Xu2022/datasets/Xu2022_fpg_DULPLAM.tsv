@@ -1,5 +1,5 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	mean_se	ci	cv	comments	mean_unit	median_unit	count_unit
-Xu2022	Bplac	10.0	DULPLAM	concentration	glucose	plasma	NR	fpg_DULPLAM	0.0	day	8.352400000000001									mmol/l	mmol/l	dimensionless
-Xu2022	Bplac	10.0	DULPLAM	concentration	glucose	plasma	NR	fpg_DULPLAM	2.0	day	7.493128671813932				0.905537727326049		1.12251619642062			mmol/l	mmol/l	dimensionless
-Xu2022	Bplac	10.0	DULPLAM	concentration	glucose	plasma	NR	fpg_DULPLAM	23.0	day	7.359022718324841				0.889510751140755		1.10264895091031			mmol/l	mmol/l	dimensionless
-Xu2022	Bplac	10.0	DULPLAM	concentration	glucose	plasma	NR	fpg_DULPLAM	28.0	day	7.781208051668482				0.905538094160019		1.12251665115272			mmol/l	mmol/l	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Xu2022	Bplac		10	dimensionless	DULPLAM	concentration	sample mean		glucose	plasma	NR	fpg_DULPLAM	0.0	day		mmol/l	8.352400000000001			mmol/l		mmol/l					mmol/l		dimensionless		
+Xu2022	Bplac		10	dimensionless	DULPLAM	concentration	sample mean		glucose	plasma	NR	fpg_DULPLAM	2.0	day		mmol/l	7.493128671813932	0.905537727326049	0.286356172556281	mmol/l		mmol/l	1.0538437599653754				mmol/l		dimensionless		95% CI -1.42 to -0.30
+Xu2022	Bplac		10	dimensionless	DULPLAM	concentration	sample mean		glucose	plasma	NR	fpg_DULPLAM	23.0	day		mmol/l	7.359022718324841	0.889510751140755	0.2812879976812004	mmol/l		mmol/l	0.8954410046913374				mmol/l		dimensionless		95% CI -1.54 to -0.44
+Xu2022	Bplac		10	dimensionless	DULPLAM	concentration	sample mean		glucose	plasma	NR	fpg_DULPLAM	28.0	day		mmol/l	7.781208051668482	0.905538094160019	0.2863562885593678	mmol/l		mmol/l	1.5853481422578561				mmol/l		dimensionless		95% CI -1.13 to -0.01

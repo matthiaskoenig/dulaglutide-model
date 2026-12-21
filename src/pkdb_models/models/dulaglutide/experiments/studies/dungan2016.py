@@ -29,8 +29,8 @@ class Dungan2016(DulaglutideSimulationExperiment):
     Dulaglutide 1.5 mg once weekly (n = 239) or placebo (n = 60) for 24 weeks
     added to glimepiride (at least half of the maximal dose) in patients with
     type 2 diabetes. HbA1c (Fig2B, MMRM), the change of the fasting serum
-    glucose at 24 weeks (Fig2D, ANCOVA) and the change of the body weight
-    (Fig2F) as LS means with SE. The sulfonylurea is the coadministration of
+    glucose at 24 weeks (ANCOVA, the LS means of the text, TabText1) and the
+    change of the body weight (Fig2F) as LS means with SE. The sulfonylurea is the coadministration of
     all arms (the trial effect and the hypoglycaemia of the background, which
     the model does not describe).
     """
@@ -58,24 +58,38 @@ class Dungan2016(DulaglutideSimulationExperiment):
     }
     #: the absolute series (fitted) and the changes
     info: ClassVar[dict[str, str]] = {
-        "hba1c": "hba1c",  # Fig2B
-        "[fpg]": "fpg",  # Fig2D + baseline
+        "HBA1C__hba1c": "hba1c",  # Fig2B
+        "[HBA1C__fpg]": "fpg",  # TabText1 + baseline
         "BW": "bodyweight",  # Fig2F
-        "hba1c_change": "hba1c_change",  # Fig2B
-        "fpg_change": "fpg_change",  # Fig2D
-        "BW_change": "bodyweight_change",  # Fig2F
+        "HBA1C__hba1c_change": "hba1c_change",  # Fig2B
+        "HBA1C__fpg_change": "fpg_change",  # TabText1
+        "BODYWEIGHT__BW_change": "bodyweight_change",  # Fig2F
     }
+    #: the labels of the series of the text, the other series are labeled
+    #: `<name>_<intervention>`
+    text_labels: ClassVar[dict[str, str]] = {
+        "fpg_change": "concentration_change_absolute_glucose_serum_{0}_{0}",
+    }
+
+    def dataset_label(self, name: str, intervention: str) -> str:
+        """Get the label of the dataset of a series of an arm."""
+        if name in self.text_labels:
+            return self.text_labels[name].format(intervention)
+        return f"{name}_{intervention}"
 
     @override
     def datasets(self) -> dict[str, DataSet]:
         dsets = {}
-        for fig_id in ["Fig2B", "Fig2D", "Fig2F"]:
+        for fig_id in ["Fig2", "TabText1"]:
             df = self.load_dataframe(fig_id)
             for label, df_label in df.groupby("label"):
-                label = str(label)
-                dset = DataSet.from_df(df_label, self.ureg)
-
-                dsets[label] = dset
+                dsets[str(label)] = DataSet.from_df(df_label, self.ureg)
+        # the absolute FPG: the baseline of the arm (Table 1) and the change
+        for intervention in self.interventions:
+            dset = dsets[self.dataset_label("fpg_change", intervention)].copy()
+            baseline = Q(self.fpgs[intervention], "mg/dl") / self.Mr.glc
+            dset["mean"] += baseline.to(dset.uinfo["mean"]).m
+            dsets[f"fpg_{intervention}"] = dset
 
         return dsets
 
@@ -93,8 +107,8 @@ class Dungan2016(DulaglutideSimulationExperiment):
                     # physiological changes
                     **self.baseline_changes(
                         self.bodyweights[intervention],
-                        hba1c=self.hba1cs[intervention],
-                        fpg=Q(self.fpgs[intervention], "mg/dl") / self.Mr.glc,
+                        HBA1C__hba1c=self.hba1cs[intervention],
+                        HBA1C__fpg=Q(self.fpgs[intervention], "mg/dl") / self.Mr.glc,
                     ),
                     # dose, week 0
                     "SCDOSE_dul": dose,
@@ -118,7 +132,7 @@ class Dungan2016(DulaglutideSimulationExperiment):
                     self,
                     reference=FitData(
                         self,
-                        dataset=f"{name}_{intervention}",
+                        dataset=self.dataset_label(name, intervention),
                         xid="time",
                         yid="mean",
                         yid_sd="mean_sd",
@@ -178,7 +192,7 @@ class Dungan2016(DulaglutideSimulationExperiment):
 
                 # data
                 plots[kp].add_data(
-                    dataset=f"{name}_{intervention}",
+                    dataset=self.dataset_label(name, intervention),
                     xid="time",
                     yid="mean",
                     yid_sd="mean_sd",

@@ -1,55 +1,55 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	mean	median	se	min	max	sd	cv	unit	comments
-Xu2022	B05	11.0	DUL05S	auc_inf	dulaglutide	plasma	RIA	672.0	hr	4700.0	NA	10.0	NA	NA	NA	NA	ng/ml*hr	mean is geometric mean
-Xu2022	B075	11.0	DUL075S	auc_inf	dulaglutide	plasma	RIA	672.0	hr	6590.0	NA	26.0	NA	NA	NA	NA	ng/ml*hr	mean is geometric mean
-Xu2022	B15	10.0	DUL15S	auc_inf	dulaglutide	plasma	RIA	672.0	hr	11300.0	NA	20.0	NA	NA	NA	NA	ng/ml*hr	mean is geometric mean
-Xu2022	B05	11.0	DUL05S	auc_end	dulaglutide	plasma	RIA	96.0	hr	1570.0	NA	12.0	NA	NA	NA	NA	ng/ml*hr	mean is geometric mean
-Xu2022	B075	11.0	DUL075S	auc_end	dulaglutide	plasma	RIA	96.0	hr	2400.0	NA	21.0	NA	NA	NA	NA	ng/ml*hr	mean is geometric mean
-Xu2022	B15	10.0	DUL15S	auc_end	dulaglutide	plasma	RIA	96.0	hr	3950.0	NA	27.0	NA	NA	NA	NA	ng/ml*hr	mean is geometric mean
-Xu2022	B05	11.0	DUL05S	auc_end	dulaglutide	plasma	RIA	168.0	hr	2570.0	NA	8.0	NA	NA	NA	NA	ng/ml*hr	mean is geometric mean
-Xu2022	B075	11.0	DUL075S	auc_end	dulaglutide	plasma	RIA	168.0	hr	3960.0	NA	20.0	NA	NA	NA	NA	ng/ml*hr	mean is geometric mean
-Xu2022	B15	10.0	DUL15S	auc_end	dulaglutide	plasma	RIA	168.0	hr	6480.0	NA	21.0	NA	NA	NA	NA	ng/ml*hr	mean is geometric mean
-Xu2022	B05	11.0	DUL05S	auc_end	dulaglutide	plasma	RIA	336.0	hr	3900.0	NA	7.0	NA	NA	NA	NA	ng/ml*hr	mean is geometric mean
-Xu2022	B075	11.0	DUL075S	auc_end	dulaglutide	plasma	RIA	336.0	hr	5490.0	NA	19.0	NA	NA	NA	NA	ng/ml*hr	mean is geometric mean
-Xu2022	B15	10.0	DUL15S	auc_end	dulaglutide	plasma	RIA	336.0	hr	10300.0	NA	16.0	NA	NA	NA	NA	ng/ml*hr	mean is geometric mean
-Xu2022	B05	11.0	DUL05S	cmax	dulaglutide	plasma	RIA	NA	NA	20.7	NA	18.0	NA	NA	NA	NA	ng/ml	mean is geometric mean
-Xu2022	B075	11.0	DUL075S	cmax	dulaglutide	plasma	RIA	NA	NA	31.3	NA	23.0	NA	NA	NA	NA	ng/ml	mean is geometric mean
-Xu2022	B15	10.0	DUL15S	cmax	dulaglutide	plasma	RIA	NA	NA	52.6	NA	28.0	NA	NA	NA	NA	ng/ml	mean is geometric mean
-Xu2022	B05	11.0	DUL05S	tmax	dulaglutide	plasma	RIA	NA	NA	NA	48.0	NA	NA	47.92	72.0	NA	hr	NA
-Xu2022	B075	11.0	DUL075S	tmax	dulaglutide	plasma	RIA	NA	NA	NA	48.0	NA	NA	24.0	72.0	NA	hr	NA
-Xu2022	B15	10.0	DUL15S	tmax	dulaglutide	plasma	RIA	NA	NA	NA	71.98	NA	NA	24.0	96.0	NA	hr	NA
-Xu2022	B05	11.0	DUL05S	thalf	dulaglutide	plasma	RIA	NA	NA	122.0	NA	NA	NA	106.0	1334.0	NA	hr	mean is geometric mean
-Xu2022	B075	11.0	DUL075S	thalf	dulaglutide	plasma	RIA	NA	NA	113.0	NA	NA	NA	63.9	222.0	NA	hr	mean is geometric mean
-Xu2022	B15	10.0	DUL15S	thalf	dulaglutide	plasma	RIA	NA	NA	88.5	NA	NA	NA	69.6	111.0	NA	hr	mean is geometric mean
-Xu2022	B05	11.0	DUL05S	vd	dulaglutide	plasma	RIA	NA	NA	18.8	NA	9.0	NA	NA	NA	NA	l	mean is geometric mean
-Xu2022	B075	11.0	DUL075S	vd	dulaglutide	plasma	RIA	NA	NA	18.5	NA	30.0	NA	NA	NA	NA	l	mean is geometric mean
-Xu2022	B15	10.0	DUL15S	vd	dulaglutide	plasma	RIA	NA	NA	17.0	NA	17.0	NA	NA	NA	NA	l	mean is geometric mean
-Xu2022	B05	11.0	DUL05S	clearance	dulaglutide	plasma	RIA	NA	NA	0.106	NA	10.0	NA	NA	NA	NA	l/hr	mean is geometric mean
-Xu2022	B075	11.0	DUL075S	clearance	dulaglutide	plasma	RIA	NA	NA	0.114	NA	26.0	NA	NA	NA	NA	l/hr	mean is geometric mean
-Xu2022	B15	10.0	DUL15S	clearance	dulaglutide	plasma	RIA	NA	NA	0.133	NA	20.0	NA	NA	NA	NA	l/hr	mean is geometric mean
-Xu2022	B05	11.0	DUL05M	auc_inf	dulaglutide	plasma	RIA	672.0	hr	5280.0	NA	9.0	NA	NA	NA	NA	ng/ml*hr	mean is geometric mean
-Xu2022	B075	11.0	DUL075M	auc_inf	dulaglutide	plasma	RIA	672.0	hr	8070.0	NA	19.0	NA	NA	NA	NA	ng/ml*hr	mean is geometric mean
-Xu2022	B15	10.0	DUL15M	auc_inf	dulaglutide	plasma	RIA	672.0	hr	14200.0	NA	15.0	NA	NA	NA	NA	ng/ml*hr	mean is geometric mean
-Xu2022	B05	11.0	DUL05M	auc_end	dulaglutide	plasma	RIA	96.0	hr	2090.0	NA	24.0	NA	NA	NA	NA	ng/ml*hr	mean is geometric mean
-Xu2022	B075	11.0	DUL075M	auc_end	dulaglutide	plasma	RIA	96.0	hr	3440.0	NA	18.0	NA	NA	NA	NA	ng/ml*hr	mean is geometric mean
-Xu2022	B15	10.0	DUL15M	auc_end	dulaglutide	plasma	RIA	96.0	hr	5820.0	NA	18.0	NA	NA	NA	NA	ng/ml*hr	mean is geometric mean
-Xu2022	B05	11.0	DUL05M	auc_end	dulaglutide	plasma	RIA	168.0	hr	3510.0	NA	9.0	NA	NA	NA	NA	ng/ml*hr	mean is geometric mean
-Xu2022	B075	11.0	DUL075M	auc_end	dulaglutide	plasma	RIA	168.0	hr	5090.0	NA	16.0	NA	NA	NA	NA	ng/ml*hr	mean is geometric mean
-Xu2022	B15	10.0	DUL15M	auc_end	dulaglutide	plasma	RIA	168.0	hr	9020.0	NA	16.0	NA	NA	NA	NA	ng/ml*hr	mean is geometric mean
-Xu2022	B05	11.0	DUL05M	auc_end	dulaglutide	plasma	RIA	336.0	hr	4720.0	NA	7.0	NA	NA	NA	NA	ng/ml*hr	mean is geometric mean
-Xu2022	B075	11.0	DUL075M	auc_end	dulaglutide	plasma	RIA	336.0	hr	7030.0	NA	17.0	NA	NA	NA	NA	ng/ml*hr	mean is geometric mean
-Xu2022	B15	10.0	DUL15M	auc_end	dulaglutide	plasma	RIA	336.0	hr	12500.0	NA	15.0	NA	NA	NA	NA	ng/ml*hr	mean is geometric mean
-Xu2022	B05	11.0	DUL05M	cmax	dulaglutide	plasma	RIA	NA	NA	26.3	NA	27.0	NA	NA	NA	NA	ng/ml	mean is geometric mean
-Xu2022	B075	11.0	DUL075M	cmax	dulaglutide	plasma	RIA	NA	NA	41.4	NA	18.0	NA	NA	NA	NA	ng/ml	mean is geometric mean
-Xu2022	B15	10.0	DUL15M	cmax	dulaglutide	plasma	RIA	NA	NA	70.2	NA	19.0	NA	NA	NA	NA	ng/ml	mean is geometric mean
-Xu2022	B05	11.0	DUL05M	tmax	dulaglutide	plasma	RIA	NA	NA	NA	48.0	NA	NA	12.0	48.02	NA	hr	NA
-Xu2022	B075	11.0	DUL075M	tmax	dulaglutide	plasma	RIA	NA	NA	NA	47.98	NA	NA	24.0	48.0	NA	hr	NA
-Xu2022	B15	10.0	DUL15M	tmax	dulaglutide	plasma	RIA	NA	NA	NA	48.0	NA	NA	23.97	96.0	NA	hr	NA
-Xu2022	B05	11.0	DUL05M	thalf	dulaglutide	plasma	RIA	NA	NA	97.6	NA	NA	NA	71.9	122.0	NA	hr	mean is geometric mean
-Xu2022	B075	11.0	DUL075M	thalf	dulaglutide	plasma	RIA	NA	NA	106.0	NA	NA	NA	70.4	139.0	NA	hr	mean is geometric mean
-Xu2022	B15	10.0	DUL15M	thalf	dulaglutide	plasma	RIA	NA	NA	105.0	NA	NA	NA	80.0	134.0	NA	hr	mean is geometric mean
-Xu2022	B05	11.0	DUL05M	vd	dulaglutide	plasma	RIA	NA	NA	20.1	NA	27.0	NA	NA	NA	NA	l	mean is geometric mean
-Xu2022	B075	11.0	DUL075M	vd	dulaglutide	plasma	RIA	NA	NA	22.6	NA	29.0	NA	NA	NA	NA	l	mean is geometric mean
-Xu2022	B15	10.0	DUL15M	vd	dulaglutide	plasma	RIA	NA	NA	25.2	NA	29.0	NA	NA	NA	NA	l	mean is geometric mean
-Xu2022	B05	11.0	DUL05M	clearance	dulaglutide	plasma	RIA	NA	NA	0.143	NA	9.0	NA	NA	NA	NA	l/hr	mean is geometric mean
-Xu2022	B075	11.0	DUL075M	clearance	dulaglutide	plasma	RIA	NA	NA	0.147	NA	16.0	NA	NA	NA	NA	l/hr	mean is geometric mean
-Xu2022	B15	10.0	DUL15M	clearance	dulaglutide	plasma	RIA	NA	NA	0.166	NA	16.0	NA	NA	NA	NA	l/hr	mean is geometric mean
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Xu2022	B05	NA	11	DUL05M	auc_end	geometric mean	NA	dulaglutide	plasma	RIA	auc_end_dulaglutide_plasma_DUL05M_B05	96.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	2090.0	1.2669948273599922	0.24	ng/ml*hr	NA
+Xu2022	B05	NA	6	DUL05M	auc_end	geometric mean	NA	dulaglutide	plasma	RIA	auc_end_dulaglutide_plasma_DUL05M_B05	168.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	3510.0	1.0939757586385292	0.09	ng/ml*hr	NA
+Xu2022	B05	NA	6	DUL05M	auc_end	geometric mean	NA	dulaglutide	plasma	RIA	auc_end_dulaglutide_plasma_DUL05M_B05	336.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	4720.0	1.072416460894995	0.07	ng/ml*hr	NA
+Xu2022	B05	NA	6	DUL05M	auc_inf	geometric mean	NA	dulaglutide	plasma	RIA	auc_inf_dulaglutide_plasma_DUL05M_B05	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	5280.0	1.0939757586385292	0.09	ng/ml*hr	NA
+Xu2022	B05	NA	6	DUL05M	clearance	geometric mean	NA	dulaglutide	plasma	RIA	clearance_dulaglutide_plasma_DUL05M_B05	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.143	1.0939757586385292	0.09	l/hr	NA
+Xu2022	B05	NA	11	DUL05M	cmax	geometric mean	NA	dulaglutide	plasma	RIA	cmax_dulaglutide_plasma_DUL05M_B05	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	26.3	1.3037757977931919	0.27	ng/ml	NA
+Xu2022	B05	NA	6	DUL05M	thalf	geometric mean	NA	dulaglutide	plasma	RIA	thalf_dulaglutide_plasma_DUL05M_B05	NA	NA	NA	NA	NA	NA	NA	NA	71.9	122.0	97.6	NA	NA	hr	NA
+Xu2022	B05	NA	11	DUL05M	tmax	sample mean	NA	dulaglutide	plasma	RIA	tmax_dulaglutide_plasma_DUL05M_B05	NA	NA	NA	NA	48.0	NA	NA	NA	12.0	48.02	NA	NA	NA	hr	NA
+Xu2022	B05	NA	6	DUL05M	vd	geometric mean	NA	dulaglutide	plasma	RIA	vd_dulaglutide_plasma_DUL05M_B05	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	20.1	1.3037757977931919	0.27	l	NA
+Xu2022	B05	NA	10	DUL05S	auc_end	geometric mean	NA	dulaglutide	plasma	RIA	auc_end_dulaglutide_plasma_DUL05S_B05	96.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	1570.0	1.1270136392960728	0.12	ng/ml*hr	NA
+Xu2022	B05	NA	4	DUL05S	auc_end	geometric mean	NA	dulaglutide	plasma	RIA	auc_end_dulaglutide_plasma_DUL05S_B05	168.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	2570.0	1.083148894372808	0.08	ng/ml*hr	NA
+Xu2022	B05	NA	3	DUL05S	auc_end	geometric mean	NA	dulaglutide	plasma	RIA	auc_end_dulaglutide_plasma_DUL05S_B05	336.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	3900.0	1.072416460894995	0.07	ng/ml*hr	NA
+Xu2022	B05	NA	3	DUL05S	auc_inf	geometric mean	NA	dulaglutide	plasma	RIA	auc_inf_dulaglutide_plasma_DUL05S_B05	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	4700.0	1.1048961460962965	0.1	ng/ml*hr	NA
+Xu2022	B05	NA	3	DUL05S	clearance	geometric mean	NA	dulaglutide	plasma	RIA	clearance_dulaglutide_plasma_DUL05S_B05	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.106	1.1048961460962965	0.1	l/hr	NA
+Xu2022	B05	NA	11	DUL05S	cmax	geometric mean	NA	dulaglutide	plasma	RIA	cmax_dulaglutide_plasma_DUL05S_B05	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	20.7	1.1955030307519012	0.18	ng/ml	NA
+Xu2022	B05	NA	3	DUL05S	thalf	geometric mean	NA	dulaglutide	plasma	RIA	thalf_dulaglutide_plasma_DUL05S_B05	NA	NA	NA	NA	NA	NA	NA	NA	106.0	133.0	122.0	NA	NA	hr	NA
+Xu2022	B05	NA	11	DUL05S	tmax	sample mean	NA	dulaglutide	plasma	RIA	tmax_dulaglutide_plasma_DUL05S_B05	NA	NA	NA	NA	48.0	NA	NA	NA	47.92	72.0	NA	NA	NA	hr	NA
+Xu2022	B05	NA	3	DUL05S	vd	geometric mean	NA	dulaglutide	plasma	RIA	vd_dulaglutide_plasma_DUL05S_B05	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	18.8	1.0939757586385292	0.09	l	NA
+Xu2022	B15	NA	10	DUL15M	auc_end	geometric mean	NA	dulaglutide	plasma	RIA	auc_end_dulaglutide_plasma_DUL15M_B15	96.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	5820.0	1.1955030307519012	0.18	ng/ml*hr	NA
+Xu2022	B15	NA	10	DUL15M	auc_end	geometric mean	NA	dulaglutide	plasma	RIA	auc_end_dulaglutide_plasma_DUL15M_B15	168.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	9020.0	1.172326175742243	0.16	ng/ml*hr	NA
+Xu2022	B15	NA	10	DUL15M	auc_end	geometric mean	NA	dulaglutide	plasma	RIA	auc_end_dulaglutide_plasma_DUL15M_B15	336.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	12500.0	1.160866118095672	0.15	ng/ml*hr	NA
+Xu2022	B15	NA	9	DUL15M	auc_inf	geometric mean	NA	dulaglutide	plasma	RIA	auc_inf_dulaglutide_plasma_DUL15M_B15	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	14200.0	1.160866118095672	0.15	ng/ml*hr	NA
+Xu2022	B15	NA	10	DUL15M	clearance	geometric mean	NA	dulaglutide	plasma	RIA	clearance_dulaglutide_plasma_DUL15M_B15	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.166	1.172326175742243	0.16	l/hr	NA
+Xu2022	B15	NA	10	DUL15M	cmax	geometric mean	NA	dulaglutide	plasma	RIA	cmax_dulaglutide_plasma_DUL15M_B15	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	70.2	1.2072173338933756	0.19	ng/ml	NA
+Xu2022	B15	NA	9	DUL15M	thalf	geometric mean	NA	dulaglutide	plasma	RIA	thalf_dulaglutide_plasma_DUL15M_B15	NA	NA	NA	NA	NA	NA	NA	NA	80.0	134.0	105.0	NA	NA	hr	NA
+Xu2022	B15	NA	10	DUL15M	tmax	sample mean	NA	dulaglutide	plasma	RIA	tmax_dulaglutide_plasma_DUL15M_B15	NA	NA	NA	NA	48.0	NA	NA	NA	23.97	96.0	NA	NA	NA	hr	NA
+Xu2022	B15	NA	9	DUL15M	vd	geometric mean	NA	dulaglutide	plasma	RIA	vd_dulaglutide_plasma_DUL15M_B15	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	25.2	1.3286530811483306	0.29	l	NA
+Xu2022	B15	NA	10	DUL15S	auc_end	geometric mean	NA	dulaglutide	plasma	RIA	auc_end_dulaglutide_plasma_DUL15S_B15	96.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	3950.0	1.3037757977931919	0.27	ng/ml*hr	NA
+Xu2022	B15	NA	10	DUL15S	auc_end	geometric mean	NA	dulaglutide	plasma	RIA	auc_end_dulaglutide_plasma_DUL15S_B15	168.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	6480.0	1.2308912077191412	0.21	ng/ml*hr	NA
+Xu2022	B15	NA	4	DUL15S	auc_end	geometric mean	NA	dulaglutide	plasma	RIA	auc_end_dulaglutide_plasma_DUL15S_B15	336.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	10300.0	1.172326175742243	0.16	ng/ml*hr	NA
+Xu2022	B15	NA	4	DUL15S	auc_inf	geometric mean	NA	dulaglutide	plasma	RIA	auc_inf_dulaglutide_plasma_DUL15S_B15	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	11300.0	1.2190138356507818	0.2	ng/ml*hr	NA
+Xu2022	B15	NA	4	DUL15S	clearance	geometric mean	NA	dulaglutide	plasma	RIA	clearance_dulaglutide_plasma_DUL15S_B15	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.133	1.2190138356507818	0.2	l/hr	NA
+Xu2022	B15	NA	10	DUL15S	cmax	geometric mean	NA	dulaglutide	plasma	RIA	cmax_dulaglutide_plasma_DUL15S_B15	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	52.6	1.3161797827200103	0.28	ng/ml	NA
+Xu2022	B15	NA	4	DUL15S	thalf	geometric mean	NA	dulaglutide	plasma	RIA	thalf_dulaglutide_plasma_DUL15S_B15	NA	NA	NA	NA	NA	NA	NA	NA	69.6	111.0	88.5	NA	NA	hr	NA
+Xu2022	B15	NA	10	DUL15S	tmax	sample mean	NA	dulaglutide	plasma	RIA	tmax_dulaglutide_plasma_DUL15S_B15	NA	NA	NA	NA	71.98	NA	NA	NA	24.0	96.0	NA	NA	NA	hr	NA
+Xu2022	B15	NA	4	DUL15S	vd	geometric mean	NA	dulaglutide	plasma	RIA	vd_dulaglutide_plasma_DUL15S_B15	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	17.0	1.1838722232813461	0.17	l	NA
+Xu2022	B075	NA	11	DUL075M	auc_end	geometric mean	NA	dulaglutide	plasma	RIA	auc_end_dulaglutide_plasma_DUL075M_B075	96.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	3440.0	1.1955030307519012	0.18	ng/ml*hr	NA
+Xu2022	B075	NA	10	DUL075M	auc_end	geometric mean	NA	dulaglutide	plasma	RIA	auc_end_dulaglutide_plasma_DUL075M_B075	168.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	5090.0	1.172326175742243	0.16	ng/ml*hr	NA
+Xu2022	B075	NA	10	DUL075M	auc_end	geometric mean	NA	dulaglutide	plasma	RIA	auc_end_dulaglutide_plasma_DUL075M_B075	336.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	7030.0	1.1838722232813461	0.17	ng/ml*hr	NA
+Xu2022	B075	NA	10	DUL075M	auc_inf	geometric mean	NA	dulaglutide	plasma	RIA	auc_inf_dulaglutide_plasma_DUL075M_B075	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	8070.0	1.2072173338933756	0.19	ng/ml*hr	NA
+Xu2022	B075	NA	10	DUL075M	clearance	geometric mean	NA	dulaglutide	plasma	RIA	clearance_dulaglutide_plasma_DUL075M_B075	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.147	1.172326175742243	0.16	l/hr	NA
+Xu2022	B075	NA	11	DUL075M	cmax	geometric mean	NA	dulaglutide	plasma	RIA	cmax_dulaglutide_plasma_DUL075M_B075	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	41.4	1.1955030307519012	0.18	ng/ml	NA
+Xu2022	B075	NA	10	DUL075M	thalf	geometric mean	NA	dulaglutide	plasma	RIA	thalf_dulaglutide_plasma_DUL075M_B075	NA	NA	NA	NA	NA	NA	NA	NA	70.4	139.0	106.0	NA	NA	hr	NA
+Xu2022	B075	NA	11	DUL075M	tmax	sample mean	NA	dulaglutide	plasma	RIA	tmax_dulaglutide_plasma_DUL075M_B075	NA	NA	NA	NA	47.98	NA	NA	NA	24.0	48.0	NA	NA	NA	hr	NA
+Xu2022	B075	NA	10	DUL075M	vd	geometric mean	NA	dulaglutide	plasma	RIA	vd_dulaglutide_plasma_DUL075M_B075	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	22.6	1.3286530811483306	0.29	l	NA
+Xu2022	B075	NA	11	DUL075S	auc_end	geometric mean	NA	dulaglutide	plasma	RIA	auc_end_dulaglutide_plasma_DUL075S_B075	96.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	2400.0	1.2308912077191412	0.21	ng/ml*hr	NA
+Xu2022	B075	NA	9	DUL075S	auc_end	geometric mean	NA	dulaglutide	plasma	RIA	auc_end_dulaglutide_plasma_DUL075S_B075	168.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	3960.0	1.2190138356507818	0.2	ng/ml*hr	NA
+Xu2022	B075	NA	8	DUL075S	auc_end	geometric mean	NA	dulaglutide	plasma	RIA	auc_end_dulaglutide_plasma_DUL075S_B075	336.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	5490.0	1.2072173338933756	0.19	ng/ml*hr	NA
+Xu2022	B075	NA	8	DUL075S	auc_inf	geometric mean	NA	dulaglutide	plasma	RIA	auc_inf_dulaglutide_plasma_DUL075S_B075	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	6590.0	1.2914426458898653	0.26	ng/ml*hr	NA
+Xu2022	B075	NA	8	DUL075S	clearance	geometric mean	NA	dulaglutide	plasma	RIA	clearance_dulaglutide_plasma_DUL075S_B075	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.114	1.2914426458898653	0.26	l/hr	NA
+Xu2022	B075	NA	11	DUL075S	cmax	geometric mean	NA	dulaglutide	plasma	RIA	cmax_dulaglutide_plasma_DUL075S_B075	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	31.3	1.2548831028243554	0.23	ng/ml	NA
+Xu2022	B075	NA	8	DUL075S	thalf	geometric mean	NA	dulaglutide	plasma	RIA	thalf_dulaglutide_plasma_DUL075S_B075	NA	NA	NA	NA	NA	NA	NA	NA	63.9	222.0	113.0	NA	NA	hr	NA
+Xu2022	B075	NA	11	DUL075S	tmax	sample mean	NA	dulaglutide	plasma	RIA	tmax_dulaglutide_plasma_DUL075S_B075	NA	NA	NA	NA	48.0	NA	NA	NA	24.0	72.0	NA	NA	NA	hr	NA
+Xu2022	B075	NA	8	DUL075S	vd	geometric mean	NA	dulaglutide	plasma	RIA	vd_dulaglutide_plasma_DUL075S_B075	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	18.5	1.3411941572071522	0.3	l	NA

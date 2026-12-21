@@ -1,8 +1,8 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Umpierrez2014	MET	268.0	MET	concentration	glucose	plasma	NR	fpg_MET	0.0	week	8.94									mmol/l	mmol/l	dimensionless
-Umpierrez2014	MET	268.0	MET	concentration	glucose	plasma	NR	fpg_MET	2.0	week	8.36314902944825				1.54529237108731		0.0943937551718869			mmol/l	mmol/l	dimensionless
-Umpierrez2014	MET	268.0	MET	concentration	glucose	plasma	NR	fpg_MET	4.0	week	7.74784124750776				1.65976004945448		0.101385981503324			mmol/l	mmol/l	dimensionless
-Umpierrez2014	MET	268.0	MET	concentration	glucose	plasma	NR	fpg_MET	13.0	week	7.67791991774391				1.65976004945448		0.101385981503324			mmol/l	mmol/l	dimensionless
-Umpierrez2014	MET	268.0	MET	concentration	glucose	plasma	NR	fpg_MET	26.0	week	7.43319526357043				1.77422663618733		0.108378141152581			mmol/l	mmol/l	dimensionless
-Umpierrez2014	MET	268.0	MET	concentration	glucose	plasma	NR	fpg_MET	39.0	week	7.44018742321969				1.88869103965151		0.115370167437479			mmol/l	mmol/l	dimensionless
-Umpierrez2014	MET	268.0	MET	concentration	glucose	plasma	NR	fpg_MET	52.0	week	7.56954190995568				2.11762421311718		0.129354486735992			mmol/l	mmol/l	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Umpierrez2014	MET		268	dimensionless	MET	concentration	sample mean		glucose	plasma	NR	fpg_MET	0.0	week		mmol/l	8.94			mmol/l		mmol/l					mmol/l		dimensionless		
+Umpierrez2014	MET		268	dimensionless	MET	concentration	sample mean		glucose	plasma	NR	fpg_MET	2.0	week		mmol/l	8.36314902944825	1.54529237108731	0.0943937551718869	mmol/l		mmol/l	0.18477398473302814				mmol/l		dimensionless		
+Umpierrez2014	MET		268	dimensionless	MET	concentration	sample mean		glucose	plasma	NR	fpg_MET	4.0	week		mmol/l	7.74784124750776	1.65976004945448	0.101385981503324	mmol/l		mmol/l	0.2142222583598203				mmol/l		dimensionless		
+Umpierrez2014	MET		268	dimensionless	MET	concentration	sample mean		glucose	plasma	NR	fpg_MET	13.0	week		mmol/l	7.67791991774391	1.65976004945448	0.101385981503324	mmol/l		mmol/l	0.2161731389798327				mmol/l		dimensionless		
+Umpierrez2014	MET		268	dimensionless	MET	concentration	sample mean		glucose	plasma	NR	fpg_MET	26.0	week		mmol/l	7.43319526357043	1.77422663618733	0.108378141152581	mmol/l		mmol/l	0.23868963121185457				mmol/l		dimensionless		
+Umpierrez2014	MET		268	dimensionless	MET	concentration	sample mean		glucose	plasma	NR	fpg_MET	39.0	week		mmol/l	7.44018742321969	1.88869103965151	0.115370167437479	mmol/l		mmol/l	0.2538499277259056				mmol/l		dimensionless		
+Umpierrez2014	MET		268	dimensionless	MET	concentration	sample mean		glucose	plasma	NR	fpg_MET	52.0	week		mmol/l	7.56954190995568	2.11762421311718	0.129354486735992	mmol/l		mmol/l	0.2797559268853535				mmol/l		dimensionless		

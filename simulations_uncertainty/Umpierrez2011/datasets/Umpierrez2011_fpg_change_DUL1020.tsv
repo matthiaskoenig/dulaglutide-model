@@ -1,3 +1,3 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Umpierrez2011	DUL1020	65.0	DUL10W4, DUL20W12	concentration change absolute	glucose	plasma	NR	fpg_change_DUL1020	0.0	week	0.0									mmol/l	mmol/l	dimensionless
-Umpierrez2011	DUL1020	51.0	DUL10W4, DUL20W12	concentration change absolute	glucose	plasma	NR	fpg_change_DUL1020	16.0	week	-2.65				2.3128492391414444		0.32386367269291			mmol/l	mmol/l	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Umpierrez2011	DUL1020		65	dimensionless	DUL10W4,DUL20W12	concentration change absolute	sample mean		glucose	plasma	NR	fpg_change_DUL1020	0.0	week		mmol/l	0.0			mmol/l		mmol/l					mmol/l		dimensionless		
+Umpierrez2011	DUL1020		51	dimensionless	DUL10W4,DUL20W12	concentration change absolute	sample mean		glucose	plasma	NR	fpg_change_DUL1020	16.0	week		mmol/l	-2.65	2.3128492391414444	0.32386367269291	mmol/l		mmol/l	0.8727732977892243				mmol/l		dimensionless		Week 16 LS mean from the text (Results): -2.65 mmol/l; SE digitized from the figure.

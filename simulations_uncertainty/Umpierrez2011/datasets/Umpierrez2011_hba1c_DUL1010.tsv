@@ -1,5 +1,5 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Umpierrez2011	DUL1010	65.0	DUL10W16	hba1c (change)		plasma	NR	hba1c_change_lsmean_DUL1010	0.0	week	8.25									percent	percent	dimensionless
-Umpierrez2011	DUL1010	61.0	DUL10W16	hba1c (change)		plasma	NR	hba1c_change_lsmean_DUL1010	4.0	week	7.469417408668012				0.5459587035687211		0.0699028489771479			percent	percent	dimensionless
-Umpierrez2011	DUL1010	60.0	DUL10W16	hba1c (change)		plasma	NR	hba1c_change_lsmean_DUL1010	8.0	week	7.08495146152448				0.6768329309662388		0.0873787556598999			percent	percent	dimensionless
-Umpierrez2011	DUL1010	59.0	DUL10W16	hba1c (change)		plasma	NR	hba1c_change_lsmean_DUL1010	16.0	week	6.93				0.9217374897442328		0.12			percent	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Umpierrez2011	DUL1010		65	dimensionless	DUL10W16	hba1c	sample mean			plasma	NR	hba1c_lsmean_DUL1010	0.0	week		percent	8.25			percent		percent					percent		dimensionless		
+Umpierrez2011	DUL1010		61	dimensionless	DUL10W16	hba1c	sample mean			plasma	NR	hba1c_lsmean_DUL1010	4.0	week		percent	7.46941740866801	0.5459587035687211	0.0699028489771479	percent		percent	0.07309254172020889				percent		dimensionless		
+Umpierrez2011	DUL1010		60	dimensionless	DUL10W16	hba1c	sample mean			plasma	NR	hba1c_lsmean_DUL1010	8.0	week		percent	7.08495146152448	0.6768329309662388	0.0873787556598999	percent		percent	0.09553106110067881				percent		dimensionless		
+Umpierrez2011	DUL1010		59	dimensionless	DUL10W16	hba1c	sample mean			plasma	NR	hba1c_lsmean_DUL1010	16.0	week		percent	6.93	0.9217374897442329	0.12	percent		percent	0.13300685277694557				percent		dimensionless		Table 1 baseline 8.25 % plus the week 16 LS mean change of the text -1.32 ± 0.12 %.

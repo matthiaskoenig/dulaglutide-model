@@ -1,6 +1,6 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Terauchi2014	DUL05	37.0	DUL05	concentration change absolute	glucose	plasma	NR	fpg_change_DUL05	0.0	week	0.0									mmol/l	mmol/l	dimensionless
-Terauchi2014	DUL05	37.0	DUL05	concentration change absolute	glucose	plasma	NR	fpg_change_DUL05	2.0	week	-1.15523603713708									mmol/l	mmol/l	dimensionless
-Terauchi2014	DUL05	37.0	DUL05	concentration change absolute	glucose	plasma	NR	fpg_change_DUL05	4.0	week	-1.58149049423485									mmol/l	mmol/l	dimensionless
-Terauchi2014	DUL05	37.0	DUL05	concentration change absolute	glucose	plasma	NR	fpg_change_DUL05	8.0	week	-1.64238403551213									mmol/l	mmol/l	dimensionless
-Terauchi2014	DUL05	37.0	DUL05	concentration change absolute	glucose	plasma	NR	fpg_change_DUL05	12.0	week	-1.58730158730159				1.5760112096585	0.507825507825508				mmol/l	mmol/l	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Terauchi2014	DUL05		37	dimensionless	DUL05	concentration change absolute	sample mean		glucose	plasma	NR	fpg_change_DUL05	0.0	week		mmol/l	0.0			mmol/l		mmol/l					mmol/l		dimensionless		
+Terauchi2014	DUL05		37	dimensionless	DUL05	concentration change absolute	sample mean		glucose	plasma	NR	fpg_change_DUL05	2.0	week		mmol/l	-1.15523603713708			mmol/l		mmol/l					mmol/l		dimensionless		
+Terauchi2014	DUL05		37	dimensionless	DUL05	concentration change absolute	sample mean		glucose	plasma	NR	fpg_change_DUL05	4.0	week		mmol/l	-1.58149049423485			mmol/l		mmol/l					mmol/l		dimensionless		
+Terauchi2014	DUL05		37	dimensionless	DUL05	concentration change absolute	sample mean		glucose	plasma	NR	fpg_change_DUL05	8.0	week		mmol/l	-1.64238403551213			mmol/l		mmol/l					mmol/l		dimensionless		
+Terauchi2014	DUL05		37	dimensionless	DUL05	concentration change absolute	sample mean		glucose	plasma	NR	fpg_change_DUL05	12.0	week		mmol/l	-1.58730158730159	1.5760112096585	0.25909464684974853	mmol/l		mmol/l	0.9928870620848532				mmol/l		dimensionless		95% CI -37.7 to -19.4 mg/dL (Fig. 1c, endpoint)

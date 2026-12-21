@@ -1,9 +1,9 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	sd	ci	se	cv	unit	comments
-Umpierrez2011	PLAC	66.0	PLAC	concentration change absolute	glucose	plasma	NR	fpg_change_PLAC	0.0	week	0.0	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
-Umpierrez2011	PLAC	53.0	PLAC	concentration change absolute	glucose	plasma	NR	fpg_change_PLAC	16.0	week	-0.49	NA	NA	NA	2.275034291090121	NA	0.312499993226745	NA	mmol/l	NA
-Umpierrez2011	DUL0510	66.0	DUL05W4, DUL10W12	concentration change absolute	glucose	plasma	NR	fpg_change_DUL0510	0.0	week	0.0	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
-Umpierrez2011	DUL0510	47.0	DUL05W4, DUL10W12	concentration change absolute	glucose	plasma	NR	fpg_change_DUL0510	16.0	week	-2.1	NA	NA	NA	2.3371549267530085	NA	0.34090908352009	NA	mmol/l	NA
-Umpierrez2011	DUL1010	65.0	DUL10W16	concentration change absolute	glucose	plasma	NR	fpg_change_DUL1010	0.0	week	0.0	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
-Umpierrez2011	DUL1010	52.0	DUL10W16	concentration change absolute	glucose	plasma	NR	fpg_change_DUL1010	16.0	week	-2.05	NA	NA	NA	2.4173588142951736	NA	0.33522735215908	NA	mmol/l	NA
-Umpierrez2011	DUL1020	65.0	DUL10W4, DUL20W12	concentration change absolute	glucose	plasma	NR	fpg_change_DUL1020	0.0	week	0.0	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
-Umpierrez2011	DUL1020	51.0	DUL10W4, DUL20W12	concentration change absolute	glucose	plasma	NR	fpg_change_DUL1020	16.0	week	-2.65	NA	NA	NA	2.3128492391414444	NA	0.32386367269291	NA	mmol/l	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Umpierrez2011	DUL0510	NA	66	DUL05W4,DUL10W12	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_DUL0510	0.0	week	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Umpierrez2011	DUL0510	NA	47	DUL05W4,DUL10W12	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_DUL0510	16.0	week	NA	-2.1	NA	2.3371549267530085	0.34090908352009	1.1129309175014326	NA	NA	NA	NA	NA	mmol/l	Week 16 LS mean from the text (Results): -2.10 mmol/l; SE digitized from the figure.
+Umpierrez2011	DUL1010	NA	65	DUL10W16	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_DUL1010	0.0	week	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Umpierrez2011	DUL1010	NA	52	DUL10W16	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_DUL1010	16.0	week	NA	-2.05	NA	2.4173588142951736	0.33522735215908	1.1791994216074018	NA	NA	NA	NA	NA	mmol/l	Week 16 LS mean from the text (Results): -2.05 mmol/l; SE digitized from the figure.
+Umpierrez2011	DUL1020	NA	65	DUL10W4,DUL20W12	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_DUL1020	0.0	week	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Umpierrez2011	DUL1020	NA	51	DUL10W4,DUL20W12	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_DUL1020	16.0	week	NA	-2.65	NA	2.3128492391414444	0.32386367269291	0.8727732977892243	NA	NA	NA	NA	NA	mmol/l	Week 16 LS mean from the text (Results): -2.65 mmol/l; SE digitized from the figure.
+Umpierrez2011	PLAC	NA	66	PLAC	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_PLAC	0.0	week	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Umpierrez2011	PLAC	NA	53	PLAC	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_PLAC	16.0	week	NA	-0.49	NA	2.275034291090121	0.312499993226745	4.642927124673717	NA	NA	NA	NA	NA	mmol/l	Week 16 LS mean from the text (Results): -0.49 mmol/l; SE digitized from the figure.

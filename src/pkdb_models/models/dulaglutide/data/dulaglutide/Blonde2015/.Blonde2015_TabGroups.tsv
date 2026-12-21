@@ -1,51 +1,51 @@
 study	name	group_count	parent	measurement_type	count	substance	choice	mean	median	sd	se	min	max	unit	comments
-Blonde2015	all	884.0	NA	species	884.0	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	all	884.0	NA	sex	473.0	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	all	884.0	NA	sex	411.0	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	all	884.0	NA	ethnicity	697.0	NA	caucasian	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	all	884.0	NA	ethnicity	46.0	NA	american indian	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	all	884.0	NA	ethnicity	85.0	NA	black	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	all	884.0	NA	ethnicity	35.0	NA	asian	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	all	884.0	NA	ethnicity	21.0	NA	NR	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	all	884.0	NA	healthy	884.0	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	all	884.0	NA	disease	884.0	NA	t2dm	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	all	884.0	NA	medication	884.0	NA	Y	NA	NA	NA	NA	NA	NA	NA	Insulin
-Blonde2015	GLAR	296.0	all	age	296.0	NA	NA	59.9	NA	9.1	NA	NA	NA	yr	NA
-Blonde2015	GLAR	296.0	all	sex	165.0	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	GLAR	296.0	all	sex	131.0	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	GLAR	296.0	all	ethnicity	231.0	NA	caucasian	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	GLAR	296.0	all	ethnicity	17.0	NA	american indian	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	GLAR	296.0	all	ethnicity	26.0	NA	black	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	GLAR	296.0	all	ethnicity	14.0	NA	asian	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	GLAR	296.0	all	ethnicity	8.0	NA	NR	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	GLAR	296.0	all	hba1c	296.0	NA	NA	8.53	NA	1.03	NA	NA	NA	percent	NA
-Blonde2015	GLAR	296.0	all	weight	296.0	NA	NA	90.8	NA	18.9	NA	NA	NA	kg	NA
-Blonde2015	GLAR	296.0	all	bmi	296.0	NA	NA	32.4	NA	5.3	NA	NA	NA	kg/m^2	NA
-Blonde2015	GLAR	296.0	all	blood pressure systolic	296.0	NA	NA	133.3	NA	17.0	NA	NA	NA	mmHg	NA
-Blonde2015	GLAR	296.0	all	blood pressure diastolic	296.0	NA	NA	77.2	NA	10.4	NA	NA	NA	mmHg	NA
-Blonde2015	DUL075	293.0	all	age	293.0	NA	NA	59.3	NA	9.0	NA	NA	NA	yr	NA
-Blonde2015	DUL075	293.0	all	sex	148.0	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	DUL075	293.0	all	sex	145.0	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	DUL075	293.0	all	ethnicity	235.0	NA	caucasian	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	DUL075	293.0	all	ethnicity	13.0	NA	american indian	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	DUL075	293.0	all	ethnicity	27.0	NA	black	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	DUL075	293.0	all	ethnicity	12.0	NA	asian	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	DUL075	293.0	all	ethnicity	6.0	NA	NR	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	DUL075	293.0	all	hba1c	293.0	NA	NA	8.4	NA	1.03	NA	NA	NA	percent	NA
-Blonde2015	DUL075	293.0	all	weight	293.0	NA	NA	91.7	NA	18.0	NA	NA	NA	kg	NA
-Blonde2015	DUL075	293.0	all	bmi	293.0	NA	NA	33.1	NA	5.2	NA	NA	NA	kg/m^2	NA
-Blonde2015	DUL075	293.0	all	blood pressure systolic	293.0	NA	NA	134.0	NA	15.9	NA	NA	NA	mmHg	NA
-Blonde2015	DUL075	293.0	all	blood pressure diastolic	293.0	NA	NA	77.6	NA	9.0	NA	NA	NA	mmHg	NA
-Blonde2015	DUL15	295.0	all	age	295.0	NA	NA	NA	NA	NA	NA	NA	NA	yr	NA
-Blonde2015	DUL15	295.0	all	sex	160.0	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	DUL15	295.0	all	sex	135.0	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	DUL15	295.0	all	ethnicity	231.0	NA	caucasian	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	DUL15	295.0	all	ethnicity	16.0	NA	american indian	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	DUL15	295.0	all	ethnicity	32.0	NA	black	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	DUL15	295.0	all	ethnicity	9.0	NA	asian	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	DUL15	295.0	all	ethnicity	7.0	NA	NR	NA	NA	NA	NA	NA	NA	NA	NA
-Blonde2015	DUL15	295.0	all	hba1c	295.0	NA	NA	8.46	NA	1.08	NA	NA	NA	percent	NA
-Blonde2015	DUL15	295.0	all	weight	295.0	NA	NA	91.0	NA	18.2	NA	NA	NA	kg	NA
-Blonde2015	DUL15	295.0	all	bmi	295.0	NA	NA	32.0	NA	5.1	NA	NA	NA	kg/m^2	NA
-Blonde2015	DUL15	295.0	all	blood pressure systolic	295.0	NA	NA	133.3	NA	16.6	NA	NA	NA	mmHg	NA
-Blonde2015	DUL15	295.0	all	blood pressure diastolic	295.0	NA	NA	77.3	NA	9.7	NA	NA	NA	mmHg	NA
+Blonde2015	all	884	NA	disease	884	NA	t2dm	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	all	884	NA	ethnicity	46	NA	american indian	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	all	884	NA	ethnicity	35	NA	asian	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	all	884	NA	ethnicity	85	NA	black	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	all	884	NA	ethnicity	697	NA	caucasian	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	all	884	NA	ethnicity	21	NA	NR	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	all	884	NA	healthy	884	NA	N	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	all	884	NA	medication	884	NA	Y	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	all	884	NA	sex	411	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	all	884	NA	sex	473	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	all	884	NA	species	884	NA	homo sapiens	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	DUL15	295	all	age	295	NA	NA	58.9	NA	9.6	NA	NA	NA	yr	NA
+Blonde2015	DUL15	295	all	blood pressure diastolic	295	NA	NA	77.3	NA	9.7	NA	NA	NA	mmHg	NA
+Blonde2015	DUL15	295	all	blood pressure systolic	295	NA	NA	133.3	NA	16.6	NA	NA	NA	mmHg	NA
+Blonde2015	DUL15	295	all	bmi	295	NA	NA	32.0	NA	5.1	NA	NA	NA	kg/m^2	NA
+Blonde2015	DUL15	295	all	ethnicity	16	NA	american indian	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	DUL15	295	all	ethnicity	9	NA	asian	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	DUL15	295	all	ethnicity	32	NA	black	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	DUL15	295	all	ethnicity	231	NA	caucasian	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	DUL15	295	all	ethnicity	7	NA	NR	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	DUL15	295	all	hba1c	295	NA	NA	8.46	NA	1.08	NA	NA	NA	percent	NA
+Blonde2015	DUL15	295	all	sex	135	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	DUL15	295	all	sex	160	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	DUL15	295	all	weight	295	NA	NA	91.0	NA	18.2	NA	NA	NA	kg	NA
+Blonde2015	DUL075	293	all	age	293	NA	NA	59.3	NA	9.0	NA	NA	NA	yr	NA
+Blonde2015	DUL075	293	all	blood pressure diastolic	293	NA	NA	77.6	NA	9.0	NA	NA	NA	mmHg	NA
+Blonde2015	DUL075	293	all	blood pressure systolic	293	NA	NA	134.0	NA	15.9	NA	NA	NA	mmHg	NA
+Blonde2015	DUL075	293	all	bmi	293	NA	NA	33.1	NA	5.2	NA	NA	NA	kg/m^2	NA
+Blonde2015	DUL075	293	all	ethnicity	13	NA	american indian	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	DUL075	293	all	ethnicity	12	NA	asian	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	DUL075	293	all	ethnicity	27	NA	black	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	DUL075	293	all	ethnicity	235	NA	caucasian	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	DUL075	293	all	ethnicity	6	NA	NR	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	DUL075	293	all	hba1c	293	NA	NA	8.4	NA	1.03	NA	NA	NA	percent	NA
+Blonde2015	DUL075	293	all	sex	145	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	DUL075	293	all	sex	148	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	DUL075	293	all	weight	293	NA	NA	91.7	NA	18.0	NA	NA	NA	kg	NA
+Blonde2015	GLAR	296	all	age	296	NA	NA	59.9	NA	9.1	NA	NA	NA	yr	NA
+Blonde2015	GLAR	296	all	blood pressure diastolic	296	NA	NA	77.2	NA	10.4	NA	NA	NA	mmHg	NA
+Blonde2015	GLAR	296	all	blood pressure systolic	296	NA	NA	133.3	NA	17.0	NA	NA	NA	mmHg	NA
+Blonde2015	GLAR	296	all	bmi	296	NA	NA	32.4	NA	5.3	NA	NA	NA	kg/m^2	NA
+Blonde2015	GLAR	296	all	ethnicity	17	NA	american indian	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	GLAR	296	all	ethnicity	14	NA	asian	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	GLAR	296	all	ethnicity	26	NA	black	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	GLAR	296	all	ethnicity	231	NA	caucasian	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	GLAR	296	all	ethnicity	8	NA	NR	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	GLAR	296	all	hba1c	296	NA	NA	8.53	NA	1.03	NA	NA	NA	percent	NA
+Blonde2015	GLAR	296	all	sex	131	NA	F	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	GLAR	296	all	sex	165	NA	M	NA	NA	NA	NA	NA	NA	NA	NA
+Blonde2015	GLAR	296	all	weight	296	NA	NA	90.8	NA	18.9	NA	NA	NA	kg	NA

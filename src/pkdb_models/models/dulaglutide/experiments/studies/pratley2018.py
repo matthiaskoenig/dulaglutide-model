@@ -69,24 +69,24 @@ class Pratley2018(DulaglutideSimulationExperiment):
     }
     # observable: dataset prefix
     info: ClassVar[dict[str, str]] = {
-        "[fpg]": "fpg",
-        "hba1c": "hba1c",
+        "[HBA1C__fpg]": "fpg",
+        "HBA1C__hba1c": "hba1c",
         "BW": "bodyweight",
-        "fpg_change": "fpg_change",  # Fig2c
-        "hba1c_change": "hba1c_change",  # Fig2a
-        "BW_change": "bodyweight_change",  # Fig2g
+        "HBA1C__fpg_change": "fpg_change",  # Fig2c
+        "HBA1C__hba1c_change": "hba1c_change",  # Fig2a
+        "BODYWEIGHT__BW_change": "bodyweight_change",  # Fig2g
     }
     # the changes of the figure
     info_changes: ClassVar[dict[str, str]] = {
-        "fpg_change": "fpg_change",
-        "hba1c_change": "hba1c_change",
-        "BW_change": "bodyweight_change",
+        "HBA1C__fpg_change": "fpg_change",
+        "HBA1C__hba1c_change": "hba1c_change",
+        "BODYWEIGHT__BW_change": "bodyweight_change",
     }
 
     @override
     def datasets(self) -> dict[str, DataSet]:
         dsets = {}
-        for fig_id in ["Fig2a", "Fig2c", "Fig2g"]:
+        for fig_id in ["Fig2"]:
             df = self.load_dataframe(fig_id)
             for label, df_label in df.groupby("label"):
                 label = str(label)
@@ -125,8 +125,8 @@ class Pratley2018(DulaglutideSimulationExperiment):
                     **self.default_changes(),
                     **self.baseline_changes(
                         bodyweight=self.bodyweights[intervention],
-                        hba1c=self.hba1cs[intervention],
-                        fpg=Q(self.fpgs[intervention], "mM"),
+                        HBA1C__hba1c=self.hba1cs[intervention],
+                        HBA1C__fpg=Q(self.fpgs[intervention], "mM"),
                     ),
                     "HEIGHT": Q(height, "cm"),
                     # dose in week 0

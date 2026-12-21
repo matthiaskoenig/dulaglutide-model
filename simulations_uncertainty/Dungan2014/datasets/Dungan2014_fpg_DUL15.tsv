@@ -1,3 +1,3 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Dungan2014	DUL15	299.0	DUL15	concentration	glucose	serum	NR	fpg_DUL15	0.0	day	9.3				2.2	0.1272292850325728		Table 1 mean (SD)	mmol/l	mmol/l	dimensionless
-Dungan2014	DUL15	299.0	DUL15	concentration	glucose	serum	NR	fpg_DUL15	182.0	day	7.37				2.07499397589487	0.12		baseline plus the change of Table 2, sd of the change	mmol/l	mmol/l	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Dungan2014	DUL15		299	dimensionless	DUL15	concentration	sample mean		glucose	serum	NR	fpg_DUL15	0.0	week		mmol/l	9.3	2.2	0.12722928503257286	mmol/l		mmol/l	0.23655913978494625				mmol/l		dimensionless		Baseline fasting serum glucose (central laboratory), mean (SD) as in Table 1.
+Dungan2014	DUL15		299	dimensionless	DUL15	concentration	sample mean		glucose	serum	NR	fpg_DUL15	26.0	week		mmol/l	7.37			mmol/l		mmol/l					mmol/l		dimensionless		Computed by the curator: baseline 9.3 plus the LS mean change -1.93 mmol/l of Table 2 (MMRM); no spread.

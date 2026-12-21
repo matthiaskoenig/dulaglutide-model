@@ -1,9 +1,9 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	sd	se	cv	unit	comments
-Dungan2014	DUL15	299.0	DUL15	concentration change absolute	glucose	serum	NR	fpg_change_DUL15	0.0	day	0.0	NA	NA	NA	NA	NA	NA	mmol/l	NA
-Dungan2014	DUL15	299.0	DUL15	concentration change absolute	glucose	serum	NR	fpg_change_DUL15	182.0	day	-1.93	NA	NA	NA	2.07499397589487	0.12	NA	mmol/l	Table 2 LSM (SE), sd = se x sqrt(n)
-Dungan2014	DUL15	299.0	DUL15	concentration	glucose	serum	NR	fpg_DUL15	0.0	day	9.3	NA	NA	NA	2.2	0.12722928503257286	NA	mmol/l	Table 1 mean (SD)
-Dungan2014	DUL15	299.0	DUL15	concentration	glucose	serum	NR	fpg_DUL15	182.0	day	7.37	NA	NA	NA	2.07499397589487	0.12	NA	mmol/l	baseline plus the change of Table 2, sd of the change
-Dungan2014	LIR	300.0	LIR18	concentration change absolute	glucose	serum	NR	fpg_change_LIR18	0.0	day	0.0	NA	NA	NA	NA	NA	NA	mmol/l	NA
-Dungan2014	LIR	300.0	LIR18	concentration change absolute	glucose	serum	NR	fpg_change_LIR18	182.0	day	-1.9	NA	NA	NA	2.078460969082653	0.12	NA	mmol/l	Table 2 LSM (SE), sd = se x sqrt(n)
-Dungan2014	LIR	300.0	LIR18	concentration	glucose	serum	NR	fpg_LIR18	0.0	day	9.2	NA	NA	NA	2.3	0.1327905619136139	NA	mmol/l	Table 1 mean (SD)
-Dungan2014	LIR	300.0	LIR18	concentration	glucose	serum	NR	fpg_LIR18	182.0	day	7.3	NA	NA	NA	2.078460969082653	0.12	NA	mmol/l	baseline plus the change of Table 2, sd of the change
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Dungan2014	DUL15	NA	299	DUL15	concentration change absolute	sample mean	NA	glucose	serum	NR	fpg_change_DUL15	0.0	week	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	Change at baseline, 0 by definition.
+Dungan2014	DUL15	NA	299	DUL15	concentration change absolute	sample mean	NA	glucose	serum	NR	fpg_change_DUL15	26.0	week	NA	-1.93	NA	2.07499397589487	0.12	1.0751264123807616	NA	NA	NA	NA	NA	mmol/l	LS mean (SE) of the change of the fasting serum glucose from baseline to week 26 (MMRM, central laboratory); also drawn in Fig2D.
+Dungan2014	LIR	NA	300	LIR06D7,LIR12D7,LIR18D168	concentration change absolute	sample mean	NA	glucose	serum	NR	fpg_change_LIR18	0.0	week	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	Change at baseline, 0 by definition.
+Dungan2014	LIR	NA	300	LIR06D7,LIR12D7,LIR18D168	concentration change absolute	sample mean	NA	glucose	serum	NR	fpg_change_LIR18	26.0	week	NA	-1.9	NA	2.078460969082653	0.12	1.0939268258329753	NA	NA	NA	NA	NA	mmol/l	LS mean (SE) of the change of the fasting serum glucose from baseline to week 26 (MMRM, central laboratory); also drawn in Fig2D.
+Dungan2014	DUL15	NA	299	DUL15	concentration	sample mean	NA	glucose	serum	NR	fpg_DUL15	0.0	week	NA	9.3	NA	2.2	0.12722928503257286	0.23655913978494625	NA	NA	NA	NA	NA	mmol/l	Baseline fasting serum glucose (central laboratory), mean (SD) as in Table 1.
+Dungan2014	DUL15	NA	299	DUL15	concentration	sample mean	NA	glucose	serum	NR	fpg_DUL15	26.0	week	NA	7.37	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	Computed by the curator: baseline 9.3 plus the LS mean change -1.93 mmol/l of Table 2 (MMRM); no spread.
+Dungan2014	LIR	NA	300	LIR06D7,LIR12D7,LIR18D168	concentration	sample mean	NA	glucose	serum	NR	fpg_LIR18	0.0	week	NA	9.2	NA	2.3	0.1327905619136139	0.25	NA	NA	NA	NA	NA	mmol/l	Baseline fasting serum glucose (central laboratory), mean (SD) as in Table 1.
+Dungan2014	LIR	NA	300	LIR06D7,LIR12D7,LIR18D168	concentration	sample mean	NA	glucose	serum	NR	fpg_LIR18	26.0	week	NA	7.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	Computed by the curator: baseline 9.2 plus the LS mean change -1.90 mmol/l of Table 2 (MMRM); no spread.

@@ -113,24 +113,24 @@ class Xu2022(DulaglutideSimulationExperiment):
     }
 
     info_pk: ClassVar[dict[str, str]] = {
-        "[Cvep_dul]": "dulaglutide",  # Fig1
+        "Carm_dul": "dulaglutide",  # Fig1
     }
     #: observable: data, the absolute series (first row of the figure) and
     #: the changes from baseline of the same measurements (second row)
     info_pd: ClassVar[dict[str, str]] = {
-        "[fpg]": "fpg",  # Fig2
-        "hba1c": "hba1c",  # Fig3
-        "fpg_change": "fpg_change",  # Fig2
-        "hba1c_change": "hba1c_change",  # Fig3
+        "[HBA1C__fpg]": "fpg",  # Fig2
+        "HBA1C__hba1c": "hba1c",  # Fig3
+        "HBA1C__fpg_change": "fpg_change",  # Fig2
+        "HBA1C__hba1c_change": "hba1c_change",  # Fig3
     }
     tissues: ClassVar[Mapping[str, Tissue]] = {
-        "[fpg]": Tissue.PLASMA,
-        "hba1c": Tissue.BLOOD,
-        "fpg_change": Tissue.PLASMA,
-        "hba1c_change": Tissue.BLOOD,
+        "[HBA1C__fpg]": Tissue.PLASMA,
+        "HBA1C__hba1c": Tissue.BLOOD,
+        "HBA1C__fpg_change": Tissue.PLASMA,
+        "HBA1C__hba1c_change": Tissue.BLOOD,
     }
 
-    def fpg_baseline(self, intervention: str) -> float:
+    def HBA1C__fpg_baseline(self, intervention: str) -> float:
         """Get the estimated baseline FPG of an arm of the patients [mM]."""
         return self.fpg_from_hba1c(self.hba1cs[intervention])
 
@@ -147,7 +147,7 @@ class Xu2022(DulaglutideSimulationExperiment):
         for intervention in self.interventions_t2dm:
             # the absolute FPG: the estimated baseline plus the change
             df = dfs[f"fpg_change_{intervention}"].copy()
-            df["mean"] = df["mean"] + self.fpg_baseline(intervention)
+            df["mean"] = df["mean"] + self.HBA1C__fpg_baseline(intervention)
             df["label"] = f"fpg_{intervention}"
             df["measurement_type"] = "concentration"
             dfs[f"fpg_{intervention}"] = df
@@ -175,8 +175,8 @@ class Xu2022(DulaglutideSimulationExperiment):
                     **self.default_changes(),
                     **self.baseline_changes(
                         self.bodyweights[intervention],
-                        hba1c=self.hba1cs[intervention],
-                        fpg=Q(self.fpg_baseline(intervention), "mM"),
+                        HBA1C__hba1c=self.hba1cs[intervention],
+                        HBA1C__fpg=Q(self.HBA1C__fpg_baseline(intervention), "mM"),
                     ),
                     "HEIGHT": Q(self.heights[intervention], "cm"),
                     # dose on day 1

@@ -1,11 +1,11 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	mean_se	ci	cv	comments	mean_unit	median_unit	count_unit
-Blonde2015	DUL075	293.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	0.0	week	91.7									kg	kg	dimensionless
-Blonde2015	DUL075	293.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	2.0	week	90.9249999666214				1.67387776604671		0.383332814262042			kg	kg	dimensionless
-Blonde2015	DUL075	293.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	4.0	week	90.8749999679838				1.96498954999927		0.449999987738474			kg	kg	dimensionless
-Blonde2015	DUL075	293.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	6.0	week	90.99999996457781				2.25610133395183		0.516667161214906			kg	kg	dimensionless
-Blonde2015	DUL075	293.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	8.0	week	91.14999996049065				2.61998606666569		0.599999983651298			kg	kg	dimensionless
-Blonde2015	DUL075	293.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	13.0	week	91.39999995367869				3.20220297160169		0.733332804725297			kg	kg	dimensionless
-Blonde2015	DUL075	293.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	19.0	week	92.0333335240682				3.56608770431555		0.81666562716169			kg	kg	dimensionless
-Blonde2015	DUL075	293.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	26.0	week	92.31666634105503				4.14831127222065		0.949999974114548			kg	kg	dimensionless
-Blonde2015	DUL075	293.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	39.0	week	93.07499990803855				4.73053150864121		1.08333355812798			kg	kg	dimensionless
-Blonde2015	DUL075	293.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	52.0	week	93.32499990122659				5.23997213333131		1.19999996730258			kg	kg	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Blonde2015	DUL075		293	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	0.0	week		kg	91.7			kg		kg					kg		dimensionless		
+Blonde2015	DUL075		293	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	2.0	week		kg	90.9249999666214	1.67387776604671	0.0977889832301127	kg		kg	2.159842185747357				kg		dimensionless		
+Blonde2015	DUL075		293	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	4.0	week		kg	90.8749999679838	1.96498954999927	0.11479591523940656	kg		kg	2.3818054227186574				kg		dimensionless		
+Blonde2015	DUL075		293	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	6.0	week		kg	90.99999996457781	2.25610133395183	0.1318028472487004	kg		kg	3.223001742551513				kg		dimensionless		
+Blonde2015	DUL075		293	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	8.0	week		kg	91.14999996049065	2.61998606666569	0.15306122031920855	kg		kg	4.763610688106302				kg		dimensionless		
+Blonde2015	DUL075		293	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	13.0	week		kg	91.39999995367869	3.20220297160169	0.18707469508298402	kg		kg	10.674008257225056				kg		dimensionless		
+Blonde2015	DUL075		293	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	19.0	week		kg	92.0333335240682	3.56608770431555	0.20833306815349215	kg		kg	10.698256991355077				kg		dimensionless		
+Blonde2015	DUL075		293	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	26.0	week		kg	92.31666634105503	4.14831127222065	0.2423469321720787	kg		kg	6.726994804230052				kg		dimensionless		
+Blonde2015	DUL075		293	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	39.0	week		kg	93.07499990803855	4.73053150864121	0.2763606015632603	kg		kg	3.440386781835758				kg		dimensionless		
+Blonde2015	DUL075		293	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	52.0	week		kg	93.32499990122659	5.23997213333131	0.30612244063841304	kg		kg	3.224598431899011				kg		dimensionless		

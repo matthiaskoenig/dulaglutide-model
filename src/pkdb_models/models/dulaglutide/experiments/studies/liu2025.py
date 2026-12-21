@@ -4,13 +4,14 @@ Phase 3 equivalence trial in China: 440 adults with type 2 diabetes on
 metformin (1.5-2.0 g/d) received 1.5 mg of the biosimilar LY05008 or of
 dulaglutide (Trulicity) s.c. once weekly for 24 weeks (doses on days 1 to 162).
 Trough concentrations before the doses of days 29 to 141 and on day 169
-(Fig3, mean and SD), the HbA1c change (Fig2 at 12 weeks with the means of the
-text, Table 2 at 24 weeks, mean and SD) and the FPG and body weight change
+(Fig3, mean and SD), the HbA1c change (Fig2 at 12 weeks, digitized, Table 2
+at 24 weeks, mean and SD) and the FPG and body weight change
 (Table 6, LS mean and SE). The FPG baselines are not reported.
 """
 
 from typing import ClassVar, override
 
+import pandas as pd
 from pkpdsim.metadata import (
     ApplicationForm,
     Coadministration,
@@ -68,38 +69,55 @@ class Liu2025(DulaglutideSimulationExperiment):
 
     # observable: dataset prefix
     info_pk: ClassVar[dict[str, str]] = {
-        "[Cvep_dul]": "dulaglutide",  # Fig3
+        "Carm_dul": "dulaglutide",  # Fig3
     }
     info_pd: ClassVar[dict[str, str]] = {
-        "[fpg]": "fpg",
-        "hba1c": "hba1c",
+        "[HBA1C__fpg]": "fpg",
+        "HBA1C__hba1c": "hba1c",
         "BW": "bodyweight",
-        "fpg_change": "fpg_change",  # Tab6
-        "hba1c_change": "hba1c_change",  # Fig2, Tab2
-        "BW_change": "bodyweight_change",  # Tab6
+        "HBA1C__fpg_change": "fpg_change",  # Tab6
+        "HBA1C__hba1c_change": "hba1c_change",  # Fig2, Tab2
+        "BODYWEIGHT__BW_change": "bodyweight_change",  # Tab6
     }
     # the changes of the figure
     info_changes: ClassVar[dict[str, str]] = {
-        "fpg_change": "fpg_change",
-        "hba1c_change": "hba1c_change",
-        "BW_change": "bodyweight_change",
+        "HBA1C__fpg_change": "fpg_change",
+        "HBA1C__hba1c_change": "hba1c_change",
+        "BODYWEIGHT__BW_change": "bodyweight_change",
     }
 
     @override
     def datasets(self) -> dict[str, DataSet]:
-        dsets = {}
-        for fig_id in ["Fig3", "Tab2", "Tab6"]:
+        dfs: dict[str, pd.DataFrame] = {}
+        for fig_id in ["Fig2", "Fig3", "Tab2", "Tab6"]:
             df = self.load_dataframe(fig_id)
             if fig_id == "Fig3":
                 # the pre-dose sample of day 1 is below the limit of
                 # quantification in all but 3 patients per arm
                 df = df[df["time"] > 0]
             for label, df_label in df.groupby("label"):
-                label = str(label)
-                dset = DataSet.from_df(df_label, self.ureg)
-                if label.startswith("dulaglutide_"):
-                    dset.unit_conversion("mean", 1 / self.Mr.dul)
-                dsets[label] = dset
+                dfs[str(label)] = df_label
+        dsets = {}
+        for intervention in self.interventions:
+            dsets[f"dulaglutide_{intervention}"] = DataSet.from_df(
+                dfs[f"dulaglutide_{intervention}"], self.ureg
+            )
+            dsets[f"dulaglutide_{intervention}"].unit_conversion(
+                "mean", 1 / self.Mr.dul
+            )
+            # the change of the HbA1c: weeks 0 and 12 of Fig2, week 24 of Tab2
+            df = pd.concat(
+                [
+                    dfs[f"hba1c_change_{intervention}"],
+                    dfs[f"hba1c_change_plasma_{intervention}_{intervention}"],
+                ]
+            )
+            dsets[f"hba1c_change_{intervention}"] = DataSet.from_df(df, self.ureg)
+            # the changes of the FPG and the body weight at 12 and 24 weeks (Tab6)
+            for name in ["fpg", "bodyweight"]:
+                dsets[f"{name}_change_{intervention}"] = DataSet.from_df(
+                    dfs[f"{name}_change_{intervention}"], self.ureg
+                )
 
         # the absolute series: the baseline of the arm and the change
         baselines = {
@@ -130,8 +148,8 @@ class Liu2025(DulaglutideSimulationExperiment):
                     **self.default_changes(),
                     **self.baseline_changes(
                         bodyweight=self.bodyweights[intervention],
-                        hba1c=self.hba1cs[intervention],
-                        fpg=Q(self.fpgs[intervention], "mM"),
+                        HBA1C__hba1c=self.hba1cs[intervention],
+                        HBA1C__fpg=Q(self.fpgs[intervention], "mM"),
                     ),
                     "HEIGHT": Q(self.heights[intervention], "cm"),
                     # dose in week 0

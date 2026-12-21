@@ -1,0 +1,19 @@
+{
+  "study": "Gerstein2019",
+  "collected": "2025-07-16",
+  "dating": "git",
+  "dating_commit": "6d031fa7190728d6e8348f884a489c782f34725c",
+  "updated": "2026-10-25",
+  "released": "2025-08-06",
+  "pkdb_id": "PKDB01015",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Gerstein2019_Fig4.tsv": "b70d85a4a0d0dd48155392e9e3cc717482a06b7bc764ced8b04c4602ba09cf7a",
+    ".Gerstein2019_TabGroups.tsv": "37bb2876df07b2d05d7735df6832dc70ecaece0387bb3f9b1bac1fa3555daa65",
+    ".Gerstein2019_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Gerstein2019_TabInterventions.tsv": "ca72ed6d36c22c01d5b94bde1507ac53b4da6d6583f3d45e2865ee10fde3d95d"
+  },
+  "versions": {}
+}

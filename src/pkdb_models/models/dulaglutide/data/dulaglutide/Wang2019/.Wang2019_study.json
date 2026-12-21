@@ -1,0 +1,19 @@
+{
+  "study": "Wang2019",
+  "collected": "2026-01-30",
+  "dating": "git",
+  "dating_commit": "ce1d3c8bfcfae24ae3f3b734b0f49b38bb8dbe1a",
+  "updated": "2026-10-25",
+  "released": "2026-01-23",
+  "pkdb_id": "PKDB01125",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Wang2019_Fig2.tsv": "000bd15e50c2046711c91e2549bfd9d5728ea0f43ef750b954da70947cb14258",
+    ".Wang2019_TabGroups.tsv": "732e46acae628395da4b3eac7bddc6460a242b54400e0c05bc638d173c83ae3d",
+    ".Wang2019_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Wang2019_TabInterventions.tsv": "a72c50cc98059b8352121d1c5fe8f63fc574f7110b8003ae7a39c9ae8bc0ce77"
+  },
+  "versions": {}
+}

@@ -1,9 +1,9 @@
-study	name	time	time_end	time_unit	route	application	measurement_type	form	substance	value	unit	comments
-Xu2022	DULPLAS	0	NA	hr	subcutaneous	single dose	dosing	solution	placebo	0.0	mg	NA
-Xu2022	DUL05S	0	NA	hr	subcutaneous	single dose	dosing	solution	dulaglutide	0.5	mg	NA
-Xu2022	DUL075S	0	NA	hr	subcutaneous	single dose	dosing	solution	dulaglutide	0.75	mg	NA
-Xu2022	DUL15S	0	NA	hr	subcutaneous	single dose	dosing	solution	dulaglutide	1.5	mg	NA
-Xu2022	DULPLAM	S0T1R4	NA	week	subcutaneous	multiple dose	dosing	solution	placebo	0.0	mg	NA
-Xu2022	DUL05M	S0T1R4	NA	week	subcutaneous	multiple dose	dosing	solution	dulaglutide	0.5	mg	NA
-Xu2022	DUL075M	S0T1R4	NA	week	subcutaneous	multiple dose	dosing	solution	dulaglutide	0.75	mg	NA
-Xu2022	DUL15M	S0T1R4	NA	week	subcutaneous	multiple dose	dosing	solution	dulaglutide	1.5	mg	NA
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Xu2022	DUL05M	0.0	NA	week	1.0	4.0	subcutaneous	multiple dose	dosing	solution	dulaglutide	0.5	mg	NA
+Xu2022	DUL05S	0.0	NA	hr	NA	NA	subcutaneous	single dose	dosing	solution	dulaglutide	0.5	mg	NA
+Xu2022	DUL15M	0.0	NA	week	1.0	4.0	subcutaneous	multiple dose	dosing	solution	dulaglutide	1.5	mg	NA
+Xu2022	DUL15S	0.0	NA	hr	NA	NA	subcutaneous	single dose	dosing	solution	dulaglutide	1.5	mg	NA
+Xu2022	DUL075M	0.0	NA	week	1.0	4.0	subcutaneous	multiple dose	dosing	solution	dulaglutide	0.75	mg	NA
+Xu2022	DUL075S	0.0	NA	hr	NA	NA	subcutaneous	single dose	dosing	solution	dulaglutide	0.75	mg	NA
+Xu2022	DULPLAM	0.0	NA	week	1.0	4.0	subcutaneous	multiple dose	dosing	solution	placebo	0.0	mg	NA
+Xu2022	DULPLAS	0.0	NA	hr	NA	NA	subcutaneous	single dose	dosing	solution	placebo	0.0	mg	NA

@@ -1,0 +1,22 @@
+{
+  "study": "FDAGBDO",
+  "collected": "2025-10-23",
+  "dating": "git",
+  "dating_commit": "2dcbfdbdead9c3537f14b0e10655db15a98da4f7",
+  "updated": "2026-10-25",
+  "released": "2025-10-23",
+  "pkdb_id": "PKDB01091",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".FDAGBDO_Fig22.tsv": "5e892ff331fdec28491688c3fcf11b479ae69f43984a0872f641ba0e8af8f074",
+    ".FDAGBDO_Fig45.tsv": "958bd69fb5e0b7a7c3bd45375325369b6f9af3ea7751f0e6ab17cd148679a6d2",
+    ".FDAGBDO_Tab48.tsv": "bd22ec352db13272dc1409e6efedd943d199fe8da33c1cbe52f89a87e1f6d7b1",
+    ".FDAGBDO_Tab49.tsv": "a9bde8560d42bc427c01d2716836ea3c73ffe6c77a716250cbebc8b33ca02eb9",
+    ".FDAGBDO_TabGroups.tsv": "32870494d1d14ded9940a65a5d953beb94eaccb37782825bdb6c7034014b4ca0",
+    ".FDAGBDO_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".FDAGBDO_TabInterventions.tsv": "9b5c000ea9a5aea38b1c947341b9b1738ae64937c89337e08f6a2b344a2097dd"
+  },
+  "versions": {}
+}

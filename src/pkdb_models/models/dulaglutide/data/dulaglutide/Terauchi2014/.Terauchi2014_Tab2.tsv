@@ -1,17 +1,17 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	sd	ci	se	cv	unit	comments
-Terauchi2014	PLAC	37.0	PLAC	weight (change)	NA	plasma	NR	bodyweight_change_PLAC	0.0	week	0.0	NA	NA	NA	NA	NA	NA	NA	kg	NA
-Terauchi2014	PLAC	37.0	PLAC	weight (change)	NA	plasma	NR	bodyweight_change_PLAC	12.0	week	-0.8	NA	NA	NA	1.8248287590894656	NA	0.3	NA	kg	NA
-Terauchi2014	DUL025	36.0	DUL025	weight (change)	NA	plasma	NR	bodyweight_change_DUL025	0.0	week	0.0	NA	NA	NA	NA	NA	NA	NA	kg	NA
-Terauchi2014	DUL025	36.0	DUL025	weight (change)	NA	plasma	NR	bodyweight_change_DUL025	12.0	week	0.4	NA	NA	NA	1.8	NA	0.3	NA	kg	NA
-Terauchi2014	DUL05	37.0	DUL05	weight (change)	NA	plasma	NR	bodyweight_change_DUL05	0.0	week	0.0	NA	NA	NA	NA	NA	NA	NA	kg	NA
-Terauchi2014	DUL05	37.0	DUL05	weight (change)	NA	plasma	NR	bodyweight_change_DUL05	12.0	week	-0.4	NA	NA	NA	1.82482875908947	NA	0.3	NA	kg	NA
-Terauchi2014	DUL075	35.0	DUL075	weight (change)	NA	plasma	NR	bodyweight_change_DUL075	0.0	week	0.0	NA	NA	NA	NA	NA	NA	NA	kg	NA
-Terauchi2014	DUL075	35.0	DUL075	weight (change)	NA	plasma	NR	bodyweight_change_DUL075	12.0	week	-0.6	NA	NA	NA	1.77482393492988	NA	0.3	NA	kg	NA
-Terauchi2014	PLAC	37.0	PLAC	weight 	NA	plasma	NR	bodyweight_PLAC	0.0	week	76.4	NA	NA	NA	NA	NA	NA	NA	kg	NA
-Terauchi2014	PLAC	37.0	PLAC	weight 	NA	plasma	NR	bodyweight_PLAC	12.0	week	75.6	NA	NA	NA	1.8248287590894656	NA	0.3	NA	kg	NA
-Terauchi2014	DUL025	36.0	DUL025	weight 	NA	plasma	NR	bodyweight_DUL025	0.0	week	74.0	NA	NA	NA	NA	NA	NA	NA	kg	NA
-Terauchi2014	DUL025	36.0	DUL025	weight 	NA	plasma	NR	bodyweight_DUL025	12.0	week	74.4	NA	NA	NA	1.8	NA	0.3	NA	kg	NA
-Terauchi2014	DUL05	37.0	DUL05	weight 	NA	plasma	NR	bodyweight_DUL05	0.0	week	72.1	NA	NA	NA	NA	NA	NA	NA	kg	NA
-Terauchi2014	DUL05	37.0	DUL05	weight 	NA	plasma	NR	bodyweight_DUL05	12.0	week	71.7	NA	NA	NA	1.82482875908947	NA	0.3	NA	kg	NA
-Terauchi2014	DUL075	35.0	DUL075	weight 	NA	plasma	NR	bodyweight_DUL075	0.0	week	75.8	NA	NA	NA	NA	NA	NA	NA	kg	NA
-Terauchi2014	DUL075	35.0	DUL075	weight 	NA	plasma	NR	bodyweight_DUL075	12.0	week	75.2	NA	NA	NA	1.77482393492988	NA	0.3	NA	kg	NA
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Terauchi2014	DUL05	NA	37	DUL05	weight (change)	sample mean	NA	NA	plasma	NR	bodyweight_change_DUL05	0.0	week	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Terauchi2014	DUL05	NA	37	DUL05	weight (change)	sample mean	NA	NA	plasma	NR	bodyweight_change_DUL05	12.0	week	NA	-0.4	NA	1.8248287590894656	0.3	4.562071897723664	NA	NA	NA	NA	NA	kg	NA
+Terauchi2014	DUL025	NA	36	DUL025	weight (change)	sample mean	NA	NA	plasma	NR	bodyweight_change_DUL025	0.0	week	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Terauchi2014	DUL025	NA	36	DUL025	weight (change)	sample mean	NA	NA	plasma	NR	bodyweight_change_DUL025	12.0	week	NA	0.4	NA	1.7999999999999998	0.3	4.499999999999999	NA	NA	NA	NA	NA	kg	NA
+Terauchi2014	DUL075	NA	35	DUL075	weight (change)	sample mean	NA	NA	plasma	NR	bodyweight_change_DUL075	0.0	week	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Terauchi2014	DUL075	NA	35	DUL075	weight (change)	sample mean	NA	NA	plasma	NR	bodyweight_change_DUL075	12.0	week	NA	-0.6	NA	1.7748239349298849	0.3	2.958039891549808	NA	NA	NA	NA	NA	kg	NA
+Terauchi2014	PLAC	NA	37	PLAC	weight (change)	sample mean	NA	NA	plasma	NR	bodyweight_change_PLAC	0.0	week	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	NA
+Terauchi2014	PLAC	NA	37	PLAC	weight (change)	sample mean	NA	NA	plasma	NR	bodyweight_change_PLAC	12.0	week	NA	-0.8	NA	1.8248287590894656	0.3	2.281035948861832	NA	NA	NA	NA	NA	kg	NA
+Terauchi2014	DUL05	NA	37	DUL05	weight	sample mean	NA	NA	plasma	NR	bodyweight_DUL05	0.0	week	NA	72.1	NA	12.8	2.1043070375085735	0.17753120665742028	NA	NA	NA	NA	NA	kg	baseline of Table 1 (mean ± SD)
+Terauchi2014	DUL05	NA	37	DUL05	weight	sample mean	NA	NA	plasma	NR	bodyweight_DUL05	12.0	week	NA	71.7	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	baseline of Table 1 + LSM change of Table 2; no SE printed for the absolute value
+Terauchi2014	DUL025	NA	36	DUL025	weight	sample mean	NA	NA	plasma	NR	bodyweight_DUL025	0.0	week	NA	74.0	NA	14.5	2.4166666666666665	0.19594594594594594	NA	NA	NA	NA	NA	kg	baseline of Table 1 (mean ± SD)
+Terauchi2014	DUL025	NA	36	DUL025	weight	sample mean	NA	NA	plasma	NR	bodyweight_DUL025	12.0	week	NA	74.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	baseline of Table 1 + LSM change of Table 2; no SE printed for the absolute value
+Terauchi2014	DUL075	NA	35	DUL075	weight	sample mean	NA	NA	plasma	NR	bodyweight_DUL075	0.0	week	NA	75.8	NA	10.8	1.8255331902135958	0.1424802110817942	NA	NA	NA	NA	NA	kg	baseline of Table 1 (mean ± SD)
+Terauchi2014	DUL075	NA	35	DUL075	weight	sample mean	NA	NA	plasma	NR	bodyweight_DUL075	12.0	week	NA	75.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	baseline of Table 1 + LSM change of Table 2; no SE printed for the absolute value
+Terauchi2014	PLAC	NA	37	PLAC	weight	sample mean	NA	NA	plasma	NR	bodyweight_PLAC	0.0	week	NA	76.4	NA	15.9	2.6139438981551812	0.20811518324607328	NA	NA	NA	NA	NA	kg	baseline of Table 1 (mean ± SD)
+Terauchi2014	PLAC	NA	37	PLAC	weight	sample mean	NA	NA	plasma	NR	bodyweight_PLAC	12.0	week	NA	75.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	kg	baseline of Table 1 + LSM change of Table 2; no SE printed for the absolute value

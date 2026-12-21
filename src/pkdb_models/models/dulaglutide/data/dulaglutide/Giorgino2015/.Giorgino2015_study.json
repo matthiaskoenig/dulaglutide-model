@@ -1,0 +1,19 @@
+{
+  "study": "Giorgino2015",
+  "collected": "2025-08-18",
+  "dating": "git",
+  "dating_commit": "02d80648ee93082496b04f1df566879e28b81921",
+  "updated": "2026-10-25",
+  "released": "2025-08-06",
+  "pkdb_id": "PKDB01016",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Giorgino2015_Fig2.tsv": "cbcc2bd90a0005ae5c53417c30e525567f3dec7f22c5837b1c60c46ed2d28891",
+    ".Giorgino2015_TabGroups.tsv": "f2a0e0e09ba127eafc0dfadbf8aecd64a789f51d6980cfe7da180a398d482512",
+    ".Giorgino2015_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Giorgino2015_TabInterventions.tsv": "e500a68ae8f5c86f09c1a31b066672a9d8781366b33649523c6e9d3da3741f86"
+  },
+  "versions": {}
+}

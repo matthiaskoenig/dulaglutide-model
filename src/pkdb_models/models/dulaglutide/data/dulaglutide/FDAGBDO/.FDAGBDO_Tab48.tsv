@@ -1,29 +1,29 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	mean	median	cv	se	min	max	sd	unit	comments
-FDAGBDO	control	11.0	DUL15	auc_end	dulaglutide	plasma	NR	168.0	hr	10200.0	NA	NA	NA	NA	NA	26.0	ng/ml*hr	geometric mean
-FDAGBDO	control	11.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	16300.0	NA	NA	NA	NA	NA	24.0	ng/ml*hr	geometric mean
-FDAGBDO	control	11.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	84.5	NA	NA	NA	NA	NA	29.0	ng/ml	geometric mean
-FDAGBDO	control	11.0	DUL15	tmax	dulaglutide	plasma	NR	NA	NA	NA	48.0	NA	NA	24.02	72.02	NA	hr	geometric mean
-FDAGBDO	control	11.0	DUL15	thalf	dulaglutide	plasma	NR	NA	NA	104.0	NA	NA	NA	88.6	116.0	NA	hr	geometric mean
-FDAGBDO	control	11.0	DUL15	clearance	dulaglutide	plasma	NR	NA	NA	0.092	NA	NA	NA	NA	NA	24.0	l/hr	geometric mean
-FDAGBDO	control	11.0	DUL15	vd	dulaglutide	plasma	NR	NA	NA	13.8	NA	NA	NA	NA	NA	27.0	l	geometric mean
-FDAGBDO	mildH	6.0	DUL15	auc_end	dulaglutide	plasma	NR	168.0	hr	7670.0	NA	NA	NA	NA	NA	27.0	ng/ml*hr	geometric mean
-FDAGBDO	mildH	6.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	12200.0	NA	NA	NA	NA	NA	26.0	ng/ml*hr	geometric mean
-FDAGBDO	mildH	6.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	63.0	NA	NA	NA	NA	NA	30.0	ng/ml	geometric mean
-FDAGBDO	mildH	6.0	DUL15	tmax	dulaglutide	plasma	NR	NA	NA	NA	48.01	NA	NA	47.95	72.02	NA	hr	geometric mean
-FDAGBDO	mildH	6.0	DUL15	thalf	dulaglutide	plasma	NR	NA	NA	101.0	NA	NA	NA	86.2	116.0	NA	hr	geometric mean
-FDAGBDO	mildH	6.0	DUL15	clearance	dulaglutide	plasma	NR	NA	NA	0.123	NA	NA	NA	NA	NA	26.0	l/hr	geometric mean
-FDAGBDO	mildH	6.0	DUL15	vd	dulaglutide	plasma	NR	NA	NA	17.9	NA	NA	NA	NA	NA	27.0	l	geometric mean
-FDAGBDO	modH	6.0	DUL15	auc_end	dulaglutide	plasma	NR	168.0	hr	7220.0	NA	NA	NA	NA	NA	19.0	ng/ml*hr	geometric mean
-FDAGBDO	modH	5.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	11200.0	NA	NA	NA	NA	NA	14.0	ng/ml*hr	geometric mean
-FDAGBDO	modH	6.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	58.1	NA	NA	NA	NA	NA	28.0	ng/ml	geometric mean
-FDAGBDO	modH	6.0	DUL15	tmax	dulaglutide	plasma	NR	NA	NA	NA	59.96	NA	NA	47.1	95.97	NA	hr	geometric mean
-FDAGBDO	modH	6.0	DUL15	thalf	dulaglutide	plasma	NR	NA	NA	88.2	NA	NA	NA	75.1	104.0	NA	hr	geometric mean
-FDAGBDO	modH	6.0	DUL15	clearance	dulaglutide	plasma	NR	NA	NA	0.135	NA	NA	NA	NA	NA	14.0	l/hr	geometric mean
-FDAGBDO	modH	6.0	DUL15	vd	dulaglutide	plasma	NR	NA	NA	17.1	NA	NA	NA	NA	NA	20.0	l	geometric mean
-FDAGBDO	sevH	3.0	DUL15	auc_end	dulaglutide	plasma	NR	168.0	hr	7660.0	NA	NA	NA	NA	NA	13.0	ng/ml*hr	geometric mean
-FDAGBDO	sevH	3.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	12500.0	NA	NA	NA	NA	NA	5.0	ng/ml*hr	geometric mean
-FDAGBDO	sevH	3.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	61.3	NA	NA	NA	NA	NA	18.0	ng/ml	geometric mean
-FDAGBDO	sevH	3.0	DUL15	tmax	dulaglutide	plasma	NR	NA	NA	NA	71.93	NA	NA	71.9	71.98	NA	hr	geometric mean
-FDAGBDO	sevH	3.0	DUL15	thalf	dulaglutide	plasma	NR	NA	NA	99.2	NA	NA	NA	76.4	121.0	NA	hr	geometric mean
-FDAGBDO	sevH	3.0	DUL15	clearance	dulaglutide	plasma	NR	NA	NA	0.12	NA	NA	NA	NA	NA	5.0	l/hr	geometric mean
-FDAGBDO	sevH	3.0	DUL15	vd	dulaglutide	plasma	NR	NA	NA	17.1	NA	NA	NA	NA	NA	24.0	l	geometric mean
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+FDAGBDO	control	NA	11	DUL15	auc_end	geometric mean	NA	dulaglutide	plasma	NR	auc_end_dulaglutide_plasma_DUL15_control	168.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	10200.0	1.2914426458898653	0.26	ng/ml*hr	Table 48: geometric mean (%CV)
+FDAGBDO	control	NA	11	DUL15	auc_inf	geometric mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_control_Tab48	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	16300.0	1.2669948273599922	0.24	ng/ml*hr	Table 48: geometric mean (%CV)
+FDAGBDO	control	NA	11	DUL15	clearance	geometric mean	NA	dulaglutide	plasma	NR	clearance_dulaglutide_plasma_DUL15_control_Tab48	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.092	1.2669948273599922	0.24	l/hr	Table 48: geometric mean (%CV)
+FDAGBDO	control	NA	11	DUL15	cmax	geometric mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_control_Tab48	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	84.5	1.3286530811483306	0.29	ng/ml	Table 48: geometric mean (%CV)
+FDAGBDO	control	NA	11	DUL15	thalf	geometric mean	NA	dulaglutide	plasma	NR	thalf_dulaglutide_plasma_DUL15_control	NA	NA	NA	NA	NA	NA	NA	NA	88.6	116.0	104.0	NA	NA	hr	Table 48: geometric mean (range)
+FDAGBDO	control	NA	11	DUL15	tmax	sample mean	NA	dulaglutide	plasma	NR	tmax_dulaglutide_plasma_DUL15_control	NA	NA	NA	NA	48.0	NA	NA	NA	24.02	72.02	NA	NA	NA	hr	Table 48: median (range)
+FDAGBDO	control	NA	11	DUL15	vd	geometric mean	NA	dulaglutide	plasma	NR	vd_dulaglutide_plasma_DUL15_control_Tab48	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	13.8	1.3037757977931919	0.27	l	Table 48: geometric mean (%CV)
+FDAGBDO	mildH	NA	6	DUL15	auc_end	geometric mean	NA	dulaglutide	plasma	NR	auc_end_dulaglutide_plasma_DUL15_mildH	168.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	7670.0	1.3037757977931919	0.27	ng/ml*hr	Table 48: geometric mean (%CV)
+FDAGBDO	mildH	NA	6	DUL15	auc_inf	geometric mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_mildH_Tab48	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	12200.0	1.2914426458898653	0.26	ng/ml*hr	Table 48: geometric mean (%CV)
+FDAGBDO	mildH	NA	6	DUL15	clearance	geometric mean	NA	dulaglutide	plasma	NR	clearance_dulaglutide_plasma_DUL15_mildH_Tab48	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.123	1.2914426458898653	0.26	l/hr	Table 48: geometric mean (%CV)
+FDAGBDO	mildH	NA	6	DUL15	cmax	geometric mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_mildH_Tab48	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	63.0	1.3411941572071522	0.3	ng/ml	Table 48: geometric mean (%CV)
+FDAGBDO	mildH	NA	6	DUL15	thalf	geometric mean	NA	dulaglutide	plasma	NR	thalf_dulaglutide_plasma_DUL15_mildH	NA	NA	NA	NA	NA	NA	NA	NA	86.2	116.0	101.0	NA	NA	hr	Table 48: geometric mean (range)
+FDAGBDO	mildH	NA	6	DUL15	tmax	sample mean	NA	dulaglutide	plasma	NR	tmax_dulaglutide_plasma_DUL15_mildH	NA	NA	NA	NA	48.01	NA	NA	NA	47.95	72.02	NA	NA	NA	hr	Table 48: median (range)
+FDAGBDO	mildH	NA	6	DUL15	vd	geometric mean	NA	dulaglutide	plasma	NR	vd_dulaglutide_plasma_DUL15_mildH_Tab48	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	17.9	1.3037757977931919	0.27	l	Table 48: geometric mean (%CV)
+FDAGBDO	modH	NA	6	DUL15	auc_end	geometric mean	NA	dulaglutide	plasma	NR	auc_end_dulaglutide_plasma_DUL15_modH	168.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	7220.0	1.2072173338933756	0.19	ng/ml*hr	Table 48: geometric mean (%CV)
+FDAGBDO	modH	NA	5	DUL15	auc_inf	geometric mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_modH_Tab48	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	11200.0	1.1494932445423602	0.14	ng/ml*hr	Table 48: geometric mean (%CV)
+FDAGBDO	modH	NA	5	DUL15	clearance	geometric mean	NA	dulaglutide	plasma	NR	clearance_dulaglutide_plasma_DUL15_modH_Tab48	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.135	1.1494932445423602	0.14	l/hr	Table 48: geometric mean (%CV)
+FDAGBDO	modH	NA	6	DUL15	cmax	geometric mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_modH_Tab48	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	58.1	1.3161797827200103	0.28	ng/ml	Table 48: geometric mean (%CV)
+FDAGBDO	modH	NA	5	DUL15	thalf	geometric mean	NA	dulaglutide	plasma	NR	thalf_dulaglutide_plasma_DUL15_modH	NA	NA	NA	NA	NA	NA	NA	NA	75.1	104.0	88.2	NA	NA	hr	Table 48: geometric mean (range)
+FDAGBDO	modH	NA	6	DUL15	tmax	sample mean	NA	dulaglutide	plasma	NR	tmax_dulaglutide_plasma_DUL15_modH	NA	NA	NA	NA	59.96	NA	NA	NA	47.1	95.97	NA	NA	NA	hr	Table 48: median (range)
+FDAGBDO	modH	NA	5	DUL15	vd	geometric mean	NA	dulaglutide	plasma	NR	vd_dulaglutide_plasma_DUL15_modH_Tab48	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	17.1	1.2190138356507818	0.2	l	Table 48: geometric mean (%CV)
+FDAGBDO	sevH	NA	3	DUL15	auc_end	geometric mean	NA	dulaglutide	plasma	NR	auc_end_dulaglutide_plasma_DUL15_sevH	168.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	7660.0	1.1382087121104076	0.13	ng/ml*hr	Table 48: geometric mean (%CV)
+FDAGBDO	sevH	NA	3	DUL15	auc_inf	geometric mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_sevH_Tab48	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	12500.0	1.0512382890788505	0.05	ng/ml*hr	Table 48: geometric mean (%CV)
+FDAGBDO	sevH	NA	3	DUL15	clearance	geometric mean	NA	dulaglutide	plasma	NR	clearance_dulaglutide_plasma_DUL15_sevH_Tab48	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.12	1.0512382890788505	0.05	l/hr	Table 48: geometric mean (%CV)
+FDAGBDO	sevH	NA	3	DUL15	cmax	geometric mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_sevH_Tab48	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	61.3	1.1955030307519012	0.18	ng/ml	Table 48: geometric mean (%CV)
+FDAGBDO	sevH	NA	3	DUL15	thalf	geometric mean	NA	dulaglutide	plasma	NR	thalf_dulaglutide_plasma_DUL15_sevH	NA	NA	NA	NA	NA	NA	NA	NA	76.4	121.0	99.2	NA	NA	hr	Table 48: geometric mean (range)
+FDAGBDO	sevH	NA	3	DUL15	tmax	sample mean	NA	dulaglutide	plasma	NR	tmax_dulaglutide_plasma_DUL15_sevH	NA	NA	NA	NA	71.93	NA	NA	NA	71.9	71.98	NA	NA	NA	hr	Table 48: median (range)
+FDAGBDO	sevH	NA	3	DUL15	vd	geometric mean	NA	dulaglutide	plasma	NR	vd_dulaglutide_plasma_DUL15_sevH_Tab48	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	17.1	1.2669948273599922	0.24	l	Table 48: geometric mean (%CV)

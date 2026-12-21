@@ -1,8 +1,8 @@
-study	name	time	time_end	time_unit	route	application	measurement_type	form	substance	value	unit	comments
-Pratley2018	SEM05	S0T168R4	NA	hr	subcutaneous	multiple dose	dosing	solution	semaglutide	0.25	mg	NA
-Pratley2018	SEM05	S672T168R36	NA	hr	subcutaneous	multiple dose	dosing	solution	semaglutide	0.5	mg	NA
-Pratley2018	SEM10	S0T168R4	NA	hr	subcutaneous	multiple dose	dosing	solution	semaglutide	0.25	mg	NA
-Pratley2018	SEM10	S672T168R4	NA	hr	subcutaneous	multiple dose	dosing	solution	semaglutide	0.5	mg	NA
-Pratley2018	SEM10	S1344T168R32	NA	hr	subcutaneous	multiple dose	dosing	solution	semaglutide	1.0	mg	NA
-Pratley2018	DUL075	S0T168R40	NA	hr	subcutaneous	multiple dose	dosing	solution	dulaglutide	0.75	mg	NA
-Pratley2018	DUL15	S0T168R40	NA	hr	subcutaneous	multiple dose	dosing	solution	dulaglutide	1.5	mg	NA
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Pratley2018	DUL15	0.0	NA	hr	168.0	40	subcutaneous	multiple dose	dosing	solution	dulaglutide	1.5	mg	NA
+Pratley2018	DUL075	0.0	NA	hr	168.0	40	subcutaneous	multiple dose	dosing	solution	dulaglutide	0.75	mg	NA
+Pratley2018	SEM05	672.0	NA	hr	168.0	36	subcutaneous	multiple dose	dosing	solution	semaglutide	0.5	mg	NA
+Pratley2018	SEM05_ESC025	0.0	NA	hr	168.0	4	subcutaneous	multiple dose	dosing	solution	semaglutide	0.25	mg	NA
+Pratley2018	SEM10	1344.0	NA	hr	168.0	32	subcutaneous	multiple dose	dosing	solution	semaglutide	1.0	mg	NA
+Pratley2018	SEM10_ESC05	672.0	NA	hr	168.0	4	subcutaneous	multiple dose	dosing	solution	semaglutide	0.5	mg	NA
+Pratley2018	SEM10_ESC025	0.0	NA	hr	168.0	4	subcutaneous	multiple dose	dosing	solution	semaglutide	0.25	mg	NA

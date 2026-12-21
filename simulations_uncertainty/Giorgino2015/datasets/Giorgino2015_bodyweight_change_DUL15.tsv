@@ -1,13 +1,13 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Giorgino2015	DUL15	273.0	DUL15	weight (change)			NR	bodyweight_change_DUL15	0.0	week	0.0								kg	kg	dimensionless
-Giorgino2015	DUL15	273.0	DUL15	weight (change)			NR	bodyweight_change_DUL15	2.0	week	-0.626323445961658				1.29981381519562	0.0786683108299671			kg	kg	dimensionless
-Giorgino2015	DUL15	273.0	DUL15	weight (change)			NR	bodyweight_change_DUL15	4.0	week	-0.86838110811491				1.69976145664326	0.102874243252973			kg	kg	dimensionless
-Giorgino2015	DUL15	273.0	DUL15	weight (change)			NR	bodyweight_change_DUL15	8.0	week	-1.20726139190898				2.29967834181207	0.13918286487468			kg	kg	dimensionless
-Giorgino2015	DUL15	273.0	DUL15	weight (change)			NR	bodyweight_change_DUL15	14.0	week	-1.37065018920666				2.59963678439641	0.15733717568553			kg	kg	dimensionless
-Giorgino2015	DUL15	273.0	DUL15	weight (change)			NR	bodyweight_change_DUL15	20.0	week	-1.54614222972865				2.79961518212296	0.16944041890984			kg	kg	dimensionless
-Giorgino2015	DUL15	273.0	DUL15	weight (change)			NR	bodyweight_change_DUL15	26.0	week	-1.70347940541418				3.09957362470731	0.18759472972069			kg	kg	dimensionless
-Giorgino2015	DUL15	273.0	DUL15	weight (change)			NR	bodyweight_change_DUL15	35.0	week	-1.68532509460333				3.39953206729165	0.20574904053154			kg	kg	dimensionless
-Giorgino2015	DUL15	273.0	DUL15	weight (change)			NR	bodyweight_change_DUL15	44.0	week	-1.70347940541418				3.29954286842846	0.19969741891939			kg	kg	dimensionless
-Giorgino2015	DUL15	273.0	DUL15	weight (change)			NR	bodyweight_change_DUL15	52.0	week	-1.76399395945889				3.699490509876	0.22390335134239			kg	kg	dimensionless
-Giorgino2015	DUL15	273.0	DUL15	weight (change)			NR	bodyweight_change_DUL15	65.0	week	-1.66717078379247				3.99944895246051	0.24205766215325			kg	kg	dimensionless
-Giorgino2015	DUL15	273.0	DUL15	weight (change)			NR	bodyweight_change_DUL15	78.0	week	-1.75189071623459				4.29939824103962	0.2602114189385			kg	kg	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Giorgino2015	DUL15		273	dimensionless	DUL15	weight (change)	sample mean				NR	bodyweight_change_DUL15	0.0	week		kg	0.0			kg		kg					kg		dimensionless		
+Giorgino2015	DUL15		273	dimensionless	DUL15	weight (change)	sample mean				NR	bodyweight_change_DUL15	2.0	week		kg	-0.626323445961658	1.299813815195625	0.0786683108299671	kg		kg	2.075307612346986				kg		dimensionless		
+Giorgino2015	DUL15		273	dimensionless	DUL15	weight (change)	sample mean				NR	bodyweight_change_DUL15	4.0	week		kg	-0.86838110811491	1.69976145664326	0.102874243252973	kg		kg	1.9573911048492503				kg		dimensionless		
+Giorgino2015	DUL15		273	dimensionless	DUL15	weight (change)	sample mean				NR	bodyweight_change_DUL15	8.0	week		kg	-1.20726139190898	2.2996783418120668	0.13918286487468	kg		kg	1.9048719334722568				kg		dimensionless		
+Giorgino2015	DUL15		273	dimensionless	DUL15	weight (change)	sample mean				NR	bodyweight_change_DUL15	14.0	week		kg	-1.37065018920666	2.5996367843964117	0.15733717568553	kg		kg	1.8966449681089643				kg		dimensionless		
+Giorgino2015	DUL15		273	dimensionless	DUL15	weight (change)	sample mean				NR	bodyweight_change_DUL15	20.0	week		kg	-1.54614222972865	2.7996151821229613	0.16944041890984	kg		kg	1.8107099905125141				kg		dimensionless		
+Giorgino2015	DUL15		273	dimensionless	DUL15	weight (change)	sample mean				NR	bodyweight_change_DUL15	26.0	week		kg	-1.70347940541418	3.0995736247073067	0.18759472972069	kg		kg	1.8195545040673289				kg		dimensionless		
+Giorgino2015	DUL15		273	dimensionless	DUL15	weight (change)	sample mean				NR	bodyweight_change_DUL15	35.0	week		kg	-1.68532509460333	3.399532067291652	0.20574904053154	kg		kg	2.0171372740947584				kg		dimensionless		
+Giorgino2015	DUL15		273	dimensionless	DUL15	weight (change)	sample mean				NR	bodyweight_change_DUL15	44.0	week		kg	-1.70347940541418	3.29954286842846	0.19969741891939	kg		kg	1.936943210432425				kg		dimensionless		
+Giorgino2015	DUL15		273	dimensionless	DUL15	weight (change)	sample mean				NR	bodyweight_change_DUL15	52.0	week		kg	-1.76399395945889	3.6994905098759974	0.22390335134239	kg		kg	2.0972240239478066				kg		dimensionless		
+Giorgino2015	DUL15		273	dimensionless	DUL15	weight (change)	sample mean				NR	bodyweight_change_DUL15	65.0	week		kg	-1.66717078379247	3.999448952460508	0.24205766215325	kg		kg	2.3989437622956573				kg		dimensionless		
+Giorgino2015	DUL15		273	dimensionless	DUL15	weight (change)	sample mean				NR	bodyweight_change_DUL15	78.0	week		kg	-1.75189071623459	4.299398241039623	0.2602114189385	kg		kg	2.4541475111418447				kg		dimensionless		

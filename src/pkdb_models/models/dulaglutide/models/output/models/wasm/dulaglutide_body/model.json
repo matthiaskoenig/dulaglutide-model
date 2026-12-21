@@ -1,0 +1,2442 @@
+{
+ "contract": "model/2",
+ "compiler": "sbmlsim-compiler 0.100.0",
+ "id": "dulaglutide_body",
+ "states": [
+  {
+   "id": "DSAT",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "IVDOSE_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "SCDOSE_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "SCDEPOT_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "hba1c",
+   "kind": {
+    "species": {
+     "compartment": "Vext",
+     "has_only_substance_units": true,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.05,
+   "settable": true
+  },
+  {
+   "id": "fpg",
+   "kind": {
+    "species": {
+     "compartment": "Vext",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 7.5,
+   "settable": true
+  },
+  {
+   "id": "hb",
+   "kind": {
+    "species": {
+     "compartment": "Vext",
+     "has_only_substance_units": true,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.95,
+   "settable": true
+  },
+  {
+   "id": "Cki_plasma_dul",
+   "kind": {
+    "species": {
+     "compartment": "Vki_plasma",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Cli_plasma_dul",
+   "kind": {
+    "species": {
+     "compartment": "Vli_plasma",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Clu_plasma_dul",
+   "kind": {
+    "species": {
+     "compartment": "Vlu_plasma",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Cad_plasma_dul",
+   "kind": {
+    "species": {
+     "compartment": "Vad_plasma",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Cgu_plasma_dul",
+   "kind": {
+    "species": {
+     "compartment": "Vgu_plasma",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Cre_plasma_dul",
+   "kind": {
+    "species": {
+     "compartment": "Vre_plasma",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Car_dul",
+   "kind": {
+    "species": {
+     "compartment": "Var",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Cve_dul",
+   "kind": {
+    "species": {
+     "compartment": "Vve",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Cpo_dul",
+   "kind": {
+    "species": {
+     "compartment": "Vpo",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Chv_dul",
+   "kind": {
+    "species": {
+     "compartment": "Vhv",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Cki_dul",
+   "kind": {
+    "species": {
+     "compartment": "Vki_tissue",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Cli_dul",
+   "kind": {
+    "species": {
+     "compartment": "Vli_tissue",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Clu_dul",
+   "kind": {
+    "species": {
+     "compartment": "Vlu_tissue",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Cad_dul",
+   "kind": {
+    "species": {
+     "compartment": "Vad_tissue",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Cgu_dul",
+   "kind": {
+    "species": {
+     "compartment": "Vgu_tissue",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Cre_dul",
+   "kind": {
+    "species": {
+     "compartment": "Vre_tissue",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Acat_dul",
+   "kind": {
+    "species": {
+     "compartment": "Vdeg",
+     "has_only_substance_units": true,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Asc_deg_dul",
+   "kind": {
+    "species": {
+     "compartment": "Vdeg",
+     "has_only_substance_units": true,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  }
+ ],
+ "parameters": [
+  {
+   "id": "Vext",
+   "kind": "compartment",
+   "initial": 1.5,
+   "settable": true
+  },
+  {
+   "id": "Vki",
+   "kind": "compartment",
+   "initial": 0.33,
+   "settable": false
+  },
+  {
+   "id": "Vli",
+   "kind": "compartment",
+   "initial": 1.5750000000000002,
+   "settable": false
+  },
+  {
+   "id": "Vlu",
+   "kind": "compartment",
+   "initial": 0.57,
+   "settable": false
+  },
+  {
+   "id": "Vad",
+   "kind": "compartment",
+   "initial": 18.28500000000001,
+   "settable": false
+  },
+  {
+   "id": "Vgu",
+   "kind": "compartment",
+   "initial": 1.2825,
+   "settable": false
+  },
+  {
+   "id": "Vre",
+   "kind": "compartment",
+   "initial": 47.17499999999998,
+   "settable": false
+  },
+  {
+   "id": "Var",
+   "kind": "compartment",
+   "initial": 1.46605,
+   "settable": false
+  },
+  {
+   "id": "Vve",
+   "kind": "compartment",
+   "initial": 2.9321,
+   "settable": false
+  },
+  {
+   "id": "Vpo",
+   "kind": "compartment",
+   "initial": 0.028192964601769906,
+   "settable": false
+  },
+  {
+   "id": "Vhv",
+   "kind": "compartment",
+   "initial": 0.028192964601769906,
+   "settable": false
+  },
+  {
+   "id": "Vdeg",
+   "kind": "compartment",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "Vki_tissue",
+   "kind": "compartment",
+   "initial": 0.3234,
+   "settable": false
+  },
+  {
+   "id": "Vki_plasma",
+   "kind": "compartment",
+   "initial": 0.0032340000000000003,
+   "settable": false
+  },
+  {
+   "id": "Vli_tissue",
+   "kind": "compartment",
+   "initial": 1.5435,
+   "settable": false
+  },
+  {
+   "id": "Vli_plasma",
+   "kind": "compartment",
+   "initial": 0.015435000000000003,
+   "settable": false
+  },
+  {
+   "id": "Vlu_tissue",
+   "kind": "compartment",
+   "initial": 0.5586,
+   "settable": false
+  },
+  {
+   "id": "Vlu_plasma",
+   "kind": "compartment",
+   "initial": 0.005585999999999999,
+   "settable": false
+  },
+  {
+   "id": "Vad_tissue",
+   "kind": "compartment",
+   "initial": 17.91930000000001,
+   "settable": false
+  },
+  {
+   "id": "Vad_plasma",
+   "kind": "compartment",
+   "initial": 0.17919300000000013,
+   "settable": false
+  },
+  {
+   "id": "Vgu_tissue",
+   "kind": "compartment",
+   "initial": 1.25685,
+   "settable": false
+  },
+  {
+   "id": "Vgu_plasma",
+   "kind": "compartment",
+   "initial": 0.0125685,
+   "settable": false
+  },
+  {
+   "id": "Vre_tissue",
+   "kind": "compartment",
+   "initial": 46.23149999999998,
+   "settable": false
+  },
+  {
+   "id": "Vre_plasma",
+   "kind": "compartment",
+   "initial": 0.4623149999999998,
+   "settable": false
+  },
+  {
+   "id": "hb_total",
+   "kind": {
+    "species": {
+     "compartment": "Vext",
+     "has_only_substance_units": true,
+     "stores_concentration": false
+    }
+   },
+   "initial": 1.0,
+   "settable": false
+  },
+  {
+   "id": "Cvep_dul",
+   "kind": {
+    "species": {
+     "compartment": "Vve",
+     "has_only_substance_units": false,
+     "stores_concentration": true
+    }
+   },
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "BW0",
+   "kind": "parameter",
+   "initial": 75.0,
+   "settable": true
+  },
+  {
+   "id": "BW",
+   "kind": "parameter",
+   "initial": 75.0,
+   "settable": false
+  },
+  {
+   "id": "BW_change",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "BW_ratio",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": false
+  },
+  {
+   "id": "BW_relchange",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "FAT",
+   "kind": "parameter",
+   "initial": 18.28500000000001,
+   "settable": false
+  },
+  {
+   "id": "FVad",
+   "kind": "parameter",
+   "initial": 0.24380000000000016,
+   "settable": false
+  },
+  {
+   "id": "HEIGHT",
+   "kind": "parameter",
+   "initial": 170.0,
+   "settable": true
+  },
+  {
+   "id": "SEX",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "conversion_cm_per_m",
+   "kind": "parameter",
+   "initial": 100.0,
+   "settable": true
+  },
+  {
+   "id": "Emax_SAT_glp1",
+   "kind": "parameter",
+   "initial": 0.328329153957315,
+   "settable": true
+  },
+  {
+   "id": "gamma_SAT_glp1",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "EC50_SAT_glp1",
+   "kind": "parameter",
+   "initial": 9.66766542639405e-07,
+   "settable": true
+  },
+  {
+   "id": "k_SAT_glp1",
+   "kind": "parameter",
+   "initial": 1.5813775595548e-05,
+   "settable": true
+  },
+  {
+   "id": "LBW0",
+   "kind": "parameter",
+   "initial": 56.71499999999999,
+   "settable": false
+  },
+  {
+   "id": "VAT0",
+   "kind": "parameter",
+   "initial": 11.342999999999998,
+   "settable": false
+  },
+  {
+   "id": "FAT0",
+   "kind": "parameter",
+   "initial": 18.28500000000001,
+   "settable": false
+  },
+  {
+   "id": "SAT0",
+   "kind": "parameter",
+   "initial": 6.942000000000013,
+   "settable": false
+  },
+  {
+   "id": "LBW",
+   "kind": "parameter",
+   "initial": 56.71499999999999,
+   "settable": false
+  },
+  {
+   "id": "VAT",
+   "kind": "parameter",
+   "initial": 11.342999999999998,
+   "settable": false
+  },
+  {
+   "id": "SAT",
+   "kind": "parameter",
+   "initial": 6.942000000000013,
+   "settable": false
+  },
+  {
+   "id": "BSA",
+   "kind": "parameter",
+   "initial": 1.8946901421391666,
+   "settable": false
+  },
+  {
+   "id": "BMI",
+   "kind": "parameter",
+   "initial": 25.951557093425606,
+   "settable": false
+  },
+  {
+   "id": "BFF",
+   "kind": "parameter",
+   "initial": 0.24380000000000016,
+   "settable": false
+  },
+  {
+   "id": "cf_units_per_mmole",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "hba1c0",
+   "kind": "parameter",
+   "initial": 0.05,
+   "settable": true
+  },
+  {
+   "id": "hba1c_change",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "hba1c_ratio",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": false
+  },
+  {
+   "id": "hba1c_relchange",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "fpg0",
+   "kind": "parameter",
+   "initial": 5.0,
+   "settable": true
+  },
+  {
+   "id": "fpg_change",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "fpg_ratio",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": false
+  },
+  {
+   "id": "fpg_relchange",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "hb0",
+   "kind": "parameter",
+   "initial": 0.95,
+   "settable": false
+  },
+  {
+   "id": "glp1",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "fpg_baseline",
+   "kind": "parameter",
+   "initial": 5.0,
+   "settable": false
+  },
+  {
+   "id": "fpg_norm",
+   "kind": "parameter",
+   "initial": 5.0,
+   "settable": true
+  },
+  {
+   "id": "k_fpg",
+   "kind": "parameter",
+   "initial": 0.000273186117192336,
+   "settable": true
+  },
+  {
+   "id": "Emax_glp1_fpg",
+   "kind": "parameter",
+   "initial": 0.630876474325216,
+   "settable": true
+  },
+  {
+   "id": "EC50_glp1_fpg",
+   "kind": "parameter",
+   "initial": 3.54198353348865e-07,
+   "settable": true
+  },
+  {
+   "id": "f_trial_fpg",
+   "kind": "parameter",
+   "initial": 0.0434323604716891,
+   "settable": true
+  },
+  {
+   "id": "k_hb_deg",
+   "kind": "parameter",
+   "initial": 2.25767749342832e-05,
+   "settable": true
+  },
+  {
+   "id": "k_hb_syn",
+   "kind": "parameter",
+   "initial": 2.25767749342832e-05,
+   "settable": false
+  },
+  {
+   "id": "G_off_fpg",
+   "kind": "parameter",
+   "initial": 2.59,
+   "settable": true
+  },
+  {
+   "id": "k_hb_gly",
+   "kind": "parameter",
+   "initial": 1.5655485010944597e-07,
+   "settable": true
+  },
+  {
+   "id": "BW_ref",
+   "kind": "parameter",
+   "initial": 75.0,
+   "settable": true
+  },
+  {
+   "id": "COBW",
+   "kind": "parameter",
+   "initial": 1.548,
+   "settable": true
+  },
+  {
+   "id": "f_cardiac_function",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "CO",
+   "kind": "parameter",
+   "initial": 116.10000000000001,
+   "settable": false
+  },
+  {
+   "id": "QC",
+   "kind": "parameter",
+   "initial": 6.966,
+   "settable": false
+  },
+  {
+   "id": "Fblood",
+   "kind": "parameter",
+   "initial": 0.02,
+   "settable": true
+  },
+  {
+   "id": "HCT",
+   "kind": "parameter",
+   "initial": 0.51,
+   "settable": true
+  },
+  {
+   "id": "FVgu",
+   "kind": "parameter",
+   "initial": 0.0171,
+   "settable": true
+  },
+  {
+   "id": "FVki",
+   "kind": "parameter",
+   "initial": 0.0044,
+   "settable": true
+  },
+  {
+   "id": "FVli",
+   "kind": "parameter",
+   "initial": 0.021,
+   "settable": true
+  },
+  {
+   "id": "FVlu",
+   "kind": "parameter",
+   "initial": 0.0076,
+   "settable": true
+  },
+  {
+   "id": "FVre",
+   "kind": "parameter",
+   "initial": 0.6289999999999998,
+   "settable": false
+  },
+  {
+   "id": "FVve",
+   "kind": "parameter",
+   "initial": 0.0514,
+   "settable": true
+  },
+  {
+   "id": "FVar",
+   "kind": "parameter",
+   "initial": 0.0257,
+   "settable": true
+  },
+  {
+   "id": "FVpo",
+   "kind": "parameter",
+   "initial": 0.001,
+   "settable": true
+  },
+  {
+   "id": "FVhv",
+   "kind": "parameter",
+   "initial": 0.001,
+   "settable": true
+  },
+  {
+   "id": "FQgu",
+   "kind": "parameter",
+   "initial": 0.18,
+   "settable": true
+  },
+  {
+   "id": "FQki",
+   "kind": "parameter",
+   "initial": 0.19,
+   "settable": true
+  },
+  {
+   "id": "FQh",
+   "kind": "parameter",
+   "initial": 0.215,
+   "settable": true
+  },
+  {
+   "id": "FQad",
+   "kind": "parameter",
+   "initial": 0.05,
+   "settable": true
+  },
+  {
+   "id": "FQlu",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "FQre",
+   "kind": "parameter",
+   "initial": 0.545,
+   "settable": false
+  },
+  {
+   "id": "Mr_dul",
+   "kind": "parameter",
+   "initial": 59670.0,
+   "settable": true
+  },
+  {
+   "id": "BP_dul",
+   "kind": "parameter",
+   "initial": 0.49,
+   "settable": false
+  },
+  {
+   "id": "ftissue_dul",
+   "kind": "parameter",
+   "initial": 0.0149862871150243,
+   "settable": true
+  },
+  {
+   "id": "Kp_dul",
+   "kind": "parameter",
+   "initial": 0.0867528833083395,
+   "settable": true
+  },
+  {
+   "id": "Qgu",
+   "kind": "parameter",
+   "initial": 1.2538799999999999,
+   "settable": false
+  },
+  {
+   "id": "Qki",
+   "kind": "parameter",
+   "initial": 1.3235400000000002,
+   "settable": false
+  },
+  {
+   "id": "Qh",
+   "kind": "parameter",
+   "initial": 1.49769,
+   "settable": false
+  },
+  {
+   "id": "Qha",
+   "kind": "parameter",
+   "initial": 0.24381000000000008,
+   "settable": false
+  },
+  {
+   "id": "Qlu",
+   "kind": "parameter",
+   "initial": 6.966,
+   "settable": false
+  },
+  {
+   "id": "Qad",
+   "kind": "parameter",
+   "initial": 0.34830000000000005,
+   "settable": false
+  },
+  {
+   "id": "Qre",
+   "kind": "parameter",
+   "initial": 3.7964700000000002,
+   "settable": false
+  },
+  {
+   "id": "Qpo",
+   "kind": "parameter",
+   "initial": 1.2538799999999999,
+   "settable": false
+  },
+  {
+   "id": "Abody_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "ti_dul",
+   "kind": "parameter",
+   "initial": 10.0,
+   "settable": true
+  },
+  {
+   "id": "Ki_dul",
+   "kind": "parameter",
+   "initial": 4.158,
+   "settable": false
+  },
+  {
+   "id": "Ri_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Ksc_injection_dul",
+   "kind": "parameter",
+   "initial": 100.0,
+   "settable": true
+  },
+  {
+   "id": "Ksc_dul",
+   "kind": "parameter",
+   "initial": 0.000495955661383012,
+   "settable": true
+  },
+  {
+   "id": "Fsc_dul",
+   "kind": "parameter",
+   "initial": 0.471873954744096,
+   "settable": true
+  },
+  {
+   "id": "DULCAT_k",
+   "kind": "parameter",
+   "initial": 0.00153778788911975,
+   "settable": true
+  }
+ ],
+ "selections": [
+  {
+   "id": "Vext",
+   "index": 0
+  },
+  {
+   "id": "Vki",
+   "index": 1
+  },
+  {
+   "id": "Vli",
+   "index": 2
+  },
+  {
+   "id": "Vlu",
+   "index": 3
+  },
+  {
+   "id": "Vad",
+   "index": 4
+  },
+  {
+   "id": "Vgu",
+   "index": 5
+  },
+  {
+   "id": "Vre",
+   "index": 6
+  },
+  {
+   "id": "Var",
+   "index": 7
+  },
+  {
+   "id": "Vve",
+   "index": 8
+  },
+  {
+   "id": "Vpo",
+   "index": 9
+  },
+  {
+   "id": "Vhv",
+   "index": 10
+  },
+  {
+   "id": "Vdeg",
+   "index": 11
+  },
+  {
+   "id": "Vki_tissue",
+   "index": 12
+  },
+  {
+   "id": "Vki_plasma",
+   "index": 13
+  },
+  {
+   "id": "Vli_tissue",
+   "index": 14
+  },
+  {
+   "id": "Vli_plasma",
+   "index": 15
+  },
+  {
+   "id": "Vlu_tissue",
+   "index": 16
+  },
+  {
+   "id": "Vlu_plasma",
+   "index": 17
+  },
+  {
+   "id": "Vad_tissue",
+   "index": 18
+  },
+  {
+   "id": "Vad_plasma",
+   "index": 19
+  },
+  {
+   "id": "Vgu_tissue",
+   "index": 20
+  },
+  {
+   "id": "Vgu_plasma",
+   "index": 21
+  },
+  {
+   "id": "Vre_tissue",
+   "index": 22
+  },
+  {
+   "id": "Vre_plasma",
+   "index": 23
+  },
+  {
+   "id": "hba1c",
+   "index": 24
+  },
+  {
+   "id": "fpg",
+   "index": 25
+  },
+  {
+   "id": "hb",
+   "index": 26
+  },
+  {
+   "id": "hb_total",
+   "index": 27
+  },
+  {
+   "id": "Cki_plasma_dul",
+   "index": 28
+  },
+  {
+   "id": "Cli_plasma_dul",
+   "index": 29
+  },
+  {
+   "id": "Clu_plasma_dul",
+   "index": 30
+  },
+  {
+   "id": "Cad_plasma_dul",
+   "index": 31
+  },
+  {
+   "id": "Cgu_plasma_dul",
+   "index": 32
+  },
+  {
+   "id": "Cre_plasma_dul",
+   "index": 33
+  },
+  {
+   "id": "Car_dul",
+   "index": 34
+  },
+  {
+   "id": "Cve_dul",
+   "index": 35
+  },
+  {
+   "id": "Cpo_dul",
+   "index": 36
+  },
+  {
+   "id": "Chv_dul",
+   "index": 37
+  },
+  {
+   "id": "Cki_dul",
+   "index": 38
+  },
+  {
+   "id": "Cli_dul",
+   "index": 39
+  },
+  {
+   "id": "Clu_dul",
+   "index": 40
+  },
+  {
+   "id": "Cad_dul",
+   "index": 41
+  },
+  {
+   "id": "Cgu_dul",
+   "index": 42
+  },
+  {
+   "id": "Cre_dul",
+   "index": 43
+  },
+  {
+   "id": "Cvep_dul",
+   "index": 44
+  },
+  {
+   "id": "Acat_dul",
+   "index": 45
+  },
+  {
+   "id": "Asc_deg_dul",
+   "index": 46
+  },
+  {
+   "id": "[hba1c]",
+   "index": 47
+  },
+  {
+   "id": "[fpg]",
+   "index": 48
+  },
+  {
+   "id": "[hb]",
+   "index": 49
+  },
+  {
+   "id": "[hb_total]",
+   "index": 50
+  },
+  {
+   "id": "[Cki_plasma_dul]",
+   "index": 51
+  },
+  {
+   "id": "[Cli_plasma_dul]",
+   "index": 52
+  },
+  {
+   "id": "[Clu_plasma_dul]",
+   "index": 53
+  },
+  {
+   "id": "[Cad_plasma_dul]",
+   "index": 54
+  },
+  {
+   "id": "[Cgu_plasma_dul]",
+   "index": 55
+  },
+  {
+   "id": "[Cre_plasma_dul]",
+   "index": 56
+  },
+  {
+   "id": "[Car_dul]",
+   "index": 57
+  },
+  {
+   "id": "[Cve_dul]",
+   "index": 58
+  },
+  {
+   "id": "[Cpo_dul]",
+   "index": 59
+  },
+  {
+   "id": "[Chv_dul]",
+   "index": 60
+  },
+  {
+   "id": "[Cki_dul]",
+   "index": 61
+  },
+  {
+   "id": "[Cli_dul]",
+   "index": 62
+  },
+  {
+   "id": "[Clu_dul]",
+   "index": 63
+  },
+  {
+   "id": "[Cad_dul]",
+   "index": 64
+  },
+  {
+   "id": "[Cgu_dul]",
+   "index": 65
+  },
+  {
+   "id": "[Cre_dul]",
+   "index": 66
+  },
+  {
+   "id": "[Cvep_dul]",
+   "index": 67
+  },
+  {
+   "id": "[Acat_dul]",
+   "index": 68
+  },
+  {
+   "id": "[Asc_deg_dul]",
+   "index": 69
+  },
+  {
+   "id": "BW0",
+   "index": 70
+  },
+  {
+   "id": "BW",
+   "index": 71
+  },
+  {
+   "id": "BW_change",
+   "index": 72
+  },
+  {
+   "id": "BW_ratio",
+   "index": 73
+  },
+  {
+   "id": "BW_relchange",
+   "index": 74
+  },
+  {
+   "id": "FAT",
+   "index": 75
+  },
+  {
+   "id": "FVad",
+   "index": 76
+  },
+  {
+   "id": "DSAT",
+   "index": 77
+  },
+  {
+   "id": "HEIGHT",
+   "index": 78
+  },
+  {
+   "id": "SEX",
+   "index": 79
+  },
+  {
+   "id": "conversion_cm_per_m",
+   "index": 80
+  },
+  {
+   "id": "Emax_SAT_glp1",
+   "index": 81
+  },
+  {
+   "id": "gamma_SAT_glp1",
+   "index": 82
+  },
+  {
+   "id": "EC50_SAT_glp1",
+   "index": 83
+  },
+  {
+   "id": "k_SAT_glp1",
+   "index": 84
+  },
+  {
+   "id": "LBW0",
+   "index": 85
+  },
+  {
+   "id": "VAT0",
+   "index": 86
+  },
+  {
+   "id": "FAT0",
+   "index": 87
+  },
+  {
+   "id": "SAT0",
+   "index": 88
+  },
+  {
+   "id": "LBW",
+   "index": 89
+  },
+  {
+   "id": "VAT",
+   "index": 90
+  },
+  {
+   "id": "SAT",
+   "index": 91
+  },
+  {
+   "id": "BSA",
+   "index": 92
+  },
+  {
+   "id": "BMI",
+   "index": 93
+  },
+  {
+   "id": "BFF",
+   "index": 94
+  },
+  {
+   "id": "cf_units_per_mmole",
+   "index": 95
+  },
+  {
+   "id": "hba1c0",
+   "index": 96
+  },
+  {
+   "id": "hba1c_change",
+   "index": 97
+  },
+  {
+   "id": "hba1c_ratio",
+   "index": 98
+  },
+  {
+   "id": "hba1c_relchange",
+   "index": 99
+  },
+  {
+   "id": "fpg0",
+   "index": 100
+  },
+  {
+   "id": "fpg_change",
+   "index": 101
+  },
+  {
+   "id": "fpg_ratio",
+   "index": 102
+  },
+  {
+   "id": "fpg_relchange",
+   "index": 103
+  },
+  {
+   "id": "hb0",
+   "index": 104
+  },
+  {
+   "id": "glp1",
+   "index": 105
+  },
+  {
+   "id": "fpg_baseline",
+   "index": 106
+  },
+  {
+   "id": "fpg_norm",
+   "index": 107
+  },
+  {
+   "id": "k_fpg",
+   "index": 108
+  },
+  {
+   "id": "Emax_glp1_fpg",
+   "index": 109
+  },
+  {
+   "id": "EC50_glp1_fpg",
+   "index": 110
+  },
+  {
+   "id": "f_trial_fpg",
+   "index": 111
+  },
+  {
+   "id": "k_hb_deg",
+   "index": 112
+  },
+  {
+   "id": "k_hb_syn",
+   "index": 113
+  },
+  {
+   "id": "G_off_fpg",
+   "index": 114
+  },
+  {
+   "id": "k_hb_gly",
+   "index": 115
+  },
+  {
+   "id": "BW_ref",
+   "index": 116
+  },
+  {
+   "id": "COBW",
+   "index": 117
+  },
+  {
+   "id": "f_cardiac_function",
+   "index": 118
+  },
+  {
+   "id": "CO",
+   "index": 119
+  },
+  {
+   "id": "QC",
+   "index": 120
+  },
+  {
+   "id": "Fblood",
+   "index": 121
+  },
+  {
+   "id": "HCT",
+   "index": 122
+  },
+  {
+   "id": "FVgu",
+   "index": 123
+  },
+  {
+   "id": "FVki",
+   "index": 124
+  },
+  {
+   "id": "FVli",
+   "index": 125
+  },
+  {
+   "id": "FVlu",
+   "index": 126
+  },
+  {
+   "id": "FVre",
+   "index": 127
+  },
+  {
+   "id": "FVve",
+   "index": 128
+  },
+  {
+   "id": "FVar",
+   "index": 129
+  },
+  {
+   "id": "FVpo",
+   "index": 130
+  },
+  {
+   "id": "FVhv",
+   "index": 131
+  },
+  {
+   "id": "FQgu",
+   "index": 132
+  },
+  {
+   "id": "FQki",
+   "index": 133
+  },
+  {
+   "id": "FQh",
+   "index": 134
+  },
+  {
+   "id": "FQad",
+   "index": 135
+  },
+  {
+   "id": "FQlu",
+   "index": 136
+  },
+  {
+   "id": "FQre",
+   "index": 137
+  },
+  {
+   "id": "Mr_dul",
+   "index": 138
+  },
+  {
+   "id": "BP_dul",
+   "index": 139
+  },
+  {
+   "id": "ftissue_dul",
+   "index": 140
+  },
+  {
+   "id": "Kp_dul",
+   "index": 141
+  },
+  {
+   "id": "Qgu",
+   "index": 142
+  },
+  {
+   "id": "Qki",
+   "index": 143
+  },
+  {
+   "id": "Qh",
+   "index": 144
+  },
+  {
+   "id": "Qha",
+   "index": 145
+  },
+  {
+   "id": "Qlu",
+   "index": 146
+  },
+  {
+   "id": "Qad",
+   "index": 147
+  },
+  {
+   "id": "Qre",
+   "index": 148
+  },
+  {
+   "id": "Qpo",
+   "index": 149
+  },
+  {
+   "id": "Abody_dul",
+   "index": 150
+  },
+  {
+   "id": "IVDOSE_dul",
+   "index": 151
+  },
+  {
+   "id": "ti_dul",
+   "index": 152
+  },
+  {
+   "id": "Ki_dul",
+   "index": 153
+  },
+  {
+   "id": "Ri_dul",
+   "index": 154
+  },
+  {
+   "id": "SCDOSE_dul",
+   "index": 155
+  },
+  {
+   "id": "SCDEPOT_dul",
+   "index": 156
+  },
+  {
+   "id": "Ksc_injection_dul",
+   "index": 157
+  },
+  {
+   "id": "Ksc_dul",
+   "index": 158
+  },
+  {
+   "id": "Fsc_dul",
+   "index": 159
+  },
+  {
+   "id": "DULCAT_k",
+   "index": 160
+  },
+  {
+   "id": "FPGC",
+   "index": 161
+  },
+  {
+   "id": "HBSYN",
+   "index": 162
+  },
+  {
+   "id": "HBDEG",
+   "index": 163
+  },
+  {
+   "id": "HBA1CDEG",
+   "index": 164
+  },
+  {
+   "id": "HBGLYC",
+   "index": 165
+  },
+  {
+   "id": "transport_ki_dul",
+   "index": 166
+  },
+  {
+   "id": "transport_li_dul",
+   "index": 167
+  },
+  {
+   "id": "transport_lu_dul",
+   "index": 168
+  },
+  {
+   "id": "transport_ad_dul",
+   "index": 169
+  },
+  {
+   "id": "transport_gu_dul",
+   "index": 170
+  },
+  {
+   "id": "transport_re_dul",
+   "index": 171
+  },
+  {
+   "id": "Flow_ve_lu_dul",
+   "index": 172
+  },
+  {
+   "id": "Flow_lu_ar_dul",
+   "index": 173
+  },
+  {
+   "id": "Flow_ar_ki_dul",
+   "index": 174
+  },
+  {
+   "id": "Flow_ki_ve_dul",
+   "index": 175
+  },
+  {
+   "id": "Flow_ar_ad_dul",
+   "index": 176
+  },
+  {
+   "id": "Flow_ad_ve_dul",
+   "index": 177
+  },
+  {
+   "id": "Flow_ar_re_dul",
+   "index": 178
+  },
+  {
+   "id": "Flow_re_ve_dul",
+   "index": 179
+  },
+  {
+   "id": "Flow_ar_gu_dul",
+   "index": 180
+  },
+  {
+   "id": "Flow_gu_po_dul",
+   "index": 181
+  },
+  {
+   "id": "Flow_arli_li_dul",
+   "index": 182
+  },
+  {
+   "id": "Flow_po_li_dul",
+   "index": 183
+  },
+  {
+   "id": "Flow_li_hv_dul",
+   "index": 184
+  },
+  {
+   "id": "Flow_hv_ve_dul",
+   "index": 185
+  },
+  {
+   "id": "DULCAT",
+   "index": 186
+  },
+  {
+   "id": "iv_dul",
+   "index": 187
+  },
+  {
+   "id": "sc_dul",
+   "index": 188
+  },
+  {
+   "id": "sc_deg_dul",
+   "index": 189
+  }
+ ],
+ "jacobian": {
+  "analytic": {
+   "n": 25,
+   "col_ptr": [
+    0,
+    19,
+    21,
+    23,
+    26,
+    27,
+    30,
+    32,
+    35,
+    38,
+    41,
+    44,
+    47,
+    50,
+    56,
+    61,
+    63,
+    65,
+    67,
+    69,
+    71,
+    73,
+    75,
+    77,
+    77,
+    77
+   ],
+   "row_idx": [
+    0,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    1,
+    14,
+    2,
+    3,
+    3,
+    14,
+    24,
+    4,
+    4,
+    5,
+    6,
+    4,
+    6,
+    7,
+    14,
+    17,
+    8,
+    16,
+    18,
+    9,
+    13,
+    19,
+    10,
+    14,
+    20,
+    11,
+    15,
+    21,
+    12,
+    14,
+    22,
+    7,
+    8,
+    10,
+    11,
+    12,
+    13,
+    0,
+    5,
+    9,
+    14,
+    23,
+    8,
+    15,
+    14,
+    16,
+    7,
+    17,
+    8,
+    18,
+    9,
+    19,
+    10,
+    20,
+    11,
+    21,
+    12,
+    22
+   ]
+  }
+ },
+ "jacobian_p": {
+  "rows": 25,
+  "col_ptr": [
+   0,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   22,
+   22,
+   22,
+   22,
+   22,
+   22,
+   22,
+   41,
+   60,
+   60,
+   61,
+   62,
+   63,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   64,
+   66,
+   66,
+   66,
+   66,
+   66,
+   67,
+   67,
+   67,
+   67,
+   67,
+   67,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   74,
+   74,
+   76,
+   78,
+   92,
+   102,
+   112,
+   112,
+   112,
+   131,
+   149,
+   155,
+   160,
+   166,
+   172,
+   172,
+   186,
+   200,
+   204,
+   208,
+   213,
+   217,
+   222,
+   226,
+   229,
+   229,
+   233,
+   233,
+   245,
+   257,
+   257,
+   257,
+   257,
+   257,
+   257,
+   257,
+   257,
+   257,
+   257,
+   259,
+   259,
+   260,
+   262,
+   265,
+   268,
+   270
+  ],
+  "row_idx": [
+   4,
+   5,
+   6,
+   0,
+   5,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   0,
+   5,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   0,
+   5,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   0,
+   0,
+   0,
+   0,
+   4,
+   6,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   4,
+   6,
+   4,
+   6,
+   4,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   14,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   0,
+   5,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   0,
+   5,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   11,
+   12,
+   14,
+   15,
+   21,
+   22,
+   7,
+   12,
+   14,
+   17,
+   22,
+   8,
+   12,
+   14,
+   16,
+   18,
+   22,
+   9,
+   12,
+   13,
+   14,
+   19,
+   22,
+   0,
+   5,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   22,
+   23,
+   0,
+   5,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   22,
+   23,
+   8,
+   14,
+   15,
+   16,
+   8,
+   14,
+   15,
+   16,
+   8,
+   11,
+   13,
+   15,
+   16,
+   7,
+   12,
+   13,
+   14,
+   8,
+   12,
+   13,
+   14,
+   16,
+   10,
+   12,
+   13,
+   14,
+   9,
+   13,
+   14,
+   1,
+   3,
+   14,
+   24,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   1,
+   14,
+   1,
+   2,
+   3,
+   3,
+   14,
+   24,
+   3,
+   14,
+   24,
+   14,
+   23
+  ]
+ },
+ "events": [],
+ "n_roots": 0,
+ "n_discontinuity_roots": 0,
+ "n_constants": 149,
+ "units": {
+  "Abody_dul": "mmol",
+  "Acat_dul": "mmol",
+  "Asc_deg_dul": "mmol",
+  "BFF": "dimensionless",
+  "BMI": "kg/m^2",
+  "BP_dul": "dimensionless",
+  "BSA": "m^2",
+  "BW": "kg",
+  "BW0": "kg",
+  "BW_change": "kg",
+  "BW_ratio": "dimensionless",
+  "BW_ref": "kg",
+  "BW_relchange": "dimensionless",
+  "CO": "ml/s",
+  "COBW": "ml/(kg * s)",
+  "Cad_dul": "mmol",
+  "Cad_plasma_dul": "mmol",
+  "Car_dul": "mmol",
+  "Cgu_dul": "mmol",
+  "Cgu_plasma_dul": "mmol",
+  "Chv_dul": "mmol",
+  "Cki_dul": "mmol",
+  "Cki_plasma_dul": "mmol",
+  "Cli_dul": "mmol",
+  "Cli_plasma_dul": "mmol",
+  "Clu_dul": "mmol",
+  "Clu_plasma_dul": "mmol",
+  "Cpo_dul": "mmol",
+  "Cre_dul": "mmol",
+  "Cre_plasma_dul": "mmol",
+  "Cve_dul": "mmol",
+  "Cvep_dul": "mmol",
+  "DSAT": "kg",
+  "DULCAT": "mmol/min",
+  "DULCAT_k": "l/min",
+  "EC50_SAT_glp1": "mmol/l",
+  "EC50_glp1_fpg": "mmol/l",
+  "Emax_SAT_glp1": "dimensionless",
+  "Emax_glp1_fpg": "dimensionless",
+  "FAT": "kg",
+  "FAT0": "kg",
+  "FPGC": "mmol/min",
+  "FQad": "dimensionless",
+  "FQgu": "dimensionless",
+  "FQh": "dimensionless",
+  "FQki": "dimensionless",
+  "FQlu": "dimensionless",
+  "FQre": "dimensionless",
+  "FVad": "l/kg",
+  "FVar": "l/kg",
+  "FVgu": "l/kg",
+  "FVhv": "l/kg",
+  "FVki": "l/kg",
+  "FVli": "l/kg",
+  "FVlu": "l/kg",
+  "FVpo": "l/kg",
+  "FVre": "l/kg",
+  "FVve": "l/kg",
+  "Fblood": "dimensionless",
+  "Flow_ad_ve_dul": "mmol/min",
+  "Flow_ar_ad_dul": "mmol/min",
+  "Flow_ar_gu_dul": "mmol/min",
+  "Flow_ar_ki_dul": "mmol/min",
+  "Flow_ar_re_dul": "mmol/min",
+  "Flow_arli_li_dul": "mmol/min",
+  "Flow_gu_po_dul": "mmol/min",
+  "Flow_hv_ve_dul": "mmol/min",
+  "Flow_ki_ve_dul": "mmol/min",
+  "Flow_li_hv_dul": "mmol/min",
+  "Flow_lu_ar_dul": "mmol/min",
+  "Flow_po_li_dul": "mmol/min",
+  "Flow_re_ve_dul": "mmol/min",
+  "Flow_ve_lu_dul": "mmol/min",
+  "Fsc_dul": "dimensionless",
+  "G_off_fpg": "mmol/l",
+  "HBA1CDEG": "mmol/min",
+  "HBDEG": "mmol/min",
+  "HBGLYC": "mmol/min",
+  "HBSYN": "mmol/min",
+  "HCT": "dimensionless",
+  "HEIGHT": "cm",
+  "IVDOSE_dul": "mg",
+  "Ki_dul": "1/min",
+  "Kp_dul": "dimensionless",
+  "Ksc_dul": "1/min",
+  "Ksc_injection_dul": "1/min",
+  "LBW": "kg",
+  "LBW0": "kg",
+  "Mr_dul": "g/mol",
+  "QC": "l/min",
+  "Qad": "l/min",
+  "Qgu": "l/min",
+  "Qh": "l/min",
+  "Qha": "l/min",
+  "Qki": "l/min",
+  "Qlu": "l/min",
+  "Qpo": "l/min",
+  "Qre": "l/min",
+  "Ri_dul": "mg/min",
+  "SAT": "kg",
+  "SAT0": "kg",
+  "SCDEPOT_dul": "mg",
+  "SCDOSE_dul": "mg",
+  "SEX": "dimensionless",
+  "VAT": "kg",
+  "VAT0": "kg",
+  "Vad": "litre",
+  "Vad_plasma": "litre",
+  "Vad_tissue": "litre",
+  "Var": "litre",
+  "Vdeg": "litre",
+  "Vext": "litre",
+  "Vgu": "litre",
+  "Vgu_plasma": "litre",
+  "Vgu_tissue": "litre",
+  "Vhv": "litre",
+  "Vki": "litre",
+  "Vki_plasma": "litre",
+  "Vki_tissue": "litre",
+  "Vli": "litre",
+  "Vli_plasma": "litre",
+  "Vli_tissue": "litre",
+  "Vlu": "litre",
+  "Vlu_plasma": "litre",
+  "Vlu_tissue": "litre",
+  "Vpo": "litre",
+  "Vre": "litre",
+  "Vre_plasma": "litre",
+  "Vre_tissue": "litre",
+  "Vve": "litre",
+  "[Acat_dul]": "mmol/litre",
+  "[Asc_deg_dul]": "mmol/litre",
+  "[Cad_dul]": "mmol/litre",
+  "[Cad_plasma_dul]": "mmol/litre",
+  "[Car_dul]": "mmol/litre",
+  "[Cgu_dul]": "mmol/litre",
+  "[Cgu_plasma_dul]": "mmol/litre",
+  "[Chv_dul]": "mmol/litre",
+  "[Cki_dul]": "mmol/litre",
+  "[Cki_plasma_dul]": "mmol/litre",
+  "[Cli_dul]": "mmol/litre",
+  "[Cli_plasma_dul]": "mmol/litre",
+  "[Clu_dul]": "mmol/litre",
+  "[Clu_plasma_dul]": "mmol/litre",
+  "[Cpo_dul]": "mmol/litre",
+  "[Cre_dul]": "mmol/litre",
+  "[Cre_plasma_dul]": "mmol/litre",
+  "[Cve_dul]": "mmol/litre",
+  "[Cvep_dul]": "mmol/litre",
+  "[fpg]": "mmol/litre",
+  "[hb]": "dimensionless/litre",
+  "[hb_total]": "dimensionless/litre",
+  "[hba1c]": "dimensionless/litre",
+  "cf_units_per_mmole": "1/mmol",
+  "conversion_cm_per_m": "cm/m",
+  "f_cardiac_function": "dimensionless",
+  "f_trial_fpg": "dimensionless",
+  "fpg": "mmol",
+  "fpg0": "mmol/l",
+  "fpg_baseline": "mmol/l",
+  "fpg_change": "mmol/l",
+  "fpg_norm": "mmol/l",
+  "fpg_ratio": "dimensionless",
+  "fpg_relchange": "dimensionless",
+  "ftissue_dul": "l/min",
+  "gamma_SAT_glp1": "dimensionless",
+  "glp1": "mmol/l",
+  "hb": "dimensionless",
+  "hb0": "dimensionless",
+  "hb_total": "dimensionless",
+  "hba1c": "dimensionless",
+  "hba1c0": "dimensionless",
+  "hba1c_change": "dimensionless",
+  "hba1c_ratio": "dimensionless",
+  "hba1c_relchange": "dimensionless",
+  "iv_dul": "mmol/min",
+  "k_SAT_glp1": "1/min",
+  "k_fpg": "l/min",
+  "k_hb_deg": "mmol/min",
+  "k_hb_gly": "l/min",
+  "k_hb_syn": "mmol/min",
+  "sc_deg_dul": "mmol/min",
+  "sc_dul": "mmol/min",
+  "ti_dul": "second",
+  "time": "min",
+  "transport_ad_dul": "mmol/min",
+  "transport_gu_dul": "mmol/min",
+  "transport_ki_dul": "mmol/min",
+  "transport_li_dul": "mmol/min",
+  "transport_lu_dul": "mmol/min",
+  "transport_re_dul": "mmol/min"
+ },
+ "time_unit": "min",
+ "initial_assignments": [
+  "k_hb_gly"
+ ],
+ "autonomous": true
+}

@@ -73,23 +73,23 @@ class Nauck2014(DulaglutideSimulationExperiment):
     }
     # observable: dataset prefix
     info: ClassVar[dict[str, str]] = {
-        "[fpg]": "fpg",
-        "hba1c": "hba1c",  # Fig2b
+        "[HBA1C__fpg]": "fpg",
+        "HBA1C__hba1c": "hba1c",  # Fig2b
         "BW": "bodyweight",
-        "fpg_change": "fpg_change",  # Fig2d
-        "BW_change": "bodyweight_change",  # Fig2e
+        "HBA1C__fpg_change": "fpg_change",  # Fig2d
+        "BODYWEIGHT__BW_change": "bodyweight_change",  # Fig2e
     }
     # the panels of the figure
     info_figure: ClassVar[dict[str, str]] = {
-        "fpg_change": "fpg_change",
-        "hba1c": "hba1c",
-        "BW_change": "bodyweight_change",
+        "HBA1C__fpg_change": "fpg_change",
+        "HBA1C__hba1c": "hba1c",
+        "BODYWEIGHT__BW_change": "bodyweight_change",
     }
 
     @override
     def datasets(self) -> dict[str, DataSet]:
         dsets = {}
-        for fig_id in ["Fig2b", "Fig2d", "Fig2e"]:
+        for fig_id in ["Fig2"]:
             df = self.load_dataframe(fig_id)
             for label, df_label in df.groupby("label"):
                 label = str(label)
@@ -134,8 +134,8 @@ class Nauck2014(DulaglutideSimulationExperiment):
                     **self.default_changes(),
                     **self.baseline_changes(
                         bodyweight=self.bodyweights[intervention],
-                        hba1c=self.hba1cs[intervention],
-                        fpg=Q(self.fpgs[intervention], "mM"),
+                        HBA1C__hba1c=self.hba1cs[intervention],
+                        HBA1C__fpg=Q(self.fpgs[intervention], "mM"),
                     ),
                     "HEIGHT": Q(height, "cm"),
                     # dose in week 0

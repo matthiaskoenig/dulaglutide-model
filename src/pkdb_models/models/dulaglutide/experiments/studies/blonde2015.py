@@ -61,16 +61,16 @@ class Blonde2015(DulaglutideSimulationExperiment):
     #: the absolute series and the changes
     info: ClassVar[dict[str, str]] = {
         # sid: label_prefix
-        "hba1c": "hba1c",  # Fig2b
+        "HBA1C__hba1c": "hba1c",  # Fig2b
         "BW": "bodyweight",  # Fig2f + baseline
-        "hba1c_change": "hba1c_change",  # Fig2a
-        "BW_change": "bodyweight_change",  # Fig2f
+        "HBA1C__hba1c_change": "hba1c_change",  # Fig2a
+        "BODYWEIGHT__BW_change": "bodyweight_change",  # Fig2f
     }
 
     @override
     def datasets(self) -> dict[str, DataSet]:
         dsets = {}
-        for fig_id in ["Fig2a", "Fig2b", "Fig2f"]:
+        for fig_id in ["Fig2"]:
             df = self.load_dataframe(fig_id)
             for label, df_label in df.groupby("label"):
                 label = str(label)
@@ -104,8 +104,8 @@ class Blonde2015(DulaglutideSimulationExperiment):
                     # physiological changes
                     **self.baseline_changes(
                         self.bodyweights[intervention],
-                        hba1c=self.hba1cs[intervention],
-                        fpg=Q(self.fpgs[intervention], "mM"),
+                        HBA1C__hba1c=self.hba1cs[intervention],
+                        HBA1C__fpg=Q(self.fpgs[intervention], "mM"),
                     ),
                     # dose, week 0
                     "SCDOSE_dul": dose,

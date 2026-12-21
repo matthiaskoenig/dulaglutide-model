@@ -1,8 +1,8 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Nauck2014	DUL075	302.0	DUL075	hba1c		plasma	NR	hba1c_DUL075	0.0	week	8.19764713789467				0.899574022206563		0.0517646681208195			percent	percent	dimensionless
-Nauck2014	DUL075	302.0	DUL075	hba1c		plasma	NR	hba1c_DUL075	4.0	week	7.46588231467276				0.572459088707458		0.0329413189000292			percent	percent	dimensionless
-Nauck2014	DUL075	302.0	DUL075	hba1c		plasma	NR	hba1c_DUL075	8.0	week	7.13647063359983				0.654237354136069		0.0376471292779508			percent	percent	dimensionless
-Nauck2014	DUL075	302.0	DUL075	hba1c		plasma	NR	hba1c_DUL075	12.0	week	6.93647056897437				0.77690662406353		0.0447059525539304			percent	percent	dimensionless
-Nauck2014	DUL075	302.0	DUL075	hba1c		plasma	NR	hba1c_DUL075	26.0	week	6.94117659477048				0.940463154920675		0.0541175733097692			percent	percent	dimensionless
-Nauck2014	DUL075	302.0	DUL075	hba1c		plasma	NR	hba1c_DUL075	39.0	week	6.98588233190622				0.940466898489704		0.05411778872796			percent	percent	dimensionless
-Nauck2014	DUL075	302.0	DUL075	hba1c		plasma	NR	hba1c_DUL075	52.0	week	7.08235306029005				1.10402342934705		0.0635294094838104			percent	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Nauck2014	DUL075		302	dimensionless	DUL075	hba1c	sample mean			plasma	NR	hba1c_DUL075	0.0	week		percent	8.19764713789467	0.8995740222065626	0.0517646681208195	percent		percent	0.10973563597878797				percent		dimensionless		
+Nauck2014	DUL075		302	dimensionless	DUL075	hba1c	sample mean			plasma	NR	hba1c_DUL075	4.0	week		percent	7.46588231467276	0.5724590887074579	0.0329413189000292	percent		percent	0.07667668261826191				percent		dimensionless		
+Nauck2014	DUL075		302	dimensionless	DUL075	hba1c	sample mean			plasma	NR	hba1c_DUL075	8.0	week		percent	7.13647063359983	0.6542373541360685	0.0376471292779508	percent		percent	0.09167519740861786				percent		dimensionless		
+Nauck2014	DUL075		302	dimensionless	DUL075	hba1c	sample mean			plasma	NR	hba1c_DUL075	12.0	week		percent	6.93647056897437	0.7769066240635302	0.0447059525539304	percent		percent	0.11200316015734267				percent		dimensionless		
+Nauck2014	DUL075		302	dimensionless	DUL075	hba1c	sample mean			plasma	NR	hba1c_DUL075	26.0	week		percent	6.94117659477048	0.940463154920675	0.0541175733097692	percent		percent	0.1354904520984562				percent		dimensionless		
+Nauck2014	DUL075		302	dimensionless	DUL075	hba1c	sample mean			plasma	NR	hba1c_DUL075	39.0	week		percent	6.98588233190622	0.9404668984897036	0.05411778872796	percent		percent	0.1346239249112976				percent		dimensionless		
+Nauck2014	DUL075		302	dimensionless	DUL075	hba1c	sample mean			plasma	NR	hba1c_DUL075	52.0	week		percent	7.08235306029005	1.1040234293470501	0.0635294094838104	percent		percent	0.15588370417978514				percent		dimensionless		

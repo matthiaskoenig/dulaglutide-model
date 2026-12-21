@@ -1,6 +1,68 @@
 # Dulaglutide body model
 
-Model `dulaglutide_body`, SBML Level 3 Version 2, read from dulaglutide\_body.xml, written by sbmlode 0.3.0.
+Model `dulaglutide_body`, SBML Level 3 Version 2, read from dulaglutide\_body.xml, written by sbmlsim-core 0.100.0.
+
+Model for bodyweight composition and changes.
+
+Handles bodyweight as a combination of LBW (lean body weight) and additional fat tissue. The fat tissue is distinguished in core fat (which is very difficult to loose and has physiological function) and additional fat depots which can be lost easily.
+
+There are sex differences in the bodyweight composition, mainly in LBW due to differences in mainly muscle mass and fat tissue (women have higher baseline body fat).
+
+At the same BMI, women on average have about 8–10 percentage points higher body fat than men throughout adulthood. \[PMID:22651247\] Subcutaneous white adipose tissue (SAT) depots, just under the skin, store \~80-90% of total body fat, mainly in the abdominal (around the waist), subscapular (on the upper back), gluteal and femoral (thigh) areas.
+
+Essential body fat (minimum needed for normal physiology) is higher in women (roughly 10–13%) than in men (roughly 2–5%) Intraabdominal depots include visceral adipose tissues (VAT, omental and mesenteric), which are associated with di- gestive organs. VATs drain their blood into the portal vein and account for 6-20% of total body fat, with higher values in males than females \[9-12\].
+
+Men tend to have more lean mass (muscle and bone), while women have proportionally more fat mass.
+
+For the same body mass index (BMI), women typically present with \~10% higher body fat compared to men \[19,20\]. Aging increases adiposity in both sexes, but again, women are characterized by higher percent body fat throughout the entire life span \[21\].
+
+version 1
+
+The content of this model has been carefully created in a manual research effort.
+
+Terms of use
+
+Copyright © 2026 Matthias König.
+
+This work is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License.
+
+Redistribution and use of any part of this model, with or without modification, are permitted provided that the following conditions are met:
+
+Redistributions of this SBML file must retain the above copyright notice, this list of conditions and the following disclaimer.
+
+Redistributions in a different form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+
+This model is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Model for hba1c changes.
+
+version 3
+
+HbA1c at steady state at the baselines (k\_hb\_gly initial assignment), glycation with the glucose offset of the ADAG relation (G\_off\_fpg)
+
+the GLP-1 agonist and the trial lower the excess FPG over fpg\_norm by fractions (Emax\_glp1\_fpg, f\_trial\_fpg)
+
+version 2
+
+moved to species and reactions
+
+version 1 initial model
+
+The content of this model has been carefully created in a manual research effort.
+
+Terms of use
+
+Copyright © 2026 Matthias König.
+
+This work is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License.
+
+Redistribution and use of any part of this model, with or without modification, are permitted provided that the following conditions are met:
+
+Redistributions of this SBML file must retain the above copyright notice, this list of conditions and the following disclaimer.
+
+Redistributions in a different form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+
+This model is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 
 Dulaglutide body model
 
@@ -67,7 +129,7 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | --- | --- | --- | --- | --- | --- | --- |
 | $\mathrm{hba1c}$ | `hba1c` | HbA1c | $\mathrm{Vext}$ | $0.05$ | \- | amount |
 | $\mathrm{fpg}$ | `fpg` | fasting plasma glucose (FPG) | $\mathrm{Vext}$ |  | mmol/l | concentration |
-| $\mathrm{hb}$ | `hb` | Hb total | $\mathrm{Vext}$ | $0.95$ | \- | amount |
+| $\mathrm{hb}$ | `hb` | Hb | $\mathrm{Vext}$ | $0.95$ | \- | amount |
 | $\mathrm{hb}_{\mathrm{total}}$ | `hb_total` | Hb total | $\mathrm{Vext}$ |  | \- | amount |
 | $\mathrm{Cki}_{\mathrm{plasma\_dul}}$ | `Cki_plasma_dul` | dulaglutide (kidney plasma) | $\mathrm{Vki}_{\mathrm{plasma}}$ | $0$ | mmol/l | concentration |
 | $\mathrm{Cli}_{\mathrm{plasma\_dul}}$ | `Cli_plasma_dul` | dulaglutide (liver plasma) | $\mathrm{Vli}_{\mathrm{plasma}}$ | $0$ | mmol/l | concentration |
@@ -104,10 +166,20 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{HEIGHT}$ | `HEIGHT` | height \[cm\] | $170$ | cm | ✓ |
 | $\mathrm{SEX}$ | `SEX` | sex | $0$ | \- | ✓ |
 | $\mathrm{conversion}_{\mathrm{cm\_per\_m}}$ | `conversion_cm_per_m` | Conversion factor cm to m | $100$ | cm/m | ✓ |
-| $\mathrm{Emax}_{\mathrm{SAT\_glp1}}$ | `Emax_SAT_glp1` | maximal effect of the GLP-1 agonist on the subcutaneous fat (fraction) | $0.203821844922692$ | \- | ✓ |
+| $\mathrm{Emax}_{\mathrm{SAT\_glp1}}$ | `Emax_SAT_glp1` | maximal effect of the GLP-1 agonist on the subcutaneous fat (fraction) | $0.328329153957315$ | \- | ✓ |
 | $\gamma_{\mathrm{SAT\_glp1}}$ | `gamma_SAT_glp1` | gamma for GLP-1 agonist on fat loss | $1$ | \- | ✓ |
-| $\mathrm{EC50}_{\mathrm{SAT\_glp1}}$ | `EC50_SAT_glp1` | EC50 for GLP-1 agonist on fat loss | $4.2472499454937 \times 10^{-7}$ | mmol/l | ✓ |
-| $k_{\mathrm{SAT\_glp1}}$ | `k_SAT_glp1` | rate of the change of the subcutaneous fat | $2.10876513008034 \times 10^{-5}$ | 1/min | ✓ |
+| $\mathrm{EC50}_{\mathrm{SAT\_glp1}}$ | `EC50_SAT_glp1` | EC50 for GLP-1 agonist on fat loss | $9.66766542639405 \times 10^{-7}$ | mmol/l | ✓ |
+| $k_{\mathrm{SAT\_glp1}}$ | `k_SAT_glp1` | rate of the change of the subcutaneous fat | $1.5813775595548 \times 10^{-5}$ | 1/min | ✓ |
+| $\mathrm{LBW}_{0}$ | `LBW0` | lean body weight at time zero |  | kg |  |
+| $\mathrm{VAT}_{0}$ | `VAT0` | visceral adipose tissue at time zero |  | kg |  |
+| $\mathrm{FAT}_{0}$ | `FAT0` | fat mass at time zero |  | kg |  |
+| $\mathrm{SAT}_{0}$ | `SAT0` | subcutaneous adipose tissue at time zero |  | kg |  |
+| $\mathrm{LBW}$ | `LBW` | lean body weight |  | kg |  |
+| $\mathrm{VAT}$ | `VAT` | visceral adipose tissue |  | kg |  |
+| $\mathrm{SAT}$ | `SAT` | subcutaneous adipose tissue |  | kg |  |
+| $\mathrm{BSA}$ | `BSA` | body surface area |  | m<sup>2</sup> |  |
+| $\mathrm{BMI}$ | `BMI` | body mass index |  | kg/m<sup>2</sup> |  |
+| $\mathrm{BFF}$ | `BFF` | body fat fraction |  | \- |  |
 | $\mathrm{cf}_{\mathrm{units\_per\_mmole}}$ | `cf_units_per_mmole` | conversion factor for dimensionless species | $1$ | 1/mmol | ✓ |
 | $\mathrm{hba1c0}$ | `hba1c0` | HbA1c | $0.05$ | \- | ✓ |
 | $\mathrm{hba1c}_{\mathrm{change}}$ | `hba1c_change` | HbA1c change |  | \- |  |
@@ -121,11 +193,11 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{glp}_{1}$ | `glp1` | GLP-1 agonist plasma concentration \[mM\] |  | mmol/l |  |
 | $\mathrm{fpg}_{\mathrm{baseline}}$ | `fpg_baseline` | target fasting plasma glucose |  | mmol/l |  |
 | $\mathrm{fpg}_{\mathrm{norm}}$ | `fpg_norm` | normal fasting plasma glucose | $5$ | mmol/l | ✓ |
-| $k_{\mathrm{fpg}}$ | `k_fpg` | rate normalization FPG with GLP-1 agonist | $0.000310499807261476$ | l/min | ✓ |
-| $\mathrm{Emax}_{\mathrm{glp1\_fpg}}$ | `Emax_glp1_fpg` | maximal effect of the GLP-1 agonist on the excess FPG (fraction) | $0.614119779327275$ | \- | ✓ |
-| $\mathrm{EC50}_{\mathrm{glp1\_fpg}}$ | `EC50_glp1_fpg` | EC50 of the GLP-1 agonist on the excess FPG | $3.40377712518398 \times 10^{-7}$ | mmol/l | ✓ |
-| $f_{\mathrm{trial\_fpg}}$ | `f_trial_fpg` | trial effect on the excess FPG (fraction) | $0.0424121844032083$ | \- | ✓ |
-| $k_{\mathrm{hb\_deg}}$ | `k_hb_deg` | hb degradation rate | $2.42752482444634 \times 10^{-5}$ | mmol/min | ✓ |
+| $k_{\mathrm{fpg}}$ | `k_fpg` | rate normalization FPG with GLP-1 agonist | $0.000273186117192336$ | l/min | ✓ |
+| $\mathrm{Emax}_{\mathrm{glp1\_fpg}}$ | `Emax_glp1_fpg` | maximal effect of the GLP-1 agonist on the excess FPG (fraction) | $0.630876474325216$ | \- | ✓ |
+| $\mathrm{EC50}_{\mathrm{glp1\_fpg}}$ | `EC50_glp1_fpg` | EC50 of the GLP-1 agonist on the excess FPG | $3.54198353348865 \times 10^{-7}$ | mmol/l | ✓ |
+| $f_{\mathrm{trial\_fpg}}$ | `f_trial_fpg` | trial effect on the excess FPG (fraction) | $0.0434323604716891$ | \- | ✓ |
+| $k_{\mathrm{hb\_deg}}$ | `k_hb_deg` | hb degradation rate | $2.25767749342832 \times 10^{-5}$ | mmol/min | ✓ |
 | $k_{\mathrm{hb\_syn}}$ | `k_hb_syn` | hb synthesis rate |  | mmol/min |  |
 | $G_{\mathrm{off\_fpg}}$ | `G_off_fpg` | glucose offset of the glycation | $2.59$ | mmol/l | ✓ |
 | $k_{\mathrm{hb\_gly}}$ | `k_hb_gly` | hb glycation rate | $\mathrm{NaN}$ | l/min | ✓ |
@@ -153,29 +225,8 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{FQre}$ | `FQre` | rest of body fractional tissue blood flow |  | \- |  |
 | $\mathrm{Mr}_{\mathrm{dul}}$ | `Mr_dul` | Molecular weight dul \[g/mole\] | $59670$ | g/mol | ✓ |
 | $\mathrm{BP}_{\mathrm{dul}}$ | `BP_dul` | blood-to-plasma ratio dul |  | \- |  |
-| $\mathrm{ftissue}_{\mathrm{dul}}$ | `ftissue_dul` | tissue distribution dul | $0.0282682390316921$ | l/min | ✓ |
-| $\mathrm{Kp}_{\mathrm{dul}}$ | `Kp_dul` | tissue/plasma partition coefficient dul | $0.0870081209863143$ | \- | ✓ |
-| $\mathrm{Abody}_{\mathrm{dul}}$ | `Abody_dul` | dulaglutide in the body (amount) |  | mmol |  |
-| $\mathrm{IVDOSE}_{\mathrm{dul}}$ | `IVDOSE_dul` | IV bolus dose dul \[mg\] | $0$ | mg |  |
-| $\mathrm{ti}_{\mathrm{dul}}$ | `ti_dul` | injection time dul \[s\] | $10$ | s | ✓ |
-| $\mathrm{Ki}_{\mathrm{dul}}$ | `Ki_dul` | Ki \[1/min\] injection dul |  | 1/min |  |
-| $\mathrm{Ri}_{\mathrm{dul}}$ | `Ri_dul` | Ri \[mg/min\] rate of infusion dul | $0$ | mg/min | ✓ |
-| $\mathrm{SCDOSE}_{\mathrm{dul}}$ | `SCDOSE_dul` | subcutaneous dose dul \[mg\] | $0$ | mg |  |
-| $\mathrm{SCDEPOT}_{\mathrm{dul}}$ | `SCDEPOT_dul` | subcutaneous depot dul \[mg\] | $0$ | mg |  |
-| $\mathrm{Ksc}_{\mathrm{injection\_dul}}$ | `Ksc_injection_dul` | subcutaneous injection rate dul | $100$ | 1/min | ✓ |
-| $\mathrm{Ksc}_{\mathrm{dul}}$ | `Ksc_dul` | subcutaneous absorption rate dul | $0.000480962525106916$ | 1/min | ✓ |
-| $\mathrm{Fsc}_{\mathrm{dul}}$ | `Fsc_dul` | subcutaneous bioavailability dul | $0.478929206680693$ | \- | ✓ |
-| $\mathrm{DULCAT}_{\mathrm{k}}$ | `DULCAT_k` | dulaglutide catabolic clearance (blood) | $0.00160903260348705$ | l/min | ✓ |
-| $\mathrm{LBW}_{0}$ | `LBW0` |  |  | kg |  |
-| $\mathrm{VAT}_{0}$ | `VAT0` |  |  | kg |  |
-| $\mathrm{FAT}_{0}$ | `FAT0` |  |  | kg |  |
-| $\mathrm{SAT}_{0}$ | `SAT0` |  |  | kg |  |
-| $\mathrm{LBW}$ | `LBW` |  |  | kg |  |
-| $\mathrm{VAT}$ | `VAT` |  |  | kg |  |
-| $\mathrm{SAT}$ | `SAT` |  |  | kg |  |
-| $\mathrm{BSA}$ | `BSA` |  |  | m<sup>2</sup> |  |
-| $\mathrm{BMI}$ | `BMI` |  |  | kg/m<sup>2</sup> |  |
-| $\mathrm{BFF}$ | `BFF` | body fat fraction |  | \- |  |
+| $\mathrm{ftissue}_{\mathrm{dul}}$ | `ftissue_dul` | tissue distribution dul | $0.0149862871150243$ | l/min | ✓ |
+| $\mathrm{Kp}_{\mathrm{dul}}$ | `Kp_dul` | tissue/plasma partition coefficient dul | $0.0867528833083395$ | \- | ✓ |
 | $\mathrm{Qgu}$ | `Qgu` | gut blood flow |  | l/min |  |
 | $\mathrm{Qki}$ | `Qki` | kidney blood flow |  | l/min |  |
 | $\mathrm{Qh}$ | `Qh` | hepatic (venous side) blood flow |  | l/min |  |
@@ -184,17 +235,50 @@ This model is distributed in the hope that it will be useful, but WITHOUT ANY WA
 | $\mathrm{Qad}$ | `Qad` | adipose tissue blood flow |  | l/min |  |
 | $\mathrm{Qre}$ | `Qre` | rest of body blood flow |  | l/min |  |
 | $\mathrm{Qpo}$ | `Qpo` | portal blood flow |  | l/min |  |
+| $\mathrm{Abody}_{\mathrm{dul}}$ | `Abody_dul` | dulaglutide in the body (amount) |  | mmol |  |
+| $\mathrm{IVDOSE}_{\mathrm{dul}}$ | `IVDOSE_dul` | IV bolus dose dul \[mg\] | $0$ | mg |  |
+| $\mathrm{ti}_{\mathrm{dul}}$ | `ti_dul` | injection time dul \[s\] | $10$ | s | ✓ |
+| $\mathrm{Ki}_{\mathrm{dul}}$ | `Ki_dul` | Ki \[1/min\] injection dul |  | 1/min |  |
+| $\mathrm{Ri}_{\mathrm{dul}}$ | `Ri_dul` | Ri \[mg/min\] rate of infusion dul | $0$ | mg/min | ✓ |
+| $\mathrm{SCDOSE}_{\mathrm{dul}}$ | `SCDOSE_dul` | subcutaneous dose dul \[mg\] | $0$ | mg |  |
+| $\mathrm{SCDEPOT}_{\mathrm{dul}}$ | `SCDEPOT_dul` | subcutaneous depot dul \[mg\] | $0$ | mg |  |
+| $\mathrm{Ksc}_{\mathrm{injection\_dul}}$ | `Ksc_injection_dul` | subcutaneous injection rate dul | $100$ | 1/min | ✓ |
+| $\mathrm{Ksc}_{\mathrm{dul}}$ | `Ksc_dul` | subcutaneous absorption rate dul | $0.000495955661383012$ | 1/min | ✓ |
+| $\mathrm{Fsc}_{\mathrm{dul}}$ | `Fsc_dul` | subcutaneous bioavailability dul | $0.471873954744096$ | \- | ✓ |
+| $\mathrm{DULCAT}_{\mathrm{k}}$ | `DULCAT_k` | dulaglutide catabolic clearance (blood) | $0.00153778788911975$ | l/min | ✓ |
 
-## Initial assignments and assignment rules
+## Initial values and assignment rules
 
-The initial assignments set the values at $t = 0$:
+The model starts with these values at $t = 0$.
 
 $$
 \begin{aligned}
 \mathrm{hba1c} &= \mathrm{hba1c0} \\[1ex]
 \mathrm{fpg} &= \mathrm{fpg}_{0} \\[1ex]
 \mathrm{hb} &= 1 - \mathrm{hba1c0} \\[1ex]
-k_{\mathrm{hb\_gly}} &= \frac{k_{\mathrm{hb\_deg}} \cdot \mathrm{hba1c0}}{\mathopen{}\left(1 - \mathrm{hba1c0}\right) \cdot \mathopen{}\left(\mathrm{fpg}_{0} + G_{\mathrm{off\_fpg}}\right)}
+\mathrm{Cki}_{\mathrm{plasma\_dul}} &= 0 \\[1ex]
+\mathrm{Cli}_{\mathrm{plasma\_dul}} &= 0 \\[1ex]
+\mathrm{Clu}_{\mathrm{plasma\_dul}} &= 0 \\[1ex]
+\mathrm{Cad}_{\mathrm{plasma\_dul}} &= 0 \\[1ex]
+\mathrm{Cgu}_{\mathrm{plasma\_dul}} &= 0 \\[1ex]
+\mathrm{Cre}_{\mathrm{plasma\_dul}} &= 0 \\[1ex]
+\mathrm{Car}_{\mathrm{dul}} &= 0 \\[1ex]
+\mathrm{Cve}_{\mathrm{dul}} &= 0 \\[1ex]
+\mathrm{Cpo}_{\mathrm{dul}} &= 0 \\[1ex]
+\mathrm{Chv}_{\mathrm{dul}} &= 0 \\[1ex]
+\mathrm{Cki}_{\mathrm{dul}} &= 0 \\[1ex]
+\mathrm{Cli}_{\mathrm{dul}} &= 0 \\[1ex]
+\mathrm{Clu}_{\mathrm{dul}} &= 0 \\[1ex]
+\mathrm{Cad}_{\mathrm{dul}} &= 0 \\[1ex]
+\mathrm{Cgu}_{\mathrm{dul}} &= 0 \\[1ex]
+\mathrm{Cre}_{\mathrm{dul}} &= 0 \\[1ex]
+\mathrm{Acat}_{\mathrm{dul}} &= 0 \\[1ex]
+\mathrm{Asc}_{\mathrm{deg\_dul}} &= 0 \\[1ex]
+\mathrm{DSAT} &= 0 \\[1ex]
+k_{\mathrm{hb\_gly}} &= \frac{k_{\mathrm{hb\_deg}} \cdot \mathrm{hba1c0}}{\mathopen{}\left(1 - \mathrm{hba1c0}\right) \cdot \mathopen{}\left(\mathrm{fpg}_{0} + G_{\mathrm{off\_fpg}}\right)} \\[1ex]
+\mathrm{IVDOSE}_{\mathrm{dul}} &= 0 \\[1ex]
+\mathrm{SCDOSE}_{\mathrm{dul}} &= 0 \\[1ex]
+\mathrm{SCDEPOT}_{\mathrm{dul}} &= 0
 \end{aligned}
 $$
 
@@ -361,6 +445,8 @@ $$
 \frac{\mathrm{d} \,\mathrm{SCDEPOT}_{\mathrm{dul}}}{\mathrm{d} t} &= \mathrm{Ksc}_{\mathrm{injection\_dul}} \cdot \mathrm{SCDOSE}_{\mathrm{dul}} - \mathopen{}\left(v_{\mathrm{sc\_dul}} + v_{\mathrm{sc\_deg\_dul}}\right) \cdot \mathrm{Mr}_{\mathrm{dul}} \qquad \text{(rate rule)}
 \end{aligned}
 $$
+
+The concentration of a species in a compartment whose size changes is diluted by the rate of the size (SBML Level 3 Version 2, section 3.4.6), the amount it holds is kept.
 
 ## Unsupported constructs
 

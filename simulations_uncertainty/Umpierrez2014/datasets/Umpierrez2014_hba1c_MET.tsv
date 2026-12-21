@@ -1,7 +1,7 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Umpierrez2014	MET	268.0	MET	hba1c		plasma	NR	hba1c_MET	0.0	week	7.6				0.8					percent	percent	dimensionless
-Umpierrez2014	MET	268.0	MET	hba1c		plasma	NR	hba1c_MET	4.0	week	7.39340664561433				0.419760962093092		0.0256409817506906			percent	percent	dimensionless
-Umpierrez2014	MET	268.0	MET	hba1c		plasma	NR	hba1c_MET	13.0	week	7.20109896808604				0.809539406807952		0.0494504897571302			percent	percent	dimensionless
-Umpierrez2014	MET	268.0	MET	hba1c		plasma	NR	hba1c_MET	26.0	week	7.03992676340742				0.98943908611614		0.0604396116876096			percent	percent	dimensionless
-Umpierrez2014	MET	268.0	MET	hba1c		plasma	NR	hba1c_MET	39.0	week	7.07838834083283				0.989437942356338		0.0604395418213599			percent	percent	dimensionless
-Umpierrez2014	MET	268.0	MET	hba1c		plasma	NR	hba1c_MET	52.0	week	7.12051286574673				1.10937029938849		0.0677655765308396			percent	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Umpierrez2014	MET		268	dimensionless	MET	hba1c	sample mean			plasma	NR	hba1c_MET	0.0	week		percent	7.6	0.8	0.04886777774252209	percent		percent	0.10526315789473685				percent		dimensionless		
+Umpierrez2014	MET		268	dimensionless	MET	hba1c	sample mean			plasma	NR	hba1c_MET	4.0	week		percent	7.39340664561433	0.419760962093092	0.0256409817506906	percent		percent	0.0567750405480657				percent		dimensionless		
+Umpierrez2014	MET		268	dimensionless	MET	hba1c	sample mean			plasma	NR	hba1c_MET	13.0	week		percent	7.20109896808604	0.809539406807952	0.0494504897571302	percent		percent	0.11241886973025692				percent		dimensionless		
+Umpierrez2014	MET		268	dimensionless	MET	hba1c	sample mean			plasma	NR	hba1c_MET	26.0	week		percent	7.03992676340742	0.98943908611614	0.0604396116876096	percent		percent	0.1405467868301002				percent		dimensionless		
+Umpierrez2014	MET		268	dimensionless	MET	hba1c	sample mean			plasma	NR	hba1c_MET	39.0	week		percent	7.07838834083283	0.989437942356338	0.0604395418213599	percent		percent	0.13978294135807792				percent		dimensionless		
+Umpierrez2014	MET		268	dimensionless	MET	hba1c	sample mean			plasma	NR	hba1c_MET	52.0	week		percent	7.12051286574673	1.10937029938849	0.0677655765308396	percent		percent	0.15579921282427878				percent		dimensionless		

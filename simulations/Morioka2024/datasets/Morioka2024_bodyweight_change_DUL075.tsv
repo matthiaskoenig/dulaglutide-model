@@ -1,7 +1,7 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Morioka2024	DUL075	195.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	0.0	week	0.0									kg	kg	dimensionless
-Morioka2024	DUL075	195.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	8.0	week	0.0				1.32292901936284	0.094736914806413				kg	kg	dimensionless
-Morioka2024	DUL075	195.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	16.0	week	0.2				2.05788873835028	0.147368473465088				kg	kg	dimensionless
-Morioka2024	DUL075	195.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	26.0	week	0.0				2.20488095129814	0.157894804471081				kg	kg	dimensionless
-Morioka2024	DUL075	195.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	38.0	week	-0.1				2.30777500691931	0.165263200839137				kg	kg	dimensionless
-Morioka2024	DUL075	195.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	52.0	week	-0.2				2.58706124326333	0.185263303635182				kg	kg	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Morioka2024	DUL075		195	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	0.0	week		kg	0.0			kg		kg					kg		dimensionless		Change at baseline, 0 by definition.
+Morioka2024	DUL075		195	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	8.0	week		kg	0.0	1.3229721017466696	0.09474	kg		kg					kg		dimensionless		LS mean (MMRM) printed in the figure; SE from the drawn error bar (LS means ± SE).
+Morioka2024	DUL075		195	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	16.0	week		kg	0.2	2.058328982451542	0.1474	kg		kg	10.29164491225771				kg		dimensionless		LS mean (MMRM) printed in the figure; SE from the drawn error bar (LS means ± SE).
+Morioka2024	DUL075		195	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	26.0	week		kg	0.0	2.204953502911116	0.1579	kg		kg					kg		dimensionless		LS mean (MMRM) printed in the figure; SE from the drawn error bar (LS means ± SE).
+Morioka2024	DUL075		195	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	38.0	week		kg	-0.1	2.308288879235006	0.1653	kg		kg	23.082888792350058				kg		dimensionless		LS mean (MMRM) printed in the figure; SE from the drawn error bar (LS means ± SE).
+Morioka2024	DUL075		195	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	52.0	week		kg	-0.2	2.587573680110385	0.1853	kg		kg	12.937868400551924				kg		dimensionless		LS mean (MMRM) printed in the figure; SE from the drawn error bar (LS means ± SE).

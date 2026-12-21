@@ -1,8 +1,8 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Nauck2014	SITA	315.0	SITA	hba1c		plasma	NR	hba1c_SITA	0.0	week	8.08470596547902				1.3363386108314		0.0752941508468101			percent	percent	dimensionless
-Nauck2014	SITA	315.0	SITA	hba1c		plasma	NR	hba1c_SITA	4.0	week	7.67764712066122				0.334085130619431		0.0188235646389696			percent	percent	dimensionless
-Nauck2014	SITA	315.0	SITA	hba1c		plasma	NR	hba1c_SITA	8.0	week	7.4870587845007				0.626408425132299		0.0352941163798901			percent	percent	dimensionless
-Nauck2014	SITA	315.0	SITA	hba1c		plasma	NR	hba1c_SITA	12.0	week	7.36941180170712				0.87697179518529		0.0494117629318502			percent	percent	dimensionless
-Nauck2014	SITA	315.0	SITA	hba1c		plasma	NR	hba1c_SITA	26.0	week	7.3764706249831				0.876971795185274		0.0494117629318493			percent	percent	dimensionless
-Nauck2014	SITA	315.0	SITA	hba1c		plasma	NR	hba1c_SITA	39.0	week	7.52470591377865				1.08577524077841		0.06117650429485			percent	percent	dimensionless
-Nauck2014	SITA	315.0	SITA	hba1c		plasma	NR	hba1c_SITA	52.0	week	7.5741176767105				1.04401531631836		0.0588235991058799			percent	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Nauck2014	SITA		315	dimensionless	SITA	hba1c	sample mean			plasma	NR	hba1c_SITA	0.0	week		percent	8.08470596547902	1.3363386108313982	0.0752941508468101	percent		percent	0.16529217222462336				percent		dimensionless		
+Nauck2014	SITA		315	dimensionless	SITA	hba1c	sample mean			plasma	NR	hba1c_SITA	4.0	week		percent	7.67764712066122	0.3340851306194306	0.0188235646389696	percent		percent	0.04351399919389084				percent		dimensionless		
+Nauck2014	SITA		315	dimensionless	SITA	hba1c	sample mean			plasma	NR	hba1c_SITA	8.0	week		percent	7.4870587845007	0.6264084251322986	0.0352941163798901	percent		percent	0.08366548776524302				percent		dimensionless		
+Nauck2014	SITA		315	dimensionless	SITA	hba1c	sample mean			plasma	NR	hba1c_SITA	12.0	week		percent	7.36941180170712	0.87697179518529	0.0494117629318502	percent		percent	0.11900159996244748				percent		dimensionless		
+Nauck2014	SITA		315	dimensionless	SITA	hba1c	sample mean			plasma	NR	hba1c_SITA	26.0	week		percent	7.3764706249831	0.876971795185274	0.0494117629318493	percent		percent	0.11888772283795046				percent		dimensionless		
+Nauck2014	SITA		315	dimensionless	SITA	hba1c	sample mean			plasma	NR	hba1c_SITA	39.0	week		percent	7.52470591377865	1.0857752407784067	0.06117650429485	percent		percent	0.1442947077559829				percent		dimensionless		
+Nauck2014	SITA		315	dimensionless	SITA	hba1c	sample mean			plasma	NR	hba1c_SITA	52.0	week		percent	7.5741176767105	1.0440153163183583	0.0588235991058799	percent		percent	0.1378398594899812				percent		dimensionless		

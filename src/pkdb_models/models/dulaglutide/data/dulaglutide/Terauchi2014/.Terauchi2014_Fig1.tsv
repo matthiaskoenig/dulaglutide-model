@@ -1,0 +1,73 @@
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+Terauchi2014	DUL05	NA	37	DUL05	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_DUL05	0.0	week	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	DUL05	NA	37	DUL05	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_DUL05	2.0	week	NA	-1.15523603713708	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	DUL05	NA	37	DUL05	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_DUL05	4.0	week	NA	-1.58149049423485	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	DUL05	NA	37	DUL05	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_DUL05	8.0	week	NA	-1.64238403551213	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	DUL05	NA	37	DUL05	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_DUL05	12.0	week	NA	-1.58730158730159	NA	1.5760112096585	0.25909464684974853	0.9928870620848532	NA	NA	NA	NA	NA	mmol/l	95% CI -37.7 to -19.4 mg/dL (Fig. 1c, endpoint)
+Terauchi2014	DUL025	NA	36	DUL025	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_DUL025	0.0	week	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	DUL025	NA	36	DUL025	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_DUL025	2.0	week	NA	-1.36401379813254	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	DUL025	NA	36	DUL025	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_DUL025	4.0	week	NA	-1.59018942934171	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	DUL025	NA	36	DUL025	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_DUL025	8.0	week	NA	-1.37271273323939	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	DUL025	NA	36	DUL025	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_DUL025	12.0	week	NA	-1.62060162060162	NA	1.57155769400667	0.261926282334445	0.9697372099524723	NA	NA	NA	NA	NA	mmol/l	95% CI -38.5 to -20.0 mg/dL (Fig. 1c, endpoint)
+Terauchi2014	DUL075	NA	35	DUL075	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_DUL075	0.0	week	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	DUL075	NA	35	DUL075	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_DUL075	2.0	week	NA	-1.7380736490599	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	DUL075	NA	35	DUL075	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_DUL075	4.0	week	NA	-2.19912417842819	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	DUL075	NA	35	DUL075	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_DUL075	8.0	week	NA	-2.19912417842819	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	DUL075	NA	35	DUL075	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_DUL075	12.0	week	NA	-2.08125208125208	NA	1.59145723719156	0.2690053710461874	0.7646633733258013	NA	NA	NA	NA	NA	mmol/l	95% CI -47.0 to -28.0 mg/dL (Fig. 1c, endpoint)
+Terauchi2014	PLAC	NA	37	PLAC	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_PLAC	0.0	week	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	PLAC	NA	37	PLAC	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_PLAC	2.0	week	NA	0.0974295333063886	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	PLAC	NA	37	PLAC	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_PLAC	4.0	week	NA	-0.354922060955046	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	PLAC	NA	37	PLAC	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_PLAC	8.0	week	NA	-0.468009876559629	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	PLAC	NA	37	PLAC	concentration change absolute	sample mean	NA	glucose	plasma	NR	fpg_change_PLAC	12.0	week	NA	-0.499500499500499	NA	1.55017496031984	0.25484719362270414	3.1034502705603226	NA	NA	NA	NA	NA	mmol/l	95% CI -18.4 to -0.4 mg/dL (Fig. 1c, endpoint)
+Terauchi2014	DUL05	NA	37	DUL05	concentration	sample mean	NA	glucose	plasma	NR	fpg_DUL05	0.0	week	NA	8.38	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	DUL05	NA	37	DUL05	concentration	sample mean	NA	glucose	plasma	NR	fpg_DUL05	2.0	week	NA	7.22476396286292	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	DUL05	NA	37	DUL05	concentration	sample mean	NA	glucose	plasma	NR	fpg_DUL05	4.0	week	NA	6.79850950576515	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	DUL05	NA	37	DUL05	concentration	sample mean	NA	glucose	plasma	NR	fpg_DUL05	8.0	week	NA	6.73761596448787	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	DUL05	NA	37	DUL05	concentration	sample mean	NA	glucose	plasma	NR	fpg_DUL05	12.0	week	NA	6.79269841269841	NA	1.5760112096585	0.25909464684974853	0.2320154839661764	NA	NA	NA	NA	NA	mmol/l	95% CI of change from baseline -37.7 to -19.4 mg/dL (Fig. 1c, endpoint)
+Terauchi2014	DUL025	NA	36	DUL025	concentration	sample mean	NA	glucose	plasma	NR	fpg_DUL025	0.0	week	NA	8.82	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	DUL025	NA	36	DUL025	concentration	sample mean	NA	glucose	plasma	NR	fpg_DUL025	2.0	week	NA	7.45598620186746	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	DUL025	NA	36	DUL025	concentration	sample mean	NA	glucose	plasma	NR	fpg_DUL025	4.0	week	NA	7.22981057065829	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	DUL025	NA	36	DUL025	concentration	sample mean	NA	glucose	plasma	NR	fpg_DUL025	8.0	week	NA	7.44728726676061	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	DUL025	NA	36	DUL025	concentration	sample mean	NA	glucose	plasma	NR	fpg_DUL025	12.0	week	NA	7.19939837939838	NA	1.57155769400667	0.261926282334445	0.21829014192405308	NA	NA	NA	NA	NA	mmol/l	95% CI of change from baseline -38.5 to -20.0 mg/dL (Fig. 1c, endpoint)
+Terauchi2014	DUL075	NA	35	DUL075	concentration	sample mean	NA	glucose	plasma	NR	fpg_DUL075	0.0	week	NA	8.71	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	DUL075	NA	35	DUL075	concentration	sample mean	NA	glucose	plasma	NR	fpg_DUL075	2.0	week	NA	6.9719263509401	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	DUL075	NA	35	DUL075	concentration	sample mean	NA	glucose	plasma	NR	fpg_DUL075	4.0	week	NA	6.51087582157181	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	DUL075	NA	35	DUL075	concentration	sample mean	NA	glucose	plasma	NR	fpg_DUL075	8.0	week	NA	6.51087582157181	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	DUL075	NA	35	DUL075	concentration	sample mean	NA	glucose	plasma	NR	fpg_DUL075	12.0	week	NA	6.62874791874792	NA	1.59145723719156	0.2690053710461874	0.24008413907104265	NA	NA	NA	NA	NA	mmol/l	95% CI of change from baseline -47.0 to -28.0 mg/dL (Fig. 1c, endpoint)
+Terauchi2014	PLAC	NA	37	PLAC	concentration	sample mean	NA	glucose	plasma	NR	fpg_PLAC	0.0	week	NA	8.88	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	PLAC	NA	37	PLAC	concentration	sample mean	NA	glucose	plasma	NR	fpg_PLAC	2.0	week	NA	8.97742953330639	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	PLAC	NA	37	PLAC	concentration	sample mean	NA	glucose	plasma	NR	fpg_PLAC	4.0	week	NA	8.52507793904496	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	PLAC	NA	37	PLAC	concentration	sample mean	NA	glucose	plasma	NR	fpg_PLAC	8.0	week	NA	8.41199012344037	NA	NA	NA	NA	NA	NA	NA	NA	NA	mmol/l	NA
+Terauchi2014	PLAC	NA	37	PLAC	concentration	sample mean	NA	glucose	plasma	NR	fpg_PLAC	12.0	week	NA	8.3804995004995	NA	1.55017496031984	0.25484719362270414	0.1849740531847112	NA	NA	NA	NA	NA	mmol/l	95% CI of change from baseline -18.4 to -0.4 mg/dL (Fig. 1c, endpoint)
+Terauchi2014	DUL05	NA	37	DUL05	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_DUL05	0.0	week	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Terauchi2014	DUL05	NA	37	DUL05	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_DUL05	4.0	week	NA	-0.516431852852742	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Terauchi2014	DUL05	NA	37	DUL05	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_DUL05	8.0	week	NA	-0.938967054030558	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Terauchi2014	DUL05	NA	37	DUL05	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_DUL05	12.0	week	NA	-1.15	NA	0.527586545995254	0.08673469387755106	0.45877090956109046	NA	NA	NA	NA	NA	percent	95% CI -1.32 to -0.98 (Fig. 1a, endpoint)
+Terauchi2014	DUL025	NA	36	DUL025	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_DUL025	0.0	week	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Terauchi2014	DUL025	NA	36	DUL025	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_DUL025	4.0	week	NA	-0.314553959219872	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Terauchi2014	DUL025	NA	36	DUL025	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_DUL025	8.0	week	NA	-0.708920218623339	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Terauchi2014	DUL025	NA	36	DUL025	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_DUL025	12.0	week	NA	-0.9	NA	0.520408163265306	0.086734693877551	0.5782312925170067	NA	NA	NA	NA	NA	percent	95% CI -1.07 to -0.73 (Fig. 1a, endpoint)
+Terauchi2014	DUL075	NA	35	DUL075	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_DUL075	0.0	week	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Terauchi2014	DUL075	NA	35	DUL075	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_DUL075	4.0	week	NA	-0.605633800294454	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Terauchi2014	DUL075	NA	35	DUL075	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_DUL075	8.0	week	NA	-1.10798124195794	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Terauchi2014	DUL075	NA	35	DUL075	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_DUL075	12.0	week	NA	-1.35	NA	0.528221409205323	0.08928571428571432	0.39127511792986885	NA	NA	NA	NA	NA	percent	95% CI -1.53 to -1.18 (Fig. 1a, endpoint)
+Terauchi2014	PLAC	NA	37	PLAC	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_PLAC	0.0	week	NA	0.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Terauchi2014	PLAC	NA	37	PLAC	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_PLAC	4.0	week	NA	-0.0140845902830171	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Terauchi2014	PLAC	NA	37	PLAC	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_PLAC	8.0	week	NA	-0.122065772543039	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Terauchi2014	PLAC	NA	37	PLAC	hba1c (change)	sample mean	NA	NA	plasma	NR	hba1c_change_PLAC	12.0	week	NA	-0.18	NA	0.543103797348055	0.08928571428571425	3.017243318600306	NA	NA	NA	NA	NA	percent	95% CI -0.36 to -0.01 (Fig. 1a, endpoint)
+Terauchi2014	DUL05	NA	37	DUL05	hba1c	sample mean	NA	NA	plasma	NR	hba1c_DUL05	0.0	week	NA	8.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Terauchi2014	DUL05	NA	37	DUL05	hba1c	sample mean	NA	NA	plasma	NR	hba1c_DUL05	4.0	week	NA	7.48356814714726	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Terauchi2014	DUL05	NA	37	DUL05	hba1c	sample mean	NA	NA	plasma	NR	hba1c_DUL05	8.0	week	NA	7.06103294596944	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Terauchi2014	DUL05	NA	37	DUL05	hba1c	sample mean	NA	NA	plasma	NR	hba1c_DUL05	12.0	week	NA	6.85	NA	0.527586545995254	0.08673469387755106	0.0770199337219349	NA	NA	NA	NA	NA	percent	95% CI of change from baseline -1.32 to -0.98 (Fig. 1a, endpoint)
+Terauchi2014	DUL025	NA	36	DUL025	hba1c	sample mean	NA	NA	plasma	NR	hba1c_DUL025	0.0	week	NA	8.1	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Terauchi2014	DUL025	NA	36	DUL025	hba1c	sample mean	NA	NA	plasma	NR	hba1c_DUL025	4.0	week	NA	7.78544604078013	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Terauchi2014	DUL025	NA	36	DUL025	hba1c	sample mean	NA	NA	plasma	NR	hba1c_DUL025	8.0	week	NA	7.39107978137666	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Terauchi2014	DUL025	NA	36	DUL025	hba1c	sample mean	NA	NA	plasma	NR	hba1c_DUL025	12.0	week	NA	7.2	NA	0.520408163265306	0.086734693877551	0.07227891156462583	NA	NA	NA	NA	NA	percent	95% CI of change from baseline -1.07 to -0.73 (Fig. 1a, endpoint)
+Terauchi2014	DUL075	NA	35	DUL075	hba1c	sample mean	NA	NA	plasma	NR	hba1c_DUL075	0.0	week	NA	8.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Terauchi2014	DUL075	NA	35	DUL075	hba1c	sample mean	NA	NA	plasma	NR	hba1c_DUL075	4.0	week	NA	7.39436619970555	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Terauchi2014	DUL075	NA	35	DUL075	hba1c	sample mean	NA	NA	plasma	NR	hba1c_DUL075	8.0	week	NA	6.89201875804206	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Terauchi2014	DUL075	NA	35	DUL075	hba1c	sample mean	NA	NA	plasma	NR	hba1c_DUL075	12.0	week	NA	6.65	NA	0.528221409205323	0.08928571428571432	0.0794317908579433	NA	NA	NA	NA	NA	percent	95% CI of change from baseline -1.53 to -1.18 (Fig. 1a, endpoint)
+Terauchi2014	PLAC	NA	37	PLAC	hba1c	sample mean	NA	NA	plasma	NR	hba1c_PLAC	0.0	week	NA	8.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Terauchi2014	PLAC	NA	37	PLAC	hba1c	sample mean	NA	NA	plasma	NR	hba1c_PLAC	4.0	week	NA	7.98591540971698	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Terauchi2014	PLAC	NA	37	PLAC	hba1c	sample mean	NA	NA	plasma	NR	hba1c_PLAC	8.0	week	NA	7.87793422745696	NA	NA	NA	NA	NA	NA	NA	NA	NA	percent	NA
+Terauchi2014	PLAC	NA	37	PLAC	hba1c	sample mean	NA	NA	plasma	NR	hba1c_PLAC	12.0	week	NA	7.82	NA	0.543103797348055	0.08928571428571425	0.0694506134716183	NA	NA	NA	NA	NA	percent	95% CI of change from baseline -0.36 to -0.01 (Fig. 1a, endpoint)

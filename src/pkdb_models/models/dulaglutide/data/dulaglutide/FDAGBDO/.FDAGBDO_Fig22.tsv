@@ -1,51 +1,51 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	mean	median	min	max	sd	se	cv	ci	unit	comments
-FDAGBDO	control	1.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	10987.6538500373	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	individual reading
-FDAGBDO	control	1.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	11604.9378006546	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	individual reading
-FDAGBDO	control	1.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	13888.8888888888	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	individual reading
-FDAGBDO	control	1.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	15432.098765432	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	individual reading
-FDAGBDO	control	1.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	15987.6529081368	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	individual reading
-FDAGBDO	control	1.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	15987.6529081368	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	individual reading
-FDAGBDO	control	1.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	16851.8513809015	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	individual reading
-FDAGBDO	control	1.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	17839.5047599886	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	individual reading
-FDAGBDO	control	1.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	17839.5047599886	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	individual reading
-FDAGBDO	control	1.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	21666.6657247661	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	individual reading
-FDAGBDO	control	1.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	24814.8141083893	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	individual reading
-FDAGBDO	mildH	1.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	8271.60352542076	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	individual reading
-FDAGBDO	mildH	1.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	9814.81340196397	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	individual reading
-FDAGBDO	mildH	1.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	10864.1965889636	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	individual reading
-FDAGBDO	mildH	1.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	14382.7155784324	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	individual reading
-FDAGBDO	mildH	1.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	15555.5560265058	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	individual reading
-FDAGBDO	mildH	1.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	15555.5560265058	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	individual reading
-FDAGBDO	modH	1.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	8950.61728395061	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	individual reading
-FDAGBDO	modH	1.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	10370.36989942	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	individual reading
-FDAGBDO	modH	1.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	11851.8523228021	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	individual reading
-FDAGBDO	modH	1.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	11851.8523228021	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	individual reading
-FDAGBDO	modH	1.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	12777.778248728	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	individual reading
-FDAGBDO	sevH	1.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	11728.3950617283	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	individual reading
-FDAGBDO	sevH	1.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	12530.8637265805	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	individual reading
-FDAGBDO	sevH	1.0	DUL15	auc_inf	dulaglutide	plasma	NR	672.0	hr	13024.6904161241	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	individual reading
-FDAGBDO	control	1.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	143.153532619341	NA	NA	NA	NA	NA	NA	NA	ng/ml	individual reading
-FDAGBDO	control	1.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	112.033193247416	NA	NA	NA	NA	NA	NA	NA	ng/ml	individual reading
-FDAGBDO	control	1.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	105.394195534572	NA	NA	NA	NA	NA	NA	NA	ng/ml	individual reading
-FDAGBDO	control	1.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	95.8506303866274	NA	NA	NA	NA	NA	NA	NA	ng/ml	individual reading
-FDAGBDO	control	1.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	85.0622393174826	NA	NA	NA	NA	NA	NA	NA	ng/ml	individual reading
-FDAGBDO	control	1.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	81.3278090397402	NA	NA	NA	NA	NA	NA	NA	ng/ml	individual reading
-FDAGBDO	control	1.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	76.3485528407979	NA	NA	NA	NA	NA	NA	NA	ng/ml	individual reading
-FDAGBDO	control	1.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	73.8589168270171	NA	NA	NA	NA	NA	NA	NA	ng/ml	individual reading
-FDAGBDO	control	1.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	63.9004202577516	NA	NA	NA	NA	NA	NA	NA	ng/ml	individual reading
-FDAGBDO	control	1.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	58.9211640588093	NA	NA	NA	NA	NA	NA	NA	ng/ml	individual reading
-FDAGBDO	control	1.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	55.1867179524478	NA	NA	NA	NA	NA	NA	NA	ng/ml	individual reading
-FDAGBDO	mildH	1.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	94.6058044654275	NA	NA	NA	NA	NA	NA	NA	ng/ml	individual reading
-FDAGBDO	mildH	1.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	79.2531202758991	NA	NA	NA	NA	NA	NA	NA	ng/ml	individual reading
-FDAGBDO	mildH	1.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	64.3153516790722	NA	NA	NA	NA	NA	NA	NA	ng/ml	individual reading
-FDAGBDO	mildH	1.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	51.4522876747054	NA	NA	NA	NA	NA	NA	NA	ng/ml	individual reading
-FDAGBDO	mildH	1.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	48.5477202396041	NA	NA	NA	NA	NA	NA	NA	ng/ml	individual reading
-FDAGBDO	mildH	1.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	44.398342711922	NA	NA	NA	NA	NA	NA	NA	ng/ml	individual reading
-FDAGBDO	modH	1.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	89.2116168451647	NA	NA	NA	NA	NA	NA	NA	ng/ml	individual reading
-FDAGBDO	modH	1.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	65.9751090215927	NA	NA	NA	NA	NA	NA	NA	ng/ml	individual reading
-FDAGBDO	modH	1.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	55.6016652023875	NA	NA	NA	NA	NA	NA	NA	ng/ml	individual reading
-FDAGBDO	modH	1.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	42.7385853694015	NA	NA	NA	NA	NA	NA	NA	ng/ml	individual reading
-FDAGBDO	modH	1.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	42.7385853694015	NA	NA	NA	NA	NA	NA	NA	ng/ml	individual reading
-FDAGBDO	sevH	1.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	74.2738640769568	NA	NA	NA	NA	NA	NA	NA	ng/ml	individual reading
-FDAGBDO	sevH	1.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	55.1867179524478	NA	NA	NA	NA	NA	NA	NA	ng/ml	individual reading
-FDAGBDO	sevH	1.0	DUL15	cmax	dulaglutide	plasma	NR	NA	NA	51.4522876747054	NA	NA	NA	NA	NA	NA	NA	ng/ml	individual reading
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+FDAGBDO	control	NA	1	DUL15	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_control_Fig22	672.0	hr	NA	11040.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	Fig. 22: individual value of one anonymous subject of the control group
+FDAGBDO	control	NA	1	DUL15	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_control_Fig22	672.0	hr	NA	11580.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	Fig. 22: individual value of one anonymous subject of the control group
+FDAGBDO	control	NA	1	DUL15	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_control_Fig22	672.0	hr	NA	13850.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	Fig. 22: individual value of one anonymous subject of the control group
+FDAGBDO	control	NA	1	DUL15	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_control_Fig22	672.0	hr	NA	15480.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	Fig. 22: individual value of one anonymous subject of the control group
+FDAGBDO	control	NA	1	DUL15	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_control_Fig22	672.0	hr	NA	15920.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	Fig. 22: individual value of one anonymous subject of the control group
+FDAGBDO	control	NA	1	DUL15	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_control_Fig22	672.0	hr	NA	16130.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	Fig. 22: individual value of one anonymous subject of the control group
+FDAGBDO	control	NA	1	DUL15	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_control_Fig22	672.0	hr	NA	16890.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	Fig. 22: individual value of one anonymous subject of the control group
+FDAGBDO	control	NA	1	DUL15	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_control_Fig22	672.0	hr	NA	17530.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	Fig. 22: individual value of one anonymous subject of the control group
+FDAGBDO	control	NA	1	DUL15	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_control_Fig22	672.0	hr	NA	17860.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	Fig. 22: individual value of one anonymous subject of the control group
+FDAGBDO	control	NA	1	DUL15	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_control_Fig22	672.0	hr	NA	21650.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	Fig. 22: individual value of one anonymous subject of the control group
+FDAGBDO	control	NA	1	DUL15	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_control_Fig22	672.0	hr	NA	24780.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	Fig. 22: individual value of one anonymous subject of the control group
+FDAGBDO	control	NA	1	DUL15	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_control_Fig22	NA	NA	NA	105.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 22: individual value of one anonymous subject of the control group
+FDAGBDO	control	NA	1	DUL15	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_control_Fig22	NA	NA	NA	112.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 22: individual value of one anonymous subject of the control group
+FDAGBDO	control	NA	1	DUL15	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_control_Fig22	NA	NA	NA	143.2	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 22: individual value of one anonymous subject of the control group
+FDAGBDO	control	NA	1	DUL15	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_control_Fig22	NA	NA	NA	55.71	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 22: individual value of one anonymous subject of the control group
+FDAGBDO	control	NA	1	DUL15	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_control_Fig22	NA	NA	NA	59.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 22: individual value of one anonymous subject of the control group
+FDAGBDO	control	NA	1	DUL15	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_control_Fig22	NA	NA	NA	63.9	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 22: individual value of one anonymous subject of the control group
+FDAGBDO	control	NA	1	DUL15	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_control_Fig22	NA	NA	NA	73.71	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 22: individual value of one anonymous subject of the control group
+FDAGBDO	control	NA	1	DUL15	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_control_Fig22	NA	NA	NA	76.15	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 22: individual value of one anonymous subject of the control group
+FDAGBDO	control	NA	1	DUL15	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_control_Fig22	NA	NA	NA	81.91	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 22: individual value of one anonymous subject of the control group
+FDAGBDO	control	NA	1	DUL15	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_control_Fig22	NA	NA	NA	85.12	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 22: individual value of one anonymous subject of the control group
+FDAGBDO	control	NA	1	DUL15	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_control_Fig22	NA	NA	NA	95.79	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 22: individual value of one anonymous subject of the control group
+FDAGBDO	mildH	NA	1	DUL15	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_mildH_Fig22	672.0	hr	NA	10820.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	Fig. 22: individual value of one anonymous subject of the mild hepatic impairment group
+FDAGBDO	mildH	NA	1	DUL15	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_mildH_Fig22	672.0	hr	NA	14400.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	Fig. 22: individual value of one anonymous subject of the mild hepatic impairment group
+FDAGBDO	mildH	NA	1	DUL15	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_mildH_Fig22	672.0	hr	NA	15500.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	Fig. 22: individual value of one anonymous subject of the mild hepatic impairment group
+FDAGBDO	mildH	NA	1	DUL15	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_mildH_Fig22	672.0	hr	NA	15570.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	Fig. 22: individual value of one anonymous subject of the mild hepatic impairment group
+FDAGBDO	mildH	NA	1	DUL15	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_mildH_Fig22	672.0	hr	NA	8334.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	Fig. 22: individual value of one anonymous subject of the mild hepatic impairment group
+FDAGBDO	mildH	NA	1	DUL15	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_mildH_Fig22	672.0	hr	NA	9850.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	Fig. 22: individual value of one anonymous subject of the mild hepatic impairment group
+FDAGBDO	mildH	NA	1	DUL15	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_mildH_Fig22	NA	NA	NA	45.07	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 22: individual value of one anonymous subject of the mild hepatic impairment group
+FDAGBDO	mildH	NA	1	DUL15	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_mildH_Fig22	NA	NA	NA	49.17	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 22: individual value of one anonymous subject of the mild hepatic impairment group
+FDAGBDO	mildH	NA	1	DUL15	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_mildH_Fig22	NA	NA	NA	51.63	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 22: individual value of one anonymous subject of the mild hepatic impairment group
+FDAGBDO	mildH	NA	1	DUL15	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_mildH_Fig22	NA	NA	NA	64.71	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 22: individual value of one anonymous subject of the mild hepatic impairment group
+FDAGBDO	mildH	NA	1	DUL15	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_mildH_Fig22	NA	NA	NA	79.44	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 22: individual value of one anonymous subject of the mild hepatic impairment group
+FDAGBDO	mildH	NA	1	DUL15	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_mildH_Fig22	NA	NA	NA	94.98	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 22: individual value of one anonymous subject of the mild hepatic impairment group
+FDAGBDO	modH	NA	1	DUL15	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_modH_Fig22	672.0	hr	NA	10390.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	Fig. 22: individual value of one anonymous subject of the moderate hepatic impairment group
+FDAGBDO	modH	NA	1	DUL15	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_modH_Fig22	672.0	hr	NA	11690.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	Fig. 22: individual value of one anonymous subject of the moderate hepatic impairment group
+FDAGBDO	modH	NA	1	DUL15	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_modH_Fig22	672.0	hr	NA	11900.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	Fig. 22: individual value of one anonymous subject of the moderate hepatic impairment group
+FDAGBDO	modH	NA	1	DUL15	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_modH_Fig22	672.0	hr	NA	12770.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	Fig. 22: individual value of one anonymous subject of the moderate hepatic impairment group
+FDAGBDO	modH	NA	1	DUL15	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_modH_Fig22	672.0	hr	NA	8984.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	Fig. 22: individual value of one anonymous subject of the moderate hepatic impairment group
+FDAGBDO	modH	NA	1	DUL15	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_modH_Fig22	NA	NA	NA	42.77	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 22: individual value of one anonymous subject of the moderate hepatic impairment group
+FDAGBDO	modH	NA	1	DUL15	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_modH_Fig22	NA	NA	NA	43.29	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 22: individual value of one anonymous subject of the moderate hepatic impairment group
+FDAGBDO	modH	NA	1	DUL15	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_modH_Fig22	NA	NA	NA	55.72	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 22: individual value of one anonymous subject of the moderate hepatic impairment group
+FDAGBDO	modH	NA	1	DUL15	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_modH_Fig22	NA	NA	NA	66.35	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 22: individual value of one anonymous subject of the moderate hepatic impairment group
+FDAGBDO	modH	NA	1	DUL15	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_modH_Fig22	NA	NA	NA	89.24	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 22: individual value of one anonymous subject of the moderate hepatic impairment group
+FDAGBDO	sevH	NA	1	DUL15	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_sevH_Fig22	672.0	hr	NA	11800.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	Fig. 22: individual value of one anonymous subject of the severe hepatic impairment group
+FDAGBDO	sevH	NA	1	DUL15	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_sevH_Fig22	672.0	hr	NA	12560.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	Fig. 22: individual value of one anonymous subject of the severe hepatic impairment group
+FDAGBDO	sevH	NA	1	DUL15	auc_inf	sample mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL15_sevH_Fig22	672.0	hr	NA	12990.0	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml*hr	Fig. 22: individual value of one anonymous subject of the severe hepatic impairment group
+FDAGBDO	sevH	NA	1	DUL15	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_sevH_Fig22	NA	NA	NA	52.43	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 22: individual value of one anonymous subject of the severe hepatic impairment group
+FDAGBDO	sevH	NA	1	DUL15	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_sevH_Fig22	NA	NA	NA	55.72	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 22: individual value of one anonymous subject of the severe hepatic impairment group
+FDAGBDO	sevH	NA	1	DUL15	cmax	sample mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL15_sevH_Fig22	NA	NA	NA	74.52	NA	NA	NA	NA	NA	NA	NA	NA	NA	ng/ml	Fig. 22: individual value of one anonymous subject of the severe hepatic impairment group

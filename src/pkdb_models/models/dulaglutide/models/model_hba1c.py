@@ -16,6 +16,7 @@ baseline FPG (no drift without the drug).
 from dataclasses import dataclass
 
 import numpy as np
+from pkpdsim.templates import creators as pkpdsim_creators
 from pkpdsim.templates import terms_of_use
 from sbmlutils.factory import (
     AssignmentRule,
@@ -70,13 +71,7 @@ creators = [
         email="oliviaayau@gmail.com",
         organization="University of Toronto",
     ),
-    Creator(
-        familyName="König",
-        givenName="Matthias",
-        email="koenigmx@hu-berlin.de",
-        organization="Humboldt-Universität zu Berlin, Faculty of Life Sciences, Department of Biology, Institute of Theoretical Biology, Systems Medicine of the Liver; University of Stuttgart, Institute of Structural Mechanics and Dynamics in Aerospace Engineering",
-        site="https://livermetabolism.com",
-    ),
+    *pkpdsim_creators,
 ]
 
 annotations_model = [
@@ -238,6 +233,7 @@ for p in pd_parameters:
             unit=p.unit,
             constant=False,
             notes=f"Absolute change to baseline {p.name}",
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
         )
     )
     _m.rules.append(AssignmentRule(f"{p.sid}_change", f"{p.sid}-{p.sid}0", unit=p.unit))
@@ -251,6 +247,7 @@ for p in pd_parameters:
             unit=U.dimensionless,
             constant=False,
             notes=f"Ratio relative to baseline {p.name}",
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
         )
     )
     _m.rules.append(
@@ -266,6 +263,7 @@ for p in pd_parameters:
             unit=U.dimensionless,
             constant=False,
             notes=f"Change relative to baseline {p.name}",
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
         )
     )
     _m.rules.append(
@@ -284,7 +282,7 @@ _m.species.extend(
             initialAmount=1.0 - p_hba1c.init,
             substanceUnit=p_hba1c.substance_unit,
             hasOnlySubstanceUnits=True,
-            name="Hb total",
+            name="Hb",
             sboTerm=SBO.SIMPLE_CHEMICAL,
             conversionFactor="cf_units_per_mmole",
             compartment="Vext",
@@ -340,7 +338,7 @@ _m.parameters.extend(
             "glp1",
             0,
             U.mM,
-            constant=True,
+            constant=False,
             sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
             name="GLP-1 agonist plasma concentration [mM]",
         ),
@@ -363,7 +361,9 @@ _m.parameters.extend(
         ),
         Parameter(
             "k_fpg",
-            **FITS.parameter("k_fpg", unit=U.l_per_min),
+            # the fit runs against the whole-body model, where this model
+            # is a PD component and its elements carry that prefix
+            **FITS.parameter("HBA1C__k_fpg", unit=U.l_per_min),
             constant=True,
             name="rate normalization FPG with GLP-1 agonist",
             sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
@@ -374,14 +374,14 @@ _m.parameters.extend(
         ),
         Parameter(
             "Emax_glp1_fpg",
-            **FITS.parameter("Emax_glp1_fpg", unit=U.dimensionless),
+            **FITS.parameter("HBA1C__Emax_glp1_fpg", unit=U.dimensionless),
             constant=True,
             name="maximal effect of the GLP-1 agonist on the excess FPG (fraction)",
             sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
         ),
         Parameter(
             "EC50_glp1_fpg",
-            **FITS.parameter("EC50_glp1_fpg", unit=U.mM),
+            **FITS.parameter("HBA1C__EC50_glp1_fpg", unit=U.mM),
             constant=True,
             name="EC50 of the GLP-1 agonist on the excess FPG",
             sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
@@ -392,7 +392,7 @@ _m.parameters.extend(
         ),
         Parameter(
             "f_trial_fpg",
-            **FITS.parameter("f_trial_fpg", unit=U.dimensionless),
+            **FITS.parameter("HBA1C__f_trial_fpg", unit=U.dimensionless),
             constant=True,
             name="trial effect on the excess FPG (fraction)",
             sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
@@ -445,7 +445,7 @@ _m.parameters.extend(
     [
         Parameter(
             "k_hb_deg",
-            **FITS.parameter("k_hb_deg", unit=U.mmole_per_min),
+            **FITS.parameter("HBA1C__k_hb_deg", unit=U.mmole_per_min),
             constant=True,
             name="hb degradation rate",
             sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,

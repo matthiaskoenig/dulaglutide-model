@@ -1,0 +1,21 @@
+{
+  "study": "Umpierrez2011",
+  "collected": "2026-01-30",
+  "dating": "git",
+  "dating_commit": "ce1d3c8bfcfae24ae3f3b734b0f49b38bb8dbe1a",
+  "updated": "2026-10-25",
+  "released": "2026-01-23",
+  "pkdb_id": "PKDB01123",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Umpierrez2011_Fig2.tsv": "213c13e0694e44e5f9335a2c46bc2e9ab8a33d59859907db520585e0f6be1212",
+    ".Umpierrez2011_Fig3.tsv": "a7bfb26358c8df9b935520830d1ce4342e5aeb12d09c09492b32db5a6c8b62bd",
+    ".Umpierrez2011_Fig5.tsv": "f54677d0bcbc19daffb3a639136cb3cc6067d7cf2f2c257afd8502310e585783",
+    ".Umpierrez2011_TabGroups.tsv": "13e86376256ae5f25cfc27e796649c6f972d53ce1f64b9b9482721e2b043748c",
+    ".Umpierrez2011_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Umpierrez2011_TabInterventions.tsv": "954a0e82ad2e2ab709fd0f251f3666ee7e8f17452d55ab21f19d93c4fafa33d1"
+  },
+  "versions": {}
+}

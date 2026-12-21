@@ -1,10 +1,10 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Wang2019	GLAR	250.0	GLAR	weight (change)			NR	bodyweight_change_GLAR	0.0	week	0.0									kg	kg	dimensionless
-Wang2019	GLAR	250.0	GLAR	weight (change)			NR	bodyweight_change_GLAR	2.0	week	0.195899652258624				1.87287956466824		0.118451304150725			kg	kg	dimensionless
-Wang2019	GLAR	250.0	GLAR	weight (change)			NR	bodyweight_change_GLAR	4.0	week	0.0865605216281388				2.01693919126498		0.127562434929106			kg	kg	dimensionless
-Wang2019	GLAR	250.0	GLAR	weight (change)			NR	bodyweight_change_GLAR	8.0	week	0.341685739066971				2.30507493165487		0.145785739227727			kg	kg	dimensionless
-Wang2019	GLAR	250.0	GLAR	weight (change)			NR	bodyweight_change_GLAR	14.0	week	0.587699478146802				2.73727579437365		0.173120521885349			kg	kg	dimensionless
-Wang2019	GLAR	250.0	GLAR	weight (change)			NR	bodyweight_change_GLAR	20.0	week	0.906605913050188				2.88134641243455		0.182232347824962			kg	kg	dimensionless
-Wang2019	GLAR	250.0	GLAR	weight (change)			NR	bodyweight_change_GLAR	26.0	week	0.970387304305051				3.16948215282455		0.200455652123589			kg	kg	dimensionless
-Wang2019	GLAR	250.0	GLAR	weight (change)			NR	bodyweight_change_GLAR	39.0	week	1.37129843476192				3.31355002301951		0.2095673042729			kg	kg	dimensionless
-Wang2019	GLAR	250.0	GLAR	weight (change)			NR	bodyweight_change_GLAR	52.0	week	1.34396365210429				3.31354727515343		0.20956713048259			kg	kg	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Wang2019	GLAR		250	dimensionless	GLAR	weight (change)	sample mean				NR	bodyweight_change_GLAR	0.0	week		kg	0.0			kg		kg					kg		dimensionless		
+Wang2019	GLAR		250	dimensionless	GLAR	weight (change)	sample mean				NR	bodyweight_change_GLAR	2.0	week		kg	0.195899652258624	1.8728795646682384	0.118451304150725	kg		kg	9.560402701459056				kg		dimensionless		
+Wang2019	GLAR		250	dimensionless	GLAR	weight (change)	sample mean				NR	bodyweight_change_GLAR	4.0	week		kg	0.0865605216281388	2.016939191264972	0.127562434929106	kg		kg	23.300913087488976				kg		dimensionless		
+Wang2019	GLAR		250	dimensionless	GLAR	weight (change)	sample mean				NR	bodyweight_change_GLAR	8.0	week		kg	0.341685739066971	2.3050749316548704	0.145785739227727	kg		kg	6.74618419237881				kg		dimensionless		
+Wang2019	GLAR		250	dimensionless	GLAR	weight (change)	sample mean				NR	bodyweight_change_GLAR	14.0	week		kg	0.587699478146802	2.7372757943736503	0.173120521885349	kg		kg	4.657611408819226				kg		dimensionless		
+Wang2019	GLAR		250	dimensionless	GLAR	weight (change)	sample mean				NR	bodyweight_change_GLAR	20.0	week		kg	0.906605913050188	2.8813464124345556	0.182232347824962	kg		kg	3.1781685636050443				kg		dimensionless		
+Wang2019	GLAR		250	dimensionless	GLAR	weight (change)	sample mean				NR	bodyweight_change_GLAR	26.0	week		kg	0.97	3.1148434952658537	0.197	kg		kg	3.2111788610988183				kg		dimensionless		LS mean (SE) printed in the text (3.1 Efficacy): 0.97 (0.197) kg
+Wang2019	GLAR		250	dimensionless	GLAR	weight (change)	sample mean				NR	bodyweight_change_GLAR	39.0	week		kg	1.37129843476192	3.3135500230195047	0.2095673042729	kg		kg	2.4163595166611502				kg		dimensionless		
+Wang2019	GLAR		250	dimensionless	GLAR	weight (change)	sample mean				NR	bodyweight_change_GLAR	52.0	week		kg	1.34396365210429	3.313547275153431	0.20956713048259	kg		kg	2.465503639153705				kg		dimensionless		

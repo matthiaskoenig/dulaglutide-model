@@ -1,5 +1,5 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Weinstock2015	DUL15	304.0	DUL15	concentration	glucose	plasma	NR	fpg_DUL15	65.0	week	6.96650005367987				2.26662601685981		0.129999917767			mmol/l	mmol/l	dimensionless
-Weinstock2015	DUL15	304.0	DUL15	concentration	glucose	plasma	NR	fpg_DUL15	78.0	week	7.101499894924521				2.35380266151786		0.13499984124465			mmol/l	mmol/l	dimensionless
-Weinstock2015	DUL15	304.0	DUL15	concentration	glucose	plasma	NR	fpg_DUL15	91.0	week	7.2115001187809895				2.35380931266934		0.13500022271435			mmol/l	mmol/l	dimensionless
-Weinstock2015	DUL15	304.0	DUL15	concentration	glucose	plasma	NR	fpg_DUL15	104.0	week	7.25149988807177				2.61533924664263		0.14999999314725			mmol/l	mmol/l	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Weinstock2015	DUL15		304	dimensionless	DUL15	concentration	sample mean		glucose	plasma	NR	fpg_DUL15	65.0	week		mmol/l	6.96650005367987	2.2666260168598034	0.129999917767	mmol/l		mmol/l	0.9919588928262705				mmol/l		dimensionless		
+Weinstock2015	DUL15		304	dimensionless	DUL15	concentration	sample mean		glucose	plasma	NR	fpg_DUL15	78.0	week		mmol/l	7.101499894924521	2.3538026615178542	0.13499984124465	mmol/l		mmol/l	1.0947918820846847				mmol/l		dimensionless		
+Weinstock2015	DUL15		304	dimensionless	DUL15	concentration	sample mean		glucose	plasma	NR	fpg_DUL15	91.0	week		mmol/l	7.2115001187809895	2.353809312669344	0.13500022271435	mmol/l		mmol/l	1.1538281616285269				mmol/l		dimensionless		
+Weinstock2015	DUL15		304	dimensionless	DUL15	concentration	sample mean		glucose	plasma	NR	fpg_DUL15	104.0	week		mmol/l	7.25149988807177	2.615339246642625	0.14999999314725	mmol/l		mmol/l	1.3076695501387436				mmol/l		dimensionless		

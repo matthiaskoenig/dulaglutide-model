@@ -1,17 +1,17 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	time	time_unit	mean	median	se	min	max	sd	cv	unit	comments
-FDAGBDR	DUL075IM	7.0	DUL075IM	auc_inf	dulaglutide	plasma	NR	672.0	hr	9730.0	NA	NA	NA	NA	NA	44.0	ng/ml*hr	geometric mean
-FDAGBDR	DUL075IM	7.0	DUL075IM	auc_end	dulaglutide	plasma	NR	168.0	hr	6370.0	NA	NA	NA	NA	NA	30.0	ng/ml*hr	geometric mean
-FDAGBDR	DUL075IM	7.0	DUL075IM	cmax	dulaglutide	plasma	NR	NA	NA	57.2	NA	NA	NA	NA	NA	30.0	ng/ml	geometric mean
-FDAGBDR	DUL075IM	7.0	DUL075IM	tmax	dulaglutide	plasma	NR	NA	NA	NA	48.0	NA	12.0	72.0	NA	NA	hr	geometric mean
-FDAGBDR	DUL075IM	7.0	DUL075IM	thalf	dulaglutide	plasma	NR	NA	NA	95.5	NA	NA	54.8	138.0	NA	NA	hr	geometric mean
-FDAGBDR	DUL075IM	7.0	DUL075IM	clearance	dulaglutide	plasma	NR	NA	NA	0.0771	NA	NA	NA	NA	NA	44.0	l/hr	geometric mean
-FDAGBDR	DUL075IM	7.0	DUL075IM	vd	dulaglutide	plasma	NR	NA	NA	10.6	NA	NA	NA	NA	NA	19.0	l	geometric mean
-FDAGBDR	DUL075IM	7.0	DUL075IM	bioavailability	dulaglutide	plasma	NR	NA	NA	0.958	NA	NA	NA	NA	NA	14.0	dimensionless	geometric mean
-FDAGBDR	DUL075SC	8.0	DUL075SC	auc_inf	dulaglutide	plasma	NR	672.0	hr	10200.0	NA	NA	NA	NA	NA	36.0	ng/ml*hr	geometric mean
-FDAGBDR	DUL075SC	8.0	DUL075SC	auc_end	dulaglutide	plasma	NR	168.0	hr	6220.0	NA	NA	NA	NA	NA	25.0	ng/ml*hr	geometric mean
-FDAGBDR	DUL075SC	8.0	DUL075SC	cmax	dulaglutide	plasma	NR	NA	NA	54.2	NA	NA	NA	NA	NA	18.0	ng/ml	geometric mean
-FDAGBDR	DUL075SC	8.0	DUL075SC	tmax	dulaglutide	plasma	NR	NA	NA	NA	48.0	NA	12.0	48.0	NA	NA	hr	geometric mean
-FDAGBDR	DUL075SC	8.0	DUL075SC	thalf	dulaglutide	plasma	NR	NA	NA	107.0	NA	NA	49.1	150.0	NA	NA	hr	geometric mean
-FDAGBDR	DUL075SC	8.0	DUL075SC	clearance	dulaglutide	plasma	NR	NA	NA	0.0734	NA	NA	NA	NA	NA	36.0	l/hr	geometric mean
-FDAGBDR	DUL075SC	8.0	DUL075SC	vd	dulaglutide	plasma	NR	NA	NA	11.3	NA	NA	NA	NA	NA	24.0	l	geometric mean
-FDAGBDR	DUL075SC	8.0	DUL075SC	bioavailability	dulaglutide	plasma	NR	NA	NA	0.958	NA	NA	NA	NA	NA	14.0	dimensionless	geometric mean
+study	group	individual	count	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	mean	median	sd	se	cv	min	max	gmean	gsd	gcv	unit	comments
+FDAGBDR	DUL075IM	NA	7	DUL075IM	auc_end	geometric mean	NA	dulaglutide	plasma	NR	auc_end_dulaglutide_plasma_DUL075IM_DUL075IM	168.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	6370.0	1.3411941572071522	0.3	ng/ml*hr	NA
+FDAGBDR	DUL075IM	NA	7	DUL075IM	auc_inf	geometric mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL075IM_DUL075IM	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	9730.0	1.5230009831956908	0.44	ng/ml*hr	NA
+FDAGBDR	DUL075IM	NA	7	DUL075IM	bioavailability	geometric mean	NA	dulaglutide	plasma	NR	bioavailability_dulaglutide_plasma_DUL075IM_DUL075IM	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.958	1.1494932445423602	0.14	dimensionless	NA
+FDAGBDR	DUL075IM	NA	7	DUL075IM	clearance	geometric mean	NA	dulaglutide	plasma	NR	clearance_dulaglutide_plasma_DUL075IM_DUL075IM	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.0771	1.5230009831956908	0.44	l/hr	NA
+FDAGBDR	DUL075IM	NA	7	DUL075IM	cmax	geometric mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL075IM_DUL075IM	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	57.2	1.3411941572071522	0.3	ng/ml	NA
+FDAGBDR	DUL075IM	NA	7	DUL075IM	thalf	geometric mean	NA	dulaglutide	plasma	NR	thalf_dulaglutide_plasma_DUL075IM_DUL075IM	NA	NA	NA	NA	NA	NA	NA	NA	54.8	138.0	95.5	NA	NA	hr	NA
+FDAGBDR	DUL075IM	NA	7	DUL075IM	tmax	sample mean	NA	dulaglutide	plasma	NR	tmax_dulaglutide_plasma_DUL075IM_DUL075IM	NA	NA	NA	NA	48.0	NA	NA	NA	12.0	72.0	NA	NA	NA	hr	NA
+FDAGBDR	DUL075IM	NA	7	DUL075IM	vd	geometric mean	NA	dulaglutide	plasma	NR	vd_dulaglutide_plasma_DUL075IM_DUL075IM	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	10.6	1.2072173338933756	0.19	l	NA
+FDAGBDR	DUL075SC	NA	8	DUL075SC	auc_end	geometric mean	NA	dulaglutide	plasma	NR	auc_end_dulaglutide_plasma_DUL075SC_DUL075SC	168.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	6220.0	1.2791818284939318	0.25	ng/ml*hr	NA
+FDAGBDR	DUL075SC	NA	8	DUL075SC	auc_inf	geometric mean	NA	dulaglutide	plasma	NR	auc_inf_dulaglutide_plasma_DUL075SC_DUL075SC	672.0	hr	NA	NA	NA	NA	NA	NA	NA	NA	10200.0	1.4177762964517275	0.36	ng/ml*hr	NA
+FDAGBDR	DUL075SC	NA	8	DUL075SC	bioavailability	geometric mean	NA	dulaglutide	plasma	NR	bioavailability_dulaglutide_plasma_DUL075SC_DUL075SC	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.958	1.1494932445423602	0.14	dimensionless	NA
+FDAGBDR	DUL075SC	NA	8	DUL075SC	clearance	geometric mean	NA	dulaglutide	plasma	NR	clearance_dulaglutide_plasma_DUL075SC_DUL075SC	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.0734	1.4177762964517275	0.36	l/hr	NA
+FDAGBDR	DUL075SC	NA	8	DUL075SC	cmax	geometric mean	NA	dulaglutide	plasma	NR	cmax_dulaglutide_plasma_DUL075SC_DUL075SC	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	54.2	1.1955030307519012	0.18	ng/ml	NA
+FDAGBDR	DUL075SC	NA	8	DUL075SC	thalf	geometric mean	NA	dulaglutide	plasma	NR	thalf_dulaglutide_plasma_DUL075SC_DUL075SC	NA	NA	NA	NA	NA	NA	NA	NA	49.1	150.0	107.0	NA	NA	hr	NA
+FDAGBDR	DUL075SC	NA	8	DUL075SC	tmax	sample mean	NA	dulaglutide	plasma	NR	tmax_dulaglutide_plasma_DUL075SC_DUL075SC	NA	NA	NA	NA	48.0	NA	NA	NA	12.0	48.0	NA	NA	NA	hr	NA
+FDAGBDR	DUL075SC	NA	8	DUL075SC	vd	geometric mean	NA	dulaglutide	plasma	NR	vd_dulaglutide_plasma_DUL075SC_DUL075SC	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	11.3	1.2669948273599922	0.24	l	NA

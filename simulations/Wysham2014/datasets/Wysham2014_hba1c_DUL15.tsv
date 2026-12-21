@@ -1,6 +1,6 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Wysham2014	DUL15	279.0	DUL15	hba1c		plasma	NR	hba1c_DUL15	0.0	week	8.1				1.3					percent	percent	dimensionless
-Wysham2014	DUL15	279.0	DUL15	hba1c		plasma	NR	hba1c_DUL15	13.0	week	6.48546713179574				0.826492225745767	0.04948079527595				percent	percent	dimensionless
-Wysham2014	DUL15	279.0	DUL15	hba1c		plasma	NR	hba1c_DUL15	26.0	week	6.47785450071255				0.953648233902841	0.0570934263591401				percent	percent	dimensionless
-Wysham2014	DUL15	279.0	DUL15	hba1c		plasma	NR	hba1c_DUL15	39.0	week	6.5463667285004				1.08079939155438	0.0647057670501594				percent	percent	dimensionless
-Wysham2014	DUL15	279.0	DUL15	hba1c		plasma	NR	hba1c_DUL15	52.0	week	6.60346015485955				1.08079939155438	0.0647057670501594				percent	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Wysham2014	DUL15		279	dimensionless	DUL15	hba1c	sample mean			plasma	NR	hba1c_DUL15	0.0	week		percent	8.1	1.3	0.07782896421160246	percent		percent	0.16049382716049385				percent		dimensionless		
+Wysham2014	DUL15		279	dimensionless	DUL15	hba1c	sample mean			plasma	NR	hba1c_DUL15	13.0	week		percent	6.48546713179574	0.826492225745767	0.049480795275949965	percent		percent	0.12743757835018465				percent		dimensionless		SE 0.0495
+Wysham2014	DUL15		279	dimensionless	DUL15	hba1c	sample mean			plasma	NR	hba1c_DUL15	26.0	week		percent	6.47785450071255	0.953648233902841	0.057093426359140075	percent		percent	0.14721668012116385				percent		dimensionless		SE 0.0571
+Wysham2014	DUL15		279	dimensionless	DUL15	hba1c	sample mean			plasma	NR	hba1c_DUL15	39.0	week		percent	6.5463667285004	1.08079939155438	0.06470576705015965	percent		percent	0.16509912083736297				percent		dimensionless		SE 0.0647
+Wysham2014	DUL15		279	dimensionless	DUL15	hba1c	sample mean			plasma	NR	hba1c_DUL15	52.0	week		percent	6.60346015485955	1.08079939155438	0.06470576705015965	percent		percent	0.1636716760922695				percent		dimensionless		SE 0.0647

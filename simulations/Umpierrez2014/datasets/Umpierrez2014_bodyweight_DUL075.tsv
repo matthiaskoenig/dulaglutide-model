@@ -1,8 +1,8 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Umpierrez2014	DUL075	270.0	DUL075	weight			NR	bodyweight_DUL075	0.0	week	92.0									kg	kg	dimensionless
-Umpierrez2014	DUL075	270.0	DUL075	weight			NR	bodyweight_DUL075	2.0	week	91.5654649013015				1.30954325745837		0.079696264682083			kg	kg	dimensionless
-Umpierrez2014	DUL075	270.0	DUL075	weight			NR	bodyweight_DUL075	4.0	week	91.1897531946959				1.77724161082756		0.108159480043008			kg	kg	dimensionless
-Umpierrez2014	DUL075	270.0	DUL075	weight			NR	bodyweight_DUL075	13.0	week	90.8197342180246				2.71263118110982		0.16508547645397			kg	kg	dimensionless
-Umpierrez2014	DUL075	270.0	DUL075	weight			NR	bodyweight_DUL075	26.0	week	91.018975205463				3.5544832216551		0.216318960086015			kg	kg	dimensionless
-Umpierrez2014	DUL075	270.0	DUL075	weight			NR	bodyweight_DUL075	39.0	week	91.3149904302311				3.9286369088312		0.239089228357135			kg	kg	dimensionless
-Umpierrez2014	DUL075	270.0	DUL075	weight			NR	bodyweight_DUL075	52.0	week	91.2182161929014				4.39633169397233		0.267552226562616			kg	kg	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Umpierrez2014	DUL075		270	dimensionless	DUL075	weight	sample mean				NR	bodyweight_DUL075	0.0	week		kg	92.0			kg		kg					kg		dimensionless		
+Umpierrez2014	DUL075		270	dimensionless	DUL075	weight	sample mean				NR	bodyweight_DUL075	2.0	week		kg	91.5654649013015	1.30954325745837	0.079696264682083	kg		kg	0.014301715814689829				kg		dimensionless		
+Umpierrez2014	DUL075		270	dimensionless	DUL075	weight	sample mean				NR	bodyweight_DUL075	4.0	week		kg	91.1897531946959	1.77724161082756	0.108159480043008	kg		kg	0.01948948811203641				kg		dimensionless		
+Umpierrez2014	DUL075		270	dimensionless	DUL075	weight	sample mean				NR	bodyweight_DUL075	13.0	week		kg	90.8197342180246	2.71263118110982	0.16508547645397	kg		kg	0.02986830125045065				kg		dimensionless		
+Umpierrez2014	DUL075		270	dimensionless	DUL075	weight	sample mean				NR	bodyweight_DUL075	26.0	week		kg	91.018975205463	3.5544832216551	0.216318960086015	kg		kg	0.039052112085763833				kg		dimensionless		
+Umpierrez2014	DUL075		270	dimensionless	DUL075	weight	sample mean				NR	bodyweight_DUL075	39.0	week		kg	91.3149904302311	3.9286369088312	0.239089228357135	kg		kg	0.043022913218535144				kg		dimensionless		
+Umpierrez2014	DUL075		270	dimensionless	DUL075	weight	sample mean				NR	bodyweight_DUL075	52.0	week		kg	91.2182161929014	4.39633169397233	0.267552226562616	kg		kg	0.048195764809468536				kg		dimensionless		

@@ -3,7 +3,7 @@
 The dose and the body weight are scanned after a single subcutaneous dose of
 dulaglutide, followed for six weeks (about ten half-lives). The renal and
 hepatic function are not scanned: the model has no renal or hepatic mechanism
-of the elimination of dulaglutide (protein catabolism). The matplotlib figures
+of the elimination of dulaglutide (protein catabolism). The figures, charts of sbmlsim,
 show the timecourses of the scans and the pharmacokinetic parameters of
 dulaglutide (`dulaglutide_pk`).
 
@@ -16,15 +16,18 @@ of the two ends of a scan only, the bands of all points would hide the curves.
 
 from typing import ClassVar, Literal, TypedDict, override
 
-import matplotlib
-import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-from matplotlib.axes import Axes
-from pkpdsim.scan import point_band, point_timecourse, scan_dimensions, start_values
 from sbmlsim import Q
-from sbmlsim.plot.serialization_matplotlib import FigureMPL
+from sbmlsim.engine import import_core
+from sbmlsim.plot.chart import Chart, ChartAxis
 from sbmlsim.result import ScanResult
+from sbmlsim.result.scan import (
+    point_band,
+    point_timecourse,
+    scan_dimensions,
+    start_values,
+)
 from sbmlsim.simulation import Dimension, Scan, Simulation
 from sbmlsim.units import Quantity
 
@@ -52,7 +55,7 @@ class DulaglutideParameterScan(DulaglutideSimulationExperiment):
     """Scan the effect of parameters on pharmacokinetics."""
 
     #: pharmacokinetic parameters of the scans by simulation key, set by
-    #: `figures_mpl`
+    #: `charts()`
     pk_dfs: dict[str, pd.DataFrame]
 
     tend = 6 * 7 * 24 * 60  # 6 weeks [min]
@@ -74,7 +77,7 @@ class DulaglutideParameterScan(DulaglutideSimulationExperiment):
             "label": "dulaglutide dose [mg]",
         },
         "bodyweight_scan": {
-            "parameter": "BW0",
+            "parameter": "BODYWEIGHT__BW0",
             "default": 75.0,
             "range": np.sort(np.append(np.linspace(50, 150, num=num_points), [75])),
             "scale": "linear",
@@ -130,41 +133,42 @@ class DulaglutideParameterScan(DulaglutideSimulationExperiment):
         return Q(values.values, res.units[parameter_id])
 
     @override
-    def figures_mpl(self) -> dict[str, FigureMPL]:
+    def charts(self) -> dict[str, Chart]:
+        """Get the figures of the scans, charts of sbmlsim."""
         # calculate pharmacokinetic parameters
         self.pk_dfs = self.calculate_dulaglutide_pk()
 
         return {
-            **self.figures_mpl_timecourses(),
-            **self.figures_mpl_pharmacokinetics(),
+            **self.charts_timecourses(),
+            **self.charts_pharmacokinetics(),
         }
 
-    def figures_mpl_timecourses(self) -> dict[str, FigureMPL]:
+    def charts_timecourses(self) -> dict[str, Chart]:
         """Timecourses of the plasma concentration and the mass balance in the scans."""
         sids = [
-            "[Cvep_dul]",
-            "SCDEPOT_dul",
-            "Abody_dul",
-            "Acat_dul",
+            "Carm_dul",
+            "Asc_dul",
         ]
 
         figures = {}
 
         for scan_key, scan_data in self.scan_map.items():
             values = scan_data["range"]
-            rmin, rmax = values[0], values[-1]
-            cmap = matplotlib.colormaps[scan_data["colormap"]]
+            rmin, rmax = float(values[0]), float(values[-1])
 
-            f, axes = plt.subplots(
-                nrows=1,
-                ncols=len(sids),
-                figsize=(6 * len(sids), 6),
-                dpi=150,
-                layout="constrained",
-            )
-            f.suptitle(
-                f"Scan {scan_data['label']}",
-                fontsize=self.suptitle_font_size,
+            chart = Chart(
+                6 * 72 * len(sids),
+                6 * 72,
+                title=f"Scan {scan_data['label']}",
+                columns=len(sids),
+                fonts={
+                    "title": self.suptitle_font_size,
+                    "title_weight": "normal",
+                    "label": self.font["size"],
+                    "label_weight": self.font["weight"],
+                    "tick": self.tick_font_size,
+                    "legend": 10,
+                },
             )
 
             res = self.results[f"task_scan_{scan_key}"]
@@ -173,10 +177,31 @@ class DulaglutideParameterScan(DulaglutideSimulationExperiment):
             scandim = scan_dimensions(res, across)[0]
             par_vec = self._scanned(res, scan_data["parameter"])
             time_unit = "day"
+            # red lower values, blue higher values, the reference black
+            colors = [
+                "black" if np.isclose(scan_data["default"], par) else color
+                for par, color in zip(
+                    par_vec.magnitude,
+                    import_core().color_scale(
+                        scan_data["colormap"],
+                        rmin,
+                        rmax,
+                        [float(v) for v in par_vec.magnitude],
+                        log=scan_data["scale"] == "log",
+                    ),
+                    strict=True,
+                )
+            ]
 
             for kcol, sid in enumerate(sids):
-                ax: Axes = axes[kcol]
-                t_default = default = None
+                plot = chart.plot(
+                    0,
+                    kcol,
+                    x=ChartAxis(label=f"{self.label_time} [{time_unit}]"),
+                    y=ChartAxis(label=f"{self.labels[sid]} [{self.units[sid]}]"),
+                    legend=kcol == 0,
+                )
+                default = None
 
                 for k_par, par in enumerate(par_vec):
                     band = None
@@ -198,66 +223,36 @@ class DulaglutideParameterScan(DulaglutideSimulationExperiment):
                                 Q(lower, units[sid]).to(self.units[sid]).magnitude,
                                 Q(upper, units[sid]).to(self.units[sid]).magnitude,
                             )
-                    t_vec = Q(time, units["time"]).to(time_unit)
-                    c_vec = Q(values, units[sid]).to(self.units[sid])
-
+                    t_vec = Q(time, units["time"]).to(time_unit).magnitude
+                    c_vec = Q(values, units[sid]).to(self.units[sid]).magnitude
                     if np.isclose(scan_data["default"], par.magnitude):
-                        color = "black"
-                        t_default, default = t_vec, c_vec
-                    else:
-                        # red lower values, blue higher values
-                        if scan_data["scale"] == "linear":
-                            cvalue = (par.magnitude - rmin) / np.abs(rmax - rmin)
-                        else:
-                            cvalue = (
-                                np.log10(par.magnitude) - np.log10(rmin)
-                            ) / np.abs(np.log10(rmax) - np.log10(rmin))
-                        color = cmap(cvalue)
+                        default = (t_vec, c_vec)
 
                     if band is not None:
-                        ax.fill_between(
-                            t_vec.magnitude,
+                        plot.band(
+                            t_vec,
                             *band,
-                            color=color,
-                            alpha=self.band_alpha,
-                            linewidth=0,
+                            color=colors[k_par],
+                            fill_opacity=self.band_alpha,
+                            line="none",
                         )
-                    ax.plot(
-                        t_vec.magnitude,
-                        c_vec.magnitude,
-                        color=color,
-                        linewidth=2.0,
+                    plot.curve(
+                        t_vec,
+                        c_vec,
+                        color=colors[k_par],
+                        width=2.0,
                         label=f"{par.m:.2f}",
                     )
 
                 # plot the reference line in black on top
-                if t_default is not None and default is not None:
-                    ax.plot(
-                        t_default.magnitude,
-                        default.magnitude,
-                        color="black",
-                        linewidth=2.0,
-                        label="__nolabel__",
-                    )
-                ax.set_xlabel(
-                    f"{self.label_time} [{time_unit}]",
-                    fontdict=self.font,
-                )
-                ax.tick_params(axis="x", labelsize=self.tick_font_size)
-                ax.tick_params(axis="y", labelsize=self.tick_font_size)
+                if default is not None:
+                    plot.curve(*default, color="black", width=2.0)
 
-                ax.set_ylabel(
-                    f"{self.labels[sid]} [{self.units[sid]}]",
-                    fontdict=self.font,
-                )
-                if kcol == 0:
-                    ax.legend()
-
-            figures[f"timecourse__{scan_key}"] = f
+            figures[f"timecourse__{scan_key}"] = chart
 
         return figures
 
-    def figures_mpl_pharmacokinetics(self) -> dict[str, FigureMPL]:
+    def charts_pharmacokinetics(self) -> dict[str, Chart]:
         """Pharmacokinetic parameters depending on the scanned parameters."""
         figures = {}
 
@@ -269,78 +264,84 @@ class DulaglutideParameterScan(DulaglutideSimulationExperiment):
         ]
 
         for scan_key, scan_data in self.scan_map.items():
-            f, axes = plt.subplots(
-                nrows=1,
-                ncols=len(parameters_info),
-                figsize=(6 * len(parameters_info), 6),
-                dpi=150,
-                layout="constrained",
+            chart = Chart(
+                6 * 72 * len(parameters_info),
+                6 * 72,
+                title=f"Pharmacokinetics {scan_data['label']}",
+                columns=len(parameters_info),
+                fonts={
+                    "title": self.suptitle_font_size,
+                    "title_weight": "normal",
+                    "label": self.scan_font["size"],
+                    "label_weight": self.scan_font["weight"],
+                    "tick": 10,
+                    "legend": 10,
+                },
             )
-            f.suptitle(
-                f"Pharmacokinetics {scan_data['label']}",
-                fontsize=self.suptitle_font_size,
-            )
-            axes = axes.flatten()
 
             sim_key = f"scan_{scan_key}"
             res = self.results[f"task_{sim_key}"]
             # the scanned parameter
-            x = self._scanned(res, scan_data["parameter"])
+            x = self._scanned(res, scan_data["parameter"]).magnitude
 
             for k, (substance, pk_key) in enumerate(parameters_info):
-                ax: Axes = axes[k]
-                ax.axvline(x=scan_data["default"], color="grey", linestyle="--")
-
                 df = self.pk_dfs[sim_key]
                 df = df[df.substance == substance]  # get PK for substance
                 unit = df[f"{pk_key}_unit"].values[0]
-                top = 0.0
+                band = None
                 if self._across() is None:
                     y = Q(df[pk_key].to_numpy(), unit).to(self.pk_units[pk_key])
+                    top = float(np.nanmax(y.magnitude))
                 else:
                     stats = summarize(df, pk_key, self.quantiles)
                     y = Q(stats["median"].to_numpy(), unit).to(self.pk_units[pk_key])
-                    upper = (
-                        Q(stats["upper"].to_numpy(), unit)
+                    band = tuple(
+                        Q(stats[column].to_numpy(), unit)
                         .to(self.pk_units[pk_key])
                         .magnitude
+                        for column in ("lower", "upper")
                     )
-                    top = float(np.nanmax(upper))
-                    ax.fill_between(
-                        x.magnitude,
-                        Q(stats["lower"].to_numpy(), unit)
-                        .to(self.pk_units[pk_key])
-                        .magnitude,
-                        upper,
+                    top = max(float(np.nanmax(band[1])), float(np.nanmax(y.magnitude)))
+
+                plot = chart.plot(
+                    0,
+                    k,
+                    x=ChartAxis(label=scan_data["label"], scale=scan_data["scale"]),
+                    y=ChartAxis(
+                        label=f"{self.pk_labels[pk_key]} ({substance}) "
+                        f"[{self.pk_units[pk_key]}]",
+                        min=0.0,
+                        max=1.1 * top,
+                    ),
+                )
+                plot.rule(
+                    scan_data["default"],
+                    orientation="vertical",
+                    color="grey",
+                    line="dashed",
+                    width=1.5,
+                )
+                if band is not None:
+                    plot.band(
+                        x,
+                        *band,
                         color="tab:blue",
-                        alpha=self.band_alpha,
-                        linewidth=0,
+                        fill_opacity=self.band_alpha,
+                        line="none",
                     )
-                ax.plot(
-                    x.magnitude,
+                plot.curve(
+                    x,
                     y.magnitude,
-                    marker="o",
-                    linestyle="-",
+                    marker="circle",
                     color="black",
-                    markeredgecolor="black",
-                    markerfacecolor="tab:blue",
-                    markersize=10,
+                    width=1.5,
+                    marker_edge="black",
+                    marker_fill="tab:blue",
+                    size=10.0,
                     label=f"{pk_key} {substance}",
                 )
 
-                ax.set_xlabel(
-                    scan_data["label"],
-                    fontdict=self.scan_font,
-                )
-                ax.set_ylabel(
-                    f"{self.pk_labels[pk_key]} ({substance}) [{self.pk_units[pk_key]}]",
-                    fontdict=self.scan_font,
-                )
-                ax.set_xscale(scan_data["scale"])
-                ax.set_ylim(bottom=0, top=1.1 * max(top, float(np.nanmax(y.magnitude))))
-                ax.legend()
-
-            figures[f"pk_{scan_key}"] = f
+            figures[f"pk_{scan_key}"] = chart
 
         return figures
 

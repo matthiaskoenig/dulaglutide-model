@@ -1,3 +1,4 @@
-study	name	time	time_end	time_unit	route	application	measurement_type	form	substance	value	unit	comments
-Gao2024	DUL075	0	NA	hr	subcutaneous	single dose	dosing	solution	dulaglutide	0.75	mg	test formulation
-Gao2024	HEC14028	0	NA	hr	subcutaneous	single dose	dosing	solution	HEC14028	0.75	mg	test formulation
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Gao2024	DUL075	0.0	NA	hr	NA	NA	subcutaneous	single dose	dosing	solution	dulaglutide	0.75	mg	NA
+Gao2024	FAST	NA	NA	NA	NA	NA	NA	NA	fasting	NA	NA	NA	NA	overnight fast of at least 10 h (no beverages but water) before the dose on the morning of D1
+Gao2024	HEC14028	0.0	NA	hr	NA	NA	subcutaneous	single dose	dosing	solution	HEC14028	0.75	mg	NA

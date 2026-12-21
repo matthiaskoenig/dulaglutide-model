@@ -1,10 +1,10 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Wang2019	DUL075	252.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	0.0	week	0.0									kg	kg	dimensionless
-Wang2019	DUL075	252.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	2.0	week	-0.186788000109314				1.44642441952887		0.0911161739124844			kg	kg	dimensionless
-Wang2019	DUL075	252.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	4.0	week	-0.53302973904125				1.88035615952456		0.118451304150726			kg	kg	dimensionless
-Wang2019	DUL075	252.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	8.0	week	-0.769931652181461				2.31427686417768		0.145785739227727			kg	kg	dimensionless
-Wang2019	DUL075	252.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	14.0	week	-0.788154956480082				2.45892261673333		0.154897565167347			kg	kg	dimensionless
-Wang2019	DUL075	252.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	20.0	week	-0.851936347734945				2.74820860417336		0.173120869465968			kg	kg	dimensionless
-Wang2019	DUL075	252.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	26.0	week	-0.879271130392566				3.03749459161339		0.191344173764589			kg	kg	dimensionless
-Wang2019	DUL075	252.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	39.0	week	-0.74259686952384				3.18213482649777		0.20045565212359			kg	kg	dimensionless
-Wang2019	DUL075	252.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	52.0	week	-0.76082017382246				3.18213482649776		0.200455652123589			kg	kg	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Wang2019	DUL075		252	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	0.0	week		kg	0.0			kg		kg					kg		dimensionless		
+Wang2019	DUL075		252	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	2.0	week		kg	-0.186788000109314	1.4464244195288691	0.0911161739124844	kg		kg	7.743668858183489				kg		dimensionless		
+Wang2019	DUL075		252	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	4.0	week		kg	-0.53302973904125	1.8803561595245635	0.118451304150726	kg		kg	3.527675890855026				kg		dimensionless		
+Wang2019	DUL075		252	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	8.0	week		kg	-0.769931652181461	2.3142768641776756	0.145785739227727	kg		kg	3.0058211759713918				kg		dimensionless		
+Wang2019	DUL075		252	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	14.0	week		kg	-0.788154956480082	2.4589226167333273	0.154897565167347	kg		kg	3.1198466703996024				kg		dimensionless		
+Wang2019	DUL075		252	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	20.0	week		kg	-0.851936347734945	2.74820860417336	0.173120869465968	kg		kg	3.225837953128847				kg		dimensionless		
+Wang2019	DUL075		252	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	26.0	week		kg	-0.88	3.1272780496783463	0.197	kg		kg	3.553725056452666				kg		dimensionless		LS mean (SE) printed in the text (3.1 Efficacy): -0.88 (0.197) kg
+Wang2019	DUL075		252	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	39.0	week		kg	-0.74259686952384	3.1821348264977747	0.20045565212359	kg		kg	4.285144412927823				kg		dimensionless		
+Wang2019	DUL075		252	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	52.0	week		kg	-0.76082017382246	3.1821348264977587	0.200455652123589	kg		kg	4.182505848274629				kg		dimensionless		

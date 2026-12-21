@@ -1,8 +1,9 @@
 {
   "experiment_id": "Weinstock2015",
-  "base_path": "/home/mkoenig/git/dulaglutide-model/src/pkdb_models/models/dulaglutide",
+  "engine": "core",
+  "base_path": "../../../src/pkdb_models/models/dulaglutide",
   "data_path": [
-    "/home/mkoenig/git/dulaglutide-model/src/pkdb_models/models/dulaglutide/data/dulaglutide"
+    "../../../src/pkdb_models/models/dulaglutide/data/dulaglutide"
   ],
   "models": {
     "model": {
@@ -11,36 +12,34 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/dulaglutide-model/src/pkdb_models/models/dulaglutide/models/output/models/dulaglutide_body.xml",
-        "path": "/home/mkoenig/git/dulaglutide-model/src/pkdb_models/models/dulaglutide/models/output/models/dulaglutide_body.xml",
+        "source": "../../../src/pkdb_models/models/dulaglutide/models/output/models/dulaglutide_body_flat.xml",
+        "path": "../../../src/pkdb_models/models/dulaglutide/models/output/models/dulaglutide_body_flat.xml",
         "content": null
       },
       "base_path": null,
       "changes": {},
       "selections": [
-        "Abody_dul",
-        "Acat_dul",
-        "Asc_deg_dul",
+        "Aloss_sc_dul",
+        "Asc_dul",
+        "BODYWEIGHT__BW0",
+        "BODYWEIGHT__BW_change",
+        "BODYWEIGHT__BW_ratio",
+        "BODYWEIGHT__FAT",
+        "BODYWEIGHT__LBW0",
+        "BODYWEIGHT__SAT",
         "BW",
-        "BW0",
-        "BW_change",
-        "BW_ratio",
-        "FAT",
+        "Carm_dul",
+        "HBA1C__fpg0",
+        "HBA1C__fpg_change",
+        "HBA1C__fpg_ratio",
+        "HBA1C__hba1c",
+        "HBA1C__hba1c0",
+        "HBA1C__hba1c_change",
+        "HBA1C__hba1c_ratio",
         "IVDOSE_dul",
-        "LBW0",
         "Ri_dul",
-        "SAT",
-        "SCDEPOT_dul",
         "SCDOSE_dul",
-        "[Cvep_dul]",
-        "[fpg]",
-        "fpg0",
-        "fpg_change",
-        "fpg_ratio",
-        "hba1c",
-        "hba1c0",
-        "hba1c_change",
-        "hba1c_ratio",
+        "[HBA1C__fpg]",
         "time"
       ],
       "parameters": {}
@@ -70,15 +69,15 @@
       "start": 0.0,
       "end": 17472,
       "preinit_changes": {
-        "BW0": {
+        "BODYWEIGHT__BW0": {
           "value": 86,
           "unit": "kilogram"
         },
-        "hba1c0": {
+        "HBA1C__hba1c0": {
           "value": 8.2,
           "unit": "percent"
         },
-        "fpg0": {
+        "HBA1C__fpg0": {
           "value": 9.3625,
           "unit": "millimolar"
         },
@@ -214,15 +213,15 @@
       "start": 0.0,
       "end": 17472,
       "preinit_changes": {
-        "BW0": {
+        "BODYWEIGHT__BW0": {
           "value": 87,
           "unit": "kilogram"
         },
-        "hba1c0": {
+        "HBA1C__hba1c0": {
           "value": 8.1,
           "unit": "percent"
         },
-        "fpg0": {
+        "HBA1C__fpg0": {
           "value": 9.2515,
           "unit": "millimolar"
         },
@@ -406,11 +405,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL075__SCDEPOT_dul": {
+    "task_dul_DUL075__Asc_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL075__SCDEPOT_dul",
-      "index": "SCDEPOT_dul",
-      "selection": "SCDEPOT_dul",
+      "sid": "task_dul_DUL075__Asc_dul",
+      "index": "Asc_dul",
+      "selection": "Asc_dul",
       "unit": null,
       "task": "task_dul_DUL075",
       "dataset": null,
@@ -419,11 +418,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL075__conc__Cvep_dul": {
+    "task_dul_DUL075__Carm_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL075__conc__Cvep_dul",
-      "index": "Cvep_dul",
-      "selection": "[Cvep_dul]",
+      "sid": "task_dul_DUL075__Carm_dul",
+      "index": "Carm_dul",
+      "selection": "Carm_dul",
       "unit": null,
       "task": "task_dul_DUL075",
       "dataset": null,
@@ -432,11 +431,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL075__Abody_dul": {
+    "task_dul_DUL075__Aloss_sc_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL075__Abody_dul",
-      "index": "Abody_dul",
-      "selection": "Abody_dul",
+      "sid": "task_dul_DUL075__Aloss_sc_dul",
+      "index": "Aloss_sc_dul",
+      "selection": "Aloss_sc_dul",
       "unit": null,
       "task": "task_dul_DUL075",
       "dataset": null,
@@ -445,37 +444,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL075__Acat_dul": {
+    "task_dul_DUL075__BODYWEIGHT__BW0": {
       "type": "TASK",
-      "sid": "task_dul_DUL075__Acat_dul",
-      "index": "Acat_dul",
-      "selection": "Acat_dul",
-      "unit": null,
-      "task": "task_dul_DUL075",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_DUL075__Asc_deg_dul": {
-      "type": "TASK",
-      "sid": "task_dul_DUL075__Asc_deg_dul",
-      "index": "Asc_deg_dul",
-      "selection": "Asc_deg_dul",
-      "unit": null,
-      "task": "task_dul_DUL075",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_DUL075__BW0": {
-      "type": "TASK",
-      "sid": "task_dul_DUL075__BW0",
-      "index": "BW0",
-      "selection": "BW0",
+      "sid": "task_dul_DUL075__BODYWEIGHT__BW0",
+      "index": "BODYWEIGHT__BW0",
+      "selection": "BODYWEIGHT__BW0",
       "unit": null,
       "task": "task_dul_DUL075",
       "dataset": null,
@@ -497,11 +470,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL075__BW_change": {
+    "task_dul_DUL075__BODYWEIGHT__BW_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL075__BW_change",
-      "index": "BW_change",
-      "selection": "BW_change",
+      "sid": "task_dul_DUL075__BODYWEIGHT__BW_change",
+      "index": "BODYWEIGHT__BW_change",
+      "selection": "BODYWEIGHT__BW_change",
       "unit": null,
       "task": "task_dul_DUL075",
       "dataset": null,
@@ -510,11 +483,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL075__BW_ratio": {
+    "task_dul_DUL075__BODYWEIGHT__BW_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL075__BW_ratio",
-      "index": "BW_ratio",
-      "selection": "BW_ratio",
+      "sid": "task_dul_DUL075__BODYWEIGHT__BW_ratio",
+      "index": "BODYWEIGHT__BW_ratio",
+      "selection": "BODYWEIGHT__BW_ratio",
       "unit": null,
       "task": "task_dul_DUL075",
       "dataset": null,
@@ -523,11 +496,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL075__LBW0": {
+    "task_dul_DUL075__BODYWEIGHT__LBW0": {
       "type": "TASK",
-      "sid": "task_dul_DUL075__LBW0",
-      "index": "LBW0",
-      "selection": "LBW0",
+      "sid": "task_dul_DUL075__BODYWEIGHT__LBW0",
+      "index": "BODYWEIGHT__LBW0",
+      "selection": "BODYWEIGHT__LBW0",
       "unit": null,
       "task": "task_dul_DUL075",
       "dataset": null,
@@ -536,11 +509,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL075__FAT": {
+    "task_dul_DUL075__BODYWEIGHT__FAT": {
       "type": "TASK",
-      "sid": "task_dul_DUL075__FAT",
-      "index": "FAT",
-      "selection": "FAT",
+      "sid": "task_dul_DUL075__BODYWEIGHT__FAT",
+      "index": "BODYWEIGHT__FAT",
+      "selection": "BODYWEIGHT__FAT",
       "unit": null,
       "task": "task_dul_DUL075",
       "dataset": null,
@@ -549,11 +522,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL075__SAT": {
+    "task_dul_DUL075__BODYWEIGHT__SAT": {
       "type": "TASK",
-      "sid": "task_dul_DUL075__SAT",
-      "index": "SAT",
-      "selection": "SAT",
+      "sid": "task_dul_DUL075__BODYWEIGHT__SAT",
+      "index": "BODYWEIGHT__SAT",
+      "selection": "BODYWEIGHT__SAT",
       "unit": null,
       "task": "task_dul_DUL075",
       "dataset": null,
@@ -562,11 +535,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL075__hba1c0": {
+    "task_dul_DUL075__HBA1C__hba1c0": {
       "type": "TASK",
-      "sid": "task_dul_DUL075__hba1c0",
-      "index": "hba1c0",
-      "selection": "hba1c0",
+      "sid": "task_dul_DUL075__HBA1C__hba1c0",
+      "index": "HBA1C__hba1c0",
+      "selection": "HBA1C__hba1c0",
       "unit": null,
       "task": "task_dul_DUL075",
       "dataset": null,
@@ -575,11 +548,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL075__hba1c": {
+    "task_dul_DUL075__HBA1C__hba1c": {
       "type": "TASK",
-      "sid": "task_dul_DUL075__hba1c",
-      "index": "hba1c",
-      "selection": "hba1c",
+      "sid": "task_dul_DUL075__HBA1C__hba1c",
+      "index": "HBA1C__hba1c",
+      "selection": "HBA1C__hba1c",
       "unit": null,
       "task": "task_dul_DUL075",
       "dataset": null,
@@ -588,11 +561,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL075__hba1c_change": {
+    "task_dul_DUL075__HBA1C__hba1c_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL075__hba1c_change",
-      "index": "hba1c_change",
-      "selection": "hba1c_change",
+      "sid": "task_dul_DUL075__HBA1C__hba1c_change",
+      "index": "HBA1C__hba1c_change",
+      "selection": "HBA1C__hba1c_change",
       "unit": null,
       "task": "task_dul_DUL075",
       "dataset": null,
@@ -601,11 +574,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL075__hba1c_ratio": {
+    "task_dul_DUL075__HBA1C__hba1c_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL075__hba1c_ratio",
-      "index": "hba1c_ratio",
-      "selection": "hba1c_ratio",
+      "sid": "task_dul_DUL075__HBA1C__hba1c_ratio",
+      "index": "HBA1C__hba1c_ratio",
+      "selection": "HBA1C__hba1c_ratio",
       "unit": null,
       "task": "task_dul_DUL075",
       "dataset": null,
@@ -614,11 +587,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL075__fpg0": {
+    "task_dul_DUL075__HBA1C__fpg0": {
       "type": "TASK",
-      "sid": "task_dul_DUL075__fpg0",
-      "index": "fpg0",
-      "selection": "fpg0",
+      "sid": "task_dul_DUL075__HBA1C__fpg0",
+      "index": "HBA1C__fpg0",
+      "selection": "HBA1C__fpg0",
       "unit": null,
       "task": "task_dul_DUL075",
       "dataset": null,
@@ -627,11 +600,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL075__conc__fpg": {
+    "task_dul_DUL075__conc__HBA1C__fpg": {
       "type": "TASK",
-      "sid": "task_dul_DUL075__conc__fpg",
-      "index": "fpg",
-      "selection": "[fpg]",
+      "sid": "task_dul_DUL075__conc__HBA1C__fpg",
+      "index": "HBA1C__fpg",
+      "selection": "[HBA1C__fpg]",
       "unit": null,
       "task": "task_dul_DUL075",
       "dataset": null,
@@ -640,11 +613,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL075__fpg_change": {
+    "task_dul_DUL075__HBA1C__fpg_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL075__fpg_change",
-      "index": "fpg_change",
-      "selection": "fpg_change",
+      "sid": "task_dul_DUL075__HBA1C__fpg_change",
+      "index": "HBA1C__fpg_change",
+      "selection": "HBA1C__fpg_change",
       "unit": null,
       "task": "task_dul_DUL075",
       "dataset": null,
@@ -653,11 +626,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL075__fpg_ratio": {
+    "task_dul_DUL075__HBA1C__fpg_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL075__fpg_ratio",
-      "index": "fpg_ratio",
-      "selection": "fpg_ratio",
+      "sid": "task_dul_DUL075__HBA1C__fpg_ratio",
+      "index": "HBA1C__fpg_ratio",
+      "selection": "HBA1C__fpg_ratio",
       "unit": null,
       "task": "task_dul_DUL075",
       "dataset": null,
@@ -718,11 +691,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL15__SCDEPOT_dul": {
+    "task_dul_DUL15__Asc_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL15__SCDEPOT_dul",
-      "index": "SCDEPOT_dul",
-      "selection": "SCDEPOT_dul",
+      "sid": "task_dul_DUL15__Asc_dul",
+      "index": "Asc_dul",
+      "selection": "Asc_dul",
       "unit": null,
       "task": "task_dul_DUL15",
       "dataset": null,
@@ -731,11 +704,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL15__conc__Cvep_dul": {
+    "task_dul_DUL15__Carm_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL15__conc__Cvep_dul",
-      "index": "Cvep_dul",
-      "selection": "[Cvep_dul]",
+      "sid": "task_dul_DUL15__Carm_dul",
+      "index": "Carm_dul",
+      "selection": "Carm_dul",
       "unit": null,
       "task": "task_dul_DUL15",
       "dataset": null,
@@ -744,11 +717,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL15__Abody_dul": {
+    "task_dul_DUL15__Aloss_sc_dul": {
       "type": "TASK",
-      "sid": "task_dul_DUL15__Abody_dul",
-      "index": "Abody_dul",
-      "selection": "Abody_dul",
+      "sid": "task_dul_DUL15__Aloss_sc_dul",
+      "index": "Aloss_sc_dul",
+      "selection": "Aloss_sc_dul",
       "unit": null,
       "task": "task_dul_DUL15",
       "dataset": null,
@@ -757,37 +730,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL15__Acat_dul": {
+    "task_dul_DUL15__BODYWEIGHT__BW0": {
       "type": "TASK",
-      "sid": "task_dul_DUL15__Acat_dul",
-      "index": "Acat_dul",
-      "selection": "Acat_dul",
-      "unit": null,
-      "task": "task_dul_DUL15",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_DUL15__Asc_deg_dul": {
-      "type": "TASK",
-      "sid": "task_dul_DUL15__Asc_deg_dul",
-      "index": "Asc_deg_dul",
-      "selection": "Asc_deg_dul",
-      "unit": null,
-      "task": "task_dul_DUL15",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_DUL15__BW0": {
-      "type": "TASK",
-      "sid": "task_dul_DUL15__BW0",
-      "index": "BW0",
-      "selection": "BW0",
+      "sid": "task_dul_DUL15__BODYWEIGHT__BW0",
+      "index": "BODYWEIGHT__BW0",
+      "selection": "BODYWEIGHT__BW0",
       "unit": null,
       "task": "task_dul_DUL15",
       "dataset": null,
@@ -809,11 +756,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL15__BW_change": {
+    "task_dul_DUL15__BODYWEIGHT__BW_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL15__BW_change",
-      "index": "BW_change",
-      "selection": "BW_change",
+      "sid": "task_dul_DUL15__BODYWEIGHT__BW_change",
+      "index": "BODYWEIGHT__BW_change",
+      "selection": "BODYWEIGHT__BW_change",
       "unit": null,
       "task": "task_dul_DUL15",
       "dataset": null,
@@ -822,11 +769,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL15__BW_ratio": {
+    "task_dul_DUL15__BODYWEIGHT__BW_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL15__BW_ratio",
-      "index": "BW_ratio",
-      "selection": "BW_ratio",
+      "sid": "task_dul_DUL15__BODYWEIGHT__BW_ratio",
+      "index": "BODYWEIGHT__BW_ratio",
+      "selection": "BODYWEIGHT__BW_ratio",
       "unit": null,
       "task": "task_dul_DUL15",
       "dataset": null,
@@ -835,11 +782,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL15__LBW0": {
+    "task_dul_DUL15__BODYWEIGHT__LBW0": {
       "type": "TASK",
-      "sid": "task_dul_DUL15__LBW0",
-      "index": "LBW0",
-      "selection": "LBW0",
+      "sid": "task_dul_DUL15__BODYWEIGHT__LBW0",
+      "index": "BODYWEIGHT__LBW0",
+      "selection": "BODYWEIGHT__LBW0",
       "unit": null,
       "task": "task_dul_DUL15",
       "dataset": null,
@@ -848,11 +795,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL15__FAT": {
+    "task_dul_DUL15__BODYWEIGHT__FAT": {
       "type": "TASK",
-      "sid": "task_dul_DUL15__FAT",
-      "index": "FAT",
-      "selection": "FAT",
+      "sid": "task_dul_DUL15__BODYWEIGHT__FAT",
+      "index": "BODYWEIGHT__FAT",
+      "selection": "BODYWEIGHT__FAT",
       "unit": null,
       "task": "task_dul_DUL15",
       "dataset": null,
@@ -861,11 +808,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL15__SAT": {
+    "task_dul_DUL15__BODYWEIGHT__SAT": {
       "type": "TASK",
-      "sid": "task_dul_DUL15__SAT",
-      "index": "SAT",
-      "selection": "SAT",
+      "sid": "task_dul_DUL15__BODYWEIGHT__SAT",
+      "index": "BODYWEIGHT__SAT",
+      "selection": "BODYWEIGHT__SAT",
       "unit": null,
       "task": "task_dul_DUL15",
       "dataset": null,
@@ -874,11 +821,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL15__hba1c0": {
+    "task_dul_DUL15__HBA1C__hba1c0": {
       "type": "TASK",
-      "sid": "task_dul_DUL15__hba1c0",
-      "index": "hba1c0",
-      "selection": "hba1c0",
+      "sid": "task_dul_DUL15__HBA1C__hba1c0",
+      "index": "HBA1C__hba1c0",
+      "selection": "HBA1C__hba1c0",
       "unit": null,
       "task": "task_dul_DUL15",
       "dataset": null,
@@ -887,11 +834,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL15__hba1c": {
+    "task_dul_DUL15__HBA1C__hba1c": {
       "type": "TASK",
-      "sid": "task_dul_DUL15__hba1c",
-      "index": "hba1c",
-      "selection": "hba1c",
+      "sid": "task_dul_DUL15__HBA1C__hba1c",
+      "index": "HBA1C__hba1c",
+      "selection": "HBA1C__hba1c",
       "unit": null,
       "task": "task_dul_DUL15",
       "dataset": null,
@@ -900,11 +847,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL15__hba1c_change": {
+    "task_dul_DUL15__HBA1C__hba1c_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL15__hba1c_change",
-      "index": "hba1c_change",
-      "selection": "hba1c_change",
+      "sid": "task_dul_DUL15__HBA1C__hba1c_change",
+      "index": "HBA1C__hba1c_change",
+      "selection": "HBA1C__hba1c_change",
       "unit": null,
       "task": "task_dul_DUL15",
       "dataset": null,
@@ -913,11 +860,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL15__hba1c_ratio": {
+    "task_dul_DUL15__HBA1C__hba1c_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL15__hba1c_ratio",
-      "index": "hba1c_ratio",
-      "selection": "hba1c_ratio",
+      "sid": "task_dul_DUL15__HBA1C__hba1c_ratio",
+      "index": "HBA1C__hba1c_ratio",
+      "selection": "HBA1C__hba1c_ratio",
       "unit": null,
       "task": "task_dul_DUL15",
       "dataset": null,
@@ -926,11 +873,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL15__fpg0": {
+    "task_dul_DUL15__HBA1C__fpg0": {
       "type": "TASK",
-      "sid": "task_dul_DUL15__fpg0",
-      "index": "fpg0",
-      "selection": "fpg0",
+      "sid": "task_dul_DUL15__HBA1C__fpg0",
+      "index": "HBA1C__fpg0",
+      "selection": "HBA1C__fpg0",
       "unit": null,
       "task": "task_dul_DUL15",
       "dataset": null,
@@ -939,11 +886,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL15__conc__fpg": {
+    "task_dul_DUL15__conc__HBA1C__fpg": {
       "type": "TASK",
-      "sid": "task_dul_DUL15__conc__fpg",
-      "index": "fpg",
-      "selection": "[fpg]",
+      "sid": "task_dul_DUL15__conc__HBA1C__fpg",
+      "index": "HBA1C__fpg",
+      "selection": "[HBA1C__fpg]",
       "unit": null,
       "task": "task_dul_DUL15",
       "dataset": null,
@@ -952,11 +899,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL15__fpg_change": {
+    "task_dul_DUL15__HBA1C__fpg_change": {
       "type": "TASK",
-      "sid": "task_dul_DUL15__fpg_change",
-      "index": "fpg_change",
-      "selection": "fpg_change",
+      "sid": "task_dul_DUL15__HBA1C__fpg_change",
+      "index": "HBA1C__fpg_change",
+      "selection": "HBA1C__fpg_change",
       "unit": null,
       "task": "task_dul_DUL15",
       "dataset": null,
@@ -965,11 +912,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_DUL15__fpg_ratio": {
+    "task_dul_DUL15__HBA1C__fpg_ratio": {
       "type": "TASK",
-      "sid": "task_dul_DUL15__fpg_ratio",
-      "index": "fpg_ratio",
-      "selection": "fpg_ratio",
+      "sid": "task_dul_DUL15__HBA1C__fpg_ratio",
+      "index": "HBA1C__fpg_ratio",
+      "selection": "HBA1C__fpg_ratio",
       "unit": null,
       "task": "task_dul_DUL15",
       "dataset": null,
@@ -988,6 +935,7 @@
       "width": null,
       "height": null,
       "settings": {},
+      "caption": "FPG [mM], HbA1c [percent], bodyweight [kg], FPG change [mM], HbA1c change [percent] and bodyweight change [kg] over time [week] in 6 panels. Lines are the simulations of the model and markers the measured data with their error bars.",
       "subplots": [
         {
           "sid": null,
@@ -1028,7 +976,7 @@
                 "sid": "Fig2__plot0_curve0",
                 "name": "DUL075",
                 "x": "task_dul_DUL075__time",
-                "y": "task_dul_DUL075__conc__fpg",
+                "y": "task_dul_DUL075__conc__HBA1C__fpg",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -1054,11 +1002,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig2__plot0_curve1",
-                "name": "DUL075\u00b1SD (n=302)",
+                "name": "DUL075 \u00b1 SD (n=302)",
                 "x": "fpg_DUL075__time",
                 "y": "fpg_DUL075__mean",
                 "xerr": null,
@@ -1086,13 +1036,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig2__plot0_curve2",
                 "name": "DUL15",
                 "x": "task_dul_DUL15__time",
-                "y": "task_dul_DUL15__conc__fpg",
+                "y": "task_dul_DUL15__conc__HBA1C__fpg",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -1118,11 +1070,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig2__plot0_curve3",
-                "name": "DUL15\u00b1SD (n=304)",
+                "name": "DUL15 \u00b1 SD (n=304)",
                 "x": "fpg_DUL15__time",
                 "y": "fpg_DUL15__mean",
                 "xerr": null,
@@ -1150,11 +1104,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
@@ -1200,7 +1158,7 @@
                 "sid": "Fig2__plot1_curve0",
                 "name": "DUL075",
                 "x": "task_dul_DUL075__time",
-                "y": "task_dul_DUL075__hba1c",
+                "y": "task_dul_DUL075__HBA1C__hba1c",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -1226,11 +1184,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig2__plot1_curve1",
-                "name": "DUL075\u00b1SD (n=302)",
+                "name": "DUL075 \u00b1 SD (n=302)",
                 "x": "hba1c_DUL075__time",
                 "y": "hba1c_DUL075__mean",
                 "xerr": null,
@@ -1258,13 +1218,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig2__plot1_curve2",
                 "name": "DUL15",
                 "x": "task_dul_DUL15__time",
-                "y": "task_dul_DUL15__hba1c",
+                "y": "task_dul_DUL15__HBA1C__hba1c",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -1290,11 +1252,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig2__plot1_curve3",
-                "name": "DUL15\u00b1SD (n=304)",
+                "name": "DUL15 \u00b1 SD (n=304)",
                 "x": "hba1c_DUL15__time",
                 "y": "hba1c_DUL15__mean",
                 "xerr": null,
@@ -1322,11 +1286,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 2,
@@ -1398,11 +1366,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig2__plot2_curve1",
-                "name": "DUL075\u00b1SD (n=302)",
+                "name": "DUL075 \u00b1 SD (n=302)",
                 "x": "bodyweight_DUL075__time",
                 "y": "bodyweight_DUL075__mean",
                 "xerr": null,
@@ -1430,6 +1400,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
@@ -1462,11 +1434,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig2__plot2_curve3",
-                "name": "DUL15\u00b1SD (n=304)",
+                "name": "DUL15 \u00b1 SD (n=304)",
                 "x": "bodyweight_DUL15__time",
                 "y": "bodyweight_DUL15__mean",
                 "xerr": null,
@@ -1494,11 +1468,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 3,
@@ -1544,7 +1522,7 @@
                 "sid": "Fig2__plot3_curve0",
                 "name": "DUL075",
                 "x": "task_dul_DUL075__time",
-                "y": "task_dul_DUL075__fpg_change",
+                "y": "task_dul_DUL075__HBA1C__fpg_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -1570,11 +1548,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig2__plot3_curve1",
-                "name": "DUL075\u00b1SD (n=302)",
+                "name": "DUL075 \u00b1 SD (n=302)",
                 "x": "fpg_change_DUL075__time",
                 "y": "fpg_change_DUL075__mean",
                 "xerr": null,
@@ -1602,13 +1582,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig2__plot3_curve2",
                 "name": "DUL15",
                 "x": "task_dul_DUL15__time",
-                "y": "task_dul_DUL15__fpg_change",
+                "y": "task_dul_DUL15__HBA1C__fpg_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -1634,11 +1616,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig2__plot3_curve3",
-                "name": "DUL15\u00b1SD (n=304)",
+                "name": "DUL15 \u00b1 SD (n=304)",
                 "x": "fpg_change_DUL15__time",
                 "y": "fpg_change_DUL15__mean",
                 "xerr": null,
@@ -1666,11 +1650,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 1,
@@ -1716,7 +1704,7 @@
                 "sid": "Fig2__plot4_curve0",
                 "name": "DUL075",
                 "x": "task_dul_DUL075__time",
-                "y": "task_dul_DUL075__hba1c_change",
+                "y": "task_dul_DUL075__HBA1C__hba1c_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -1742,11 +1730,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig2__plot4_curve1",
-                "name": "DUL075\u00b1SD (n=302)",
+                "name": "DUL075 \u00b1 SD (n=302)",
                 "x": "hba1c_change_DUL075__time",
                 "y": "hba1c_change_DUL075__mean",
                 "xerr": null,
@@ -1774,15 +1764,17 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig2__plot4_curve2",
-                "name": "DUL075 (ANCOVA)\u00b1SD (n=302)",
-                "x": "hba1c_change_ancova_DUL075__time",
-                "y": "hba1c_change_ancova_DUL075__mean",
+                "name": "DUL075 (ANCOVA) \u00b1 SD (n=302)",
+                "x": "hba1c_change_plasma_DUL075_DUL075__time",
+                "y": "hba1c_change_plasma_DUL075_DUL075__mean",
                 "xerr": null,
-                "yerr": "hba1c_change_ancova_DUL075__mean_sd",
+                "yerr": "hba1c_change_plasma_DUL075_DUL075__mean_sd",
                 "over": [],
                 "yaxis_position": null,
                 "style": {
@@ -1806,13 +1798,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig2__plot4_curve3",
                 "name": "DUL15",
                 "x": "task_dul_DUL15__time",
-                "y": "task_dul_DUL15__hba1c_change",
+                "y": "task_dul_DUL15__HBA1C__hba1c_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -1838,11 +1832,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig2__plot4_curve4",
-                "name": "DUL15\u00b1SD (n=304)",
+                "name": "DUL15 \u00b1 SD (n=304)",
                 "x": "hba1c_change_DUL15__time",
                 "y": "hba1c_change_DUL15__mean",
                 "xerr": null,
@@ -1870,15 +1866,17 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               },
               {
                 "sid": "Fig2__plot4_curve5",
-                "name": "DUL15 (ANCOVA)\u00b1SD (n=304)",
-                "x": "hba1c_change_ancova_DUL15__time",
-                "y": "hba1c_change_ancova_DUL15__mean",
+                "name": "DUL15 (ANCOVA) \u00b1 SD (n=304)",
+                "x": "hba1c_change_plasma_DUL15_DUL15__time",
+                "y": "hba1c_change_plasma_DUL15_DUL15__mean",
                 "xerr": null,
-                "yerr": "hba1c_change_ancova_DUL15__mean_sd",
+                "yerr": "hba1c_change_plasma_DUL15_DUL15__mean_sd",
                 "over": [],
                 "yaxis_position": null,
                 "style": {
@@ -1902,11 +1900,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 5
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 2,
@@ -1952,7 +1954,7 @@
                 "sid": "Fig2__plot5_curve0",
                 "name": "DUL075",
                 "x": "task_dul_DUL075__time",
-                "y": "task_dul_DUL075__BW_change",
+                "y": "task_dul_DUL075__BODYWEIGHT__BW_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -1978,11 +1980,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig2__plot5_curve1",
-                "name": "DUL075\u00b1SD (n=302)",
+                "name": "DUL075 \u00b1 SD (n=302)",
                 "x": "bodyweight_change_DUL075__time",
                 "y": "bodyweight_change_DUL075__mean",
                 "xerr": null,
@@ -2010,13 +2014,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig2__plot5_curve2",
                 "name": "DUL15",
                 "x": "task_dul_DUL15__time",
-                "y": "task_dul_DUL15__BW_change",
+                "y": "task_dul_DUL15__BODYWEIGHT__BW_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2042,11 +2048,13 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig2__plot5_curve3",
-                "name": "DUL15\u00b1SD (n=304)",
+                "name": "DUL15 \u00b1 SD (n=304)",
                 "x": "bodyweight_change_DUL15__time",
                 "y": "bodyweight_change_DUL15__mean",
                 "xerr": null,
@@ -2074,18 +2082,23 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 3,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     }
   }
 }

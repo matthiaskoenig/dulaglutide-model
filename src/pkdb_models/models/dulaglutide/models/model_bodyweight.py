@@ -12,6 +12,7 @@ define it.
 from dataclasses import dataclass
 
 import numpy as np
+from pkpdsim.templates import creators as pkpdsim_creators
 from pkpdsim.templates import terms_of_use
 from sbmlutils.factory import (
     AssignmentRule,
@@ -60,13 +61,7 @@ creators = [
         email="oliviaayau@gmail.com",
         organization="University of Toronto",
     ),
-    Creator(
-        familyName="König",
-        givenName="Matthias",
-        email="koenigmx@hu-berlin.de",
-        organization="Humboldt-Universität zu Berlin, Faculty of Life Sciences, Department of Biology, Institute of Theoretical Biology, Systems Medicine of the Liver; University of Stuttgart, Institute of Structural Mechanics and Dynamics in Aerospace Engineering",
-        site="https://livermetabolism.com",
-    ),
+    *pkpdsim_creators,
 ]
 
 annotations_model = [
@@ -181,6 +176,7 @@ for p in pd_parameters:
             unit=p.unit,
             constant=False,
             notes=f"Absolute change to baseline {p.name}",
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
         )
     )
     _m.rules.append(AssignmentRule(f"{p.sid}_change", f"{p.sid}-{p.sid}0", unit=p.unit))
@@ -194,6 +190,7 @@ for p in pd_parameters:
             unit=U.dimensionless,
             constant=False,
             notes=f"Ratio relative to baseline {p.name}",
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
         )
     )
     _m.rules.append(
@@ -209,6 +206,7 @@ for p in pd_parameters:
             unit=U.dimensionless,
             constant=False,
             notes=f"Change relative to baseline {p.name}",
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
         )
     )
     _m.rules.append(
@@ -280,7 +278,9 @@ _m.parameters.extend(
         # fat relaxes to it with the rate k_SAT_glp1
         Parameter(
             "Emax_SAT_glp1",
-            **FITS.parameter("Emax_SAT_glp1", unit=U.dimensionless),
+            # the fit runs against the whole-body model, where this model
+            # is a PD component and its elements carry that prefix
+            **FITS.parameter("BODYWEIGHT__Emax_SAT_glp1", unit=U.dimensionless),
             name="maximal effect of the GLP-1 agonist on the subcutaneous fat (fraction)",
             sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
             notes="""
@@ -298,7 +298,7 @@ _m.parameters.extend(
         ),
         Parameter(
             "EC50_SAT_glp1",
-            **FITS.parameter("EC50_SAT_glp1", unit=U.mM),
+            **FITS.parameter("BODYWEIGHT__EC50_SAT_glp1", unit=U.mM),
             name="EC50 for GLP-1 agonist on fat loss",
             sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
             notes="""
@@ -308,7 +308,7 @@ _m.parameters.extend(
         ),
         Parameter(
             "k_SAT_glp1",
-            **FITS.parameter("k_SAT_glp1", unit=U.per_min),
+            **FITS.parameter("BODYWEIGHT__k_SAT_glp1", unit=U.per_min),
             name="rate of the change of the subcutaneous fat",
             sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
             notes="""
@@ -327,6 +327,90 @@ _m.parameters.extend(
 #   d VAT/dt = 0  (essential visceral fat, which does not change normally,
 #                  except at extremely low body weights)
 #   d SAT/dt      (weight loss or weight gain)
+_m.parameters.extend(
+    [
+        Parameter(
+            "LBW0",
+            None,
+            U.kg,
+            constant=False,
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
+            name="lean body weight at time zero",
+        ),
+        Parameter(
+            "VAT0",
+            None,
+            U.kg,
+            constant=False,
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
+            name="visceral adipose tissue at time zero",
+        ),
+        Parameter(
+            "FAT0",
+            None,
+            U.kg,
+            constant=False,
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
+            name="fat mass at time zero",
+        ),
+        Parameter(
+            "SAT0",
+            None,
+            U.kg,
+            constant=False,
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
+            name="subcutaneous adipose tissue at time zero",
+        ),
+        Parameter(
+            "LBW",
+            None,
+            U.kg,
+            constant=False,
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
+            name="lean body weight",
+        ),
+        Parameter(
+            "VAT",
+            None,
+            U.kg,
+            constant=False,
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
+            name="visceral adipose tissue",
+        ),
+        Parameter(
+            "SAT",
+            None,
+            U.kg,
+            constant=False,
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
+            name="subcutaneous adipose tissue",
+        ),
+        Parameter(
+            "BSA",
+            None,
+            U.m2,
+            constant=False,
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
+            name="body surface area",
+        ),
+        Parameter(
+            "BMI",
+            None,
+            U.kg_per_m2,
+            constant=False,
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
+            name="body mass index",
+        ),
+        Parameter(
+            "BFF",
+            None,
+            U.dimensionless,
+            constant=False,
+            name="body fat fraction",
+            sboTerm=SBO.QUANTITATIVE_SYSTEMS_DESCRIPTION_PARAMETER,
+        ),
+    ]
+)
 _m.rules.extend(
     [
         # initial variables
@@ -419,7 +503,7 @@ _m.rules.extend(
             "FAT/BW * 1 l_per_kg",
             U.l_per_kg,
         ),
-        AssignmentRule("BFF", "FAT/BW", U.dimensionless, name="body fat fraction"),
+        AssignmentRule("BFF", "FAT/BW", U.dimensionless),
     ]
 )
 

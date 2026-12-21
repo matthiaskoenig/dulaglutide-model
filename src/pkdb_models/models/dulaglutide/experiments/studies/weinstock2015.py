@@ -72,29 +72,29 @@ class Weinstock2015(DulaglutideSimulationExperiment):
     #: observable: data, the absolute series (first row of the figure) and
     #: the changes from baseline of the same measurements (second row)
     info: ClassVar[dict[str, str]] = {
-        "[fpg]": "fpg",  # Fig2d
-        "hba1c": "hba1c",  # Fig2b
+        "[HBA1C__fpg]": "fpg",  # Fig2d
+        "HBA1C__hba1c": "hba1c",  # Fig2b
         "BW": "bodyweight",  # Fig2e
-        "fpg_change": "fpg_change",  # Fig2d
-        "hba1c_change": "hba1c_change",  # Fig2b
-        "BW_change": "bodyweight_change",  # Fig2e
+        "HBA1C__fpg_change": "fpg_change",  # Fig2d
+        "HBA1C__hba1c_change": "hba1c_change",  # Fig2b
+        "BODYWEIGHT__BW_change": "bodyweight_change",  # Fig2e
     }
     #: the absolute series of the second year, the measurements of the first
     #: year are those of Nauck2014
     info_ext: ClassVar[dict[str, str]] = {
-        "[fpg]": "fpg_ext",
-        "hba1c": "hba1c_ext",
+        "[HBA1C__fpg]": "fpg_ext",
+        "HBA1C__hba1c": "hba1c_ext",
         "BW": "bodyweight_ext",
     }
     #: the end of the first year [week], the end of Nauck2014
     week_ext: ClassVar[float] = 52
     tissues: ClassVar[Mapping[str, Tissue]] = {
-        "[fpg]": Tissue.PLASMA,
-        "hba1c": Tissue.BLOOD,
+        "[HBA1C__fpg]": Tissue.PLASMA,
+        "HBA1C__hba1c": Tissue.BLOOD,
         "BW": Tissue.NONE,
-        "fpg_change": Tissue.PLASMA,
-        "hba1c_change": Tissue.BLOOD,
-        "BW_change": Tissue.NONE,
+        "HBA1C__fpg_change": Tissue.PLASMA,
+        "HBA1C__hba1c_change": Tissue.BLOOD,
+        "BODYWEIGHT__BW_change": Tissue.NONE,
     }
 
     def fpg_baseline(self, intervention: str) -> float:
@@ -104,9 +104,9 @@ class Weinstock2015(DulaglutideSimulationExperiment):
     @override
     def datasets(self) -> dict[str, DataSet]:
         dfs: dict[str, pd.DataFrame] = {}
-        # Fig2a: the change of the HbA1c at 104 weeks (ANCOVA, LOCF), a
+        # Fig2A: the change of the HbA1c at 104 weeks (ANCOVA, LOCF), a
         # different analysis of the measurements of Fig2b, only shown
-        for fig_id in ["Fig2a", "Fig2b", "Fig2d", "Fig2e"]:
+        for fig_id in ["Fig2", "Fig2A"]:
             df = self.load_dataframe(fig_id)
             for label, df_label in df.groupby("label"):
                 dfs[str(label)] = df_label
@@ -138,10 +138,10 @@ class Weinstock2015(DulaglutideSimulationExperiment):
                     **self.default_changes(),
                     **self.baseline_changes(
                         bodyweight,
-                        hba1c=self.hba1cs[intervention],
-                        fpg=Q(self.fpg_baseline(intervention), "mM"),
+                        HBA1C__hba1c=self.hba1cs[intervention],
+                        HBA1C__fpg=Q(self.fpg_baseline(intervention), "mM"),
                     ),
-                    # height from body weight and BMI
+                    # height from body weight and BODYWEIGHT__BMI
                     "HEIGHT": Q(
                         100 * (bodyweight / self.bmis[intervention]) ** 0.5, "cm"
                     ),
@@ -228,9 +228,9 @@ class Weinstock2015(DulaglutideSimulationExperiment):
                     label=intervention,
                     color=self.colors[intervention],
                 )
-            # the change of the HbA1c, ANCOVA with LOCF (Fig2a)
+            # the change of the HbA1c, ANCOVA with LOCF (Fig2A)
             plots[4].add_data(
-                dataset=f"hba1c_change_ancova_{intervention}",
+                dataset=f"hba1c_change_plasma_{intervention}_{intervention}",
                 xid="time",
                 yid="mean",
                 yid_sd="mean_sd",

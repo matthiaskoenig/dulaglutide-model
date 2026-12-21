@@ -1,11 +1,8 @@
-"""The fitted parameters of the dulaglutide model, from the records of its adopted fits.
-
-The value of a fitted parameter, its uncertainty and the provenance of both come
-from the record of its fit in `models/output/fits` (`MODEL.fits`), see
-`pkpdsim.uncertainty.FitRecords`; the factory takes them with
-`FITS.parameter(pid, unit=...)`.
-"""
+"""The fitted parameters of the dulaglutide model, from the records of its adopted fits."""
 
 from pkdb_models.models.dulaglutide import MODEL
 
+__all__ = ["FITS"]
+
+#: the records of the adopted fits
 FITS = MODEL.fit_records()

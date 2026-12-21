@@ -1,8 +1,8 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Xu2022	A	11.0	DUL15S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15S	0.0	hr	0.0				0.0				mole/meter^3	ng/ml	dimensionless
-Xu2022	A	11.0	DUL15S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15S	12.0	hr	1.0874533282921536e-06				3.2228535257440087e-07				mole/meter^3	ng/ml	dimensionless
-Xu2022	A	11.0	DUL15S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15S	24.0	hr	1.322409757653397e-06				3.5555354288152843e-07				mole/meter^3	ng/ml	dimensionless
-Xu2022	A	11.0	DUL15S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15S	48.0	hr	1.3432023700516676e-06				2.28718631681882e-07				mole/meter^3	ng/ml	dimensionless
-Xu2022	A	11.0	DUL15S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15S	72.0	hr	1.1103251949503116e-06				1.6634082938676724e-07				mole/meter^3	ng/ml	dimensionless
-Xu2022	A	11.0	DUL15S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15S	96.0	hr	8.670516787501207e-07				9.148746663263281e-08				mole/meter^3	ng/ml	dimensionless
-Xu2022	A	11.0	DUL15S	concentration	dulaglutide	plasma	RIA	dulaglutide_DUL15S	168.0	hr	4.7407150684105577e-07				5.613993481635495e-08				mole/meter^3	ng/ml	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Xu2022	A		11	dimensionless	DUL15S	concentration	sample mean		dulaglutide	plasma	RIA	dulaglutide_DUL15S	0.0	hr		ng/ml	0.0	0.0	0.0	mole/meter^3		ng/ml					ng/ml		dimensionless		
+Xu2022	A		11	dimensionless	DUL15S	concentration	sample mean		dulaglutide	plasma	RIA	dulaglutide_DUL15S	12.0	hr		ng/ml	1.0874533282921536e-06	3.2228535257440087e-07	9.717268999242622e-08	mole/meter^3		ng/ml	0.29636706623589104				ng/ml		dimensionless		
+Xu2022	A		11	dimensionless	DUL15S	concentration	sample mean		dulaglutide	plasma	RIA	dulaglutide_DUL15S	24.0	hr		ng/ml	1.322409757653397e-06	3.5555354288152843e-07	1.0720342678359716e-07	mole/meter^3		ng/ml	0.26886790635336405				ng/ml		dimensionless		
+Xu2022	A		11	dimensionless	DUL15S	concentration	sample mean		dulaglutide	plasma	RIA	dulaglutide_DUL15S	48.0	hr		ng/ml	1.3432023700516676e-06	2.28718631681882e-07	6.896126216839054e-08	mole/meter^3		ng/ml	0.1702786093752084				ng/ml		dimensionless		
+Xu2022	A		11	dimensionless	DUL15S	concentration	sample mean		dulaglutide	plasma	RIA	dulaglutide_DUL15S	72.0	hr		ng/ml	1.1103251949503116e-06	1.6634082938676724e-07	5.015364712658457e-08	mole/meter^3		ng/ml	0.14981271265686372				ng/ml		dimensionless		
+Xu2022	A		11	dimensionless	DUL15S	concentration	sample mean		dulaglutide	plasma	RIA	dulaglutide_DUL15S	96.0	hr		ng/ml	8.670516787501207e-07	9.148746663263281e-08	2.7584509076418407e-08	mole/meter^3		ng/ml	0.105515586757775				ng/ml		dimensionless		
+Xu2022	A		11	dimensionless	DUL15S	concentration	sample mean		dulaglutide	plasma	RIA	dulaglutide_DUL15S	168.0	hr		ng/ml	4.7407150684105577e-07	5.613993481635495e-08	1.692682723098719e-08	mole/meter^3		ng/ml	0.11842081628242057				ng/ml		dimensionless		

@@ -119,7 +119,7 @@ class Zhang2023(DulaglutideSimulationExperiment):
                     self,
                     task=f"task_dul_{intervention}",
                     xid="time",
-                    yid="[Cvep_dul]",
+                    yid="Carm_dul",
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.PLASMA,
@@ -152,7 +152,7 @@ class Zhang2023(DulaglutideSimulationExperiment):
             plots[0].add_data(
                 task=f"task_dul_{intervention}",
                 xid="time",
-                yid="[Cvep_dul]",
+                yid="Carm_dul",
                 label=intervention,
                 color=self.colors[intervention],
             )

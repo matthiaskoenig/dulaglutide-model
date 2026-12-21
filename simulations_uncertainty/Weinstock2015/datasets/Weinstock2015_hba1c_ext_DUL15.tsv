@@ -1,5 +1,5 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Weinstock2015	DUL15	304.0	DUL15	hba1c		plasma	NR	hba1c_DUL15	65.0	week	6.86921803579306				1.10241789815556		0.0632280027843502			percent	percent	dimensionless
-Weinstock2015	DUL15	304.0	DUL15	hba1c		plasma	NR	hba1c_DUL15	78.0	week	6.90582364143979				1.27648329961129		0.07321133823846			percent	percent	dimensionless
-Weinstock2015	DUL15	304.0	DUL15	hba1c		plasma	NR	hba1c_DUL15	91.0	week	6.98236271584795				1.21846002355163		0.0698834751237598			percent	percent	dimensionless
-Weinstock2015	DUL15	304.0	DUL15	hba1c		plasma	NR	hba1c_DUL15	104.0	week	6.98901831513235				1.27648329961112		0.0732113382384503			percent	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Weinstock2015	DUL15		304	dimensionless	DUL15	hba1c	sample mean			plasma	NR	hba1c_DUL15	65.0	week		percent	6.86921803579306	1.1024178981555635	0.0632280027843502	percent		percent	0.16048666564538416				percent		dimensionless		
+Weinstock2015	DUL15		304	dimensionless	DUL15	hba1c	sample mean			plasma	NR	hba1c_DUL15	78.0	week		percent	6.90582364143979	1.276483299611289	0.07321133823846	percent		percent	0.18484157225670997				percent		dimensionless		
+Weinstock2015	DUL15		304	dimensionless	DUL15	hba1c	sample mean			plasma	NR	hba1c_DUL15	91.0	week		percent	6.98236271584795	1.21846002355163	0.0698834751237598	percent		percent	0.1745054035629053				percent		dimensionless		
+Weinstock2015	DUL15		304	dimensionless	DUL15	hba1c	sample mean			plasma	NR	hba1c_DUL15	104.0	week		percent	6.98901831513235	1.27648329961112	0.0732113382384503	percent		percent	0.18264128695260792				percent		dimensionless		

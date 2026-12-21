@@ -78,50 +78,40 @@ class Umpierrez2011(DulaglutideSimulationExperiment):
     }
     # observable: dataset prefix
     info: ClassVar[dict[str, str]] = {
-        "[fpg]": "fpg",
-        "hba1c": "hba1c",
+        "[HBA1C__fpg]": "fpg",
+        "HBA1C__hba1c": "hba1c",
         "BW": "bodyweight",
-        "fpg_change": "fpg_change",  # Fig3
-        "hba1c_change": "hba1c_change",  # Fig2a
-        "BW_change": "bodyweight_change",  # Fig5
-    }
-    # the patients of the last visit (Fig2A, Fig3, Fig5), the counts of the
-    # data change between the visits and a fit mapping takes one count
-    counts: ClassVar[dict[str, dict[str, int]]] = {
-        "hba1c": {"PLAC": 59, "DUL0510": 58, "DUL1010": 59, "DUL1020": 54},
-        "fpg": {"PLAC": 53, "DUL0510": 47, "DUL1010": 52, "DUL1020": 51},
-        "bodyweight": {"PLAC": 59, "DUL0510": 59, "DUL1010": 59, "DUL1020": 56},
+        "HBA1C__fpg_change": "fpg_change",  # Fig3
+        "HBA1C__hba1c_change": "hba1c_change",  # Fig2a
+        "BODYWEIGHT__BW_change": "bodyweight_change",  # Fig5
     }
     # the changes of the figure
     info_changes: ClassVar[dict[str, str]] = {
-        "fpg_change": "fpg_change",
-        "hba1c_change": "hba1c_change",
-        "BW_change": "bodyweight_change",
+        "HBA1C__fpg_change": "fpg_change",
+        "HBA1C__hba1c_change": "hba1c_change",
+        "BODYWEIGHT__BW_change": "bodyweight_change",
     }
 
     @override
     def datasets(self) -> dict[str, DataSet]:
         dsets = {}
-        for fig_id in ["Fig2a", "Fig3", "Fig5"]:
+        for fig_id in ["Fig2", "Fig3", "Fig5"]:
             df = self.load_dataframe(fig_id)
             for label, df_label in df.groupby("label"):
-                # the LS means of Fig2A are labeled `hba1c_change_lsmean_*`
-                label = str(label).replace("_lsmean", "")
-                # the absolute series of the curation are derived below
-                if "_change_" in label:
-                    dsets[label] = DataSet.from_df(df_label, self.ureg)
+                label = str(label)
+                # the HbA1c: the LS means of Fig2A (`hba1c_lsmean_*`,
+                # `hba1c_change_lsmean_*`), not the observed means of Fig2B
+                if label.startswith("hba1c_") and "_lsmean" not in label:
+                    continue
+                dsets[label.replace("_lsmean", "")] = DataSet.from_df(
+                    df_label, self.ureg
+                )
 
-        # the absolute series: the baseline of the arm and the change
-        baselines = {
-            "hba1c": (self.hba1cs, "percent"),
-            "fpg": (self.fpgs, "mM"),
-            "bodyweight": (self.bodyweights, "kg"),
-        }
+        # the absolute FPG: the estimated baseline of the arm and the change
         for intervention in self.interventions:
-            for name, (values, unit) in baselines.items():
-                dset = dsets[f"{name}_change_{intervention}"].copy()
-                dset["mean"] += Q(values[intervention], unit).to(dset.uinfo["mean"]).m
-                dsets[f"{name}_{intervention}"] = dset
+            dset = dsets[f"fpg_change_{intervention}"].copy()
+            dset["mean"] += Q(self.fpgs[intervention], "mM").to(dset.uinfo["mean"]).m
+            dsets[f"fpg_{intervention}"] = dset
 
         return dsets
 
@@ -142,8 +132,8 @@ class Umpierrez2011(DulaglutideSimulationExperiment):
                     **self.default_changes(),
                     **self.baseline_changes(
                         bodyweight=self.bodyweights[intervention],
-                        hba1c=self.hba1cs[intervention],
-                        fpg=Q(self.fpgs[intervention], "mM"),
+                        HBA1C__hba1c=self.hba1cs[intervention],
+                        HBA1C__fpg=Q(self.fpgs[intervention], "mM"),
                     ),
                     "HEIGHT": Q(height, "cm"),
                     # dose in week 0
@@ -171,7 +161,9 @@ class Umpierrez2011(DulaglutideSimulationExperiment):
                         xid="time",
                         yid="mean",
                         yid_sd="mean_sd",
-                        count=self.counts[name.removesuffix("_change")][intervention],
+                        # the counts of the visits differ, a fit mapping takes
+                        # the smallest, the patients of the last visit
+                        count="count",
                     ),
                     observable=FitData(
                         self,

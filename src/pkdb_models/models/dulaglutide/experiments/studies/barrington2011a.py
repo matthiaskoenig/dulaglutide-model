@@ -34,8 +34,9 @@ class Barrington2011a(DulaglutideSimulationExperiment):
     first and the fifth dose (Fig1, most concentrations of 0.05 mg below the
     limit of quantification), the change of the fasting plasma glucose of
     test meals on study days 3, 31 and 36 (2, 30 and 35 days after the first
-    dose on study day 1, Fig2) and the changes of the HbA1c and the body
-    weight at 5 weeks (LS means, Fig3).
+    dose on study day 1, Fig2) with the LS mean (SEM) of week 5, the average
+    of study days 31 and 36 (`fpg_change_week5_*`), and the changes of the
+    HbA1c and the body weight at 5 weeks (LS means, Fig3).
     """
 
     bodyweights: ClassVar[dict[str, float]] = {  # kg
@@ -87,17 +88,22 @@ class Barrington2011a(DulaglutideSimulationExperiment):
     }
     info_pk: ClassVar[dict[str, str]] = {
         # sid: name
-        "[Cvep_dul]": "dulaglutide",  # Fig1
+        "Carm_dul": "dulaglutide",  # Fig1
     }
     #: the absolute series (fitted) and the changes
     info_pd: ClassVar[dict[str, str]] = {
         # sid: name
-        "[fpg]": "fpg",  # Fig2
-        "hba1c": "hba1c",  # Fig3
+        "[HBA1C__fpg]": "fpg",  # Fig2
+        "HBA1C__hba1c": "hba1c",  # Fig3
         "BW": "bodyweight",  # Fig3
-        "fpg_change": "fpg_change",  # Fig2
-        "hba1c_change": "hba1c_change",  # Fig3
-        "BW_change": "bodyweight_change",  # Fig3
+        "HBA1C__fpg_change": "fpg_change",  # Fig2
+        "HBA1C__hba1c_change": "hba1c_change",  # Fig3
+        "BODYWEIGHT__BW_change": "bodyweight_change",  # Fig3
+    }
+    #: the change of the FPG of week 5 (Fig2A, LS mean and SEM, the average of
+    #: study days 31 and 36), drawn with the changes
+    info_week5: ClassVar[dict[str, str]] = {
+        "HBA1C__fpg_change": "fpg_change_week5",
     }
 
     def dose_label(self, intervention: str) -> str:
@@ -138,8 +144,8 @@ class Barrington2011a(DulaglutideSimulationExperiment):
                     # physiological changes
                     **self.baseline_changes(
                         self.bodyweights[intervention],
-                        hba1c=self.hba1cs[intervention],
-                        fpg=Q(self.fpgs[intervention], "mg/dl") / self.Mr.glc,
+                        HBA1C__hba1c=self.hba1cs[intervention],
+                        HBA1C__fpg=Q(self.fpgs[intervention], "mg/dl") / self.Mr.glc,
                     ),
                     # dose, week 0
                     "SCDOSE_dul": dose,
@@ -193,7 +199,7 @@ class Barrington2011a(DulaglutideSimulationExperiment):
 
         # pharmacodynamics
         for intervention in self.interventions:
-            for sid, name in self.info_pd.items():
+            for sid, name in [*self.info_pd.items(), *self.info_week5.items()]:
                 mappings[f"fm_dul_{name}_{intervention}"] = FitMapping(
                     self,
                     reference=FitData(
@@ -303,6 +309,19 @@ class Barrington2011a(DulaglutideSimulationExperiment):
                     count="count",
                     label=self.dose_label(intervention),
                     color=self.colors[intervention],
+                )
+            # the change of the FPG of week 5 (LS mean and SEM)
+            for name in self.info_week5.values():
+                plots[3].add_data(
+                    dataset=f"{name}_{intervention}",
+                    xid="time",
+                    yid="mean",
+                    yid_sd="mean_sd",
+                    count="count",
+                    label=f"{self.dose_label(intervention)} (week 5)",
+                    color=self.colors[intervention],
+                    marker="D",
+                    linestyle="",
                 )
 
         return self.figures_by_sid(fig_pk, fig_pd)

@@ -1,7 +1,7 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Umpierrez2014	DUL075	270.0	DUL075	hba1c (change)		plasma	NR	hba1c_change_DUL075	0.0	week	0.0									percent	percent	dimensionless
-Umpierrez2014	DUL075	270.0	DUL075	hba1c (change)		plasma	NR	hba1c_change_DUL075	4.0	week	-0.47948713425327				0.511609172570414		0.0311355427159299			percent	percent	dimensionless
-Umpierrez2014	DUL075	270.0	DUL075	hba1c (change)		plasma	NR	hba1c_change_DUL075	13.0	week	-0.6589742859731				0.782460277093799		0.0476190160128907			percent	percent	dimensionless
-Umpierrez2014	DUL075	270.0	DUL075	hba1c (change)		plasma	NR	hba1c_change_DUL075	26.0	week	-0.65714281222885				0.93293464363299		0.0567765943328702			percent	percent	dimensionless
-Umpierrez2014	DUL075	270.0	DUL075	hba1c (change)		plasma	NR	hba1c_change_DUL075	39.0	week	-0.52893769387665				0.932934643632814		0.0567765943328595			percent	percent	dimensionless
-Umpierrez2014	DUL075	270.0	DUL075	hba1c (change)		plasma	NR	hba1c_change_DUL075	52.0	week	-0.44835159153734				1.11350204664834		0.0677655765308298			percent	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Umpierrez2014	DUL075		270	dimensionless	DUL075	hba1c (change)	sample mean			plasma	NR	hba1c_change_DUL075	0.0	week		percent	0.0			percent		percent					percent		dimensionless		
+Umpierrez2014	DUL075		270	dimensionless	DUL075	hba1c (change)	sample mean			plasma	NR	hba1c_change_DUL075	4.0	week		percent	-0.47948713425327	0.511609172570414	0.0311355427159299	percent		percent	1.066992492649817				percent		dimensionless		
+Umpierrez2014	DUL075		270	dimensionless	DUL075	hba1c (change)	sample mean			plasma	NR	hba1c_change_DUL075	13.0	week		percent	-0.6589742859731	0.782460277093799	0.0476190160128907	percent		percent	1.1873912135104765				percent		dimensionless		
+Umpierrez2014	DUL075		270	dimensionless	DUL075	hba1c (change)	sample mean			plasma	NR	hba1c_change_DUL075	26.0	week		percent	-0.65714281222885	0.93293464363299	0.0567765943328702	percent		percent	1.419683250386212				percent		dimensionless		
+Umpierrez2014	DUL075		270	dimensionless	DUL075	hba1c (change)	sample mean			plasma	NR	hba1c_change_DUL075	39.0	week		percent	-0.52893769387665	0.932934643632814	0.0567765943328595	percent		percent	1.7637892977435965				percent		dimensionless		
+Umpierrez2014	DUL075		270	dimensionless	DUL075	hba1c (change)	sample mean			plasma	NR	hba1c_change_DUL075	52.0	week		percent	-0.44835159153734	1.11350204664834	0.0677655765308298	percent		percent	2.4835465462055897				percent		dimensionless		

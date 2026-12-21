@@ -1,13 +1,13 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Weinstock2015	DUL15	304.0	DUL15	concentration	glucose	plasma	NR	fpg_DUL15	0.0	week	9.2515									mmol/l	mmol/l	dimensionless
-Weinstock2015	DUL15	304.0	DUL15	concentration	glucose	plasma	NR	fpg_DUL15	2.0	week	6.87149998172601				1.74355949776175		0.0999999954314998			mmol/l	mmol/l	dimensionless
-Weinstock2015	DUL15	304.0	DUL15	concentration	glucose	plasma	NR	fpg_DUL15	4.0	week	6.836500135912869				1.83073614241962		0.10499991890914			mmol/l	mmol/l	dimensionless
-Weinstock2015	DUL15	304.0	DUL15	concentration	glucose	plasma	NR	fpg_DUL15	8.0	week	6.936500131344371				1.91791943822899		0.11000022385648			mmol/l	mmol/l	dimensionless
-Weinstock2015	DUL15	304.0	DUL15	concentration	glucose	plasma	NR	fpg_DUL15	12.0	week	6.75149991091426				1.83073614241945		0.10499991890913			mmol/l	mmol/l	dimensionless
-Weinstock2015	DUL15	304.0	DUL15	concentration	glucose	plasma	NR	fpg_DUL15	26.0	week	6.86650005824837				2.09227272754439		0.12000007081174			mmol/l	mmol/l	dimensionless
-Weinstock2015	DUL15	304.0	DUL15	concentration	glucose	plasma	NR	fpg_DUL15	39.0	week	6.9815002055824795				2.1794493722021		0.12499999428937			mmol/l	mmol/l	dimensionless
-Weinstock2015	DUL15	304.0	DUL15	concentration	glucose	plasma	NR	fpg_DUL15	52.0	week	6.86150013477074				2.17944937220228		0.12499999428938			mmol/l	mmol/l	dimensionless
-Weinstock2015	DUL15	304.0	DUL15	concentration	glucose	plasma	NR	fpg_DUL15	65.0	week	6.96650005367987				2.26662601685981		0.129999917767			mmol/l	mmol/l	dimensionless
-Weinstock2015	DUL15	304.0	DUL15	concentration	glucose	plasma	NR	fpg_DUL15	78.0	week	7.101499894924521				2.35380266151786		0.13499984124465			mmol/l	mmol/l	dimensionless
-Weinstock2015	DUL15	304.0	DUL15	concentration	glucose	plasma	NR	fpg_DUL15	91.0	week	7.2115001187809895				2.35380931266934		0.13500022271435			mmol/l	mmol/l	dimensionless
-Weinstock2015	DUL15	304.0	DUL15	concentration	glucose	plasma	NR	fpg_DUL15	104.0	week	7.25149988807177				2.61533924664263		0.14999999314725			mmol/l	mmol/l	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Weinstock2015	DUL15		304	dimensionless	DUL15	concentration	sample mean		glucose	plasma	NR	fpg_DUL15	0.0	week		mmol/l	9.2515			mmol/l		mmol/l					mmol/l		dimensionless		
+Weinstock2015	DUL15		304	dimensionless	DUL15	concentration	sample mean		glucose	plasma	NR	fpg_DUL15	2.0	week		mmol/l	6.87149998172601	1.7435594977617468	0.0999999954314998	mmol/l		mmol/l	0.7325880186447229				mmol/l		dimensionless		
+Weinstock2015	DUL15		304	dimensionless	DUL15	concentration	sample mean		glucose	plasma	NR	fpg_DUL15	4.0	week		mmol/l	6.836500135912869	1.8307361424196271	0.10499991890914	mmol/l		mmol/l	0.7580688386960408				mmol/l		dimensionless		
+Weinstock2015	DUL15		304	dimensionless	DUL15	concentration	sample mean		glucose	plasma	NR	fpg_DUL15	8.0	week		mmol/l	6.936500131344371	1.9179194382289935	0.11000022385648	mmol/l		mmol/l	0.8284749663259249				mmol/l		dimensionless		
+Weinstock2015	DUL15		304	dimensionless	DUL15	concentration	sample mean		glucose	plasma	NR	fpg_DUL15	12.0	week		mmol/l	6.75149991091426	1.8307361424194528	0.10499991890913	mmol/l		mmol/l	0.7322944308729846				mmol/l		dimensionless		
+Weinstock2015	DUL15		304	dimensionless	DUL15	concentration	sample mean		glucose	plasma	NR	fpg_DUL15	26.0	week		mmol/l	6.86650005824837	2.092272727544398	0.12000007081174	mmol/l		mmol/l	0.8772632195570442				mmol/l		dimensionless		
+Weinstock2015	DUL15		304	dimensionless	DUL15	concentration	sample mean		glucose	plasma	NR	fpg_DUL15	39.0	week		mmol/l	6.9815002055824795	2.1794493722021007	0.12499999428937	mmol/l		mmol/l	0.9601099425479663				mmol/l		dimensionless		
+Weinstock2015	DUL15		304	dimensionless	DUL15	concentration	sample mean		glucose	plasma	NR	fpg_DUL15	52.0	week		mmol/l	6.86150013477074	2.1794493722022747	0.12499999428938	mmol/l		mmol/l	0.9119035544352266				mmol/l		dimensionless		
+Weinstock2015	DUL15		304	dimensionless	DUL15	concentration	sample mean		glucose	plasma	NR	fpg_DUL15	65.0	week		mmol/l	6.96650005367987	2.2666260168598034	0.129999917767	mmol/l		mmol/l	0.9919588928262705				mmol/l		dimensionless		
+Weinstock2015	DUL15		304	dimensionless	DUL15	concentration	sample mean		glucose	plasma	NR	fpg_DUL15	78.0	week		mmol/l	7.101499894924521	2.3538026615178542	0.13499984124465	mmol/l		mmol/l	1.0947918820846847				mmol/l		dimensionless		
+Weinstock2015	DUL15		304	dimensionless	DUL15	concentration	sample mean		glucose	plasma	NR	fpg_DUL15	91.0	week		mmol/l	7.2115001187809895	2.353809312669344	0.13500022271435	mmol/l		mmol/l	1.1538281616285269				mmol/l		dimensionless		
+Weinstock2015	DUL15		304	dimensionless	DUL15	concentration	sample mean		glucose	plasma	NR	fpg_DUL15	104.0	week		mmol/l	7.25149988807177	2.615339246642625	0.14999999314725	mmol/l		mmol/l	1.3076695501387436				mmol/l		dimensionless		

@@ -1,12 +1,12 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Weinstock2015	DUL075	302.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	0.0	week	0.0									kg	kg	dimensionless
-Weinstock2015	DUL075	302.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	4.0	week	-1.116278990994				1.76353545913858		0.10148006223844			kg	kg	dimensionless
-Weinstock2015	DUL075	302.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	8.0	week	-1.70613120252244				1.9839737125145		0.11416485831464			kg	kg	dimensionless
-Weinstock2015	DUL075	302.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	12.0	week	-2.1501058397048				2.09419283920246		0.12050725635274			kg	kg	dimensionless
-Weinstock2015	DUL075	302.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	26.0	week	-2.67653286111735				3.30662425572097		0.19027484450673			kg	kg	dimensionless
-Weinstock2015	DUL075	302.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	39.0	week	-2.91754761576981				3.85773250293126		0.22198756053816			kg	kg	dimensionless
-Weinstock2015	DUL075	302.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	52.0	week	-2.70190269521673				4.18839408758519		0.24101499659943			kg	kg	dimensionless
-Weinstock2015	DUL075	302.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	65.0	week	-2.651162785071				4.29861321427315		0.24735739463753			kg	kg	dimensionless
-Weinstock2015	DUL075	302.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	78.0	week	-2.61945031098654				4.73949392561521		0.27272722873691			kg	kg	dimensionless
-Weinstock2015	DUL075	302.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	91.0	week	-2.23890062197309				4.95993638358136		0.28541226676009			kg	kg	dimensionless
-Weinstock2015	DUL075	302.0	DUL075	weight (change)			NR	bodyweight_change_DUL075	104.0	week	-2.28964053211882				5.07015971485955		0.29175490674517			kg	kg	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Weinstock2015	DUL075		302	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	0.0	week		kg	0.0			kg		kg					kg		dimensionless		
+Weinstock2015	DUL075		302	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	4.0	week		kg	-1.116278990994	1.7635354591385828	0.10148006223844	kg		kg	1.5798339602971725				kg		dimensionless		
+Weinstock2015	DUL075		302	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	8.0	week		kg	-1.70613120252244	1.9839737125144958	0.11416485831464	kg		kg	1.1628494394694135				kg		dimensionless		
+Weinstock2015	DUL075		302	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	12.0	week		kg	-2.1501058397048	2.094192839202452	0.12050725635274	kg		kg	0.973995233411382				kg		dimensionless		
+Weinstock2015	DUL075		302	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	26.0	week		kg	-2.67653286111735	3.3066242557209615	0.19027484450673	kg		kg	1.2354132855071964				kg		dimensionless		
+Weinstock2015	DUL075		302	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	39.0	week		kg	-2.91754761576981	3.8577325029312672	0.22198756053816	kg		kg	1.322251771343716				kg		dimensionless		
+Weinstock2015	DUL075		302	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	52.0	week		kg	-2.70190269521673	4.188394087585195	0.24101499659943	kg		kg	1.550164665441154				kg		dimensionless		
+Weinstock2015	DUL075		302	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	65.0	week		kg	-2.651162785071	4.298613214273152	0.24735739463753	kg		kg	1.6214067421582459				kg		dimensionless		
+Weinstock2015	DUL075		302	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	78.0	week		kg	-2.61945031098654	4.739493925615211	0.27272722873691	kg		kg	1.8093467571179915				kg		dimensionless		
+Weinstock2015	DUL075		302	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	91.0	week		kg	-2.23890062197309	4.959936383581356	0.28541226676009	kg		kg	2.215344591404991				kg		dimensionless		
+Weinstock2015	DUL075		302	dimensionless	DUL075	weight (change)	sample mean				NR	bodyweight_change_DUL075	104.0	week		kg	-2.28964053211882	5.070159714859544	0.29175490674517	kg		kg	2.214391142948386				kg		dimensionless		

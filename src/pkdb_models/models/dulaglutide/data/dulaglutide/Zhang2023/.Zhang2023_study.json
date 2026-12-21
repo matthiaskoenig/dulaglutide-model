@@ -1,0 +1,21 @@
+{
+  "study": "Zhang2023",
+  "collected": "2025-07-25",
+  "dating": "git",
+  "dating_commit": "496d775bdf2154e661e2cf92c3909f45047ab471",
+  "updated": "2026-10-25",
+  "released": "2025-08-06",
+  "pkdb_id": "PKDB01021",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Zhang2023_Fig2.tsv": "db6bb5495b0d90bb738456b4c36711fd4b3cbef3a0680e2cda352a0f43bcf7b4",
+    ".Zhang2023_Tab3.tsv": "eab5011309ef303e3040292e86eef79cb43dfdeae42031eae61a48d50767e0e3",
+    ".Zhang2023_Tab4.tsv": "a64569c6287ff43a402792642d3b6110c4ecbdfe644f3a274b50fb892fae32cd",
+    ".Zhang2023_TabGroups.tsv": "3b65a055f746b18777f4d8a46f3035b29077b97a9cdce02c15b611f28983acc4",
+    ".Zhang2023_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Zhang2023_TabInterventions.tsv": "98e48569b06facb15d13c4f42d5199aeca45076a82bdce5d82934822804b33b7"
+  },
+  "versions": {}
+}

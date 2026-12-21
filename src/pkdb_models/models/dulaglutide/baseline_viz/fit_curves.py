@@ -6,9 +6,19 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from matplotlib import pyplot as plt
 from pymetadata.console import console
+from sbmlsim.plot.chart import Chart, ChartAxis, ChartPlot
 from scipy.optimize import curve_fit
+
+#: the fonts of matplotlib's defaults: the titles of the panels 12 in normal
+#: weight, the labels, ticks and legends 10
+FONTS = {
+    "plot_title": 12,
+    "plot_title_weight": "normal",
+    "label": 10,
+    "tick": 10,
+    "legend": 10,
+}
 
 # TODO: set random seed for the optimization
 
@@ -90,8 +100,25 @@ def fit_linear_regression(df: pd.DataFrame, x_name: str, y_name: str) -> np.ndar
     return popt
 
 
-def fit_pd_dose_dependency_function(df: pd.DataFrame, pd_name: str) -> None:
-    """Fit function to the PD data and plot the result."""
+def _draw_data(
+    ax: ChartPlot, xdata: np.ndarray, ydata: np.ndarray, sd: np.ndarray
+) -> None:
+    """Draw the data with their standard deviations, grey squares."""
+    ax.curve(
+        xdata,
+        ydata,
+        yerr=sd,
+        error_width=1.5,
+        line="none",
+        marker="square",
+        marker_edge="black",
+        color="darkgray",
+        label="data",
+    )
+
+
+def fit_pd_dose_dependency_function(df: pd.DataFrame, pd_name: str) -> Chart:
+    """Fit function to the PD data and plot the result, a chart of sbmlsim."""
     # filter to only applications of dulaglutide or placebo
     mask_dose = df["intervention"].str.startswith(("DUL", "PLAC"))
     df_filtered = df[mask_dose]
@@ -114,35 +141,26 @@ def fit_pd_dose_dependency_function(df: pd.DataFrame, pd_name: str) -> None:
 
     popt = fit_dose_dependency(df, pd_name)
 
-    _fig, ax = plt.subplots(figsize=(11, 9))
-    ax.errorbar(
-        x=xdata,
-        y=ydata,
-        yerr=sigma,
-        marker="s",
-        markeredgecolor="k",
-        linestyle="",
-        color="darkgray",
-        label="data",
+    chart = Chart(11 * 72, 9 * 72, fonts=FONTS)
+    ax = chart.plot(
+        title=f"{pd_name}_delta ~ dose (n={len(xdata)})",
+        x=ChartAxis(label="dose [mg]"),
+        # maximum change
+        y=ChartAxis(label=f"{pd_name}_delta [mM]"),
     )
+    _draw_data(ax, xdata, ydata, sigma)
     # ax.plot(xdata, y0, color="tab:blue", lw=1, label="guess")
 
     y_est = saturation_func(xdata, *popt)
-    ax.plot(xdata, y_est, color="tab:green", linestyle="", marker="o", label="fit")
+    ax.curve(xdata, y_est, color="tab:green", line="none", marker="circle", label="fit")
 
     xeval = np.linspace(start=xdata.min(), stop=xdata.max(), num=100)
     yeval = saturation_func(xeval, *popt)
-    ax.plot(xeval, yeval, color="tab:green", linestyle="-", marker="", label="fit")
-
-    ax.set_title(f"{pd_name}_delta ~ dose (n={len(xdata)})")
-    ax.legend()
+    ax.curve(xeval, yeval, color="tab:green", width=1.5, label="fit")
     # limits = [5, 15]
     # ax.set_xlim([-0.5, 2.5])
     # ax.set_ylim([-4, 0])
-    ax.set_xlabel("dose [mg]")
-    ax.set_ylabel(f"{pd_name}_delta [mM]")  # maximum change
-
-    plt.show()
+    return chart
 
 
 def _impute_missing_sd(
@@ -292,8 +310,7 @@ def fit_weighted_pd_dose_dependency_function(
     n_col: str = "n",
     random_effects: bool = True,
     impute_missing_sd: bool = True,
-    plot: bool = True,
-    ax: plt.Axes | None = None,
+    chart: Chart | None = None,
 ) -> WeightedFitResult:
     """Fit a weighted saturation_func dose-response curve for one PD outcome and plot it.
 
@@ -306,9 +323,8 @@ def fit_weighted_pd_dose_dependency_function(
     random_effects : if True, add DerSimonian-Laird tau^2 to the weights (recommended
         when n varies a lot across studies). If False, use plain inverse-variance weights.
     impute_missing_sd : boolean value that determines whether missing sd values should be imputed to prevent omission of study data
-    plot : if True, draw the errorbar/fit plot (into `ax`, or a new figure if `ax`
-        is None). If False, only fit and return the result.
-    ax : optional existing axes to plot into (ignored if `plot` is False).
+    chart : a chart of sbmlsim to draw the errorbar/fit plot into, as a plot of
+        its own; `None` to only fit and return the result.
 
     Returns:
     -------
@@ -348,30 +364,18 @@ def fit_weighted_pd_dose_dependency_function(
     )
     bse = np.sqrt(np.diag(pcov))
 
-    if plot:
-        if ax is None:
-            _fig, ax = plt.subplots(figsize=(11, 9))
-
-        ax.errorbar(
-            x=xdata,
-            y=ydata,
-            yerr=sd,
-            marker="s",
-            markeredgecolor="k",
-            linestyle="",
-            color="darkgray",
-            label="data",
+    if chart is not None:
+        tau_str = f", tau²={tau2:.3g}" if random_effects else ""
+        ax = chart.plot(
+            title=f"{pd_name}_delta ~ dose (n_studies={len(xdata)}{tau_str})",
+            x=ChartAxis(label="dose [mg]"),
+            y=ChartAxis(label=f"{pd_name}_delta [mM]"),
         )
+        _draw_data(ax, xdata, ydata, sd)
 
         xeval = np.linspace(xdata.min(), xdata.max(), 100)
         yeval = saturation_func(xeval, *popt)
-        ax.plot(xeval, yeval, color="tab:green", linestyle="-", label="weighted fit")
-
-        tau_str = f", tau²={tau2:.3g}" if random_effects else ""
-        ax.set_title(f"{pd_name}_delta ~ dose (n_studies={len(xdata)}{tau_str})")
-        ax.legend()
-        ax.set_xlabel("dose [mg]")
-        ax.set_ylabel(f"{pd_name}_delta [mM]")
+        ax.curve(xeval, yeval, color="tab:green", width=1.5, label="weighted fit")
 
     return WeightedFitResult(params=popt, bse=bse, pcov=pcov, tau2=tau2)
 
@@ -384,8 +388,7 @@ def fit_weighted_linear_regression(
     random_effects: bool = True,
     impute_missing_sd: bool = True,
     fit_intercept: bool = False,
-    plot: bool = True,
-    ax: plt.Axes | None = None,
+    chart: Chart | None = None,
 ) -> WeightedLinearFitResult:
     """Fit a weighted linear regression of `y_name` ~ `x_name` and plot it.
 
@@ -402,9 +405,8 @@ def fit_weighted_linear_regression(
     impute_missing_sd :  boolean value that determines whether missing sd values should be imputed to prevent omission of study data
     fit_intercept : if True, fit y = m*x + c (with intercept c). If False (default),
         fit the zero-intercept model y = m*x.
-    plot : if True, draw the errorbar/fit plot (into `ax`, or a new figure if `ax`
-        is None). If False, only fit and return the result.
-    ax : optional existing axes to plot into (ignored if `plot` is False).
+    chart : a chart of sbmlsim to draw the errorbar/fit plot into, as a plot of
+        its own; `None` to only fit and return the result.
 
     Returns:
     -------
@@ -448,50 +450,45 @@ def fit_weighted_linear_regression(
     )
     bse = np.sqrt(np.diag(pcov))
 
-    if plot:
-        if ax is None:
-            _fig, ax = plt.subplots(figsize=(11, 9))
-
-        ax.errorbar(
-            x=xdata,
-            y=ydata,
-            yerr=sd,
-            marker="s",
-            markeredgecolor="k",
-            linestyle="",
-            color="darkgray",
-            label="data",
+    if chart is not None:
+        tau_str = f", tau²={tau2:.3g}" if random_effects else ""
+        ax = chart.plot(
+            title=f"{y_name} ~ {x_name} (n_studies={len(xdata)}{tau_str})",
+            x=ChartAxis(label=x_name),
+            y=ChartAxis(label=y_name),
         )
+        _draw_data(ax, xdata, ydata, sd)
 
         xmin, xmax = min(0, xdata.min()), max(0, xdata.max())
         xeval = np.linspace(xmin, xmax, 100)
         yeval = func(xeval, *popt)
-        ax.plot(xeval, yeval, color="tab:green", linestyle="-", label="weighted fit")
-
-        tau_str = f", tau²={tau2:.3g}" if random_effects else ""
-        ax.set_title(f"{y_name} ~ {x_name} (n_studies={len(xdata)}{tau_str})")
-        ax.legend()
-        ax.set_xlabel(x_name)
-        ax.set_ylabel(y_name)
+        ax.curve(xeval, yeval, color="tab:green", width=1.5, label="weighted fit")
 
     return WeightedLinearFitResult(params=popt, bse=bse, pcov=pcov, tau2=tau2)
 
 
 if __name__ == "__main__":
     data_path = Path(__file__).resolve().parent / "baseline.csv"
+    output_dir = Path(__file__).resolve().parent / "figures"
+    output_dir.mkdir(parents=True, exist_ok=True)
     df = pd.read_csv(data_path)
     console.print(df.columns)
     pd_list = [
-        "fpg",
-        "hba1c",
+        "HBA1C__fpg",
+        "HBA1C__hba1c",
         "bw",
     ]
     for pd_name in pd_list:
         console.rule(pd_name, style="white", align="left")
-        fit_pd_dose_dependency_function(df=df, pd_name=pd_name)
+        fit_pd_dose_dependency_function(df=df, pd_name=pd_name).save(
+            output_dir / f"{pd_name}_delta_dose_fit.svg"
+        )
 
-        fit = fit_weighted_pd_dose_dependency_function(df=df, pd_name=pd_name)
+        chart = Chart(11 * 72, 9 * 72, fonts=FONTS)
+        fit = fit_weighted_pd_dose_dependency_function(
+            df=df, pd_name=pd_name, chart=chart
+        )
         console.print(fit.summary())
-        plt.show()
+        chart.save(output_dir / f"{pd_name}_delta_dose_weighted_fit.svg")
 
-    # fpg_change ~ dose = -3.49283418 * dose/(0.58913256 + dose)
+    # HBA1C__fpg_change ~ dose = -3.49283418 * dose/(0.58913256 + dose)

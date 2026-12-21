@@ -1,4 +1,4 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Liu2025	DUL15	218.0	DUL15	hba1c (change)		plasma	NR	hba1c_change_DUL15	0.0	week	0.0								percent	percent	dimensionless
-Liu2025	DUL15	218.0	DUL15	hba1c (change)		plasma	NR	hba1c_change_DUL15	12.0	week	-1.39				0.89940794103354				percent	percent	dimensionless
-Liu2025	DUL15	218.0	DUL15	hba1c (change)		plasma	NR	hba1c_change_DUL15	24.0	week	-1.41				0.901				percent	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Liu2025	DUL15		218	dimensionless	DUL15	hba1c (change)	sample mean			plasma	NR	hba1c_change_DUL15	0.0	week		percent	0.0			percent		percent					percent		dimensionless		Baseline, change 0 by definition.
+Liu2025	DUL15		218	dimensionless	DUL15	hba1c (change)	sample mean			plasma	NR	hba1c_change_DUL15	12.0	week		percent	-1.399	0.8864000000000001	0.06003458330546279	percent		percent	0.6335954253037884				percent		dimensionless		Digitized mean and SD (Mean ± SD of the axis title). The text prints the mean change at week 12 as -1.39 %, Table 6 the LS mean (SE) -1.42 (0.04) %. Week 24 is mapped from Table 2.
+Liu2025	DUL15		218	dimensionless	DUL15	hba1c (change)	sample mean			plasma	NR	hba1c_change_plasma_DUL15_DUL15	24.0	week		percent	-1.41	0.901	0.061023420079221534	percent		percent	0.6390070921985816				percent		dimensionless		Mean (SD) of the change from baseline to week 24. LS mean (SE) of the ANCOVA -1.44 (0.05) %.

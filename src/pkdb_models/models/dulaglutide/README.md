@@ -35,7 +35,7 @@ run_report pkdb_models.models.dulaglutide --subset=PK results/fit/PK_<fit id>/pa
 run_identifiability pkdb_models.models.dulaglutide --subset=PK results/fit/PK_<fit id>/parameters.json
 
 # sensitivity analysis (local by default)
-python -m pkdb_models.models.dulaglutide.sensitivity.sensitivity_analysis
+run_sensitivity pkdb_models.models.dulaglutide
 ```
 
 The results are written into `results/` of the model.
@@ -43,9 +43,9 @@ The results are written into `results/` of the model.
 ## Adopted fits and uncertainty
 
 The values of the fitted parameters come from the adopted fits of the model,
-not from numbers in the code: `PK_20261018_102441__faa2d` (the
+not from numbers in the code: `PK_20261211_210120__54848` (the
 pharmacokinetics: catabolism, interstitial distribution, subcutaneous
-absorption and bioavailability) and `PD_20261019_103700__c0378` (the effects
+absorption and bioavailability) and `PD_20261211_213651__845eb` (the effects
 on the fasting plasma glucose, the HbA1c turnover, the trial effect and the
 body weight). `run_fit pkdb_models.models.dulaglutide --adopt <fit id>` copies
 the record of a finished fit (its parameters, problem, profile likelihood and

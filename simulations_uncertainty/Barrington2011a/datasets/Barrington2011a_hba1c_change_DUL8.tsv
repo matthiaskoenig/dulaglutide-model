@@ -1,3 +1,3 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Barrington2011a	DUL8	6.0	DUL8	hba1c (change)		plasma	NR	hba1c_change_DUL8	0.0	week	0.0								percent	percent	dimensionless
-Barrington2011a	DUL8	6.0	DUL8	hba1c (change)		plasma	NR	hba1c_change_DUL8	5.0	week	-0.959506497791623				0.494873879970126	0.202031415493023			percent	percent	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Barrington2011a	DUL8		6	dimensionless	DUL8	hba1c (change)	sample mean			plasma		hba1c_change_DUL8	0.0	day		percent	0.0			percent		percent					percent		dimensionless		baseline, change 0 by definition
+Barrington2011a	DUL8		5	dimensionless	DUL8	hba1c (change)	sample mean			plasma		hba1c_change_DUL8	35.0	day		percent	-0.9594	0.4503440906684577	0.20140000000000002	percent		percent	0.46940180390708536				percent		dimensionless		Fig3, LS mean (SEM) change from baseline after 5 weeks (study day 36, 35 days after the first dose); HbA1c of the subjects that completed 5 weeks (text)

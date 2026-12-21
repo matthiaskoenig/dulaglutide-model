@@ -1,9 +1,9 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Wysham2014	EXEN	276.0	EXEN	weight			NR	bodyweight_EXEN	0.0	week	97.0									kg	kg	dimensionless
-Wysham2014	EXEN	276.0	EXEN	weight			NR	bodyweight_EXEN	2.0	week	96.6444443489088				1.58221411702937		0.095238098121464			kg	kg	dimensionless
-Wysham2014	EXEN	276.0	EXEN	weight			NR	bodyweight_EXEN	4.0	week	96.4984126468965				2.10961882270585		0.12698413082862			kg	kg	dimensionless
-Wysham2014	EXEN	276.0	EXEN	weight			NR	bodyweight_EXEN	8.0	week	96.0476188371331				2.42606486513458		0.146031944215319			kg	kg	dimensionless
-Wysham2014	EXEN	276.0	EXEN	weight			NR	bodyweight_EXEN	13.0	week	95.8380950697065				3.37539092108507		0.203174657766393			kg	kg	dimensionless
-Wysham2014	EXEN	276.0	EXEN	weight			NR	bodyweight_EXEN	26.0	week	95.8571426408902				4.32472100081397		0.260317613520466			kg	kg	dimensionless
-Wysham2014	EXEN	276.0	EXEN	weight			NR	bodyweight_EXEN	39.0	week	96.1936507813484				5.16856370136216		0.311110975208312			kg	kg	dimensionless
-Wysham2014	EXEN	276.0	EXEN	weight			NR	bodyweight_EXEN	52.0	week	96.238095033376				5.80145176244106		0.349206359778703			kg	kg	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Wysham2014	EXEN		276	dimensionless	EXEN	weight	sample mean				NR	bodyweight_EXEN	0.0	week		kg	97.0			kg		kg					kg		dimensionless		
+Wysham2014	EXEN		276	dimensionless	EXEN	weight	sample mean				NR	bodyweight_EXEN	2.0	week		kg	96.6444443489088	1.58221411702937	0.095238098121464	kg		kg	0.01637149582356965				kg		dimensionless		
+Wysham2014	EXEN		276	dimensionless	EXEN	weight	sample mean				NR	bodyweight_EXEN	4.0	week		kg	96.4984126468965	2.10961882270585	0.12698413082862	kg		kg	0.021861694558907314				kg		dimensionless		
+Wysham2014	EXEN		276	dimensionless	EXEN	weight	sample mean				NR	bodyweight_EXEN	8.0	week		kg	96.0476188371331	2.42606486513458	0.146031944215319	kg		kg	0.02525897981134162				kg		dimensionless		
+Wysham2014	EXEN		276	dimensionless	EXEN	weight	sample mean				NR	bodyweight_EXEN	13.0	week		kg	95.8380950697065	3.37539092108507	0.203174657766393	kg		kg	0.03521972049454892				kg		dimensionless		
+Wysham2014	EXEN		276	dimensionless	EXEN	weight	sample mean				NR	bodyweight_EXEN	26.0	week		kg	95.8571426408902	4.32472100081397	0.260317613520466	kg		kg	0.045116314566309164				kg		dimensionless		
+Wysham2014	EXEN		276	dimensionless	EXEN	weight	sample mean				NR	bodyweight_EXEN	39.0	week		kg	96.1936507813484	5.16856370136216	0.311110975208312	kg		kg	0.05373081964744732				kg		dimensionless		
+Wysham2014	EXEN		276	dimensionless	EXEN	weight	sample mean				NR	bodyweight_EXEN	52.0	week		kg	96.238095033376	5.80145176244106	0.349206359778703	kg		kg	0.06028227969837805				kg		dimensionless		

@@ -1,0 +1,824 @@
+{
+ "contract": "figurereadouts/1",
+ "model": "dulaglutide_body",
+ "keys": {
+  "lu": {
+   "label": "lung",
+   "readouts": [
+    {
+     "id": "[LU__Cpl_dul]",
+     "label": "dulaglutide, lung plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[LU__Cti_dul]",
+     "label": "dulaglutide, lung tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "LU__Cu_ti_dul",
+     "label": "dulaglutide, lung tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "lu/sub:dul": {
+   "label": "dulaglutide, lung",
+   "readouts": [
+    {
+     "id": "[LU__Cpl_dul]",
+     "label": "dulaglutide, lung plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[LU__Cti_dul]",
+     "label": "dulaglutide, lung tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "LU__Cu_ti_dul",
+     "label": "dulaglutide, lung tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "he": {
+   "label": "heart",
+   "readouts": [
+    {
+     "id": "[HE__Cpl_dul]",
+     "label": "dulaglutide, heart plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[HE__Cti_dul]",
+     "label": "dulaglutide, heart tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "HE__Cu_ti_dul",
+     "label": "dulaglutide, heart tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "he/sub:dul": {
+   "label": "dulaglutide, heart",
+   "readouts": [
+    {
+     "id": "[HE__Cpl_dul]",
+     "label": "dulaglutide, heart plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[HE__Cti_dul]",
+     "label": "dulaglutide, heart tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "HE__Cu_ti_dul",
+     "label": "dulaglutide, heart tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "br": {
+   "label": "brain",
+   "readouts": [
+    {
+     "id": "[BR__Cpl_dul]",
+     "label": "dulaglutide, brain plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[BR__Cti_dul]",
+     "label": "dulaglutide, brain tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "BR__Cu_ti_dul",
+     "label": "dulaglutide, brain tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "br/sub:dul": {
+   "label": "dulaglutide, brain",
+   "readouts": [
+    {
+     "id": "[BR__Cpl_dul]",
+     "label": "dulaglutide, brain plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[BR__Cti_dul]",
+     "label": "dulaglutide, brain tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "BR__Cu_ti_dul",
+     "label": "dulaglutide, brain tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "li": {
+   "label": "liver",
+   "readouts": [
+    {
+     "id": "[LI__Cpl_dul]",
+     "label": "dulaglutide, liver plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[LI__Cti_dul]",
+     "label": "dulaglutide, liver tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "LI__Cu_ti_dul",
+     "label": "dulaglutide, liver tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "li/sub:dul": {
+   "label": "dulaglutide, liver",
+   "readouts": [
+    {
+     "id": "[LI__Cpl_dul]",
+     "label": "dulaglutide, liver plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[LI__Cti_dul]",
+     "label": "dulaglutide, liver tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "LI__Cu_ti_dul",
+     "label": "dulaglutide, liver tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "li/txt:MET: DULCAT: dul -> eliminated (first order)": {
+   "label": "DULCAT, liver",
+   "readouts": [
+    {
+     "id": "LI__DULCAT",
+     "label": "DULCAT, liver flux",
+     "unit": "mmole/min",
+     "kind": "flux"
+    }
+   ]
+  },
+  "ki": {
+   "label": "kidney",
+   "readouts": [
+    {
+     "id": "[KI__Cpl_dul]",
+     "label": "dulaglutide, kidney plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[KI__Cti_dul]",
+     "label": "dulaglutide, kidney tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "KI__Cu_ti_dul",
+     "label": "dulaglutide, kidney tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "ki/sub:dul": {
+   "label": "dulaglutide, kidney",
+   "readouts": [
+    {
+     "id": "[KI__Cpl_dul]",
+     "label": "dulaglutide, kidney plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[KI__Cti_dul]",
+     "label": "dulaglutide, kidney tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "KI__Cu_ti_dul",
+     "label": "dulaglutide, kidney tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "st": {
+   "label": "stomach",
+   "readouts": [
+    {
+     "id": "[ST__Cpl_dul]",
+     "label": "dulaglutide, stomach plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[ST__Cti_dul]",
+     "label": "dulaglutide, stomach tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "ST__Cu_ti_dul",
+     "label": "dulaglutide, stomach tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "st/sub:dul": {
+   "label": "dulaglutide, stomach",
+   "readouts": [
+    {
+     "id": "[ST__Cpl_dul]",
+     "label": "dulaglutide, stomach plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[ST__Cti_dul]",
+     "label": "dulaglutide, stomach tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "ST__Cu_ti_dul",
+     "label": "dulaglutide, stomach tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "si": {
+   "label": "small intestine",
+   "readouts": [
+    {
+     "id": "[GU__Cpl_dul]",
+     "label": "dulaglutide, small intestine plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[GU__Cti_dul]",
+     "label": "dulaglutide, small intestine tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "GU__Cu_ti_dul",
+     "label": "dulaglutide, small intestine tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "si/sub:dul": {
+   "label": "dulaglutide, small intestine",
+   "readouts": [
+    {
+     "id": "[GU__Cpl_dul]",
+     "label": "dulaglutide, small intestine plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[GU__Cti_dul]",
+     "label": "dulaglutide, small intestine tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "GU__Cu_ti_dul",
+     "label": "dulaglutide, small intestine tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "la": {
+   "label": "large intestine",
+   "readouts": []
+  },
+  "la/sub:dul": {
+   "label": "dulaglutide, large intestine",
+   "readouts": []
+  },
+  "sp": {
+   "label": "spleen",
+   "readouts": [
+    {
+     "id": "[SP__Cpl_dul]",
+     "label": "dulaglutide, spleen plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[SP__Cti_dul]",
+     "label": "dulaglutide, spleen tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "SP__Cu_ti_dul",
+     "label": "dulaglutide, spleen tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "sp/sub:dul": {
+   "label": "dulaglutide, spleen",
+   "readouts": [
+    {
+     "id": "[SP__Cpl_dul]",
+     "label": "dulaglutide, spleen plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[SP__Cti_dul]",
+     "label": "dulaglutide, spleen tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "SP__Cu_ti_dul",
+     "label": "dulaglutide, spleen tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "pa": {
+   "label": "pancreas",
+   "readouts": [
+    {
+     "id": "[PA__Cpl_dul]",
+     "label": "dulaglutide, pancreas plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[PA__Cti_dul]",
+     "label": "dulaglutide, pancreas tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "PA__Cu_ti_dul",
+     "label": "dulaglutide, pancreas tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "pa/sub:dul": {
+   "label": "dulaglutide, pancreas",
+   "readouts": [
+    {
+     "id": "[PA__Cpl_dul]",
+     "label": "dulaglutide, pancreas plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[PA__Cti_dul]",
+     "label": "dulaglutide, pancreas tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "PA__Cu_ti_dul",
+     "label": "dulaglutide, pancreas tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "mu": {
+   "label": "muscle",
+   "readouts": [
+    {
+     "id": "[MU__Cpl_dul]",
+     "label": "dulaglutide, muscle plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[MU__Cti_dul]",
+     "label": "dulaglutide, muscle tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "MU__Cu_ti_dul",
+     "label": "dulaglutide, muscle tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "mu/sub:dul": {
+   "label": "dulaglutide, muscle",
+   "readouts": [
+    {
+     "id": "[MU__Cpl_dul]",
+     "label": "dulaglutide, muscle plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[MU__Cti_dul]",
+     "label": "dulaglutide, muscle tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "MU__Cu_ti_dul",
+     "label": "dulaglutide, muscle tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "sk": {
+   "label": "skin",
+   "readouts": [
+    {
+     "id": "[SK__Cpl_dul]",
+     "label": "dulaglutide, skin plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[SK__Cti_dul]",
+     "label": "dulaglutide, skin tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "SK__Cu_ti_dul",
+     "label": "dulaglutide, skin tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "sk/sub:dul": {
+   "label": "dulaglutide, skin",
+   "readouts": [
+    {
+     "id": "[SK__Cpl_dul]",
+     "label": "dulaglutide, skin plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[SK__Cti_dul]",
+     "label": "dulaglutide, skin tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "SK__Cu_ti_dul",
+     "label": "dulaglutide, skin tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "ad": {
+   "label": "adipose tissue",
+   "readouts": [
+    {
+     "id": "[AD__Cpl_dul]",
+     "label": "dulaglutide, adipose tissue plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[AD__Cti_dul]",
+     "label": "dulaglutide, adipose tissue tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "AD__Cu_ti_dul",
+     "label": "dulaglutide, adipose tissue tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "ad/sub:dul": {
+   "label": "dulaglutide, adipose tissue",
+   "readouts": [
+    {
+     "id": "[AD__Cpl_dul]",
+     "label": "dulaglutide, adipose tissue plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[AD__Cti_dul]",
+     "label": "dulaglutide, adipose tissue tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "AD__Cu_ti_dul",
+     "label": "dulaglutide, adipose tissue tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "bo": {
+   "label": "bone",
+   "readouts": [
+    {
+     "id": "[BO__Cpl_dul]",
+     "label": "dulaglutide, bone plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[BO__Cti_dul]",
+     "label": "dulaglutide, bone tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "BO__Cu_ti_dul",
+     "label": "dulaglutide, bone tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "bo/sub:dul": {
+   "label": "dulaglutide, bone",
+   "readouts": [
+    {
+     "id": "[BO__Cpl_dul]",
+     "label": "dulaglutide, bone plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[BO__Cti_dul]",
+     "label": "dulaglutide, bone tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "BO__Cu_ti_dul",
+     "label": "dulaglutide, bone tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "go": {
+   "label": "gonads",
+   "readouts": [
+    {
+     "id": "[GO__Cpl_dul]",
+     "label": "dulaglutide, gonads plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[GO__Cti_dul]",
+     "label": "dulaglutide, gonads tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "GO__Cu_ti_dul",
+     "label": "dulaglutide, gonads tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "go/sub:dul": {
+   "label": "dulaglutide, gonads",
+   "readouts": [
+    {
+     "id": "[GO__Cpl_dul]",
+     "label": "dulaglutide, gonads plasma",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "[GO__Cti_dul]",
+     "label": "dulaglutide, gonads tissue",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "GO__Cu_ti_dul",
+     "label": "dulaglutide, gonads tissue unbound",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "blood": {
+   "label": "blood sample",
+   "readouts": [
+    {
+     "id": "Carm_dul",
+     "label": "dulaglutide, plasma (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_free_dul",
+     "label": "dulaglutide, unbound (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_blood_dul",
+     "label": "dulaglutide, blood (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "blood/sub:dul": {
+   "label": "dulaglutide, blood sample",
+   "readouts": [
+    {
+     "id": "Carm_dul",
+     "label": "dulaglutide, plasma (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_free_dul",
+     "label": "dulaglutide, unbound (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_blood_dul",
+     "label": "dulaglutide, blood (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "blood/txt:OBS: arm vein: the observer Carm of every substance": {
+   "label": "blood sample",
+   "readouts": [
+    {
+     "id": "Carm_dul",
+     "label": "dulaglutide, plasma (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_free_dul",
+     "label": "dulaglutide, unbound (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_blood_dul",
+     "label": "dulaglutide, blood (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "sample": {
+   "label": "blood sample",
+   "readouts": [
+    {
+     "id": "Carm_dul",
+     "label": "dulaglutide, plasma (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_free_dul",
+     "label": "dulaglutide, unbound (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_blood_dul",
+     "label": "dulaglutide, blood (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "sub:dul": {
+   "label": "dulaglutide",
+   "readouts": [
+    {
+     "id": "Carm_dul",
+     "label": "dulaglutide, plasma (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_free_dul",
+     "label": "dulaglutide, unbound (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    },
+    {
+     "id": "Carm_blood_dul",
+     "label": "dulaglutide, blood (sample)",
+     "unit": "mmole/liter",
+     "kind": "concentration"
+    }
+   ]
+  },
+  "lumen": {
+   "label": "intestinal lumen",
+   "readouts": []
+  },
+  "urine": {
+   "label": "urine",
+   "readouts": []
+  },
+  "feces": {
+   "label": "feces",
+   "readouts": []
+  },
+  "iv": {
+   "label": "intravenous dose",
+   "readouts": []
+  },
+  "route:iv": {
+   "label": "intravenous dose",
+   "readouts": []
+  },
+  "iv/txt:IV: dul into the venous blood": {
+   "label": "intravenous dose",
+   "readouts": []
+  },
+  "route:oral": {
+   "label": "oral dose",
+   "readouts": []
+  },
+  "bladder": {
+   "label": "bladder",
+   "readouts": []
+  },
+  "gallbladder": {
+   "label": "gallbladder",
+   "readouts": []
+  },
+  "uterus": {
+   "label": "uterus",
+   "readouts": []
+  }
+ }
+}

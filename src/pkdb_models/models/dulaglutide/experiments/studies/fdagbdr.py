@@ -61,7 +61,6 @@ class FDAGBDR(DulaglutideSimulationExperiment):
         "DUL075SC": 15 * 24,
         "DUL075IM": 8 * 24,
     }
-    infusion_duration: ClassVar[float] = 30  # [min]
     # not reported, 70 kg assumed for all groups
     bodyweight: ClassVar[float] = 70  # [kg]
 
@@ -83,15 +82,17 @@ class FDAGBDR(DulaglutideSimulationExperiment):
     @override
     def simulations(self) -> dict[str, Simulation]:
         simulations: dict[str, Simulation] = {}
+        # the durations of the infusions (TabInterventions)
+        df = self.load_dataframe("TabInterventions").set_index("name")
+        durations = (df["time_end"] - df["time"]).dropna()
         for group in self.groups:
             dose = self.doses[group]
             changes: list[Change] = []
             if self.routes[group] == Route.IV:
                 # infusion over 30 min
-                dosing = {"Ri_dul": Q(dose / self.infusion_duration, "mg/min")}
-                changes = [
-                    Change(self.infusion_duration / 60, {"Ri_dul": Q(0, "mg/min")})
-                ]
+                duration = Q(durations[group], df.loc[group, "time_unit"]).to("hr")
+                dosing = {"Ri_dul": (Q(dose, "mg") / duration).to("mg/min")}
+                changes = [Change(duration.m, {"Ri_dul": Q(0, "mg/min")})]
             else:
                 # SC and IM (simulated as SC, relative bioavailability IM/SC
                 # 0.958, the same tmax, Tab. 31)
@@ -129,7 +130,7 @@ class FDAGBDR(DulaglutideSimulationExperiment):
                     self,
                     task=f"task_dul_{group}",
                     xid="time",
-                    yid="[Cvep_dul]",
+                    yid="Carm_dul",
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.PLASMA,
@@ -170,7 +171,7 @@ class FDAGBDR(DulaglutideSimulationExperiment):
                 plots[0].add_data(
                     task=f"task_dul_{group}",
                     xid="time",
-                    yid="[Cvep_dul]",
+                    yid="Carm_dul",
                     label=group,
                     color=self.colors[group],
                 )

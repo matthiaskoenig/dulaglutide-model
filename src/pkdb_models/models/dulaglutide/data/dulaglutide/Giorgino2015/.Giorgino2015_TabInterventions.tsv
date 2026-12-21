@@ -1,4 +1,4 @@
-study	name	time	time_end	time_unit	route	application	measurement_type	form	substance	value	unit	comments
-Giorgino2015	GLAR	S0T24R546	NA	hr	subcutaneous	multiple dose	dosing	solution	insulin glargine	0.18	mg	Dosage depends on individual patients
-Giorgino2015	DUL075	S0T168R78	NA	hr	subcutaneous	multiple dose	dosing	solution	dulaglutide	0.75	mg	NA
-Giorgino2015	DUL15	S0T168R78	NA	hr	subcutaneous	multiple dose	dosing	solution	dulaglutide	1.5	mg	NA
+study	name	time	time_end	time_unit	interval	doses	route	application	measurement_type	form	substance	value	unit	comments
+Giorgino2015	DUL15	0.0	NA	hr	168.0	78	subcutaneous	multiple dose	dosing	solution	dulaglutide	1.5	mg	NA
+Giorgino2015	DUL075	0.0	NA	hr	168.0	78	subcutaneous	multiple dose	dosing	solution	dulaglutide	0.75	mg	NA
+Giorgino2015	GLAR	0.0	NA	hr	24.0	546	subcutaneous	multiple dose	dosing	solution	insulin glargine	0.18	mg	NA

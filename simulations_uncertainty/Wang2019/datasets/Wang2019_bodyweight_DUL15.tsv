@@ -1,10 +1,10 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Wang2019	DUL15	253.0	DUL15	weight			NR	bodyweight_DUL15	0.0	week	73.6									kg	kg	dimensionless
-Wang2019	DUL15	253.0	DUL15	weight			NR	bodyweight_DUL15	2.0	week	73.285649217381				1.59421840310636		0.100227652271485			kg	kg	dimensionless
-Wang2019	DUL15	253.0	DUL15	weight			NR	bodyweight_DUL15	4.0	week	72.8391798261775				1.88407780238248		0.118450956570106			kg	kg	dimensionless
-Wang2019	DUL15	253.0	DUL15	weight			NR	bodyweight_DUL15	8.0	week	72.4656036521686				2.17393720165865		0.13667426086873			kg	kg	dimensionless
-Wang2019	DUL15	253.0	DUL15	weight			NR	bodyweight_DUL15	14.0	week	72.3471526955985				2.75365600021087		0.17312086946597			kg	kg	dimensionless
-Wang2019	DUL15	253.0	DUL15	weight			NR	bodyweight_DUL15	20.0	week	72.3107060870013				3.04350987087877		0.19134382618397			kg	kg	dimensionless
-Wang2019	DUL15	253.0	DUL15	weight			NR	bodyweight_DUL15	26.0	week	72.1193622608173				2.89858293554482		0.18223234782497			kg	kg	dimensionless
-Wang2019	DUL15	253.0	DUL15	weight			NR	bodyweight_DUL15	39.0	week	72.1284737391763				3.18844233482093		0.20045565212359			kg	kg	dimensionless
-Wang2019	DUL15	253.0	DUL15	weight			NR	bodyweight_DUL15	52.0	week	72.5111617391248				3.18844233482093		0.20045565212359			kg	kg	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Wang2019	DUL15		253	dimensionless	DUL15	weight	sample mean				NR	bodyweight_DUL15	0.0	week		kg	73.6	13.0	0.8173029975005109	kg		kg	0.1766304347826087				kg		dimensionless		baseline of Table 1 (mean (SD))
+Wang2019	DUL15		253	dimensionless	DUL15	weight	sample mean				NR	bodyweight_DUL15	2.0	week		kg	73.2856			kg		kg					kg		dimensionless		derived: baseline of Table 1 (73.6) + LS mean change of Fig. 2F (-0.314351); no spread printed for the absolute value (SE of the change 0.100 kg)
+Wang2019	DUL15		253	dimensionless	DUL15	weight	sample mean				NR	bodyweight_DUL15	4.0	week		kg	72.8392			kg		kg					kg		dimensionless		derived: baseline of Table 1 (73.6) + LS mean change of Fig. 2F (-0.76082); no spread printed for the absolute value (SE of the change 0.118 kg)
+Wang2019	DUL15		253	dimensionless	DUL15	weight	sample mean				NR	bodyweight_DUL15	8.0	week		kg	72.4656			kg		kg					kg		dimensionless		derived: baseline of Table 1 (73.6) + LS mean change of Fig. 2F (-1.1344); no spread printed for the absolute value (SE of the change 0.137 kg)
+Wang2019	DUL15		253	dimensionless	DUL15	weight	sample mean				NR	bodyweight_DUL15	14.0	week		kg	72.3472			kg		kg					kg		dimensionless		derived: baseline of Table 1 (73.6) + LS mean change of Fig. 2F (-1.25285); no spread printed for the absolute value (SE of the change 0.173 kg)
+Wang2019	DUL15		253	dimensionless	DUL15	weight	sample mean				NR	bodyweight_DUL15	20.0	week		kg	72.3107			kg		kg					kg		dimensionless		derived: baseline of Table 1 (73.6) + LS mean change of Fig. 2F (-1.28929); no spread printed for the absolute value (SE of the change 0.191 kg)
+Wang2019	DUL15		253	dimensionless	DUL15	weight	sample mean				NR	bodyweight_DUL15	26.0	week		kg	72.13			kg		kg					kg		dimensionless		derived: baseline of Table 1 (73.6) + LS mean change of the text (-1.47); no spread printed for the absolute value (SE of the change 0.197 kg)
+Wang2019	DUL15		253	dimensionless	DUL15	weight	sample mean				NR	bodyweight_DUL15	39.0	week		kg	72.1285			kg		kg					kg		dimensionless		derived: baseline of Table 1 (73.6) + LS mean change of Fig. 2F (-1.47153); no spread printed for the absolute value (SE of the change 0.200 kg)
+Wang2019	DUL15		253	dimensionless	DUL15	weight	sample mean				NR	bodyweight_DUL15	52.0	week		kg	72.5112			kg		kg					kg		dimensionless		derived: baseline of Table 1 (73.6) + LS mean change of Fig. 2F (-1.08884); no spread printed for the absolute value (SE of the change 0.200 kg)

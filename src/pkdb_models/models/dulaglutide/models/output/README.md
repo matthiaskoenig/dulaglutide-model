@@ -7,7 +7,7 @@
 This repository provides the dulaglutide physiologically based pharmacokinetics/pharmacodynamics (PBPK/PD) model.
 
 The model is distributed in [SBML](http://sbml.org) format available from [`dulaglutide_body.xml`](./models/dulaglutide_body.xml) with 
-corresponding [SBML4humans model report](https://sbml4humans.de/report?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmatthiaskoenig%2Fdulaglutide-model%2Fmain%2Fmodels%2Fdulaglutide_body.xml) and [model equations](./models/dulaglutide_body.md).
+corresponding [SBML4humans model report](https://sbml4humans.de/#/report?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmatthiaskoenig%2Fdulaglutide-model%2Fmain%2Fmodels%2Fdulaglutide_body.xml) and [model equations](./models/dulaglutide_body.md).
 
 The COMBINE archive is available from [`dulaglutide_model.omex`](./dulaglutide_model.omex).
 

@@ -1,8 +1,9 @@
 {
   "experiment_id": "DoseDependencyExperiment",
-  "base_path": "/home/mkoenig/git/dulaglutide-model/src/pkdb_models/models/dulaglutide",
+  "engine": "core",
+  "base_path": "../../../src/pkdb_models/models/dulaglutide",
   "data_path": [
-    "/home/mkoenig/git/dulaglutide-model/src/pkdb_models/models/dulaglutide/data/dulaglutide"
+    "../../../src/pkdb_models/models/dulaglutide/data/dulaglutide"
   ],
   "models": {
     "model": {
@@ -11,36 +12,34 @@
       "language": "SBML",
       "language_type": "SBML",
       "source": {
-        "source": "/home/mkoenig/git/dulaglutide-model/src/pkdb_models/models/dulaglutide/models/output/models/dulaglutide_body.xml",
-        "path": "/home/mkoenig/git/dulaglutide-model/src/pkdb_models/models/dulaglutide/models/output/models/dulaglutide_body.xml",
+        "source": "../../../src/pkdb_models/models/dulaglutide/models/output/models/dulaglutide_body_flat.xml",
+        "path": "../../../src/pkdb_models/models/dulaglutide/models/output/models/dulaglutide_body_flat.xml",
         "content": null
       },
       "base_path": null,
       "changes": {},
       "selections": [
-        "Abody_dul",
-        "Acat_dul",
-        "Asc_deg_dul",
+        "Aloss_sc_dul",
+        "Asc_dul",
+        "BODYWEIGHT__BW0",
+        "BODYWEIGHT__BW_change",
+        "BODYWEIGHT__BW_ratio",
+        "BODYWEIGHT__FAT",
+        "BODYWEIGHT__LBW0",
+        "BODYWEIGHT__SAT",
         "BW",
-        "BW0",
-        "BW_change",
-        "BW_ratio",
-        "FAT",
+        "Carm_dul",
+        "HBA1C__fpg0",
+        "HBA1C__fpg_change",
+        "HBA1C__fpg_ratio",
+        "HBA1C__hba1c",
+        "HBA1C__hba1c0",
+        "HBA1C__hba1c_change",
+        "HBA1C__hba1c_ratio",
         "IVDOSE_dul",
-        "LBW0",
         "Ri_dul",
-        "SAT",
-        "SCDEPOT_dul",
         "SCDOSE_dul",
-        "[Cvep_dul]",
-        "[fpg]",
-        "fpg0",
-        "fpg_change",
-        "fpg_ratio",
-        "hba1c",
-        "hba1c0",
-        "hba1c_change",
-        "hba1c_ratio",
+        "[HBA1C__fpg]",
         "time"
       ],
       "parameters": {}
@@ -91,15 +90,15 @@
       "start": 0.0,
       "end": 6552,
       "preinit_changes": {
-        "BW0": {
+        "BODYWEIGHT__BW0": {
           "value": 90,
           "unit": "kilogram"
         },
-        "hba1c0": {
+        "HBA1C__hba1c0": {
           "value": 8.0,
           "unit": "percent"
         },
-        "fpg0": {
+        "HBA1C__fpg0": {
           "value": 9.14,
           "unit": "millimolar"
         },
@@ -153,15 +152,15 @@
       "start": 0.0,
       "end": 6552,
       "preinit_changes": {
-        "BW0": {
+        "BODYWEIGHT__BW0": {
           "value": 90,
           "unit": "kilogram"
         },
-        "hba1c0": {
+        "HBA1C__hba1c0": {
           "value": 8.0,
           "unit": "percent"
         },
-        "fpg0": {
+        "HBA1C__fpg0": {
           "value": 9.14,
           "unit": "millimolar"
         },
@@ -215,15 +214,15 @@
       "start": 0.0,
       "end": 6552,
       "preinit_changes": {
-        "BW0": {
+        "BODYWEIGHT__BW0": {
           "value": 90,
           "unit": "kilogram"
         },
-        "hba1c0": {
+        "HBA1C__hba1c0": {
           "value": 8.0,
           "unit": "percent"
         },
-        "fpg0": {
+        "HBA1C__fpg0": {
           "value": 9.14,
           "unit": "millimolar"
         },
@@ -277,15 +276,15 @@
       "start": 0.0,
       "end": 6552,
       "preinit_changes": {
-        "BW0": {
+        "BODYWEIGHT__BW0": {
           "value": 90,
           "unit": "kilogram"
         },
-        "hba1c0": {
+        "HBA1C__hba1c0": {
           "value": 8.0,
           "unit": "percent"
         },
-        "fpg0": {
+        "HBA1C__fpg0": {
           "value": 9.14,
           "unit": "millimolar"
         },
@@ -339,15 +338,15 @@
       "start": 0.0,
       "end": 6552,
       "preinit_changes": {
-        "BW0": {
+        "BODYWEIGHT__BW0": {
           "value": 90,
           "unit": "kilogram"
         },
-        "hba1c0": {
+        "HBA1C__hba1c0": {
           "value": 8.0,
           "unit": "percent"
         },
-        "fpg0": {
+        "HBA1C__fpg0": {
           "value": 9.14,
           "unit": "millimolar"
         },
@@ -449,11 +448,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0__SCDEPOT_dul": {
+    "task_dul_dul_SC_0__Asc_dul": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0__SCDEPOT_dul",
-      "index": "SCDEPOT_dul",
-      "selection": "SCDEPOT_dul",
+      "sid": "task_dul_dul_SC_0__Asc_dul",
+      "index": "Asc_dul",
+      "selection": "Asc_dul",
       "unit": null,
       "task": "task_dul_dul_SC_0",
       "dataset": null,
@@ -462,11 +461,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0__conc__Cvep_dul": {
+    "task_dul_dul_SC_0__Carm_dul": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0__conc__Cvep_dul",
-      "index": "Cvep_dul",
-      "selection": "[Cvep_dul]",
+      "sid": "task_dul_dul_SC_0__Carm_dul",
+      "index": "Carm_dul",
+      "selection": "Carm_dul",
       "unit": null,
       "task": "task_dul_dul_SC_0",
       "dataset": null,
@@ -475,11 +474,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0__Abody_dul": {
+    "task_dul_dul_SC_0__Aloss_sc_dul": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0__Abody_dul",
-      "index": "Abody_dul",
-      "selection": "Abody_dul",
+      "sid": "task_dul_dul_SC_0__Aloss_sc_dul",
+      "index": "Aloss_sc_dul",
+      "selection": "Aloss_sc_dul",
       "unit": null,
       "task": "task_dul_dul_SC_0",
       "dataset": null,
@@ -488,37 +487,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0__Acat_dul": {
+    "task_dul_dul_SC_0__BODYWEIGHT__BW0": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0__Acat_dul",
-      "index": "Acat_dul",
-      "selection": "Acat_dul",
-      "unit": null,
-      "task": "task_dul_dul_SC_0",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_dul_SC_0__Asc_deg_dul": {
-      "type": "TASK",
-      "sid": "task_dul_dul_SC_0__Asc_deg_dul",
-      "index": "Asc_deg_dul",
-      "selection": "Asc_deg_dul",
-      "unit": null,
-      "task": "task_dul_dul_SC_0",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_dul_SC_0__BW0": {
-      "type": "TASK",
-      "sid": "task_dul_dul_SC_0__BW0",
-      "index": "BW0",
-      "selection": "BW0",
+      "sid": "task_dul_dul_SC_0__BODYWEIGHT__BW0",
+      "index": "BODYWEIGHT__BW0",
+      "selection": "BODYWEIGHT__BW0",
       "unit": null,
       "task": "task_dul_dul_SC_0",
       "dataset": null,
@@ -540,11 +513,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0__BW_change": {
+    "task_dul_dul_SC_0__BODYWEIGHT__BW_change": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0__BW_change",
-      "index": "BW_change",
-      "selection": "BW_change",
+      "sid": "task_dul_dul_SC_0__BODYWEIGHT__BW_change",
+      "index": "BODYWEIGHT__BW_change",
+      "selection": "BODYWEIGHT__BW_change",
       "unit": null,
       "task": "task_dul_dul_SC_0",
       "dataset": null,
@@ -553,11 +526,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0__BW_ratio": {
+    "task_dul_dul_SC_0__BODYWEIGHT__BW_ratio": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0__BW_ratio",
-      "index": "BW_ratio",
-      "selection": "BW_ratio",
+      "sid": "task_dul_dul_SC_0__BODYWEIGHT__BW_ratio",
+      "index": "BODYWEIGHT__BW_ratio",
+      "selection": "BODYWEIGHT__BW_ratio",
       "unit": null,
       "task": "task_dul_dul_SC_0",
       "dataset": null,
@@ -566,11 +539,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0__LBW0": {
+    "task_dul_dul_SC_0__BODYWEIGHT__LBW0": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0__LBW0",
-      "index": "LBW0",
-      "selection": "LBW0",
+      "sid": "task_dul_dul_SC_0__BODYWEIGHT__LBW0",
+      "index": "BODYWEIGHT__LBW0",
+      "selection": "BODYWEIGHT__LBW0",
       "unit": null,
       "task": "task_dul_dul_SC_0",
       "dataset": null,
@@ -579,11 +552,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0__FAT": {
+    "task_dul_dul_SC_0__BODYWEIGHT__FAT": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0__FAT",
-      "index": "FAT",
-      "selection": "FAT",
+      "sid": "task_dul_dul_SC_0__BODYWEIGHT__FAT",
+      "index": "BODYWEIGHT__FAT",
+      "selection": "BODYWEIGHT__FAT",
       "unit": null,
       "task": "task_dul_dul_SC_0",
       "dataset": null,
@@ -592,11 +565,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0__SAT": {
+    "task_dul_dul_SC_0__BODYWEIGHT__SAT": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0__SAT",
-      "index": "SAT",
-      "selection": "SAT",
+      "sid": "task_dul_dul_SC_0__BODYWEIGHT__SAT",
+      "index": "BODYWEIGHT__SAT",
+      "selection": "BODYWEIGHT__SAT",
       "unit": null,
       "task": "task_dul_dul_SC_0",
       "dataset": null,
@@ -605,11 +578,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0__hba1c0": {
+    "task_dul_dul_SC_0__HBA1C__hba1c0": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0__hba1c0",
-      "index": "hba1c0",
-      "selection": "hba1c0",
+      "sid": "task_dul_dul_SC_0__HBA1C__hba1c0",
+      "index": "HBA1C__hba1c0",
+      "selection": "HBA1C__hba1c0",
       "unit": null,
       "task": "task_dul_dul_SC_0",
       "dataset": null,
@@ -618,11 +591,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0__hba1c": {
+    "task_dul_dul_SC_0__HBA1C__hba1c": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0__hba1c",
-      "index": "hba1c",
-      "selection": "hba1c",
+      "sid": "task_dul_dul_SC_0__HBA1C__hba1c",
+      "index": "HBA1C__hba1c",
+      "selection": "HBA1C__hba1c",
       "unit": null,
       "task": "task_dul_dul_SC_0",
       "dataset": null,
@@ -631,11 +604,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0__hba1c_change": {
+    "task_dul_dul_SC_0__HBA1C__hba1c_change": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0__hba1c_change",
-      "index": "hba1c_change",
-      "selection": "hba1c_change",
+      "sid": "task_dul_dul_SC_0__HBA1C__hba1c_change",
+      "index": "HBA1C__hba1c_change",
+      "selection": "HBA1C__hba1c_change",
       "unit": null,
       "task": "task_dul_dul_SC_0",
       "dataset": null,
@@ -644,11 +617,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0__hba1c_ratio": {
+    "task_dul_dul_SC_0__HBA1C__hba1c_ratio": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0__hba1c_ratio",
-      "index": "hba1c_ratio",
-      "selection": "hba1c_ratio",
+      "sid": "task_dul_dul_SC_0__HBA1C__hba1c_ratio",
+      "index": "HBA1C__hba1c_ratio",
+      "selection": "HBA1C__hba1c_ratio",
       "unit": null,
       "task": "task_dul_dul_SC_0",
       "dataset": null,
@@ -657,11 +630,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0__fpg0": {
+    "task_dul_dul_SC_0__HBA1C__fpg0": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0__fpg0",
-      "index": "fpg0",
-      "selection": "fpg0",
+      "sid": "task_dul_dul_SC_0__HBA1C__fpg0",
+      "index": "HBA1C__fpg0",
+      "selection": "HBA1C__fpg0",
       "unit": null,
       "task": "task_dul_dul_SC_0",
       "dataset": null,
@@ -670,11 +643,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0__conc__fpg": {
+    "task_dul_dul_SC_0__conc__HBA1C__fpg": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0__conc__fpg",
-      "index": "fpg",
-      "selection": "[fpg]",
+      "sid": "task_dul_dul_SC_0__conc__HBA1C__fpg",
+      "index": "HBA1C__fpg",
+      "selection": "[HBA1C__fpg]",
       "unit": null,
       "task": "task_dul_dul_SC_0",
       "dataset": null,
@@ -683,11 +656,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0__fpg_change": {
+    "task_dul_dul_SC_0__HBA1C__fpg_change": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0__fpg_change",
-      "index": "fpg_change",
-      "selection": "fpg_change",
+      "sid": "task_dul_dul_SC_0__HBA1C__fpg_change",
+      "index": "HBA1C__fpg_change",
+      "selection": "HBA1C__fpg_change",
       "unit": null,
       "task": "task_dul_dul_SC_0",
       "dataset": null,
@@ -696,11 +669,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0__fpg_ratio": {
+    "task_dul_dul_SC_0__HBA1C__fpg_ratio": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0__fpg_ratio",
-      "index": "fpg_ratio",
-      "selection": "fpg_ratio",
+      "sid": "task_dul_dul_SC_0__HBA1C__fpg_ratio",
+      "index": "HBA1C__fpg_ratio",
+      "selection": "HBA1C__fpg_ratio",
       "unit": null,
       "task": "task_dul_dul_SC_0",
       "dataset": null,
@@ -761,11 +734,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p25__SCDEPOT_dul": {
+    "task_dul_dul_SC_0p25__Asc_dul": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p25__SCDEPOT_dul",
-      "index": "SCDEPOT_dul",
-      "selection": "SCDEPOT_dul",
+      "sid": "task_dul_dul_SC_0p25__Asc_dul",
+      "index": "Asc_dul",
+      "selection": "Asc_dul",
       "unit": null,
       "task": "task_dul_dul_SC_0p25",
       "dataset": null,
@@ -774,11 +747,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p25__conc__Cvep_dul": {
+    "task_dul_dul_SC_0p25__Carm_dul": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p25__conc__Cvep_dul",
-      "index": "Cvep_dul",
-      "selection": "[Cvep_dul]",
+      "sid": "task_dul_dul_SC_0p25__Carm_dul",
+      "index": "Carm_dul",
+      "selection": "Carm_dul",
       "unit": null,
       "task": "task_dul_dul_SC_0p25",
       "dataset": null,
@@ -787,11 +760,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p25__Abody_dul": {
+    "task_dul_dul_SC_0p25__Aloss_sc_dul": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p25__Abody_dul",
-      "index": "Abody_dul",
-      "selection": "Abody_dul",
+      "sid": "task_dul_dul_SC_0p25__Aloss_sc_dul",
+      "index": "Aloss_sc_dul",
+      "selection": "Aloss_sc_dul",
       "unit": null,
       "task": "task_dul_dul_SC_0p25",
       "dataset": null,
@@ -800,37 +773,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p25__Acat_dul": {
+    "task_dul_dul_SC_0p25__BODYWEIGHT__BW0": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p25__Acat_dul",
-      "index": "Acat_dul",
-      "selection": "Acat_dul",
-      "unit": null,
-      "task": "task_dul_dul_SC_0p25",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_dul_SC_0p25__Asc_deg_dul": {
-      "type": "TASK",
-      "sid": "task_dul_dul_SC_0p25__Asc_deg_dul",
-      "index": "Asc_deg_dul",
-      "selection": "Asc_deg_dul",
-      "unit": null,
-      "task": "task_dul_dul_SC_0p25",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_dul_SC_0p25__BW0": {
-      "type": "TASK",
-      "sid": "task_dul_dul_SC_0p25__BW0",
-      "index": "BW0",
-      "selection": "BW0",
+      "sid": "task_dul_dul_SC_0p25__BODYWEIGHT__BW0",
+      "index": "BODYWEIGHT__BW0",
+      "selection": "BODYWEIGHT__BW0",
       "unit": null,
       "task": "task_dul_dul_SC_0p25",
       "dataset": null,
@@ -852,11 +799,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p25__BW_change": {
+    "task_dul_dul_SC_0p25__BODYWEIGHT__BW_change": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p25__BW_change",
-      "index": "BW_change",
-      "selection": "BW_change",
+      "sid": "task_dul_dul_SC_0p25__BODYWEIGHT__BW_change",
+      "index": "BODYWEIGHT__BW_change",
+      "selection": "BODYWEIGHT__BW_change",
       "unit": null,
       "task": "task_dul_dul_SC_0p25",
       "dataset": null,
@@ -865,11 +812,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p25__BW_ratio": {
+    "task_dul_dul_SC_0p25__BODYWEIGHT__BW_ratio": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p25__BW_ratio",
-      "index": "BW_ratio",
-      "selection": "BW_ratio",
+      "sid": "task_dul_dul_SC_0p25__BODYWEIGHT__BW_ratio",
+      "index": "BODYWEIGHT__BW_ratio",
+      "selection": "BODYWEIGHT__BW_ratio",
       "unit": null,
       "task": "task_dul_dul_SC_0p25",
       "dataset": null,
@@ -878,11 +825,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p25__LBW0": {
+    "task_dul_dul_SC_0p25__BODYWEIGHT__LBW0": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p25__LBW0",
-      "index": "LBW0",
-      "selection": "LBW0",
+      "sid": "task_dul_dul_SC_0p25__BODYWEIGHT__LBW0",
+      "index": "BODYWEIGHT__LBW0",
+      "selection": "BODYWEIGHT__LBW0",
       "unit": null,
       "task": "task_dul_dul_SC_0p25",
       "dataset": null,
@@ -891,11 +838,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p25__FAT": {
+    "task_dul_dul_SC_0p25__BODYWEIGHT__FAT": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p25__FAT",
-      "index": "FAT",
-      "selection": "FAT",
+      "sid": "task_dul_dul_SC_0p25__BODYWEIGHT__FAT",
+      "index": "BODYWEIGHT__FAT",
+      "selection": "BODYWEIGHT__FAT",
       "unit": null,
       "task": "task_dul_dul_SC_0p25",
       "dataset": null,
@@ -904,11 +851,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p25__SAT": {
+    "task_dul_dul_SC_0p25__BODYWEIGHT__SAT": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p25__SAT",
-      "index": "SAT",
-      "selection": "SAT",
+      "sid": "task_dul_dul_SC_0p25__BODYWEIGHT__SAT",
+      "index": "BODYWEIGHT__SAT",
+      "selection": "BODYWEIGHT__SAT",
       "unit": null,
       "task": "task_dul_dul_SC_0p25",
       "dataset": null,
@@ -917,11 +864,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p25__hba1c0": {
+    "task_dul_dul_SC_0p25__HBA1C__hba1c0": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p25__hba1c0",
-      "index": "hba1c0",
-      "selection": "hba1c0",
+      "sid": "task_dul_dul_SC_0p25__HBA1C__hba1c0",
+      "index": "HBA1C__hba1c0",
+      "selection": "HBA1C__hba1c0",
       "unit": null,
       "task": "task_dul_dul_SC_0p25",
       "dataset": null,
@@ -930,11 +877,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p25__hba1c": {
+    "task_dul_dul_SC_0p25__HBA1C__hba1c": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p25__hba1c",
-      "index": "hba1c",
-      "selection": "hba1c",
+      "sid": "task_dul_dul_SC_0p25__HBA1C__hba1c",
+      "index": "HBA1C__hba1c",
+      "selection": "HBA1C__hba1c",
       "unit": null,
       "task": "task_dul_dul_SC_0p25",
       "dataset": null,
@@ -943,11 +890,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p25__hba1c_change": {
+    "task_dul_dul_SC_0p25__HBA1C__hba1c_change": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p25__hba1c_change",
-      "index": "hba1c_change",
-      "selection": "hba1c_change",
+      "sid": "task_dul_dul_SC_0p25__HBA1C__hba1c_change",
+      "index": "HBA1C__hba1c_change",
+      "selection": "HBA1C__hba1c_change",
       "unit": null,
       "task": "task_dul_dul_SC_0p25",
       "dataset": null,
@@ -956,11 +903,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p25__hba1c_ratio": {
+    "task_dul_dul_SC_0p25__HBA1C__hba1c_ratio": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p25__hba1c_ratio",
-      "index": "hba1c_ratio",
-      "selection": "hba1c_ratio",
+      "sid": "task_dul_dul_SC_0p25__HBA1C__hba1c_ratio",
+      "index": "HBA1C__hba1c_ratio",
+      "selection": "HBA1C__hba1c_ratio",
       "unit": null,
       "task": "task_dul_dul_SC_0p25",
       "dataset": null,
@@ -969,11 +916,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p25__fpg0": {
+    "task_dul_dul_SC_0p25__HBA1C__fpg0": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p25__fpg0",
-      "index": "fpg0",
-      "selection": "fpg0",
+      "sid": "task_dul_dul_SC_0p25__HBA1C__fpg0",
+      "index": "HBA1C__fpg0",
+      "selection": "HBA1C__fpg0",
       "unit": null,
       "task": "task_dul_dul_SC_0p25",
       "dataset": null,
@@ -982,11 +929,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p25__conc__fpg": {
+    "task_dul_dul_SC_0p25__conc__HBA1C__fpg": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p25__conc__fpg",
-      "index": "fpg",
-      "selection": "[fpg]",
+      "sid": "task_dul_dul_SC_0p25__conc__HBA1C__fpg",
+      "index": "HBA1C__fpg",
+      "selection": "[HBA1C__fpg]",
       "unit": null,
       "task": "task_dul_dul_SC_0p25",
       "dataset": null,
@@ -995,11 +942,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p25__fpg_change": {
+    "task_dul_dul_SC_0p25__HBA1C__fpg_change": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p25__fpg_change",
-      "index": "fpg_change",
-      "selection": "fpg_change",
+      "sid": "task_dul_dul_SC_0p25__HBA1C__fpg_change",
+      "index": "HBA1C__fpg_change",
+      "selection": "HBA1C__fpg_change",
       "unit": null,
       "task": "task_dul_dul_SC_0p25",
       "dataset": null,
@@ -1008,11 +955,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p25__fpg_ratio": {
+    "task_dul_dul_SC_0p25__HBA1C__fpg_ratio": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p25__fpg_ratio",
-      "index": "fpg_ratio",
-      "selection": "fpg_ratio",
+      "sid": "task_dul_dul_SC_0p25__HBA1C__fpg_ratio",
+      "index": "HBA1C__fpg_ratio",
+      "selection": "HBA1C__fpg_ratio",
       "unit": null,
       "task": "task_dul_dul_SC_0p25",
       "dataset": null,
@@ -1073,11 +1020,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p5__SCDEPOT_dul": {
+    "task_dul_dul_SC_0p5__Asc_dul": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p5__SCDEPOT_dul",
-      "index": "SCDEPOT_dul",
-      "selection": "SCDEPOT_dul",
+      "sid": "task_dul_dul_SC_0p5__Asc_dul",
+      "index": "Asc_dul",
+      "selection": "Asc_dul",
       "unit": null,
       "task": "task_dul_dul_SC_0p5",
       "dataset": null,
@@ -1086,11 +1033,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p5__conc__Cvep_dul": {
+    "task_dul_dul_SC_0p5__Carm_dul": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p5__conc__Cvep_dul",
-      "index": "Cvep_dul",
-      "selection": "[Cvep_dul]",
+      "sid": "task_dul_dul_SC_0p5__Carm_dul",
+      "index": "Carm_dul",
+      "selection": "Carm_dul",
       "unit": null,
       "task": "task_dul_dul_SC_0p5",
       "dataset": null,
@@ -1099,11 +1046,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p5__Abody_dul": {
+    "task_dul_dul_SC_0p5__Aloss_sc_dul": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p5__Abody_dul",
-      "index": "Abody_dul",
-      "selection": "Abody_dul",
+      "sid": "task_dul_dul_SC_0p5__Aloss_sc_dul",
+      "index": "Aloss_sc_dul",
+      "selection": "Aloss_sc_dul",
       "unit": null,
       "task": "task_dul_dul_SC_0p5",
       "dataset": null,
@@ -1112,37 +1059,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p5__Acat_dul": {
+    "task_dul_dul_SC_0p5__BODYWEIGHT__BW0": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p5__Acat_dul",
-      "index": "Acat_dul",
-      "selection": "Acat_dul",
-      "unit": null,
-      "task": "task_dul_dul_SC_0p5",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_dul_SC_0p5__Asc_deg_dul": {
-      "type": "TASK",
-      "sid": "task_dul_dul_SC_0p5__Asc_deg_dul",
-      "index": "Asc_deg_dul",
-      "selection": "Asc_deg_dul",
-      "unit": null,
-      "task": "task_dul_dul_SC_0p5",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_dul_SC_0p5__BW0": {
-      "type": "TASK",
-      "sid": "task_dul_dul_SC_0p5__BW0",
-      "index": "BW0",
-      "selection": "BW0",
+      "sid": "task_dul_dul_SC_0p5__BODYWEIGHT__BW0",
+      "index": "BODYWEIGHT__BW0",
+      "selection": "BODYWEIGHT__BW0",
       "unit": null,
       "task": "task_dul_dul_SC_0p5",
       "dataset": null,
@@ -1164,11 +1085,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p5__BW_change": {
+    "task_dul_dul_SC_0p5__BODYWEIGHT__BW_change": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p5__BW_change",
-      "index": "BW_change",
-      "selection": "BW_change",
+      "sid": "task_dul_dul_SC_0p5__BODYWEIGHT__BW_change",
+      "index": "BODYWEIGHT__BW_change",
+      "selection": "BODYWEIGHT__BW_change",
       "unit": null,
       "task": "task_dul_dul_SC_0p5",
       "dataset": null,
@@ -1177,11 +1098,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p5__BW_ratio": {
+    "task_dul_dul_SC_0p5__BODYWEIGHT__BW_ratio": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p5__BW_ratio",
-      "index": "BW_ratio",
-      "selection": "BW_ratio",
+      "sid": "task_dul_dul_SC_0p5__BODYWEIGHT__BW_ratio",
+      "index": "BODYWEIGHT__BW_ratio",
+      "selection": "BODYWEIGHT__BW_ratio",
       "unit": null,
       "task": "task_dul_dul_SC_0p5",
       "dataset": null,
@@ -1190,11 +1111,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p5__LBW0": {
+    "task_dul_dul_SC_0p5__BODYWEIGHT__LBW0": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p5__LBW0",
-      "index": "LBW0",
-      "selection": "LBW0",
+      "sid": "task_dul_dul_SC_0p5__BODYWEIGHT__LBW0",
+      "index": "BODYWEIGHT__LBW0",
+      "selection": "BODYWEIGHT__LBW0",
       "unit": null,
       "task": "task_dul_dul_SC_0p5",
       "dataset": null,
@@ -1203,11 +1124,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p5__FAT": {
+    "task_dul_dul_SC_0p5__BODYWEIGHT__FAT": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p5__FAT",
-      "index": "FAT",
-      "selection": "FAT",
+      "sid": "task_dul_dul_SC_0p5__BODYWEIGHT__FAT",
+      "index": "BODYWEIGHT__FAT",
+      "selection": "BODYWEIGHT__FAT",
       "unit": null,
       "task": "task_dul_dul_SC_0p5",
       "dataset": null,
@@ -1216,11 +1137,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p5__SAT": {
+    "task_dul_dul_SC_0p5__BODYWEIGHT__SAT": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p5__SAT",
-      "index": "SAT",
-      "selection": "SAT",
+      "sid": "task_dul_dul_SC_0p5__BODYWEIGHT__SAT",
+      "index": "BODYWEIGHT__SAT",
+      "selection": "BODYWEIGHT__SAT",
       "unit": null,
       "task": "task_dul_dul_SC_0p5",
       "dataset": null,
@@ -1229,11 +1150,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p5__hba1c0": {
+    "task_dul_dul_SC_0p5__HBA1C__hba1c0": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p5__hba1c0",
-      "index": "hba1c0",
-      "selection": "hba1c0",
+      "sid": "task_dul_dul_SC_0p5__HBA1C__hba1c0",
+      "index": "HBA1C__hba1c0",
+      "selection": "HBA1C__hba1c0",
       "unit": null,
       "task": "task_dul_dul_SC_0p5",
       "dataset": null,
@@ -1242,11 +1163,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p5__hba1c": {
+    "task_dul_dul_SC_0p5__HBA1C__hba1c": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p5__hba1c",
-      "index": "hba1c",
-      "selection": "hba1c",
+      "sid": "task_dul_dul_SC_0p5__HBA1C__hba1c",
+      "index": "HBA1C__hba1c",
+      "selection": "HBA1C__hba1c",
       "unit": null,
       "task": "task_dul_dul_SC_0p5",
       "dataset": null,
@@ -1255,11 +1176,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p5__hba1c_change": {
+    "task_dul_dul_SC_0p5__HBA1C__hba1c_change": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p5__hba1c_change",
-      "index": "hba1c_change",
-      "selection": "hba1c_change",
+      "sid": "task_dul_dul_SC_0p5__HBA1C__hba1c_change",
+      "index": "HBA1C__hba1c_change",
+      "selection": "HBA1C__hba1c_change",
       "unit": null,
       "task": "task_dul_dul_SC_0p5",
       "dataset": null,
@@ -1268,11 +1189,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p5__hba1c_ratio": {
+    "task_dul_dul_SC_0p5__HBA1C__hba1c_ratio": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p5__hba1c_ratio",
-      "index": "hba1c_ratio",
-      "selection": "hba1c_ratio",
+      "sid": "task_dul_dul_SC_0p5__HBA1C__hba1c_ratio",
+      "index": "HBA1C__hba1c_ratio",
+      "selection": "HBA1C__hba1c_ratio",
       "unit": null,
       "task": "task_dul_dul_SC_0p5",
       "dataset": null,
@@ -1281,11 +1202,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p5__fpg0": {
+    "task_dul_dul_SC_0p5__HBA1C__fpg0": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p5__fpg0",
-      "index": "fpg0",
-      "selection": "fpg0",
+      "sid": "task_dul_dul_SC_0p5__HBA1C__fpg0",
+      "index": "HBA1C__fpg0",
+      "selection": "HBA1C__fpg0",
       "unit": null,
       "task": "task_dul_dul_SC_0p5",
       "dataset": null,
@@ -1294,11 +1215,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p5__conc__fpg": {
+    "task_dul_dul_SC_0p5__conc__HBA1C__fpg": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p5__conc__fpg",
-      "index": "fpg",
-      "selection": "[fpg]",
+      "sid": "task_dul_dul_SC_0p5__conc__HBA1C__fpg",
+      "index": "HBA1C__fpg",
+      "selection": "[HBA1C__fpg]",
       "unit": null,
       "task": "task_dul_dul_SC_0p5",
       "dataset": null,
@@ -1307,11 +1228,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p5__fpg_change": {
+    "task_dul_dul_SC_0p5__HBA1C__fpg_change": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p5__fpg_change",
-      "index": "fpg_change",
-      "selection": "fpg_change",
+      "sid": "task_dul_dul_SC_0p5__HBA1C__fpg_change",
+      "index": "HBA1C__fpg_change",
+      "selection": "HBA1C__fpg_change",
       "unit": null,
       "task": "task_dul_dul_SC_0p5",
       "dataset": null,
@@ -1320,11 +1241,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p5__fpg_ratio": {
+    "task_dul_dul_SC_0p5__HBA1C__fpg_ratio": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p5__fpg_ratio",
-      "index": "fpg_ratio",
-      "selection": "fpg_ratio",
+      "sid": "task_dul_dul_SC_0p5__HBA1C__fpg_ratio",
+      "index": "HBA1C__fpg_ratio",
+      "selection": "HBA1C__fpg_ratio",
       "unit": null,
       "task": "task_dul_dul_SC_0p5",
       "dataset": null,
@@ -1385,11 +1306,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p75__SCDEPOT_dul": {
+    "task_dul_dul_SC_0p75__Asc_dul": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p75__SCDEPOT_dul",
-      "index": "SCDEPOT_dul",
-      "selection": "SCDEPOT_dul",
+      "sid": "task_dul_dul_SC_0p75__Asc_dul",
+      "index": "Asc_dul",
+      "selection": "Asc_dul",
       "unit": null,
       "task": "task_dul_dul_SC_0p75",
       "dataset": null,
@@ -1398,11 +1319,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p75__conc__Cvep_dul": {
+    "task_dul_dul_SC_0p75__Carm_dul": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p75__conc__Cvep_dul",
-      "index": "Cvep_dul",
-      "selection": "[Cvep_dul]",
+      "sid": "task_dul_dul_SC_0p75__Carm_dul",
+      "index": "Carm_dul",
+      "selection": "Carm_dul",
       "unit": null,
       "task": "task_dul_dul_SC_0p75",
       "dataset": null,
@@ -1411,11 +1332,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p75__Abody_dul": {
+    "task_dul_dul_SC_0p75__Aloss_sc_dul": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p75__Abody_dul",
-      "index": "Abody_dul",
-      "selection": "Abody_dul",
+      "sid": "task_dul_dul_SC_0p75__Aloss_sc_dul",
+      "index": "Aloss_sc_dul",
+      "selection": "Aloss_sc_dul",
       "unit": null,
       "task": "task_dul_dul_SC_0p75",
       "dataset": null,
@@ -1424,37 +1345,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p75__Acat_dul": {
+    "task_dul_dul_SC_0p75__BODYWEIGHT__BW0": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p75__Acat_dul",
-      "index": "Acat_dul",
-      "selection": "Acat_dul",
-      "unit": null,
-      "task": "task_dul_dul_SC_0p75",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_dul_SC_0p75__Asc_deg_dul": {
-      "type": "TASK",
-      "sid": "task_dul_dul_SC_0p75__Asc_deg_dul",
-      "index": "Asc_deg_dul",
-      "selection": "Asc_deg_dul",
-      "unit": null,
-      "task": "task_dul_dul_SC_0p75",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_dul_SC_0p75__BW0": {
-      "type": "TASK",
-      "sid": "task_dul_dul_SC_0p75__BW0",
-      "index": "BW0",
-      "selection": "BW0",
+      "sid": "task_dul_dul_SC_0p75__BODYWEIGHT__BW0",
+      "index": "BODYWEIGHT__BW0",
+      "selection": "BODYWEIGHT__BW0",
       "unit": null,
       "task": "task_dul_dul_SC_0p75",
       "dataset": null,
@@ -1476,11 +1371,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p75__BW_change": {
+    "task_dul_dul_SC_0p75__BODYWEIGHT__BW_change": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p75__BW_change",
-      "index": "BW_change",
-      "selection": "BW_change",
+      "sid": "task_dul_dul_SC_0p75__BODYWEIGHT__BW_change",
+      "index": "BODYWEIGHT__BW_change",
+      "selection": "BODYWEIGHT__BW_change",
       "unit": null,
       "task": "task_dul_dul_SC_0p75",
       "dataset": null,
@@ -1489,11 +1384,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p75__BW_ratio": {
+    "task_dul_dul_SC_0p75__BODYWEIGHT__BW_ratio": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p75__BW_ratio",
-      "index": "BW_ratio",
-      "selection": "BW_ratio",
+      "sid": "task_dul_dul_SC_0p75__BODYWEIGHT__BW_ratio",
+      "index": "BODYWEIGHT__BW_ratio",
+      "selection": "BODYWEIGHT__BW_ratio",
       "unit": null,
       "task": "task_dul_dul_SC_0p75",
       "dataset": null,
@@ -1502,11 +1397,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p75__LBW0": {
+    "task_dul_dul_SC_0p75__BODYWEIGHT__LBW0": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p75__LBW0",
-      "index": "LBW0",
-      "selection": "LBW0",
+      "sid": "task_dul_dul_SC_0p75__BODYWEIGHT__LBW0",
+      "index": "BODYWEIGHT__LBW0",
+      "selection": "BODYWEIGHT__LBW0",
       "unit": null,
       "task": "task_dul_dul_SC_0p75",
       "dataset": null,
@@ -1515,11 +1410,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p75__FAT": {
+    "task_dul_dul_SC_0p75__BODYWEIGHT__FAT": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p75__FAT",
-      "index": "FAT",
-      "selection": "FAT",
+      "sid": "task_dul_dul_SC_0p75__BODYWEIGHT__FAT",
+      "index": "BODYWEIGHT__FAT",
+      "selection": "BODYWEIGHT__FAT",
       "unit": null,
       "task": "task_dul_dul_SC_0p75",
       "dataset": null,
@@ -1528,11 +1423,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p75__SAT": {
+    "task_dul_dul_SC_0p75__BODYWEIGHT__SAT": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p75__SAT",
-      "index": "SAT",
-      "selection": "SAT",
+      "sid": "task_dul_dul_SC_0p75__BODYWEIGHT__SAT",
+      "index": "BODYWEIGHT__SAT",
+      "selection": "BODYWEIGHT__SAT",
       "unit": null,
       "task": "task_dul_dul_SC_0p75",
       "dataset": null,
@@ -1541,11 +1436,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p75__hba1c0": {
+    "task_dul_dul_SC_0p75__HBA1C__hba1c0": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p75__hba1c0",
-      "index": "hba1c0",
-      "selection": "hba1c0",
+      "sid": "task_dul_dul_SC_0p75__HBA1C__hba1c0",
+      "index": "HBA1C__hba1c0",
+      "selection": "HBA1C__hba1c0",
       "unit": null,
       "task": "task_dul_dul_SC_0p75",
       "dataset": null,
@@ -1554,11 +1449,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p75__hba1c": {
+    "task_dul_dul_SC_0p75__HBA1C__hba1c": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p75__hba1c",
-      "index": "hba1c",
-      "selection": "hba1c",
+      "sid": "task_dul_dul_SC_0p75__HBA1C__hba1c",
+      "index": "HBA1C__hba1c",
+      "selection": "HBA1C__hba1c",
       "unit": null,
       "task": "task_dul_dul_SC_0p75",
       "dataset": null,
@@ -1567,11 +1462,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p75__hba1c_change": {
+    "task_dul_dul_SC_0p75__HBA1C__hba1c_change": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p75__hba1c_change",
-      "index": "hba1c_change",
-      "selection": "hba1c_change",
+      "sid": "task_dul_dul_SC_0p75__HBA1C__hba1c_change",
+      "index": "HBA1C__hba1c_change",
+      "selection": "HBA1C__hba1c_change",
       "unit": null,
       "task": "task_dul_dul_SC_0p75",
       "dataset": null,
@@ -1580,11 +1475,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p75__hba1c_ratio": {
+    "task_dul_dul_SC_0p75__HBA1C__hba1c_ratio": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p75__hba1c_ratio",
-      "index": "hba1c_ratio",
-      "selection": "hba1c_ratio",
+      "sid": "task_dul_dul_SC_0p75__HBA1C__hba1c_ratio",
+      "index": "HBA1C__hba1c_ratio",
+      "selection": "HBA1C__hba1c_ratio",
       "unit": null,
       "task": "task_dul_dul_SC_0p75",
       "dataset": null,
@@ -1593,11 +1488,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p75__fpg0": {
+    "task_dul_dul_SC_0p75__HBA1C__fpg0": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p75__fpg0",
-      "index": "fpg0",
-      "selection": "fpg0",
+      "sid": "task_dul_dul_SC_0p75__HBA1C__fpg0",
+      "index": "HBA1C__fpg0",
+      "selection": "HBA1C__fpg0",
       "unit": null,
       "task": "task_dul_dul_SC_0p75",
       "dataset": null,
@@ -1606,11 +1501,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p75__conc__fpg": {
+    "task_dul_dul_SC_0p75__conc__HBA1C__fpg": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p75__conc__fpg",
-      "index": "fpg",
-      "selection": "[fpg]",
+      "sid": "task_dul_dul_SC_0p75__conc__HBA1C__fpg",
+      "index": "HBA1C__fpg",
+      "selection": "[HBA1C__fpg]",
       "unit": null,
       "task": "task_dul_dul_SC_0p75",
       "dataset": null,
@@ -1619,11 +1514,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p75__fpg_change": {
+    "task_dul_dul_SC_0p75__HBA1C__fpg_change": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p75__fpg_change",
-      "index": "fpg_change",
-      "selection": "fpg_change",
+      "sid": "task_dul_dul_SC_0p75__HBA1C__fpg_change",
+      "index": "HBA1C__fpg_change",
+      "selection": "HBA1C__fpg_change",
       "unit": null,
       "task": "task_dul_dul_SC_0p75",
       "dataset": null,
@@ -1632,11 +1527,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_0p75__fpg_ratio": {
+    "task_dul_dul_SC_0p75__HBA1C__fpg_ratio": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_0p75__fpg_ratio",
-      "index": "fpg_ratio",
-      "selection": "fpg_ratio",
+      "sid": "task_dul_dul_SC_0p75__HBA1C__fpg_ratio",
+      "index": "HBA1C__fpg_ratio",
+      "selection": "HBA1C__fpg_ratio",
       "unit": null,
       "task": "task_dul_dul_SC_0p75",
       "dataset": null,
@@ -1697,11 +1592,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_1p5__SCDEPOT_dul": {
+    "task_dul_dul_SC_1p5__Asc_dul": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_1p5__SCDEPOT_dul",
-      "index": "SCDEPOT_dul",
-      "selection": "SCDEPOT_dul",
+      "sid": "task_dul_dul_SC_1p5__Asc_dul",
+      "index": "Asc_dul",
+      "selection": "Asc_dul",
       "unit": null,
       "task": "task_dul_dul_SC_1p5",
       "dataset": null,
@@ -1710,11 +1605,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_1p5__conc__Cvep_dul": {
+    "task_dul_dul_SC_1p5__Carm_dul": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_1p5__conc__Cvep_dul",
-      "index": "Cvep_dul",
-      "selection": "[Cvep_dul]",
+      "sid": "task_dul_dul_SC_1p5__Carm_dul",
+      "index": "Carm_dul",
+      "selection": "Carm_dul",
       "unit": null,
       "task": "task_dul_dul_SC_1p5",
       "dataset": null,
@@ -1723,11 +1618,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_1p5__Abody_dul": {
+    "task_dul_dul_SC_1p5__Aloss_sc_dul": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_1p5__Abody_dul",
-      "index": "Abody_dul",
-      "selection": "Abody_dul",
+      "sid": "task_dul_dul_SC_1p5__Aloss_sc_dul",
+      "index": "Aloss_sc_dul",
+      "selection": "Aloss_sc_dul",
       "unit": null,
       "task": "task_dul_dul_SC_1p5",
       "dataset": null,
@@ -1736,37 +1631,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_1p5__Acat_dul": {
+    "task_dul_dul_SC_1p5__BODYWEIGHT__BW0": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_1p5__Acat_dul",
-      "index": "Acat_dul",
-      "selection": "Acat_dul",
-      "unit": null,
-      "task": "task_dul_dul_SC_1p5",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_dul_SC_1p5__Asc_deg_dul": {
-      "type": "TASK",
-      "sid": "task_dul_dul_SC_1p5__Asc_deg_dul",
-      "index": "Asc_deg_dul",
-      "selection": "Asc_deg_dul",
-      "unit": null,
-      "task": "task_dul_dul_SC_1p5",
-      "dataset": null,
-      "function": null,
-      "variables": null,
-      "parameters": {},
-      "sel": null
-    },
-    "task_dul_dul_SC_1p5__BW0": {
-      "type": "TASK",
-      "sid": "task_dul_dul_SC_1p5__BW0",
-      "index": "BW0",
-      "selection": "BW0",
+      "sid": "task_dul_dul_SC_1p5__BODYWEIGHT__BW0",
+      "index": "BODYWEIGHT__BW0",
+      "selection": "BODYWEIGHT__BW0",
       "unit": null,
       "task": "task_dul_dul_SC_1p5",
       "dataset": null,
@@ -1788,11 +1657,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_1p5__BW_change": {
+    "task_dul_dul_SC_1p5__BODYWEIGHT__BW_change": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_1p5__BW_change",
-      "index": "BW_change",
-      "selection": "BW_change",
+      "sid": "task_dul_dul_SC_1p5__BODYWEIGHT__BW_change",
+      "index": "BODYWEIGHT__BW_change",
+      "selection": "BODYWEIGHT__BW_change",
       "unit": null,
       "task": "task_dul_dul_SC_1p5",
       "dataset": null,
@@ -1801,11 +1670,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_1p5__BW_ratio": {
+    "task_dul_dul_SC_1p5__BODYWEIGHT__BW_ratio": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_1p5__BW_ratio",
-      "index": "BW_ratio",
-      "selection": "BW_ratio",
+      "sid": "task_dul_dul_SC_1p5__BODYWEIGHT__BW_ratio",
+      "index": "BODYWEIGHT__BW_ratio",
+      "selection": "BODYWEIGHT__BW_ratio",
       "unit": null,
       "task": "task_dul_dul_SC_1p5",
       "dataset": null,
@@ -1814,11 +1683,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_1p5__LBW0": {
+    "task_dul_dul_SC_1p5__BODYWEIGHT__LBW0": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_1p5__LBW0",
-      "index": "LBW0",
-      "selection": "LBW0",
+      "sid": "task_dul_dul_SC_1p5__BODYWEIGHT__LBW0",
+      "index": "BODYWEIGHT__LBW0",
+      "selection": "BODYWEIGHT__LBW0",
       "unit": null,
       "task": "task_dul_dul_SC_1p5",
       "dataset": null,
@@ -1827,11 +1696,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_1p5__FAT": {
+    "task_dul_dul_SC_1p5__BODYWEIGHT__FAT": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_1p5__FAT",
-      "index": "FAT",
-      "selection": "FAT",
+      "sid": "task_dul_dul_SC_1p5__BODYWEIGHT__FAT",
+      "index": "BODYWEIGHT__FAT",
+      "selection": "BODYWEIGHT__FAT",
       "unit": null,
       "task": "task_dul_dul_SC_1p5",
       "dataset": null,
@@ -1840,11 +1709,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_1p5__SAT": {
+    "task_dul_dul_SC_1p5__BODYWEIGHT__SAT": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_1p5__SAT",
-      "index": "SAT",
-      "selection": "SAT",
+      "sid": "task_dul_dul_SC_1p5__BODYWEIGHT__SAT",
+      "index": "BODYWEIGHT__SAT",
+      "selection": "BODYWEIGHT__SAT",
       "unit": null,
       "task": "task_dul_dul_SC_1p5",
       "dataset": null,
@@ -1853,11 +1722,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_1p5__hba1c0": {
+    "task_dul_dul_SC_1p5__HBA1C__hba1c0": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_1p5__hba1c0",
-      "index": "hba1c0",
-      "selection": "hba1c0",
+      "sid": "task_dul_dul_SC_1p5__HBA1C__hba1c0",
+      "index": "HBA1C__hba1c0",
+      "selection": "HBA1C__hba1c0",
       "unit": null,
       "task": "task_dul_dul_SC_1p5",
       "dataset": null,
@@ -1866,11 +1735,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_1p5__hba1c": {
+    "task_dul_dul_SC_1p5__HBA1C__hba1c": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_1p5__hba1c",
-      "index": "hba1c",
-      "selection": "hba1c",
+      "sid": "task_dul_dul_SC_1p5__HBA1C__hba1c",
+      "index": "HBA1C__hba1c",
+      "selection": "HBA1C__hba1c",
       "unit": null,
       "task": "task_dul_dul_SC_1p5",
       "dataset": null,
@@ -1879,11 +1748,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_1p5__hba1c_change": {
+    "task_dul_dul_SC_1p5__HBA1C__hba1c_change": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_1p5__hba1c_change",
-      "index": "hba1c_change",
-      "selection": "hba1c_change",
+      "sid": "task_dul_dul_SC_1p5__HBA1C__hba1c_change",
+      "index": "HBA1C__hba1c_change",
+      "selection": "HBA1C__hba1c_change",
       "unit": null,
       "task": "task_dul_dul_SC_1p5",
       "dataset": null,
@@ -1892,11 +1761,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_1p5__hba1c_ratio": {
+    "task_dul_dul_SC_1p5__HBA1C__hba1c_ratio": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_1p5__hba1c_ratio",
-      "index": "hba1c_ratio",
-      "selection": "hba1c_ratio",
+      "sid": "task_dul_dul_SC_1p5__HBA1C__hba1c_ratio",
+      "index": "HBA1C__hba1c_ratio",
+      "selection": "HBA1C__hba1c_ratio",
       "unit": null,
       "task": "task_dul_dul_SC_1p5",
       "dataset": null,
@@ -1905,11 +1774,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_1p5__fpg0": {
+    "task_dul_dul_SC_1p5__HBA1C__fpg0": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_1p5__fpg0",
-      "index": "fpg0",
-      "selection": "fpg0",
+      "sid": "task_dul_dul_SC_1p5__HBA1C__fpg0",
+      "index": "HBA1C__fpg0",
+      "selection": "HBA1C__fpg0",
       "unit": null,
       "task": "task_dul_dul_SC_1p5",
       "dataset": null,
@@ -1918,11 +1787,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_1p5__conc__fpg": {
+    "task_dul_dul_SC_1p5__conc__HBA1C__fpg": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_1p5__conc__fpg",
-      "index": "fpg",
-      "selection": "[fpg]",
+      "sid": "task_dul_dul_SC_1p5__conc__HBA1C__fpg",
+      "index": "HBA1C__fpg",
+      "selection": "[HBA1C__fpg]",
       "unit": null,
       "task": "task_dul_dul_SC_1p5",
       "dataset": null,
@@ -1931,11 +1800,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_1p5__fpg_change": {
+    "task_dul_dul_SC_1p5__HBA1C__fpg_change": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_1p5__fpg_change",
-      "index": "fpg_change",
-      "selection": "fpg_change",
+      "sid": "task_dul_dul_SC_1p5__HBA1C__fpg_change",
+      "index": "HBA1C__fpg_change",
+      "selection": "HBA1C__fpg_change",
       "unit": null,
       "task": "task_dul_dul_SC_1p5",
       "dataset": null,
@@ -1944,11 +1813,11 @@
       "parameters": {},
       "sel": null
     },
-    "task_dul_dul_SC_1p5__fpg_ratio": {
+    "task_dul_dul_SC_1p5__HBA1C__fpg_ratio": {
       "type": "TASK",
-      "sid": "task_dul_dul_SC_1p5__fpg_ratio",
-      "index": "fpg_ratio",
-      "selection": "fpg_ratio",
+      "sid": "task_dul_dul_SC_1p5__HBA1C__fpg_ratio",
+      "index": "HBA1C__fpg_ratio",
+      "selection": "HBA1C__fpg_ratio",
       "unit": null,
       "task": "task_dul_dul_SC_1p5",
       "dataset": null,
@@ -1969,6 +1838,7 @@
       "settings": {
         "legend_scope": "row"
       },
+      "caption": "Dulaglutide plasma [nM], SC depot dulaglutide [nmol], dulaglutide degraded SC [nmol], bodyweight [kg], bodyweight change [kg] and 4 other quantities over time [week] in 10 panels. Lines are the simulations of the model (0 mg, 0.25 mg, 0.5 mg, 0.75 mg and 1.5 mg).",
       "subplots": [
         {
           "sid": null,
@@ -2009,7 +1879,7 @@
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot0_curve0",
                 "name": "0 mg",
                 "x": "task_dul_dul_SC_0__time",
-                "y": "task_dul_dul_SC_0__conc__Cvep_dul",
+                "y": "task_dul_dul_SC_0__Carm_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2035,13 +1905,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot0_curve1",
                 "name": "0.25 mg",
                 "x": "task_dul_dul_SC_0p25__time",
-                "y": "task_dul_dul_SC_0p25__conc__Cvep_dul",
+                "y": "task_dul_dul_SC_0p25__Carm_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2067,13 +1939,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot0_curve2",
                 "name": "0.5 mg",
                 "x": "task_dul_dul_SC_0p5__time",
-                "y": "task_dul_dul_SC_0p5__conc__Cvep_dul",
+                "y": "task_dul_dul_SC_0p5__Carm_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2099,13 +1973,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot0_curve3",
                 "name": "0.75 mg",
                 "x": "task_dul_dul_SC_0p75__time",
-                "y": "task_dul_dul_SC_0p75__conc__Cvep_dul",
+                "y": "task_dul_dul_SC_0p75__Carm_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2131,13 +2007,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot0_curve4",
                 "name": "1.5 mg",
                 "x": "task_dul_dul_SC_1p5__time",
-                "y": "task_dul_dul_SC_1p5__conc__Cvep_dul",
+                "y": "task_dul_dul_SC_1p5__Carm_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2163,11 +2041,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
@@ -2194,9 +2076,9 @@
             },
             "yaxis": {
               "sid": "Fig_dose_dependency_pk_dul_SC__plot1_yaxis",
-              "name": "SC depot dulaglutide [mg]",
+              "name": "SC depot dulaglutide [nmol]",
               "label": "SC depot dulaglutide",
-              "unit": "mg",
+              "unit": "nmole",
               "scale": "LINEAR",
               "min": null,
               "max": null,
@@ -2213,7 +2095,7 @@
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot1_curve0",
                 "name": "0 mg",
                 "x": "task_dul_dul_SC_0__time",
-                "y": "task_dul_dul_SC_0__SCDEPOT_dul",
+                "y": "task_dul_dul_SC_0__Asc_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2239,13 +2121,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot1_curve1",
                 "name": "0.25 mg",
                 "x": "task_dul_dul_SC_0p25__time",
-                "y": "task_dul_dul_SC_0p25__SCDEPOT_dul",
+                "y": "task_dul_dul_SC_0p25__Asc_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2271,13 +2155,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot1_curve2",
                 "name": "0.5 mg",
                 "x": "task_dul_dul_SC_0p5__time",
-                "y": "task_dul_dul_SC_0p5__SCDEPOT_dul",
+                "y": "task_dul_dul_SC_0p5__Asc_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2303,13 +2189,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot1_curve3",
                 "name": "0.75 mg",
                 "x": "task_dul_dul_SC_0p75__time",
-                "y": "task_dul_dul_SC_0p75__SCDEPOT_dul",
+                "y": "task_dul_dul_SC_0p75__Asc_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2335,13 +2223,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot1_curve4",
                 "name": "1.5 mg",
                 "x": "task_dul_dul_SC_1p5__time",
-                "y": "task_dul_dul_SC_1p5__SCDEPOT_dul",
+                "y": "task_dul_dul_SC_1p5__Asc_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2367,11 +2257,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 2,
@@ -2398,8 +2292,8 @@
             },
             "yaxis": {
               "sid": "Fig_dose_dependency_pk_dul_SC__plot2_yaxis",
-              "name": "dulaglutide catabolized [nmole]",
-              "label": "dulaglutide catabolized",
+              "name": "dulaglutide degraded SC [nmol]",
+              "label": "dulaglutide degraded SC",
               "unit": "nmole",
               "scale": "LINEAR",
               "min": null,
@@ -2417,7 +2311,7 @@
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot2_curve0",
                 "name": "0 mg",
                 "x": "task_dul_dul_SC_0__time",
-                "y": "task_dul_dul_SC_0__Acat_dul",
+                "y": "task_dul_dul_SC_0__Aloss_sc_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2443,13 +2337,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot2_curve1",
                 "name": "0.25 mg",
                 "x": "task_dul_dul_SC_0p25__time",
-                "y": "task_dul_dul_SC_0p25__Acat_dul",
+                "y": "task_dul_dul_SC_0p25__Aloss_sc_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2475,13 +2371,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot2_curve2",
                 "name": "0.5 mg",
                 "x": "task_dul_dul_SC_0p5__time",
-                "y": "task_dul_dul_SC_0p5__Acat_dul",
+                "y": "task_dul_dul_SC_0p5__Aloss_sc_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2507,13 +2405,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot2_curve3",
                 "name": "0.75 mg",
                 "x": "task_dul_dul_SC_0p75__time",
-                "y": "task_dul_dul_SC_0p75__Acat_dul",
+                "y": "task_dul_dul_SC_0p75__Aloss_sc_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2539,13 +2439,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot2_curve4",
                 "name": "1.5 mg",
                 "x": "task_dul_dul_SC_1p5__time",
-                "y": "task_dul_dul_SC_1p5__Acat_dul",
+                "y": "task_dul_dul_SC_1p5__Aloss_sc_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -2571,11 +2473,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 1,
@@ -2602,210 +2508,6 @@
             },
             "yaxis": {
               "sid": "Fig_dose_dependency_pk_dul_SC__plot3_yaxis",
-              "name": "dulaglutide degraded SC [nmole]",
-              "label": "dulaglutide degraded SC",
-              "unit": "nmole",
-              "scale": "LINEAR",
-              "min": null,
-              "max": null,
-              "grid": false,
-              "label_visible": true,
-              "ticks_visible": true
-            },
-            "yaxis_right": null,
-            "legend": true,
-            "facecolor": "#ffffffff",
-            "title_visible": true,
-            "curves": [
-              {
-                "sid": "Fig_dose_dependency_pk_dul_SC__plot3_curve0",
-                "name": "0 mg",
-                "x": "task_dul_dul_SC_0__time",
-                "y": "task_dul_dul_SC_0__Asc_deg_dul",
-                "xerr": null,
-                "yerr": null,
-                "over": [],
-                "yaxis_position": null,
-                "style": {
-                  "sid": null,
-                  "name": null,
-                  "base_style": null,
-                  "line": {
-                    "type": "SOLID",
-                    "color": "#000000ff",
-                    "thickness": 2.0
-                  },
-                  "marker": {
-                    "size": null,
-                    "type": "NONE",
-                    "fill": "#000000ff",
-                    "line_color": "#000000ff",
-                    "line_thickness": null
-                  },
-                  "fill": {
-                    "color": "#000000ff",
-                    "second_color": null
-                  }
-                },
-                "order": 0
-              },
-              {
-                "sid": "Fig_dose_dependency_pk_dul_SC__plot3_curve1",
-                "name": "0.25 mg",
-                "x": "task_dul_dul_SC_0p25__time",
-                "y": "task_dul_dul_SC_0p25__Asc_deg_dul",
-                "xerr": null,
-                "yerr": null,
-                "over": [],
-                "yaxis_position": null,
-                "style": {
-                  "sid": null,
-                  "name": null,
-                  "base_style": null,
-                  "line": {
-                    "type": "SOLID",
-                    "color": "#ff7f0eff",
-                    "thickness": 2.0
-                  },
-                  "marker": {
-                    "size": null,
-                    "type": "NONE",
-                    "fill": "#ff7f0eff",
-                    "line_color": "#000000ff",
-                    "line_thickness": null
-                  },
-                  "fill": {
-                    "color": "#ff7f0eff",
-                    "second_color": null
-                  }
-                },
-                "order": 1
-              },
-              {
-                "sid": "Fig_dose_dependency_pk_dul_SC__plot3_curve2",
-                "name": "0.5 mg",
-                "x": "task_dul_dul_SC_0p5__time",
-                "y": "task_dul_dul_SC_0p5__Asc_deg_dul",
-                "xerr": null,
-                "yerr": null,
-                "over": [],
-                "yaxis_position": null,
-                "style": {
-                  "sid": null,
-                  "name": null,
-                  "base_style": null,
-                  "line": {
-                    "type": "SOLID",
-                    "color": "#1f77b4ff",
-                    "thickness": 2.0
-                  },
-                  "marker": {
-                    "size": null,
-                    "type": "NONE",
-                    "fill": "#1f77b4ff",
-                    "line_color": "#000000ff",
-                    "line_thickness": null
-                  },
-                  "fill": {
-                    "color": "#1f77b4ff",
-                    "second_color": null
-                  }
-                },
-                "order": 2
-              },
-              {
-                "sid": "Fig_dose_dependency_pk_dul_SC__plot3_curve3",
-                "name": "0.75 mg",
-                "x": "task_dul_dul_SC_0p75__time",
-                "y": "task_dul_dul_SC_0p75__Asc_deg_dul",
-                "xerr": null,
-                "yerr": null,
-                "over": [],
-                "yaxis_position": null,
-                "style": {
-                  "sid": null,
-                  "name": null,
-                  "base_style": null,
-                  "line": {
-                    "type": "SOLID",
-                    "color": "#d62728ff",
-                    "thickness": 2.0
-                  },
-                  "marker": {
-                    "size": null,
-                    "type": "NONE",
-                    "fill": "#d62728ff",
-                    "line_color": "#000000ff",
-                    "line_thickness": null
-                  },
-                  "fill": {
-                    "color": "#d62728ff",
-                    "second_color": null
-                  }
-                },
-                "order": 3
-              },
-              {
-                "sid": "Fig_dose_dependency_pk_dul_SC__plot3_curve4",
-                "name": "1.5 mg",
-                "x": "task_dul_dul_SC_1p5__time",
-                "y": "task_dul_dul_SC_1p5__Asc_deg_dul",
-                "xerr": null,
-                "yerr": null,
-                "over": [],
-                "yaxis_position": null,
-                "style": {
-                  "sid": null,
-                  "name": null,
-                  "base_style": null,
-                  "line": {
-                    "type": "SOLID",
-                    "color": "#2ca02cff",
-                    "thickness": 2.0
-                  },
-                  "marker": {
-                    "size": null,
-                    "type": "NONE",
-                    "fill": "#2ca02cff",
-                    "line_color": "#000000ff",
-                    "line_thickness": null
-                  },
-                  "fill": {
-                    "color": "#2ca02cff",
-                    "second_color": null
-                  }
-                },
-                "order": 4
-              }
-            ],
-            "areas": [],
-            "bands": []
-          },
-          "row": 2,
-          "col": 2,
-          "row_span": 1,
-          "col_span": 1
-        },
-        {
-          "sid": null,
-          "name": null,
-          "plot": {
-            "sid": "Fig_dose_dependency_pk_dul_SC__plot4",
-            "name": null,
-            "xaxis": {
-              "sid": "Fig_dose_dependency_pk_dul_SC__plot4_xaxis",
-              "name": "time [week]",
-              "label": "time",
-              "unit": "week",
-              "scale": "LINEAR",
-              "min": null,
-              "max": null,
-              "grid": false,
-              "label_visible": true,
-              "ticks_visible": true
-            },
-            "yaxis": {
-              "sid": "Fig_dose_dependency_pk_dul_SC__plot4_yaxis",
               "name": "bodyweight [kg]",
               "label": "bodyweight",
               "unit": "kg",
@@ -2822,7 +2524,7 @@
             "title_visible": true,
             "curves": [
               {
-                "sid": "Fig_dose_dependency_pk_dul_SC__plot4_curve0",
+                "sid": "Fig_dose_dependency_pk_dul_SC__plot3_curve0",
                 "name": "0 mg",
                 "x": "task_dul_dul_SC_0__time",
                 "y": "task_dul_dul_SC_0__BW",
@@ -2851,10 +2553,12 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
-                "sid": "Fig_dose_dependency_pk_dul_SC__plot4_curve1",
+                "sid": "Fig_dose_dependency_pk_dul_SC__plot3_curve1",
                 "name": "0.25 mg",
                 "x": "task_dul_dul_SC_0p25__time",
                 "y": "task_dul_dul_SC_0p25__BW",
@@ -2883,10 +2587,12 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
-                "sid": "Fig_dose_dependency_pk_dul_SC__plot4_curve2",
+                "sid": "Fig_dose_dependency_pk_dul_SC__plot3_curve2",
                 "name": "0.5 mg",
                 "x": "task_dul_dul_SC_0p5__time",
                 "y": "task_dul_dul_SC_0p5__BW",
@@ -2915,10 +2621,12 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
-                "sid": "Fig_dose_dependency_pk_dul_SC__plot4_curve3",
+                "sid": "Fig_dose_dependency_pk_dul_SC__plot3_curve3",
                 "name": "0.75 mg",
                 "x": "task_dul_dul_SC_0p75__time",
                 "y": "task_dul_dul_SC_0p75__BW",
@@ -2947,10 +2655,12 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
-                "sid": "Fig_dose_dependency_pk_dul_SC__plot4_curve4",
+                "sid": "Fig_dose_dependency_pk_dul_SC__plot3_curve4",
                 "name": "1.5 mg",
                 "x": "task_dul_dul_SC_1p5__time",
                 "y": "task_dul_dul_SC_1p5__BW",
@@ -2979,11 +2689,231 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
+          },
+          "row": 2,
+          "col": 2,
+          "row_span": 1,
+          "col_span": 1
+        },
+        {
+          "sid": null,
+          "name": null,
+          "plot": {
+            "sid": "Fig_dose_dependency_pk_dul_SC__plot4",
+            "name": null,
+            "xaxis": {
+              "sid": "Fig_dose_dependency_pk_dul_SC__plot4_xaxis",
+              "name": "time [week]",
+              "label": "time",
+              "unit": "week",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis": {
+              "sid": "Fig_dose_dependency_pk_dul_SC__plot4_yaxis",
+              "name": "bodyweight change [kg]",
+              "label": "bodyweight change",
+              "unit": "kg",
+              "scale": "LINEAR",
+              "min": null,
+              "max": null,
+              "grid": false,
+              "label_visible": true,
+              "ticks_visible": true
+            },
+            "yaxis_right": null,
+            "legend": true,
+            "facecolor": "#ffffffff",
+            "title_visible": true,
+            "curves": [
+              {
+                "sid": "Fig_dose_dependency_pk_dul_SC__plot4_curve0",
+                "name": "0 mg",
+                "x": "task_dul_dul_SC_0__time",
+                "y": "task_dul_dul_SC_0__BODYWEIGHT__BW_change",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#000000ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#000000ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#000000ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 0
+              },
+              {
+                "sid": "Fig_dose_dependency_pk_dul_SC__plot4_curve1",
+                "name": "0.25 mg",
+                "x": "task_dul_dul_SC_0p25__time",
+                "y": "task_dul_dul_SC_0p25__BODYWEIGHT__BW_change",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#ff7f0eff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#ff7f0eff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#ff7f0eff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 1
+              },
+              {
+                "sid": "Fig_dose_dependency_pk_dul_SC__plot4_curve2",
+                "name": "0.5 mg",
+                "x": "task_dul_dul_SC_0p5__time",
+                "y": "task_dul_dul_SC_0p5__BODYWEIGHT__BW_change",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#1f77b4ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#1f77b4ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#1f77b4ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 2
+              },
+              {
+                "sid": "Fig_dose_dependency_pk_dul_SC__plot4_curve3",
+                "name": "0.75 mg",
+                "x": "task_dul_dul_SC_0p75__time",
+                "y": "task_dul_dul_SC_0p75__BODYWEIGHT__BW_change",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#d62728ff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#d62728ff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#d62728ff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 3
+              },
+              {
+                "sid": "Fig_dose_dependency_pk_dul_SC__plot4_curve4",
+                "name": "1.5 mg",
+                "x": "task_dul_dul_SC_1p5__time",
+                "y": "task_dul_dul_SC_1p5__BODYWEIGHT__BW_change",
+                "xerr": null,
+                "yerr": null,
+                "over": [],
+                "yaxis_position": null,
+                "style": {
+                  "sid": null,
+                  "name": null,
+                  "base_style": null,
+                  "line": {
+                    "type": "SOLID",
+                    "color": "#2ca02cff",
+                    "thickness": 2.0
+                  },
+                  "marker": {
+                    "size": null,
+                    "type": "NONE",
+                    "fill": "#2ca02cff",
+                    "line_color": "#000000ff",
+                    "line_thickness": null
+                  },
+                  "fill": {
+                    "color": "#2ca02cff",
+                    "second_color": null
+                  }
+                },
+                "band": null,
+                "capsize": null,
+                "order": 4
+              }
+            ],
+            "areas": [],
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 3,
           "col": 1,
@@ -3010,9 +2940,9 @@
             },
             "yaxis": {
               "sid": "Fig_dose_dependency_pk_dul_SC__plot5_yaxis",
-              "name": "bodyweight change [kg]",
-              "label": "bodyweight change",
-              "unit": "kg",
+              "name": "HbA1c [percent]",
+              "label": "HbA1c",
+              "unit": "percent",
               "scale": "LINEAR",
               "min": null,
               "max": null,
@@ -3029,7 +2959,7 @@
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot5_curve0",
                 "name": "0 mg",
                 "x": "task_dul_dul_SC_0__time",
-                "y": "task_dul_dul_SC_0__BW_change",
+                "y": "task_dul_dul_SC_0__HBA1C__hba1c",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3055,13 +2985,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot5_curve1",
                 "name": "0.25 mg",
                 "x": "task_dul_dul_SC_0p25__time",
-                "y": "task_dul_dul_SC_0p25__BW_change",
+                "y": "task_dul_dul_SC_0p25__HBA1C__hba1c",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3087,13 +3019,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot5_curve2",
                 "name": "0.5 mg",
                 "x": "task_dul_dul_SC_0p5__time",
-                "y": "task_dul_dul_SC_0p5__BW_change",
+                "y": "task_dul_dul_SC_0p5__HBA1C__hba1c",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3119,13 +3053,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot5_curve3",
                 "name": "0.75 mg",
                 "x": "task_dul_dul_SC_0p75__time",
-                "y": "task_dul_dul_SC_0p75__BW_change",
+                "y": "task_dul_dul_SC_0p75__HBA1C__hba1c",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3151,13 +3087,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot5_curve4",
                 "name": "1.5 mg",
                 "x": "task_dul_dul_SC_1p5__time",
-                "y": "task_dul_dul_SC_1p5__BW_change",
+                "y": "task_dul_dul_SC_1p5__HBA1C__hba1c",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3183,11 +3121,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 3,
           "col": 2,
@@ -3214,8 +3156,8 @@
             },
             "yaxis": {
               "sid": "Fig_dose_dependency_pk_dul_SC__plot6_yaxis",
-              "name": "HbA1c [percent]",
-              "label": "HbA1c",
+              "name": "HbA1c change [percent]",
+              "label": "HbA1c change",
               "unit": "percent",
               "scale": "LINEAR",
               "min": null,
@@ -3233,7 +3175,7 @@
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot6_curve0",
                 "name": "0 mg",
                 "x": "task_dul_dul_SC_0__time",
-                "y": "task_dul_dul_SC_0__hba1c",
+                "y": "task_dul_dul_SC_0__HBA1C__hba1c_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3259,13 +3201,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot6_curve1",
                 "name": "0.25 mg",
                 "x": "task_dul_dul_SC_0p25__time",
-                "y": "task_dul_dul_SC_0p25__hba1c",
+                "y": "task_dul_dul_SC_0p25__HBA1C__hba1c_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3291,13 +3235,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot6_curve2",
                 "name": "0.5 mg",
                 "x": "task_dul_dul_SC_0p5__time",
-                "y": "task_dul_dul_SC_0p5__hba1c",
+                "y": "task_dul_dul_SC_0p5__HBA1C__hba1c_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3323,13 +3269,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot6_curve3",
                 "name": "0.75 mg",
                 "x": "task_dul_dul_SC_0p75__time",
-                "y": "task_dul_dul_SC_0p75__hba1c",
+                "y": "task_dul_dul_SC_0p75__HBA1C__hba1c_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3355,13 +3303,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot6_curve4",
                 "name": "1.5 mg",
                 "x": "task_dul_dul_SC_1p5__time",
-                "y": "task_dul_dul_SC_1p5__hba1c",
+                "y": "task_dul_dul_SC_1p5__HBA1C__hba1c_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3387,11 +3337,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 4,
           "col": 1,
@@ -3418,9 +3372,9 @@
             },
             "yaxis": {
               "sid": "Fig_dose_dependency_pk_dul_SC__plot7_yaxis",
-              "name": "HbA1c change [percent]",
-              "label": "HbA1c change",
-              "unit": "percent",
+              "name": "FPG [mM]",
+              "label": "FPG",
+              "unit": "mM",
               "scale": "LINEAR",
               "min": null,
               "max": null,
@@ -3437,7 +3391,7 @@
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot7_curve0",
                 "name": "0 mg",
                 "x": "task_dul_dul_SC_0__time",
-                "y": "task_dul_dul_SC_0__hba1c_change",
+                "y": "task_dul_dul_SC_0__conc__HBA1C__fpg",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3463,13 +3417,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot7_curve1",
                 "name": "0.25 mg",
                 "x": "task_dul_dul_SC_0p25__time",
-                "y": "task_dul_dul_SC_0p25__hba1c_change",
+                "y": "task_dul_dul_SC_0p25__conc__HBA1C__fpg",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3495,13 +3451,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot7_curve2",
                 "name": "0.5 mg",
                 "x": "task_dul_dul_SC_0p5__time",
-                "y": "task_dul_dul_SC_0p5__hba1c_change",
+                "y": "task_dul_dul_SC_0p5__conc__HBA1C__fpg",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3527,13 +3485,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot7_curve3",
                 "name": "0.75 mg",
                 "x": "task_dul_dul_SC_0p75__time",
-                "y": "task_dul_dul_SC_0p75__hba1c_change",
+                "y": "task_dul_dul_SC_0p75__conc__HBA1C__fpg",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3559,13 +3519,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot7_curve4",
                 "name": "1.5 mg",
                 "x": "task_dul_dul_SC_1p5__time",
-                "y": "task_dul_dul_SC_1p5__hba1c_change",
+                "y": "task_dul_dul_SC_1p5__conc__HBA1C__fpg",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3591,11 +3553,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 4,
           "col": 2,
@@ -3622,8 +3588,8 @@
             },
             "yaxis": {
               "sid": "Fig_dose_dependency_pk_dul_SC__plot8_yaxis",
-              "name": "FPG [mM]",
-              "label": "FPG",
+              "name": "FPG change [mM]",
+              "label": "FPG change",
               "unit": "mM",
               "scale": "LINEAR",
               "min": null,
@@ -3641,7 +3607,7 @@
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot8_curve0",
                 "name": "0 mg",
                 "x": "task_dul_dul_SC_0__time",
-                "y": "task_dul_dul_SC_0__conc__fpg",
+                "y": "task_dul_dul_SC_0__HBA1C__fpg_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3667,13 +3633,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot8_curve1",
                 "name": "0.25 mg",
                 "x": "task_dul_dul_SC_0p25__time",
-                "y": "task_dul_dul_SC_0p25__conc__fpg",
+                "y": "task_dul_dul_SC_0p25__HBA1C__fpg_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3699,13 +3667,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot8_curve2",
                 "name": "0.5 mg",
                 "x": "task_dul_dul_SC_0p5__time",
-                "y": "task_dul_dul_SC_0p5__conc__fpg",
+                "y": "task_dul_dul_SC_0p5__HBA1C__fpg_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3731,13 +3701,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot8_curve3",
                 "name": "0.75 mg",
                 "x": "task_dul_dul_SC_0p75__time",
-                "y": "task_dul_dul_SC_0p75__conc__fpg",
+                "y": "task_dul_dul_SC_0p75__HBA1C__fpg_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3763,13 +3735,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_pk_dul_SC__plot8_curve4",
                 "name": "1.5 mg",
                 "x": "task_dul_dul_SC_1p5__time",
-                "y": "task_dul_dul_SC_1p5__conc__fpg",
+                "y": "task_dul_dul_SC_1p5__HBA1C__fpg_change",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -3795,11 +3769,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 5,
           "col": 1,
@@ -3824,193 +3802,24 @@
               "label_visible": true,
               "ticks_visible": true
             },
-            "yaxis": {
-              "sid": "Fig_dose_dependency_pk_dul_SC__plot9_yaxis",
-              "name": "FPG change [mM]",
-              "label": "FPG change",
-              "unit": "mM",
-              "scale": "LINEAR",
-              "min": null,
-              "max": null,
-              "grid": false,
-              "label_visible": true,
-              "ticks_visible": true
-            },
+            "yaxis": null,
             "yaxis_right": null,
             "legend": true,
             "facecolor": "#ffffffff",
             "title_visible": true,
-            "curves": [
-              {
-                "sid": "Fig_dose_dependency_pk_dul_SC__plot9_curve0",
-                "name": "0 mg",
-                "x": "task_dul_dul_SC_0__time",
-                "y": "task_dul_dul_SC_0__fpg_change",
-                "xerr": null,
-                "yerr": null,
-                "over": [],
-                "yaxis_position": null,
-                "style": {
-                  "sid": null,
-                  "name": null,
-                  "base_style": null,
-                  "line": {
-                    "type": "SOLID",
-                    "color": "#000000ff",
-                    "thickness": 2.0
-                  },
-                  "marker": {
-                    "size": null,
-                    "type": "NONE",
-                    "fill": "#000000ff",
-                    "line_color": "#000000ff",
-                    "line_thickness": null
-                  },
-                  "fill": {
-                    "color": "#000000ff",
-                    "second_color": null
-                  }
-                },
-                "order": 0
-              },
-              {
-                "sid": "Fig_dose_dependency_pk_dul_SC__plot9_curve1",
-                "name": "0.25 mg",
-                "x": "task_dul_dul_SC_0p25__time",
-                "y": "task_dul_dul_SC_0p25__fpg_change",
-                "xerr": null,
-                "yerr": null,
-                "over": [],
-                "yaxis_position": null,
-                "style": {
-                  "sid": null,
-                  "name": null,
-                  "base_style": null,
-                  "line": {
-                    "type": "SOLID",
-                    "color": "#ff7f0eff",
-                    "thickness": 2.0
-                  },
-                  "marker": {
-                    "size": null,
-                    "type": "NONE",
-                    "fill": "#ff7f0eff",
-                    "line_color": "#000000ff",
-                    "line_thickness": null
-                  },
-                  "fill": {
-                    "color": "#ff7f0eff",
-                    "second_color": null
-                  }
-                },
-                "order": 1
-              },
-              {
-                "sid": "Fig_dose_dependency_pk_dul_SC__plot9_curve2",
-                "name": "0.5 mg",
-                "x": "task_dul_dul_SC_0p5__time",
-                "y": "task_dul_dul_SC_0p5__fpg_change",
-                "xerr": null,
-                "yerr": null,
-                "over": [],
-                "yaxis_position": null,
-                "style": {
-                  "sid": null,
-                  "name": null,
-                  "base_style": null,
-                  "line": {
-                    "type": "SOLID",
-                    "color": "#1f77b4ff",
-                    "thickness": 2.0
-                  },
-                  "marker": {
-                    "size": null,
-                    "type": "NONE",
-                    "fill": "#1f77b4ff",
-                    "line_color": "#000000ff",
-                    "line_thickness": null
-                  },
-                  "fill": {
-                    "color": "#1f77b4ff",
-                    "second_color": null
-                  }
-                },
-                "order": 2
-              },
-              {
-                "sid": "Fig_dose_dependency_pk_dul_SC__plot9_curve3",
-                "name": "0.75 mg",
-                "x": "task_dul_dul_SC_0p75__time",
-                "y": "task_dul_dul_SC_0p75__fpg_change",
-                "xerr": null,
-                "yerr": null,
-                "over": [],
-                "yaxis_position": null,
-                "style": {
-                  "sid": null,
-                  "name": null,
-                  "base_style": null,
-                  "line": {
-                    "type": "SOLID",
-                    "color": "#d62728ff",
-                    "thickness": 2.0
-                  },
-                  "marker": {
-                    "size": null,
-                    "type": "NONE",
-                    "fill": "#d62728ff",
-                    "line_color": "#000000ff",
-                    "line_thickness": null
-                  },
-                  "fill": {
-                    "color": "#d62728ff",
-                    "second_color": null
-                  }
-                },
-                "order": 3
-              },
-              {
-                "sid": "Fig_dose_dependency_pk_dul_SC__plot9_curve4",
-                "name": "1.5 mg",
-                "x": "task_dul_dul_SC_1p5__time",
-                "y": "task_dul_dul_SC_1p5__fpg_change",
-                "xerr": null,
-                "yerr": null,
-                "over": [],
-                "yaxis_position": null,
-                "style": {
-                  "sid": null,
-                  "name": null,
-                  "base_style": null,
-                  "line": {
-                    "type": "SOLID",
-                    "color": "#2ca02cff",
-                    "thickness": 2.0
-                  },
-                  "marker": {
-                    "size": null,
-                    "type": "NONE",
-                    "fill": "#2ca02cff",
-                    "line_color": "#000000ff",
-                    "line_thickness": null
-                  },
-                  "fill": {
-                    "color": "#2ca02cff",
-                    "second_color": null
-                  }
-                },
-                "order": 4
-              }
-            ],
+            "curves": [],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 5,
           "col": 2,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     },
     "Fig_dose_dependency_bodyweight_dul_SC": {
       "sid": "Fig_dose_dependency_bodyweight_dul_SC",
@@ -4022,6 +3831,7 @@
       "settings": {
         "legend_scope": "row"
       },
+      "caption": "Dulaglutide plasma [nM], lean body weight [kg], bodyweight [kg] and fat weight [kg] over time [week] in 4 panels. Lines are the simulations of the model (0 mg, 0.25 mg, 0.5 mg, 0.75 mg and 1.5 mg).",
       "subplots": [
         {
           "sid": null,
@@ -4062,7 +3872,7 @@
                 "sid": "Fig_dose_dependency_bodyweight_dul_SC__plot0_curve0",
                 "name": "0 mg",
                 "x": "task_dul_dul_SC_0__time",
-                "y": "task_dul_dul_SC_0__conc__Cvep_dul",
+                "y": "task_dul_dul_SC_0__Carm_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -4088,13 +3898,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_bodyweight_dul_SC__plot0_curve1",
                 "name": "0.25 mg",
                 "x": "task_dul_dul_SC_0p25__time",
-                "y": "task_dul_dul_SC_0p25__conc__Cvep_dul",
+                "y": "task_dul_dul_SC_0p25__Carm_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -4120,13 +3932,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_bodyweight_dul_SC__plot0_curve2",
                 "name": "0.5 mg",
                 "x": "task_dul_dul_SC_0p5__time",
-                "y": "task_dul_dul_SC_0p5__conc__Cvep_dul",
+                "y": "task_dul_dul_SC_0p5__Carm_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -4152,13 +3966,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_bodyweight_dul_SC__plot0_curve3",
                 "name": "0.75 mg",
                 "x": "task_dul_dul_SC_0p75__time",
-                "y": "task_dul_dul_SC_0p75__conc__Cvep_dul",
+                "y": "task_dul_dul_SC_0p75__Carm_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -4184,13 +4000,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_bodyweight_dul_SC__plot0_curve4",
                 "name": "1.5 mg",
                 "x": "task_dul_dul_SC_1p5__time",
-                "y": "task_dul_dul_SC_1p5__conc__Cvep_dul",
+                "y": "task_dul_dul_SC_1p5__Carm_dul",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -4216,11 +4034,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 1,
@@ -4266,7 +4088,7 @@
                 "sid": "Fig_dose_dependency_bodyweight_dul_SC__plot1_curve0",
                 "name": "0 mg",
                 "x": "task_dul_dul_SC_0__time",
-                "y": "task_dul_dul_SC_0__LBW0",
+                "y": "task_dul_dul_SC_0__BODYWEIGHT__LBW0",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -4292,13 +4114,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_bodyweight_dul_SC__plot1_curve1",
                 "name": "0.25 mg",
                 "x": "task_dul_dul_SC_0p25__time",
-                "y": "task_dul_dul_SC_0p25__LBW0",
+                "y": "task_dul_dul_SC_0p25__BODYWEIGHT__LBW0",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -4324,13 +4148,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_bodyweight_dul_SC__plot1_curve2",
                 "name": "0.5 mg",
                 "x": "task_dul_dul_SC_0p5__time",
-                "y": "task_dul_dul_SC_0p5__LBW0",
+                "y": "task_dul_dul_SC_0p5__BODYWEIGHT__LBW0",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -4356,13 +4182,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_bodyweight_dul_SC__plot1_curve3",
                 "name": "0.75 mg",
                 "x": "task_dul_dul_SC_0p75__time",
-                "y": "task_dul_dul_SC_0p75__LBW0",
+                "y": "task_dul_dul_SC_0p75__BODYWEIGHT__LBW0",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -4388,13 +4216,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_bodyweight_dul_SC__plot1_curve4",
                 "name": "1.5 mg",
                 "x": "task_dul_dul_SC_1p5__time",
-                "y": "task_dul_dul_SC_1p5__LBW0",
+                "y": "task_dul_dul_SC_1p5__BODYWEIGHT__LBW0",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -4420,11 +4250,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 1,
           "col": 2,
@@ -4496,6 +4330,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
@@ -4528,6 +4364,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
@@ -4560,6 +4398,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
@@ -4592,6 +4432,8 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
@@ -4624,11 +4466,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 1,
@@ -4674,7 +4520,7 @@
                 "sid": "Fig_dose_dependency_bodyweight_dul_SC__plot3_curve0",
                 "name": "0 mg",
                 "x": "task_dul_dul_SC_0__time",
-                "y": "task_dul_dul_SC_0__FAT",
+                "y": "task_dul_dul_SC_0__BODYWEIGHT__FAT",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -4700,13 +4546,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 0
               },
               {
                 "sid": "Fig_dose_dependency_bodyweight_dul_SC__plot3_curve1",
                 "name": "0.25 mg",
                 "x": "task_dul_dul_SC_0p25__time",
-                "y": "task_dul_dul_SC_0p25__FAT",
+                "y": "task_dul_dul_SC_0p25__BODYWEIGHT__FAT",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -4732,13 +4580,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 1
               },
               {
                 "sid": "Fig_dose_dependency_bodyweight_dul_SC__plot3_curve2",
                 "name": "0.5 mg",
                 "x": "task_dul_dul_SC_0p5__time",
-                "y": "task_dul_dul_SC_0p5__FAT",
+                "y": "task_dul_dul_SC_0p5__BODYWEIGHT__FAT",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -4764,13 +4614,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 2
               },
               {
                 "sid": "Fig_dose_dependency_bodyweight_dul_SC__plot3_curve3",
                 "name": "0.75 mg",
                 "x": "task_dul_dul_SC_0p75__time",
-                "y": "task_dul_dul_SC_0p75__FAT",
+                "y": "task_dul_dul_SC_0p75__BODYWEIGHT__FAT",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -4796,13 +4648,15 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 3
               },
               {
                 "sid": "Fig_dose_dependency_bodyweight_dul_SC__plot3_curve4",
                 "name": "1.5 mg",
                 "x": "task_dul_dul_SC_1p5__time",
-                "y": "task_dul_dul_SC_1p5__FAT",
+                "y": "task_dul_dul_SC_1p5__BODYWEIGHT__FAT",
                 "xerr": null,
                 "yerr": null,
                 "over": [],
@@ -4828,18 +4682,23 @@
                     "second_color": null
                   }
                 },
+                "band": null,
+                "capsize": null,
                 "order": 4
               }
             ],
             "areas": [],
-            "bands": []
+            "bands": [],
+            "rules": [],
+            "legend_entries": []
           },
           "row": 2,
           "col": 2,
           "row_span": 1,
           "col_span": 1
         }
-      ]
+      ],
+      "rules": []
     }
   }
 }

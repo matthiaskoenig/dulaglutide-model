@@ -1,0 +1,21 @@
+{
+  "study": "Barrington2011a",
+  "collected": "2025-06-16",
+  "dating": "git",
+  "dating_commit": "0997753100aad034608e7f0cb126c43133b80bc0",
+  "updated": "2026-10-25",
+  "released": "2025-08-06",
+  "pkdb_id": "PKDB01009",
+  "source_digest": null,
+  "pkdb_data_commit": null,
+  "pkdb_data_dirty": null,
+  "tables": {
+    ".Barrington2011a_Fig1.tsv": "64ce3de8a3ee0e359c0921d4d9c49225b879f4bcda8f21d4bef8105ded8779f9",
+    ".Barrington2011a_Fig2.tsv": "e0bf8b42a9d23fbefdbccffba2991e7d4756d86821eee103ba073b139fab61ff",
+    ".Barrington2011a_Fig3.tsv": "1244304a52398ea3965df66eed277bf44f6233690865a4a73decf8faeb6a16c9",
+    ".Barrington2011a_TabGroups.tsv": "d6abdd3188bd3347b0152f86a941f17b1dbd425a25463856230439e8a6605ccc",
+    ".Barrington2011a_TabIndividuals.tsv": "e62f45cd320da48382e541161effbfca7ebd3ef14feaa26a70b3d46f7c938360",
+    ".Barrington2011a_TabInterventions.tsv": "49cd501b9bdfc4b0db348d2aed2612525072b2df4474e1bf9b11e3bef40a7f68"
+  },
+  "versions": {}
+}

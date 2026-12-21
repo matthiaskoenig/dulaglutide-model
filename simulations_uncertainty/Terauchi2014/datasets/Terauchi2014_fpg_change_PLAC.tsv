@@ -1,6 +1,6 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Terauchi2014	PLAC	37.0	PLAC	concentration change absolute	glucose	plasma	NR	fpg_change_PLAC	0.0	week	0.0									mmol/l	mmol/l	dimensionless
-Terauchi2014	PLAC	37.0	PLAC	concentration change absolute	glucose	plasma	NR	fpg_change_PLAC	2.0	week	0.0974295333063886									mmol/l	mmol/l	dimensionless
-Terauchi2014	PLAC	37.0	PLAC	concentration change absolute	glucose	plasma	NR	fpg_change_PLAC	4.0	week	-0.354922060955046									mmol/l	mmol/l	dimensionless
-Terauchi2014	PLAC	37.0	PLAC	concentration change absolute	glucose	plasma	NR	fpg_change_PLAC	8.0	week	-0.468009876559629									mmol/l	mmol/l	dimensionless
-Terauchi2014	PLAC	37.0	PLAC	concentration change absolute	glucose	plasma	NR	fpg_change_PLAC	12.0	week	-0.499500499500499				1.55017496031984	0.499500499500499				mmol/l	mmol/l	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Terauchi2014	PLAC		37	dimensionless	PLAC	concentration change absolute	sample mean		glucose	plasma	NR	fpg_change_PLAC	0.0	week		mmol/l	0.0			mmol/l		mmol/l					mmol/l		dimensionless		
+Terauchi2014	PLAC		37	dimensionless	PLAC	concentration change absolute	sample mean		glucose	plasma	NR	fpg_change_PLAC	2.0	week		mmol/l	0.0974295333063886			mmol/l		mmol/l					mmol/l		dimensionless		
+Terauchi2014	PLAC		37	dimensionless	PLAC	concentration change absolute	sample mean		glucose	plasma	NR	fpg_change_PLAC	4.0	week		mmol/l	-0.354922060955046			mmol/l		mmol/l					mmol/l		dimensionless		
+Terauchi2014	PLAC		37	dimensionless	PLAC	concentration change absolute	sample mean		glucose	plasma	NR	fpg_change_PLAC	8.0	week		mmol/l	-0.468009876559629			mmol/l		mmol/l					mmol/l		dimensionless		
+Terauchi2014	PLAC		37	dimensionless	PLAC	concentration change absolute	sample mean		glucose	plasma	NR	fpg_change_PLAC	12.0	week		mmol/l	-0.499500499500499	1.55017496031984	0.25484719362270414	mmol/l		mmol/l	3.1034502705603226				mmol/l		dimensionless		95% CI -18.4 to -0.4 mg/dL (Fig. 1c, endpoint)

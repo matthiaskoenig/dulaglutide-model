@@ -1,4 +1,3 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Liu2025	DUL15	218.0	DUL15	weight change absolute			NR	bodyweight_change_DUL15	0.0	week	73.94							Table 6, LS mean change from baseline (SE), ANCOVA, FAS	kg	kg	dimensionless
-Liu2025	DUL15	218.0	DUL15	weight change absolute			NR	bodyweight_change_DUL15	12.0	week	72.23				2.510019920239678	0.17		Table 6, LS mean change from baseline (SE), ANCOVA, FAS	kg	kg	dimensionless
-Liu2025	DUL15	218.0	DUL15	weight change absolute			NR	bodyweight_change_DUL15	24.0	week	71.55				2.95296461204668	0.2		Table 6, LS mean change from baseline (SE), ANCOVA, FAS	kg	kg	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Liu2025	DUL15		218	dimensionless	DUL15	weight (change)	sample mean				NR	bodyweight_change_DUL15	12.0	week		kg	72.23	2.510019920239678	0.17	kg		kg	1.467847906572911				kg		dimensionless		LS mean (SE) of the change from baseline (ANCOVA). The text prints the mean change -1.71 kg.
+Liu2025	DUL15		218	dimensionless	DUL15	weight (change)	sample mean				NR	bodyweight_change_DUL15	24.0	week		kg	71.55	2.95296461204668	0.2	kg		kg	1.235550046881456				kg		dimensionless		LS mean (SE) of the change from baseline (ANCOVA). The text prints the mean change -2.42 kg.

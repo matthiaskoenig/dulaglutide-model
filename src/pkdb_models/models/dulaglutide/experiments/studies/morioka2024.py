@@ -57,7 +57,7 @@ class Morioka2024(DulaglutideSimulationExperiment):
         "DUL075": 179.3 / 18.016,  # [mM]
         "DUL15": 179.3 / 18.016,  # [mM]
     }
-    # Table 1, the height follows from the body weight and the BMI
+    # Table 1, the height follows from the body weight and the BODYWEIGHT__BMI
     bmis: ClassVar[dict[str, float]] = {
         "DUL075": 26.1,  # [kg/m^2]
         "DUL15": 26.6,  # [kg/m^2]
@@ -73,18 +73,18 @@ class Morioka2024(DulaglutideSimulationExperiment):
     }
     # observable: dataset prefix
     info: ClassVar[dict[str, str]] = {
-        "[fpg]": "fpg",
-        "hba1c": "hba1c",
+        "[HBA1C__fpg]": "fpg",
+        "HBA1C__hba1c": "hba1c",
         "BW": "bodyweight",
-        "fpg_change": "fpg_change",  # Fig2
-        "hba1c_change": "hba1c_change",  # Fig1
-        "BW_change": "bodyweight_change",  # Fig3
+        "HBA1C__fpg_change": "fpg_change",  # Fig2
+        "HBA1C__hba1c_change": "hba1c_change",  # Fig1
+        "BODYWEIGHT__BW_change": "bodyweight_change",  # Fig3
     }
     # the changes of the figure
     info_changes: ClassVar[dict[str, str]] = {
-        "fpg_change": "fpg_change",
-        "hba1c_change": "hba1c_change",
-        "BW_change": "bodyweight_change",
+        "HBA1C__fpg_change": "fpg_change",
+        "HBA1C__hba1c_change": "hba1c_change",
+        "BODYWEIGHT__BW_change": "bodyweight_change",
     }
 
     @override
@@ -92,25 +92,9 @@ class Morioka2024(DulaglutideSimulationExperiment):
         dsets = {}
         for fig_id in ["Fig1", "Fig2", "Fig3"]:
             df = self.load_dataframe(fig_id)
+            # the absolute series start at the baselines of the captions
             for label, df_label in df.groupby("label"):
-                label = str(label)
-                # the absolute series of the curation start at the rounded
-                # baselines of Table 1, they are derived below
-                if "_change_" in label:
-                    dsets[label] = DataSet.from_df(df_label, self.ureg)
-
-        # the absolute series: the baseline of the arm and the change
-        baselines = {
-            "hba1c": (self.hba1cs, "percent"),
-            "fpg": (self.fpgs, "mM"),
-            "bodyweight": (self.bodyweights, "kg"),
-        }
-        for label in [k for k in dsets if "_change_" in k]:
-            name, intervention = label.split("_change_")
-            values, unit = baselines[name]
-            dset = dsets[label].copy()
-            dset["mean"] += Q(values[intervention], unit).to(dset.uinfo["mean"]).m
-            dsets[f"{name}_{intervention}"] = dset
+                dsets[str(label)] = DataSet.from_df(df_label, self.ureg)
 
         return dsets
 
@@ -130,8 +114,8 @@ class Morioka2024(DulaglutideSimulationExperiment):
                     **self.default_changes(),
                     **self.baseline_changes(
                         bodyweight=self.bodyweights[intervention],
-                        hba1c=self.hba1cs[intervention],
-                        fpg=Q(self.fpgs[intervention], "mM"),
+                        HBA1C__hba1c=self.hba1cs[intervention],
+                        HBA1C__fpg=Q(self.fpgs[intervention], "mM"),
                     ),
                     "HEIGHT": Q(height, "cm"),
                     # dose in week 0

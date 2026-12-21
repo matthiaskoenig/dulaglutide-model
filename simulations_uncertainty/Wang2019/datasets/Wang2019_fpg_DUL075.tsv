@@ -1,4 +1,4 @@
-study	group	count	intervention	measurement_type	substance	tissue	method	label	time	time_unit	mean	median	min	max	mean_sd	ci	mean_se	cv	comments	mean_unit	median_unit	count_unit
-Wang2019	DUL075	252.0	DUL075	concentration	glucose	plasma	NR	fpg_DUL075	0.0	week	9.59									mmol/l	mmol/l	dimensionless
-Wang2019	DUL075	252.0	DUL075	concentration	glucose	plasma	NR	fpg_DUL075	26.0	week	7.88				2.56302760918053		0.16145556326867			mmol/l	mmol/l	dimensionless
-Wang2019	DUL075	252.0	DUL075	concentration	glucose	plasma	NR	fpg_DUL075	52.0	week	8.06				2.62964464748251		0.16565204223121			mmol/l	mmol/l	dimensionless
+study	group	individual	count	count_unit	intervention	measurement_type	calculation_type	choice	substance	tissue	method	label	time	time_unit	value	value_unit	mean	mean_sd	mean_se	mean_unit	median	median_unit	cv	min	max	gmean	gmean_unit	gsd	gsd_unit	gcv	comments
+Wang2019	DUL075		252	dimensionless	DUL075	concentration	sample mean		glucose	serum	NR	fpg_DUL075	0.0	week		mmol/l	9.59	2.41	0.1518157299920396	mmol/l		mmol/l	0.251303441084463				mmol/l		dimensionless		baseline of Table 1 (mean (SD))
+Wang2019	DUL075		252	dimensionless	DUL075	concentration	sample mean		glucose	serum	NR	fpg_DUL075	26.0	week		mmol/l	7.88			mmol/l		mmol/l					mmol/l		dimensionless		derived: baseline of Table 1 (9.59) + LS mean change of the text (-1.71); no spread printed for the absolute value (SE of the change 0.161 mmol/l)
+Wang2019	DUL075		252	dimensionless	DUL075	concentration	sample mean		glucose	serum	NR	fpg_DUL075	52.0	week		mmol/l	8.06			mmol/l		mmol/l					mmol/l		dimensionless		derived: baseline of Table 1 (9.59) + LS mean change of Fig. 2D (-1.53); no spread printed for the absolute value (SE of the change 0.166 mmol/l)

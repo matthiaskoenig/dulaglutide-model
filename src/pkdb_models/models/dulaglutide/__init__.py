@@ -7,8 +7,9 @@ run by its package `pkdb_models.models.dulaglutide`.
 
 from pathlib import Path
 
-from pkpdsim.model import FigureSettings, PKPDModel, SimulatorSettings
-from pkpdsim.release.settings import Author, ReleaseSettings
+from pkpdsim.model import FigureSettings, PKPDModel, PKPDReleaseSettings
+from sbmlsim.project import SimulatorSettings
+from sbmlsim.release.settings import Author
 
 from pkdb_models.models.dulaglutide.tolerances import ABSOLUTE_TOLERANCE
 
@@ -16,7 +17,7 @@ DULAGLUTIDE_PATH = Path(__file__).parent
 
 MODEL_BASE_PATH = DULAGLUTIDE_PATH / "models" / "output" / "models"
 # the body model has no submodels, it is the model the simulations run
-MODEL_PATH = MODEL_BASE_PATH / "dulaglutide_body.xml"
+MODEL_PATH = MODEL_BASE_PATH / "dulaglutide_body_flat.xml"
 
 DATA_PATH_BASE = DULAGLUTIDE_PATH / "data"
 DATA_PATH_DULAGLUTIDE = DATA_PATH_BASE / "dulaglutide"
@@ -35,8 +36,9 @@ MODEL = PKPDModel(
     factory=".models.factory:create_dulaglutide_models",
     experiments=".simulations:EXPERIMENTS",
     fit_definitions=".fitting.fitting:FIT_DEFINITIONS",
+    sensitivities={"sensitivity": ".sensitivity.sensitivity_analysis:SIMULATIONS"},
     # the adopted fits, the factory takes the fitted values from their records
-    fits=("PK_20261018_102441__faa2d", "PD_20261019_103700__c0378"),
+    fits=("PK_20261220_120136__3212e", "PD_20261220_120731__b302b"),
     fit_identifiability=True,
     simulator=SimulatorSettings(
         absolute_tolerance=ABSOLUTE_TOLERANCE, relative_tolerance=1e-10
@@ -49,7 +51,7 @@ MODEL = PKPDModel(
         legend_position="inside",
     ),
     # the release of the model repository
-    release=ReleaseSettings(
+    release=PKPDReleaseSettings(
         title=(
             "Physiologically based pharmacokinetic/pharmacodynamic (PBPK/PD) model"
             " of dulaglutide"
@@ -66,7 +68,11 @@ MODEL = PKPDModel(
                 "König, Matthias",
                 "0000-0003-1725-179X",
                 (
-                    "Humboldt-Universität zu Berlin, Faculty of Life Sciences, Department of Biology, Institute of Theoretical Biology, Systems Medicine of the Liver; University of Stuttgart, Institute of Structural Mechanics and Dynamics in Aerospace Engineering; University of Southern Denmark, Clinical Pharmacology, Pharmacy and Environmental Medicine, Department of Public Health; University Hospital Schleswig-Holstein, Campus Lübeck, First Department of Medicine, Lübeck, Germany"
+                    "University of Lübeck, Lübeck, Germany; "
+                    "University Hospital Schleswig-Holstein, Campus Lübeck, "
+                    "First Department of Medicine, Lübeck, Germany; "
+                    "Humboldt-Universität zu Berlin, Faculty of Life Sciences, "
+                    "Department of Biology, Institute of Theoretical Biology, Berlin, Germany"
                 ),
             ),
         ),
@@ -95,6 +101,7 @@ MODEL = PKPDModel(
             " body weight in type 2 diabetes."
         ),
         first_year=2025,
+        data_license=None,
     ),
 )
 """The dulaglutide model: its commands, see `pkpdsim.model`."""

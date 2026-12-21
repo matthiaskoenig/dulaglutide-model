@@ -60,24 +60,24 @@ class Gerstein2019(DulaglutideSimulationExperiment):
     }
     info: ClassVar[dict[str, str]] = {
         # sid: label_prefix
-        "hba1c": "hba1c",  # Fig4a
+        "HBA1C__hba1c": "hba1c",  # Fig4a
         "BW": "bodyweight",  # Fig4b
     }
     tissues: ClassVar[Mapping[str, Tissue]] = {
-        "hba1c": Tissue.BLOOD,
+        "HBA1C__hba1c": Tissue.BLOOD,
         "BW": Tissue.NONE,
     }
 
     @override
     def datasets(self) -> dict[str, DataSet]:
         dsets = {}
-        for fig_id in ["Fig4a", "Fig4b"]:
-            df = self.load_dataframe(fig_id)
-            for label, df_label in df.groupby("label"):
-                label = str(label)
-                dset = DataSet.from_df(df_label, self.ureg)
-
-                dsets[label] = dset
+        df = self.load_dataframe("Fig4")
+        for label, df_label in df.groupby("label"):
+            label = str(label)
+            # the HbA1c (Fig4a) and the body weight (Fig4b); the blood pressure
+            # and the heart rate (Fig4c, d) are not described by the model
+            if label.startswith(("hba1c_", "bodyweight_")):
+                dsets[label] = DataSet.from_df(df_label, self.ureg)
 
         return dsets
 
@@ -92,10 +92,10 @@ class Gerstein2019(DulaglutideSimulationExperiment):
                 end=261 * week,
                 preinit_changes={
                     **self.default_changes(),
-                    # baselines, height from body weight and BMI
+                    # baselines, height from body weight and BODYWEIGHT__BMI
                     **self.baseline_changes(
                         self.bodyweights[intervention],
-                        hba1c=self.hba1cs[intervention],
+                        HBA1C__hba1c=self.hba1cs[intervention],
                     ),
                     "HEIGHT": Q(
                         100 * (self.bodyweights[intervention] / self.bmi) ** 0.5,

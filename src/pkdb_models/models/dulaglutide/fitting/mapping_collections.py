@@ -26,11 +26,12 @@ or a process the model does not describe). The summaries of data which is
 fitted one by one are excluded (`AGGREGATE_MAPPINGS`).
 """
 
-from pkpdsim.fit import mapping_metadata, observable_filter
+from pkpdsim.fit import mapping_metadata
 from pkpdsim.metadata import Coadministration, Health
 from sbmlsim.console import console
 from sbmlsim.experiment import SimulationExperiment
 from sbmlsim.fit import FitMapping, FitMappingCollection, MappingKind
+from sbmlsim.fit.filters import NamedMappings, named, observable_filter
 from sbmlsim.fit.helpers import FitMappings, MappingFilter
 
 from pkdb_models.models.dulaglutide import DATA_PATHS, DULAGLUTIDE_PATH
@@ -62,11 +63,6 @@ from pkdb_models.models.dulaglutide.experiments.studies import (
     Xu2022,
     Zhang2023,
 )
-
-#: the keys of fit mappings by study: the keys of the mappings are SIds of their
-#: experiment, which two studies can share, so a named mapping is named with
-#: its study
-type NamedMappings = dict[str, set[str]]
 
 EXPERIMENT_CLASSES: list[type[SimulationExperiment]] = [
     Barrington2011,
@@ -119,11 +115,11 @@ BACKGROUND_THERAPY: frozenset[Coadministration] = frozenset(
 )
 
 #: the observable of the pharmacokinetics: dulaglutide in venous plasma
-PK_OBSERVABLES: set[str] = {"Cvep_dul"}
+PK_OBSERVABLES: set[str] = {"Carm_dul"}
 
 #: the observables of the pharmacodynamics, the absolute series (the changes
 #: from baseline are the same measurements and only drawn)
-PD_OBSERVABLES: set[str] = {"fpg", "hba1c", "BW"}
+PD_OBSERVABLES: set[str] = {"HBA1C__fpg", "HBA1C__hba1c", "BW"}
 
 #: mappings which are not fitted, the data is not usable; sbmlsim names an
 #: outlier by its key alone, which must be the key of one mapping of all
@@ -260,18 +256,6 @@ VALIDATION_MAPPINGS: NamedMappings = {
     for mappings in QUESTIONS.values()
     for study in mappings
 }
-
-
-def study(fit_mapping: FitMapping) -> str:
-    """Get the study of a fit mapping, the id of its experiment."""
-    return fit_mapping.reference.experiment.sid
-
-
-def named(
-    mappings: NamedMappings, fit_mapping_key: str, fit_mapping: FitMapping
-) -> bool:
-    """Check whether a fit mapping is one of the named mappings of its study."""
-    return fit_mapping_key in mappings.get(study(fit_mapping), set())
 
 
 def check_named(mappings: NamedMappings, fit_mappings: FitMappings) -> None:

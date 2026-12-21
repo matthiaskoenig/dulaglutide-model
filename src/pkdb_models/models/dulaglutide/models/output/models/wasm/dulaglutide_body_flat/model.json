@@ -1,0 +1,7122 @@
+{
+ "contract": "model/2",
+ "compiler": "sbmlsim-compiler 0.100.0",
+ "id": "dulaglutide_body",
+ "states": [
+  {
+   "id": "IVDOSE_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Ainfused_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "SCDOSE_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "BODYWEIGHT__DSAT",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Car_dul",
+   "kind": {
+    "species": {
+     "compartment": "Var_pl",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Cve_dul",
+   "kind": {
+    "species": {
+     "compartment": "Vve_pl",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Cpo_dul",
+   "kind": {
+    "species": {
+     "compartment": "Vpo_pl",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Aurine_dul",
+   "kind": {
+    "species": {
+     "compartment": "Vurine",
+     "has_only_substance_units": true,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Afeces_dul",
+   "kind": {
+    "species": {
+     "compartment": "Vfeces",
+     "has_only_substance_units": true,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Cbile_dul",
+   "kind": {
+    "species": {
+     "compartment": "Vbile",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Asc_dul",
+   "kind": {
+    "species": {
+     "compartment": "Vsc",
+     "has_only_substance_units": true,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "Aloss_sc_dul",
+   "kind": {
+    "species": {
+     "compartment": "Vsc",
+     "has_only_substance_units": true,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "LU__Cpl_dul",
+   "kind": {
+    "species": {
+     "compartment": "LU__Vpl",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "LU__Cti_dul",
+   "kind": {
+    "species": {
+     "compartment": "LU__Vti",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "HE__Cpl_dul",
+   "kind": {
+    "species": {
+     "compartment": "HE__Vpl",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "HE__Cti_dul",
+   "kind": {
+    "species": {
+     "compartment": "HE__Vti",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "BR__Cpl_dul",
+   "kind": {
+    "species": {
+     "compartment": "BR__Vpl",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "BR__Cti_dul",
+   "kind": {
+    "species": {
+     "compartment": "BR__Vti",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "LI__Cpl_dul",
+   "kind": {
+    "species": {
+     "compartment": "LI__Vpl",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "LI__Cti_dul",
+   "kind": {
+    "species": {
+     "compartment": "LI__Vti",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "KI__Cpl_dul",
+   "kind": {
+    "species": {
+     "compartment": "KI__Vpl",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "KI__Cti_dul",
+   "kind": {
+    "species": {
+     "compartment": "KI__Vti",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "ST__Cpl_dul",
+   "kind": {
+    "species": {
+     "compartment": "ST__Vpl",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "ST__Cti_dul",
+   "kind": {
+    "species": {
+     "compartment": "ST__Vti",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "GU__Cpl_dul",
+   "kind": {
+    "species": {
+     "compartment": "GU__Vpl",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "GU__Cti_dul",
+   "kind": {
+    "species": {
+     "compartment": "GU__Vti",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "SP__Cpl_dul",
+   "kind": {
+    "species": {
+     "compartment": "SP__Vpl",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "SP__Cti_dul",
+   "kind": {
+    "species": {
+     "compartment": "SP__Vti",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "PA__Cpl_dul",
+   "kind": {
+    "species": {
+     "compartment": "PA__Vpl",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "PA__Cti_dul",
+   "kind": {
+    "species": {
+     "compartment": "PA__Vti",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "MU__Cpl_dul",
+   "kind": {
+    "species": {
+     "compartment": "MU__Vpl",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "MU__Cti_dul",
+   "kind": {
+    "species": {
+     "compartment": "MU__Vti",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "SK__Cpl_dul",
+   "kind": {
+    "species": {
+     "compartment": "SK__Vpl",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "SK__Cti_dul",
+   "kind": {
+    "species": {
+     "compartment": "SK__Vti",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "AD__Cpl_dul",
+   "kind": {
+    "species": {
+     "compartment": "AD__Vpl",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "AD__Cti_dul",
+   "kind": {
+    "species": {
+     "compartment": "AD__Vti",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "BO__Cpl_dul",
+   "kind": {
+    "species": {
+     "compartment": "BO__Vpl",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "BO__Cti_dul",
+   "kind": {
+    "species": {
+     "compartment": "BO__Vti",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "GO__Cpl_dul",
+   "kind": {
+    "species": {
+     "compartment": "GO__Vpl",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "GO__Cti_dul",
+   "kind": {
+    "species": {
+     "compartment": "GO__Vti",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "HBA1C__hba1c",
+   "kind": {
+    "species": {
+     "compartment": "HBA1C__Vext",
+     "has_only_substance_units": true,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.05,
+   "settable": true
+  },
+  {
+   "id": "HBA1C__fpg",
+   "kind": {
+    "species": {
+     "compartment": "HBA1C__Vext",
+     "has_only_substance_units": false,
+     "stores_concentration": false
+    }
+   },
+   "initial": 7.5,
+   "settable": true
+  },
+  {
+   "id": "HBA1C__hb",
+   "kind": {
+    "species": {
+     "compartment": "HBA1C__Vext",
+     "has_only_substance_units": true,
+     "stores_concentration": false
+    }
+   },
+   "initial": 0.95,
+   "settable": true
+  }
+ ],
+ "parameters": [
+  {
+   "id": "Var_pl",
+   "kind": "compartment",
+   "initial": 0.32228904007145914,
+   "settable": false
+  },
+  {
+   "id": "Var_bc",
+   "kind": "compartment",
+   "initial": 0.24313032847496038,
+   "settable": false
+  },
+  {
+   "id": "Vve_pl",
+   "kind": "compartment",
+   "initial": 0.7574467713953726,
+   "settable": false
+  },
+  {
+   "id": "Vve_bc",
+   "kind": "compartment",
+   "initial": 0.5714072135087898,
+   "settable": false
+  },
+  {
+   "id": "Vpo_pl",
+   "kind": "compartment",
+   "initial": 0.0025414792874206495,
+   "settable": false
+  },
+  {
+   "id": "Vpo_bc",
+   "kind": "compartment",
+   "initial": 0.001917256304545402,
+   "settable": false
+  },
+  {
+   "id": "Vurine",
+   "kind": "compartment",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "Vfeces",
+   "kind": "compartment",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "Vbile",
+   "kind": "compartment",
+   "initial": 0.058,
+   "settable": true
+  },
+  {
+   "id": "Vsc",
+   "kind": "compartment",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "LU__Vpl",
+   "kind": "compartment",
+   "initial": 0.38367742865649906,
+   "settable": false
+  },
+  {
+   "id": "LU__Vti",
+   "kind": "compartment",
+   "initial": 0.5080138082178073,
+   "settable": false
+  },
+  {
+   "id": "HE__Vpl",
+   "kind": "compartment",
+   "initial": 0.030694194292519926,
+   "settable": false
+  },
+  {
+   "id": "HE__Vti",
+   "kind": "compartment",
+   "initial": 0.33528911342375284,
+   "settable": false
+  },
+  {
+   "id": "BR__Vpl",
+   "kind": "compartment",
+   "initial": 0.03683303315102391,
+   "settable": false
+  },
+  {
+   "id": "BR__Vti",
+   "kind": "compartment",
+   "initial": 1.3942307692307692,
+   "settable": false
+  },
+  {
+   "id": "LI__Vpl",
+   "kind": "compartment",
+   "initial": 0.3069419429251993,
+   "settable": false
+  },
+  {
+   "id": "LI__Vti",
+   "kind": "compartment",
+   "initial": 1.828849709584107,
+   "settable": false
+  },
+  {
+   "id": "KI__Vpl",
+   "kind": "compartment",
+   "initial": 0.06138838858503985,
+   "settable": false
+  },
+  {
+   "id": "KI__Vti",
+   "kind": "compartment",
+   "initial": 0.2999700581857529,
+   "settable": false
+  },
+  {
+   "id": "ST__Vpl",
+   "kind": "compartment",
+   "initial": 0.030694194292519926,
+   "settable": false
+  },
+  {
+   "id": "ST__Vti",
+   "kind": "compartment",
+   "initial": 0.1458412846558299,
+   "settable": false
+  },
+  {
+   "id": "GU__Vpl",
+   "kind": "compartment",
+   "initial": 0.18416516575511954,
+   "settable": false
+  },
+  {
+   "id": "GU__Vti",
+   "kind": "compartment",
+   "initial": 0.9917207356596432,
+   "settable": false
+  },
+  {
+   "id": "GU__Vlumen_st",
+   "kind": "compartment",
+   "initial": 0.028,
+   "settable": true
+  },
+  {
+   "id": "GU__Vlumen_du",
+   "kind": "compartment",
+   "initial": 0.007819,
+   "settable": true
+  },
+  {
+   "id": "GU__Vlumen_jej1",
+   "kind": "compartment",
+   "initial": 0.01955,
+   "settable": true
+  },
+  {
+   "id": "GU__Vlumen_jej2",
+   "kind": "compartment",
+   "initial": 0.01955,
+   "settable": true
+  },
+  {
+   "id": "GU__Vlumen_ile1",
+   "kind": "compartment",
+   "initial": 0.02904,
+   "settable": true
+  },
+  {
+   "id": "GU__Vlumen_ile2",
+   "kind": "compartment",
+   "initial": 0.02904,
+   "settable": true
+  },
+  {
+   "id": "GU__Vlumen_cae",
+   "kind": "compartment",
+   "initial": 0.002093,
+   "settable": true
+  },
+  {
+   "id": "GU__Vlumen_asc",
+   "kind": "compartment",
+   "initial": 0.002093,
+   "settable": true
+  },
+  {
+   "id": "GU__Vlumen_tra",
+   "kind": "compartment",
+   "initial": 0.002111,
+   "settable": true
+  },
+  {
+   "id": "GU__Vlumen_des",
+   "kind": "compartment",
+   "initial": 0.002111,
+   "settable": true
+  },
+  {
+   "id": "GU__Vlumen_sig",
+   "kind": "compartment",
+   "initial": 0.002296,
+   "settable": true
+  },
+  {
+   "id": "GU__Vlumen_rec",
+   "kind": "compartment",
+   "initial": 0.002296,
+   "settable": true
+  },
+  {
+   "id": "SP__Vpl",
+   "kind": "compartment",
+   "initial": 0.042971872009527894,
+   "settable": false
+  },
+  {
+   "id": "SP__Vti",
+   "kind": "compartment",
+   "initial": 0.14377749289183225,
+   "settable": false
+  },
+  {
+   "id": "PA__Vpl",
+   "kind": "compartment",
+   "initial": 0.018416516575511955,
+   "settable": false
+  },
+  {
+   "id": "PA__Vti",
+   "kind": "compartment",
+   "initial": 0.1422438663009861,
+   "settable": false
+  },
+  {
+   "id": "MU__Vpl",
+   "kind": "compartment",
+   "initial": 0.42971872009527895,
+   "settable": false
+  },
+  {
+   "id": "MU__Vti",
+   "kind": "compartment",
+   "initial": 29.464800876632832,
+   "settable": false
+  },
+  {
+   "id": "SK__Vpl",
+   "kind": "compartment",
+   "initial": 0.09208258287755977,
+   "settable": false
+  },
+  {
+   "id": "SK__Vti",
+   "kind": "compartment",
+   "initial": 3.034660250529639,
+   "settable": false
+  },
+  {
+   "id": "AD__Vpl",
+   "kind": "compartment",
+   "initial": 0.15347097146259964,
+   "settable": false
+  },
+  {
+   "id": "AD__Vti",
+   "kind": "compartment",
+   "initial": 19.86465724718338,
+   "settable": false
+  },
+  {
+   "id": "BO__Vpl",
+   "kind": "compartment",
+   "initial": 0.21485936004763947,
+   "settable": false
+  },
+  {
+   "id": "BO__Vti",
+   "kind": "compartment",
+   "initial": 8.206376901979967,
+   "settable": false
+  },
+  {
+   "id": "GO__Vpl",
+   "kind": "compartment",
+   "initial": 0.0012277677717007968,
+   "settable": false
+  },
+  {
+   "id": "GO__Vti",
+   "kind": "compartment",
+   "initial": 0.034193237091583194,
+   "settable": false
+  },
+  {
+   "id": "HBA1C__Vext",
+   "kind": "compartment",
+   "initial": 1.5,
+   "settable": true
+  },
+  {
+   "id": "HBA1C__hb_total",
+   "kind": {
+    "species": {
+     "compartment": "HBA1C__Vext",
+     "has_only_substance_units": true,
+     "stores_concentration": false
+    }
+   },
+   "initial": 1.0,
+   "settable": false
+  },
+  {
+   "id": "HEIGHT",
+   "kind": "parameter",
+   "initial": 176.0,
+   "settable": true
+  },
+  {
+   "id": "f_Qhe",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "f_Qbr",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "f_Qli",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "f_Qki",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "f_Qst",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "f_Qsi",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "f_Qla",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "f_Qsp",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "f_Qpa",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "f_Qmu",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "f_Qsk",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "f_Qad",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "f_Qbo",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "f_Qgo",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "f_renal_function",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "f_cardiac_function",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "f_shunt",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "f_functional",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "BW_ref",
+   "kind": "parameter",
+   "initial": 73.0,
+   "settable": true
+  },
+  {
+   "id": "HEIGHT_ref",
+   "kind": "parameter",
+   "initial": 176.0,
+   "settable": true
+  },
+  {
+   "id": "BSA_ref",
+   "kind": "parameter",
+   "initial": 1.8891881960671537,
+   "settable": true
+  },
+  {
+   "id": "fage_FFM",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "FFM_ref",
+   "kind": "parameter",
+   "initial": 57.49255994958636,
+   "settable": true
+  },
+  {
+   "id": "CO_ref",
+   "kind": "parameter",
+   "initial": 6.5,
+   "settable": true
+  },
+  {
+   "id": "GFR_ref",
+   "kind": "parameter",
+   "initial": 0.125,
+   "settable": true
+  },
+  {
+   "id": "Vblood_ref",
+   "kind": "parameter",
+   "initial": 5.3,
+   "settable": true
+  },
+  {
+   "id": "fage_HCT",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "HCT_ref",
+   "kind": "parameter",
+   "initial": 0.43,
+   "settable": true
+  },
+  {
+   "id": "HCT",
+   "kind": "parameter",
+   "initial": 0.43,
+   "settable": true
+  },
+  {
+   "id": "Mlu_ref",
+   "kind": "parameter",
+   "initial": 0.5,
+   "settable": true
+  },
+  {
+   "id": "Mhe_ref",
+   "kind": "parameter",
+   "initial": 0.33,
+   "settable": true
+  },
+  {
+   "id": "Mbr_ref",
+   "kind": "parameter",
+   "initial": 1.45,
+   "settable": true
+  },
+  {
+   "id": "Mli_ref",
+   "kind": "parameter",
+   "initial": 1.8,
+   "settable": true
+  },
+  {
+   "id": "Mki_ref",
+   "kind": "parameter",
+   "initial": 0.31,
+   "settable": true
+  },
+  {
+   "id": "Mst_ref",
+   "kind": "parameter",
+   "initial": 0.15,
+   "settable": true
+  },
+  {
+   "id": "Msi_ref",
+   "kind": "parameter",
+   "initial": 0.65,
+   "settable": true
+  },
+  {
+   "id": "Mla_ref",
+   "kind": "parameter",
+   "initial": 0.37,
+   "settable": true
+  },
+  {
+   "id": "Msp_ref",
+   "kind": "parameter",
+   "initial": 0.15,
+   "settable": true
+  },
+  {
+   "id": "Mpa_ref",
+   "kind": "parameter",
+   "initial": 0.14,
+   "settable": true
+  },
+  {
+   "id": "Mmu_ref",
+   "kind": "parameter",
+   "initial": 29.0,
+   "settable": true
+  },
+  {
+   "id": "Msk_ref",
+   "kind": "parameter",
+   "initial": 3.3,
+   "settable": true
+  },
+  {
+   "id": "Mbo_ref",
+   "kind": "parameter",
+   "initial": 10.5,
+   "settable": true
+  },
+  {
+   "id": "Mgo_ref",
+   "kind": "parameter",
+   "initial": 0.035,
+   "settable": true
+  },
+  {
+   "id": "fage_Qbr",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fage_Qli",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fage_Qki",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fage_Qrest",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fage_Qother",
+   "kind": "parameter",
+   "initial": 0.9999999999999993,
+   "settable": true
+  },
+  {
+   "id": "fQhe",
+   "kind": "parameter",
+   "initial": 0.04321988114532677,
+   "settable": true
+  },
+  {
+   "id": "fQbr",
+   "kind": "parameter",
+   "initial": 0.129659643435981,
+   "settable": true
+  },
+  {
+   "id": "fQli",
+   "kind": "parameter",
+   "initial": 0.0702323068611561,
+   "settable": true
+  },
+  {
+   "id": "fQki",
+   "kind": "parameter",
+   "initial": 0.205294435440303,
+   "settable": true
+  },
+  {
+   "id": "fQst",
+   "kind": "parameter",
+   "initial": 0.0108049702863317,
+   "settable": true
+  },
+  {
+   "id": "fQsi",
+   "kind": "parameter",
+   "initial": 0.108049702863317,
+   "settable": true
+  },
+  {
+   "id": "fQla",
+   "kind": "parameter",
+   "initial": 0.0432198811453268,
+   "settable": true
+  },
+  {
+   "id": "fQsp",
+   "kind": "parameter",
+   "initial": 0.0324149108589951,
+   "settable": true
+  },
+  {
+   "id": "fQpa",
+   "kind": "parameter",
+   "initial": 0.0108049702863317,
+   "settable": true
+  },
+  {
+   "id": "fQmu",
+   "kind": "parameter",
+   "initial": 0.18368449486763888,
+   "settable": true
+  },
+  {
+   "id": "fQsk",
+   "kind": "parameter",
+   "initial": 0.05402485143165857,
+   "settable": true
+  },
+  {
+   "id": "fQad",
+   "kind": "parameter",
+   "initial": 0.05402485143165857,
+   "settable": true
+  },
+  {
+   "id": "fQbo",
+   "kind": "parameter",
+   "initial": 0.05402485143165857,
+   "settable": true
+  },
+  {
+   "id": "fQgo",
+   "kind": "parameter",
+   "initial": 0.0005402485143165856,
+   "settable": true
+  },
+  {
+   "id": "fVar",
+   "kind": "parameter",
+   "initial": 0.105,
+   "settable": true
+  },
+  {
+   "id": "fVve",
+   "kind": "parameter",
+   "initial": 0.246772,
+   "settable": true
+  },
+  {
+   "id": "fVpo",
+   "kind": "parameter",
+   "initial": 0.000828,
+   "settable": true
+  },
+  {
+   "id": "BMI",
+   "kind": "parameter",
+   "initial": 24.212293388429753,
+   "settable": false
+  },
+  {
+   "id": "BSA",
+   "kind": "parameter",
+   "initial": 1.911014774791595,
+   "settable": false
+  },
+  {
+   "id": "FFM",
+   "kind": "parameter",
+   "initial": 58.376023745873354,
+   "settable": false
+  },
+  {
+   "id": "SV_tis",
+   "kind": "parameter",
+   "initial": 1.0160276164356148,
+   "settable": false
+  },
+  {
+   "id": "Vblood",
+   "kind": "parameter",
+   "initial": 5.384946367108758,
+   "settable": false
+  },
+  {
+   "id": "Mlu",
+   "kind": "parameter",
+   "initial": 0.5080138082178074,
+   "settable": false
+  },
+  {
+   "id": "Mhe",
+   "kind": "parameter",
+   "initial": 0.3352891134237529,
+   "settable": false
+  },
+  {
+   "id": "Mbr",
+   "kind": "parameter",
+   "initial": 1.45,
+   "settable": true
+  },
+  {
+   "id": "Mli",
+   "kind": "parameter",
+   "initial": 1.8288497095841068,
+   "settable": false
+  },
+  {
+   "id": "Mki",
+   "kind": "parameter",
+   "initial": 0.31496856109504057,
+   "settable": false
+  },
+  {
+   "id": "Mst",
+   "kind": "parameter",
+   "initial": 0.1524041424653422,
+   "settable": false
+  },
+  {
+   "id": "Msi",
+   "kind": "parameter",
+   "initial": 0.6604179506831497,
+   "settable": false
+  },
+  {
+   "id": "Mla",
+   "kind": "parameter",
+   "initial": 0.3759302180811775,
+   "settable": false
+  },
+  {
+   "id": "Msp",
+   "kind": "parameter",
+   "initial": 0.1524041424653422,
+   "settable": false
+  },
+  {
+   "id": "Mpa",
+   "kind": "parameter",
+   "initial": 0.1422438663009861,
+   "settable": false
+  },
+  {
+   "id": "Mmu",
+   "kind": "parameter",
+   "initial": 29.46480087663283,
+   "settable": false
+  },
+  {
+   "id": "Msk",
+   "kind": "parameter",
+   "initial": 3.3381262755826024,
+   "settable": false
+  },
+  {
+   "id": "Mbo",
+   "kind": "parameter",
+   "initial": 10.668289972573955,
+   "settable": false
+  },
+  {
+   "id": "Mgo",
+   "kind": "parameter",
+   "initial": 0.03556096657524652,
+   "settable": false
+  },
+  {
+   "id": "Mlean",
+   "kind": "parameter",
+   "initial": 49.427299603681334,
+   "settable": false
+  },
+  {
+   "id": "Mad",
+   "kind": "parameter",
+   "initial": 19.86465724718338,
+   "settable": false
+  },
+  {
+   "id": "Vlu",
+   "kind": "parameter",
+   "initial": 1.181132104106402,
+   "settable": false
+  },
+  {
+   "id": "Vhe",
+   "kind": "parameter",
+   "initial": 0.38913857709484045,
+   "settable": false
+  },
+  {
+   "id": "Vbr",
+   "kind": "parameter",
+   "initial": 1.4588501256360742,
+   "settable": false
+  },
+  {
+   "id": "Vli",
+   "kind": "parameter",
+   "initial": 2.3673443462949826,
+   "settable": false
+  },
+  {
+   "id": "Vki",
+   "kind": "parameter",
+   "initial": 0.4076689855279281,
+   "settable": false
+  },
+  {
+   "id": "Vst",
+   "kind": "parameter",
+   "initial": 0.19969074832691747,
+   "settable": false
+  },
+  {
+   "id": "Vsi",
+   "kind": "parameter",
+   "initial": 0.8366068621253957,
+   "settable": false
+  },
+  {
+   "id": "Vla",
+   "kind": "parameter",
+   "initial": 0.478210655560773,
+   "settable": false
+  },
+  {
+   "id": "Vsp",
+   "kind": "parameter",
+   "initial": 0.21916674203135486,
+   "settable": false
+  },
+  {
+   "id": "Vpa",
+   "kind": "parameter",
+   "initial": 0.17455354450363864,
+   "settable": false
+  },
+  {
+   "id": "Vmu",
+   "kind": "parameter",
+   "initial": 30.218693368028056,
+   "settable": false
+  },
+  {
+   "id": "Vsk",
+   "kind": "parameter",
+   "initial": 3.1962086415429014,
+   "settable": false
+  },
+  {
+   "id": "Vad",
+   "kind": "parameter",
+   "initial": 20.133904565538817,
+   "settable": false
+  },
+  {
+   "id": "Vbo",
+   "kind": "parameter",
+   "initial": 8.583323147677579,
+   "settable": false
+  },
+  {
+   "id": "Vgo",
+   "kind": "parameter",
+   "initial": 0.036347215638426696,
+   "settable": false
+  },
+  {
+   "id": "Var",
+   "kind": "parameter",
+   "initial": 0.5654193685464195,
+   "settable": false
+  },
+  {
+   "id": "Vve",
+   "kind": "parameter",
+   "initial": 1.3288539849041623,
+   "settable": false
+  },
+  {
+   "id": "Vpo",
+   "kind": "parameter",
+   "initial": 0.004458735591966051,
+   "settable": false
+  },
+  {
+   "id": "f_vas_lu",
+   "kind": "parameter",
+   "initial": 0.5698924731182796,
+   "settable": false
+  },
+  {
+   "id": "f_int_lu",
+   "kind": "parameter",
+   "initial": 0.08602150537634408,
+   "settable": false
+  },
+  {
+   "id": "f_vas_he",
+   "kind": "parameter",
+   "initial": 0.13838120104438642,
+   "settable": false
+  },
+  {
+   "id": "f_int_he",
+   "kind": "parameter",
+   "initial": 0.2154046997389034,
+   "settable": false
+  },
+  {
+   "id": "f_vas_br",
+   "kind": "parameter",
+   "initial": 0.04429471901860403,
+   "settable": false
+  },
+  {
+   "id": "f_int_br",
+   "kind": "parameter",
+   "initial": 0.004778676300650412,
+   "settable": false
+  },
+  {
+   "id": "f_vas_li",
+   "kind": "parameter",
+   "initial": 0.22746781115879827,
+   "settable": false
+  },
+  {
+   "id": "f_int_li",
+   "kind": "parameter",
+   "initial": 0.17770740447518654,
+   "settable": false
+  },
+  {
+   "id": "f_vas_ki",
+   "kind": "parameter",
+   "initial": 0.26418229290291956,
+   "settable": false
+  },
+  {
+   "id": "f_int_ki",
+   "kind": "parameter",
+   "initial": 0.1214029215025627,
+   "settable": false
+  },
+  {
+   "id": "f_vas_st",
+   "kind": "parameter",
+   "initial": 0.26966428901818534,
+   "settable": false
+  },
+  {
+   "id": "f_int_st",
+   "kind": "parameter",
+   "initial": 0.0701134283129331,
+   "settable": false
+  },
+  {
+   "id": "f_vas_si",
+   "kind": "parameter",
+   "initial": 0.24459273670105508,
+   "settable": false
+  },
+  {
+   "id": "f_int_si",
+   "kind": "parameter",
+   "initial": 0.07252069729208302,
+   "settable": false
+  },
+  {
+   "id": "f_vas_la",
+   "kind": "parameter",
+   "initial": 0.24773354315468019,
+   "settable": false
+  },
+  {
+   "id": "f_int_la",
+   "kind": "parameter",
+   "initial": 0.07221677989282067,
+   "settable": false
+  },
+  {
+   "id": "f_vas_sp",
+   "kind": "parameter",
+   "initial": 0.3439812466105698,
+   "settable": false
+  },
+  {
+   "id": "f_int_sp",
+   "kind": "parameter",
+   "initial": 0.16730478268605437,
+   "settable": false
+  },
+  {
+   "id": "f_vas_pa",
+   "kind": "parameter",
+   "initial": 0.18509895227008147,
+   "settable": false
+  },
+  {
+   "id": "f_int_pa",
+   "kind": "parameter",
+   "initial": 0.07823010058155787,
+   "settable": false
+  },
+  {
+   "id": "f_vas_mu",
+   "kind": "parameter",
+   "initial": 0.024947885145585366,
+   "settable": false
+  },
+  {
+   "id": "f_int_mu",
+   "kind": "parameter",
+   "initial": 0.14630031732034351,
+   "settable": false
+  },
+  {
+   "id": "f_vas_sk",
+   "kind": "parameter",
+   "initial": 0.05054375640986901,
+   "settable": false
+  },
+  {
+   "id": "f_int_sk",
+   "kind": "parameter",
+   "initial": 0.5696717466042485,
+   "settable": false
+  },
+  {
+   "id": "f_vas_ad",
+   "kind": "parameter",
+   "initial": 0.013372831756453317,
+   "settable": false
+  },
+  {
+   "id": "f_int_ad",
+   "kind": "parameter",
+   "initial": 0.1381408641448887,
+   "settable": false
+  },
+  {
+   "id": "f_vas_bo",
+   "kind": "parameter",
+   "initial": 0.04391611957422398,
+   "settable": false
+  },
+  {
+   "id": "f_int_bo",
+   "kind": "parameter",
+   "initial": 0.09561038805069508,
+   "settable": false
+  },
+  {
+   "id": "f_vas_go",
+   "kind": "parameter",
+   "initial": 0.05926117060164279,
+   "settable": false
+  },
+  {
+   "id": "f_int_go",
+   "kind": "parameter",
+   "initial": 0.09030988762353642,
+   "settable": false
+  },
+  {
+   "id": "CO_base",
+   "kind": "parameter",
+   "initial": 6.604179506831496,
+   "settable": false
+  },
+  {
+   "id": "CO",
+   "kind": "parameter",
+   "initial": 6.604179506831496,
+   "settable": false
+  },
+  {
+   "id": "Qlu",
+   "kind": "parameter",
+   "initial": 6.604179506831496,
+   "settable": false
+  },
+  {
+   "id": "Qhe",
+   "kind": "parameter",
+   "initial": 0.28543185334766,
+   "settable": false
+  },
+  {
+   "id": "Qbr",
+   "kind": "parameter",
+   "initial": 0.8562955600429846,
+   "settable": false
+  },
+  {
+   "id": "Qli",
+   "kind": "parameter",
+   "initial": 0.4638267616899482,
+   "settable": false
+  },
+  {
+   "id": "Qki",
+   "kind": "parameter",
+   "initial": 1.3558013034013907,
+   "settable": false
+  },
+  {
+   "id": "Qst",
+   "kind": "parameter",
+   "initial": 0.07135796333691506,
+   "settable": false
+  },
+  {
+   "id": "Qsi",
+   "kind": "parameter",
+   "initial": 0.7135796333691505,
+   "settable": false
+  },
+  {
+   "id": "Qla",
+   "kind": "parameter",
+   "initial": 0.28543185334766025,
+   "settable": false
+  },
+  {
+   "id": "Qsp",
+   "kind": "parameter",
+   "initial": 0.21407389001074517,
+   "settable": false
+  },
+  {
+   "id": "Qpa",
+   "kind": "parameter",
+   "initial": 0.07135796333691506,
+   "settable": false
+  },
+  {
+   "id": "Qmu",
+   "kind": "parameter",
+   "initial": 1.2130853767275558,
+   "settable": false
+  },
+  {
+   "id": "Qsk",
+   "kind": "parameter",
+   "initial": 0.3567898166845757,
+   "settable": false
+  },
+  {
+   "id": "Qad",
+   "kind": "parameter",
+   "initial": 0.3567898166845757,
+   "settable": false
+  },
+  {
+   "id": "Qbo",
+   "kind": "parameter",
+   "initial": 0.3567898166845757,
+   "settable": false
+  },
+  {
+   "id": "Qgo",
+   "kind": "parameter",
+   "initial": 0.003567898166845757,
+   "settable": false
+  },
+  {
+   "id": "Qha",
+   "kind": "parameter",
+   "initial": 0.4638267616899482,
+   "settable": false
+  },
+  {
+   "id": "Qpo",
+   "kind": "parameter",
+   "initial": 1.3558013034013858,
+   "settable": false
+  },
+  {
+   "id": "Qh",
+   "kind": "parameter",
+   "initial": 1.819628065091334,
+   "settable": false
+  },
+  {
+   "id": "fage_GFR",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "GFR_base",
+   "kind": "parameter",
+   "initial": 0.12644417710540187,
+   "settable": false
+  },
+  {
+   "id": "GFR",
+   "kind": "parameter",
+   "initial": 0.12644417710540187,
+   "settable": false
+  },
+  {
+   "id": "CP_severity",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "HF_severity",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "CA_severity",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "CKD_hepatic",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "fcp_functional_liver",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fcp_hepatic_artery_flow",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fcp_kidney_flow",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fcp_cardiac_index",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fcp_gfr",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fcp_albumin",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fcp_agp",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fcp_hematocrit",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fcp_shunt",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "f_resection",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "fcp_rest_flow",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "eGFR",
+   "kind": "parameter",
+   "initial": 0.114467156025102,
+   "settable": true
+  },
+  {
+   "id": "fckd_plasma_protein",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fckd_hematocrit",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fckd_kidney_volume",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fckd_kidney_flow",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fckd_gastric_emptying_time",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fckd_si_transit_time",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fhf_liver_flow",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fhf_kidney_flow",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fhf_peripheral_flow",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fca_albumin",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fca_agp",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fca_hematocrit",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fimp_Qhe",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fimp_Qbr",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fimp_Qli",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fimp_Qki",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fimp_Qst",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fimp_Qsi",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fimp_Qla",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fimp_Qsp",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fimp_Qpa",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fimp_Qmu",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fimp_Qsk",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fimp_Qad",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fimp_Qbo",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fimp_Qgo",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fimp_CO",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fimp_GFR",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fimp_HCT",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fimp_Mki",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fimp_albumin",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fimp_agp",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fimp_plasma_protein",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fimp_t_stomach",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fimp_t_si",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "Mr_dul",
+   "kind": "parameter",
+   "initial": 59670.0,
+   "settable": true
+  },
+  {
+   "id": "fu_ref_dul",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "fu_dul",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "Kp_dul",
+   "kind": "parameter",
+   "initial": 0.0361633472098357,
+   "settable": true
+  },
+  {
+   "id": "ftissue_dul",
+   "kind": "parameter",
+   "initial": 0.00107156128015152,
+   "settable": true
+  },
+  {
+   "id": "Vti_total_ref_dul",
+   "kind": "parameter",
+   "initial": 62.7281724463884,
+   "settable": true
+  },
+  {
+   "id": "BP_dul",
+   "kind": "parameter",
+   "initial": 0.5700000000000001,
+   "settable": true
+  },
+  {
+   "id": "k_bile",
+   "kind": "parameter",
+   "initial": 0.01,
+   "settable": true
+  },
+  {
+   "id": "ka_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "FED",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "ti_dul",
+   "kind": "parameter",
+   "initial": 10.0,
+   "settable": true
+  },
+  {
+   "id": "Kiv_dul",
+   "kind": "parameter",
+   "initial": 4.1588830833596715,
+   "settable": false
+  },
+  {
+   "id": "Ri_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "ti_sc_dul",
+   "kind": "parameter",
+   "initial": 10.0,
+   "settable": true
+  },
+  {
+   "id": "ka_sc_dul",
+   "kind": "parameter",
+   "initial": 0.0344979103868403,
+   "settable": true
+  },
+  {
+   "id": "f_sc_dul",
+   "kind": "parameter",
+   "initial": 0.471243564331766,
+   "settable": true
+  },
+  {
+   "id": "w_arm_sk",
+   "kind": "parameter",
+   "initial": 0.7,
+   "settable": true
+  },
+  {
+   "id": "w_arm_mu",
+   "kind": "parameter",
+   "initial": 0.3,
+   "settable": true
+  },
+  {
+   "id": "Car_free_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "Car_blood_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "Cve_free_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "Cve_blood_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "Cpo_free_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "Cpo_blood_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "Chv_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "Chv_free_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "Chv_blood_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "Carm_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "Carm_free_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "Carm_blood_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "Cout_lu_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "LU__PS_dul",
+   "kind": "parameter",
+   "initial": 8.678204791216814e-06,
+   "settable": false
+  },
+  {
+   "id": "LU__Cu_ti_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "Cout_he_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "HE__PS_dul",
+   "kind": "parameter",
+   "initial": 5.727615162203099e-06,
+   "settable": false
+  },
+  {
+   "id": "HE__Cu_ti_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "Cout_br_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "BR__PS_dul",
+   "kind": "parameter",
+   "initial": 2.381710879876876e-05,
+   "settable": false
+  },
+  {
+   "id": "BR__Cu_ti_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "Cout_li_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "LI__kps_dul",
+   "kind": "parameter",
+   "initial": 100.0,
+   "settable": true
+  },
+  {
+   "id": "LI__PS_dul",
+   "kind": "parameter",
+   "initial": 236.73443462949825,
+   "settable": false
+  },
+  {
+   "id": "LI__Cu_ti_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "LI__DULCAT_k",
+   "kind": "parameter",
+   "initial": 0.000320022381929504,
+   "settable": true
+  },
+  {
+   "id": "Cout_ki_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "KI__PS_dul",
+   "kind": "parameter",
+   "initial": 5.124273305289929e-06,
+   "settable": false
+  },
+  {
+   "id": "KI__Cu_ti_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "Cout_st_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "ST__PS_dul",
+   "kind": "parameter",
+   "initial": 2.4913506577655933e-06,
+   "settable": false
+  },
+  {
+   "id": "ST__Cu_ti_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "GU__Vgu",
+   "kind": "parameter",
+   "initial": 1.3148175176861687,
+   "settable": false
+  },
+  {
+   "id": "GU__f_vas_gu",
+   "kind": "parameter",
+   "initial": 0.24573507553741372,
+   "settable": false
+  },
+  {
+   "id": "GU__T_st",
+   "kind": "parameter",
+   "initial": 22.79,
+   "settable": true
+  },
+  {
+   "id": "GU__T_du",
+   "kind": "parameter",
+   "initial": 14.3,
+   "settable": true
+  },
+  {
+   "id": "GU__f_area_du",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "GU__T_jej1",
+   "kind": "parameter",
+   "initial": 35.74,
+   "settable": true
+  },
+  {
+   "id": "GU__f_area_jej1",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "GU__T_jej2",
+   "kind": "parameter",
+   "initial": 35.74,
+   "settable": true
+  },
+  {
+   "id": "GU__f_area_jej2",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "GU__T_ile1",
+   "kind": "parameter",
+   "initial": 53.11,
+   "settable": true
+  },
+  {
+   "id": "GU__f_area_ile1",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "GU__T_ile2",
+   "kind": "parameter",
+   "initial": 53.11,
+   "settable": true
+  },
+  {
+   "id": "GU__f_area_ile2",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "GU__T_cae",
+   "kind": "parameter",
+   "initial": 339.0,
+   "settable": true
+  },
+  {
+   "id": "GU__f_area_cae",
+   "kind": "parameter",
+   "initial": 0.0362,
+   "settable": true
+  },
+  {
+   "id": "GU__T_asc",
+   "kind": "parameter",
+   "initial": 339.0,
+   "settable": true
+  },
+  {
+   "id": "GU__f_area_asc",
+   "kind": "parameter",
+   "initial": 0.0362,
+   "settable": true
+  },
+  {
+   "id": "GU__T_tra",
+   "kind": "parameter",
+   "initial": 342.0,
+   "settable": true
+  },
+  {
+   "id": "GU__f_area_tra",
+   "kind": "parameter",
+   "initial": 0.0362,
+   "settable": true
+  },
+  {
+   "id": "GU__T_des",
+   "kind": "parameter",
+   "initial": 342.0,
+   "settable": true
+  },
+  {
+   "id": "GU__f_area_des",
+   "kind": "parameter",
+   "initial": 0.0362,
+   "settable": true
+  },
+  {
+   "id": "GU__T_sig",
+   "kind": "parameter",
+   "initial": 372.0,
+   "settable": true
+  },
+  {
+   "id": "GU__f_area_sig",
+   "kind": "parameter",
+   "initial": 0.0362,
+   "settable": true
+  },
+  {
+   "id": "GU__T_rec",
+   "kind": "parameter",
+   "initial": 372.0,
+   "settable": true
+  },
+  {
+   "id": "GU__f_area_rec",
+   "kind": "parameter",
+   "initial": 0.0362,
+   "settable": true
+  },
+  {
+   "id": "GU__T_st_fed",
+   "kind": "parameter",
+   "initial": 63.48,
+   "settable": true
+  },
+  {
+   "id": "Cout_si_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "GU__Qgu",
+   "kind": "parameter",
+   "initial": 0.9990114867168107,
+   "settable": false
+  },
+  {
+   "id": "GU__PS_dul",
+   "kind": "parameter",
+   "initial": 1.694118447280604e-05,
+   "settable": false
+  },
+  {
+   "id": "GU__Cu_ti_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "T_st_eff",
+   "kind": "parameter",
+   "initial": 22.79,
+   "settable": true
+  },
+  {
+   "id": "Cout_sp_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "SP__PS_dul",
+   "kind": "parameter",
+   "initial": 2.4560956956274005e-06,
+   "settable": false
+  },
+  {
+   "id": "SP__Cu_ti_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "Cout_pa_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "PA__PS_dul",
+   "kind": "parameter",
+   "initial": 2.429897341540709e-06,
+   "settable": false
+  },
+  {
+   "id": "PA__Cu_ti_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "Cout_mu_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "MU__PS_dul",
+   "kind": "parameter",
+   "initial": 0.0005033358778905753,
+   "settable": false
+  },
+  {
+   "id": "MU__Cu_ti_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "Cout_sk_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "SK__PS_dul",
+   "kind": "parameter",
+   "initial": 5.183993564712401e-05,
+   "settable": false
+  },
+  {
+   "id": "SK__Cu_ti_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "Cout_ad_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "AD__PS_dul",
+   "kind": "parameter",
+   "initial": 0.00033934031105011973,
+   "settable": false
+  },
+  {
+   "id": "AD__Cu_ti_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "Cout_bo_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "BO__PS_dul",
+   "kind": "parameter",
+   "initial": 0.00014018638508888704,
+   "settable": false
+  },
+  {
+   "id": "BO__Cu_ti_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "Cout_go_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "GO__PS_dul",
+   "kind": "parameter",
+   "initial": 5.841099378703627e-07,
+   "settable": false
+  },
+  {
+   "id": "GO__Cu_ti_dul",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "HBA1C__cf_units_per_mmole",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "HBA1C__hba1c0",
+   "kind": "parameter",
+   "initial": 0.05,
+   "settable": true
+  },
+  {
+   "id": "HBA1C__hba1c_change",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "HBA1C__hba1c_ratio",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": false
+  },
+  {
+   "id": "HBA1C__hba1c_relchange",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "HBA1C__fpg0",
+   "kind": "parameter",
+   "initial": 5.0,
+   "settable": true
+  },
+  {
+   "id": "HBA1C__fpg_change",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "HBA1C__fpg_ratio",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": false
+  },
+  {
+   "id": "HBA1C__fpg_relchange",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "HBA1C__hb0",
+   "kind": "parameter",
+   "initial": 0.95,
+   "settable": false
+  },
+  {
+   "id": "HBA1C__fpg_baseline",
+   "kind": "parameter",
+   "initial": 5.0,
+   "settable": false
+  },
+  {
+   "id": "HBA1C__fpg_norm",
+   "kind": "parameter",
+   "initial": 5.0,
+   "settable": true
+  },
+  {
+   "id": "HBA1C__k_fpg",
+   "kind": "parameter",
+   "initial": 0.00026662598644617,
+   "settable": true
+  },
+  {
+   "id": "HBA1C__Emax_glp1_fpg",
+   "kind": "parameter",
+   "initial": 0.622034100410192,
+   "settable": true
+  },
+  {
+   "id": "HBA1C__EC50_glp1_fpg",
+   "kind": "parameter",
+   "initial": 3.65834288016858e-07,
+   "settable": true
+  },
+  {
+   "id": "HBA1C__f_trial_fpg",
+   "kind": "parameter",
+   "initial": 0.0427437666641032,
+   "settable": true
+  },
+  {
+   "id": "HBA1C__k_hb_deg",
+   "kind": "parameter",
+   "initial": 2.26406400400963e-05,
+   "settable": true
+  },
+  {
+   "id": "HBA1C__k_hb_syn",
+   "kind": "parameter",
+   "initial": 2.26406400400963e-05,
+   "settable": false
+  },
+  {
+   "id": "HBA1C__G_off_fpg",
+   "kind": "parameter",
+   "initial": 2.59,
+   "settable": true
+  },
+  {
+   "id": "HBA1C__k_hb_gly",
+   "kind": "parameter",
+   "initial": 1.5699771194852163e-07,
+   "settable": true
+  },
+  {
+   "id": "BW",
+   "kind": "parameter",
+   "initial": 75.0,
+   "settable": false
+  },
+  {
+   "id": "BODYWEIGHT__BW0",
+   "kind": "parameter",
+   "initial": 75.0,
+   "settable": true
+  },
+  {
+   "id": "BODYWEIGHT__BW_change",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "BODYWEIGHT__BW_ratio",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": false
+  },
+  {
+   "id": "BODYWEIGHT__BW_relchange",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": false
+  },
+  {
+   "id": "BODYWEIGHT__FAT",
+   "kind": "parameter",
+   "initial": 16.683000000000007,
+   "settable": false
+  },
+  {
+   "id": "BODYWEIGHT__FVad",
+   "kind": "parameter",
+   "initial": 0.22244000000000008,
+   "settable": false
+  },
+  {
+   "id": "BODYWEIGHT__SEX",
+   "kind": "parameter",
+   "initial": 0.0,
+   "settable": true
+  },
+  {
+   "id": "BODYWEIGHT__conversion_cm_per_m",
+   "kind": "parameter",
+   "initial": 100.0,
+   "settable": true
+  },
+  {
+   "id": "BODYWEIGHT__Emax_SAT_glp1",
+   "kind": "parameter",
+   "initial": 0.355322720362123,
+   "settable": true
+  },
+  {
+   "id": "BODYWEIGHT__gamma_SAT_glp1",
+   "kind": "parameter",
+   "initial": 1.0,
+   "settable": true
+  },
+  {
+   "id": "BODYWEIGHT__EC50_SAT_glp1",
+   "kind": "parameter",
+   "initial": 1.20727008984746e-06,
+   "settable": true
+  },
+  {
+   "id": "BODYWEIGHT__k_SAT_glp1",
+   "kind": "parameter",
+   "initial": 1.65499518244066e-05,
+   "settable": true
+  },
+  {
+   "id": "BODYWEIGHT__LBW0",
+   "kind": "parameter",
+   "initial": 58.31699999999999,
+   "settable": false
+  },
+  {
+   "id": "BODYWEIGHT__VAT0",
+   "kind": "parameter",
+   "initial": 11.6634,
+   "settable": false
+  },
+  {
+   "id": "BODYWEIGHT__FAT0",
+   "kind": "parameter",
+   "initial": 16.683000000000007,
+   "settable": false
+  },
+  {
+   "id": "BODYWEIGHT__SAT0",
+   "kind": "parameter",
+   "initial": 5.019600000000008,
+   "settable": false
+  },
+  {
+   "id": "BODYWEIGHT__LBW",
+   "kind": "parameter",
+   "initial": 58.31699999999999,
+   "settable": false
+  },
+  {
+   "id": "BODYWEIGHT__VAT",
+   "kind": "parameter",
+   "initial": 11.6634,
+   "settable": false
+  },
+  {
+   "id": "BODYWEIGHT__SAT",
+   "kind": "parameter",
+   "initial": 5.019600000000008,
+   "settable": false
+  },
+  {
+   "id": "BODYWEIGHT__BSA",
+   "kind": "parameter",
+   "initial": 1.9209208241235027,
+   "settable": false
+  },
+  {
+   "id": "BODYWEIGHT__BMI",
+   "kind": "parameter",
+   "initial": 24.212293388429753,
+   "settable": false
+  },
+  {
+   "id": "BODYWEIGHT__BFF",
+   "kind": "parameter",
+   "initial": 0.22244000000000008,
+   "settable": false
+  }
+ ],
+ "selections": [
+  {
+   "id": "Var_pl",
+   "index": 0
+  },
+  {
+   "id": "Var_bc",
+   "index": 1
+  },
+  {
+   "id": "Vve_pl",
+   "index": 2
+  },
+  {
+   "id": "Vve_bc",
+   "index": 3
+  },
+  {
+   "id": "Vpo_pl",
+   "index": 4
+  },
+  {
+   "id": "Vpo_bc",
+   "index": 5
+  },
+  {
+   "id": "Vurine",
+   "index": 6
+  },
+  {
+   "id": "Vfeces",
+   "index": 7
+  },
+  {
+   "id": "Vbile",
+   "index": 8
+  },
+  {
+   "id": "Vsc",
+   "index": 9
+  },
+  {
+   "id": "LU__Vpl",
+   "index": 10
+  },
+  {
+   "id": "LU__Vti",
+   "index": 11
+  },
+  {
+   "id": "HE__Vpl",
+   "index": 12
+  },
+  {
+   "id": "HE__Vti",
+   "index": 13
+  },
+  {
+   "id": "BR__Vpl",
+   "index": 14
+  },
+  {
+   "id": "BR__Vti",
+   "index": 15
+  },
+  {
+   "id": "LI__Vpl",
+   "index": 16
+  },
+  {
+   "id": "LI__Vti",
+   "index": 17
+  },
+  {
+   "id": "KI__Vpl",
+   "index": 18
+  },
+  {
+   "id": "KI__Vti",
+   "index": 19
+  },
+  {
+   "id": "ST__Vpl",
+   "index": 20
+  },
+  {
+   "id": "ST__Vti",
+   "index": 21
+  },
+  {
+   "id": "GU__Vpl",
+   "index": 22
+  },
+  {
+   "id": "GU__Vti",
+   "index": 23
+  },
+  {
+   "id": "GU__Vlumen_st",
+   "index": 24
+  },
+  {
+   "id": "GU__Vlumen_du",
+   "index": 25
+  },
+  {
+   "id": "GU__Vlumen_jej1",
+   "index": 26
+  },
+  {
+   "id": "GU__Vlumen_jej2",
+   "index": 27
+  },
+  {
+   "id": "GU__Vlumen_ile1",
+   "index": 28
+  },
+  {
+   "id": "GU__Vlumen_ile2",
+   "index": 29
+  },
+  {
+   "id": "GU__Vlumen_cae",
+   "index": 30
+  },
+  {
+   "id": "GU__Vlumen_asc",
+   "index": 31
+  },
+  {
+   "id": "GU__Vlumen_tra",
+   "index": 32
+  },
+  {
+   "id": "GU__Vlumen_des",
+   "index": 33
+  },
+  {
+   "id": "GU__Vlumen_sig",
+   "index": 34
+  },
+  {
+   "id": "GU__Vlumen_rec",
+   "index": 35
+  },
+  {
+   "id": "SP__Vpl",
+   "index": 36
+  },
+  {
+   "id": "SP__Vti",
+   "index": 37
+  },
+  {
+   "id": "PA__Vpl",
+   "index": 38
+  },
+  {
+   "id": "PA__Vti",
+   "index": 39
+  },
+  {
+   "id": "MU__Vpl",
+   "index": 40
+  },
+  {
+   "id": "MU__Vti",
+   "index": 41
+  },
+  {
+   "id": "SK__Vpl",
+   "index": 42
+  },
+  {
+   "id": "SK__Vti",
+   "index": 43
+  },
+  {
+   "id": "AD__Vpl",
+   "index": 44
+  },
+  {
+   "id": "AD__Vti",
+   "index": 45
+  },
+  {
+   "id": "BO__Vpl",
+   "index": 46
+  },
+  {
+   "id": "BO__Vti",
+   "index": 47
+  },
+  {
+   "id": "GO__Vpl",
+   "index": 48
+  },
+  {
+   "id": "GO__Vti",
+   "index": 49
+  },
+  {
+   "id": "HBA1C__Vext",
+   "index": 50
+  },
+  {
+   "id": "Car_dul",
+   "index": 51
+  },
+  {
+   "id": "Cve_dul",
+   "index": 52
+  },
+  {
+   "id": "Cpo_dul",
+   "index": 53
+  },
+  {
+   "id": "Aurine_dul",
+   "index": 54
+  },
+  {
+   "id": "Afeces_dul",
+   "index": 55
+  },
+  {
+   "id": "Cbile_dul",
+   "index": 56
+  },
+  {
+   "id": "Asc_dul",
+   "index": 57
+  },
+  {
+   "id": "Aloss_sc_dul",
+   "index": 58
+  },
+  {
+   "id": "LU__Cpl_dul",
+   "index": 59
+  },
+  {
+   "id": "LU__Cti_dul",
+   "index": 60
+  },
+  {
+   "id": "HE__Cpl_dul",
+   "index": 61
+  },
+  {
+   "id": "HE__Cti_dul",
+   "index": 62
+  },
+  {
+   "id": "BR__Cpl_dul",
+   "index": 63
+  },
+  {
+   "id": "BR__Cti_dul",
+   "index": 64
+  },
+  {
+   "id": "LI__Cpl_dul",
+   "index": 65
+  },
+  {
+   "id": "LI__Cti_dul",
+   "index": 66
+  },
+  {
+   "id": "KI__Cpl_dul",
+   "index": 67
+  },
+  {
+   "id": "KI__Cti_dul",
+   "index": 68
+  },
+  {
+   "id": "ST__Cpl_dul",
+   "index": 69
+  },
+  {
+   "id": "ST__Cti_dul",
+   "index": 70
+  },
+  {
+   "id": "GU__Cpl_dul",
+   "index": 71
+  },
+  {
+   "id": "GU__Cti_dul",
+   "index": 72
+  },
+  {
+   "id": "SP__Cpl_dul",
+   "index": 73
+  },
+  {
+   "id": "SP__Cti_dul",
+   "index": 74
+  },
+  {
+   "id": "PA__Cpl_dul",
+   "index": 75
+  },
+  {
+   "id": "PA__Cti_dul",
+   "index": 76
+  },
+  {
+   "id": "MU__Cpl_dul",
+   "index": 77
+  },
+  {
+   "id": "MU__Cti_dul",
+   "index": 78
+  },
+  {
+   "id": "SK__Cpl_dul",
+   "index": 79
+  },
+  {
+   "id": "SK__Cti_dul",
+   "index": 80
+  },
+  {
+   "id": "AD__Cpl_dul",
+   "index": 81
+  },
+  {
+   "id": "AD__Cti_dul",
+   "index": 82
+  },
+  {
+   "id": "BO__Cpl_dul",
+   "index": 83
+  },
+  {
+   "id": "BO__Cti_dul",
+   "index": 84
+  },
+  {
+   "id": "GO__Cpl_dul",
+   "index": 85
+  },
+  {
+   "id": "GO__Cti_dul",
+   "index": 86
+  },
+  {
+   "id": "HBA1C__hba1c",
+   "index": 87
+  },
+  {
+   "id": "HBA1C__fpg",
+   "index": 88
+  },
+  {
+   "id": "HBA1C__hb",
+   "index": 89
+  },
+  {
+   "id": "HBA1C__hb_total",
+   "index": 90
+  },
+  {
+   "id": "[Car_dul]",
+   "index": 91
+  },
+  {
+   "id": "[Cve_dul]",
+   "index": 92
+  },
+  {
+   "id": "[Cpo_dul]",
+   "index": 93
+  },
+  {
+   "id": "[Aurine_dul]",
+   "index": 94
+  },
+  {
+   "id": "[Afeces_dul]",
+   "index": 95
+  },
+  {
+   "id": "[Cbile_dul]",
+   "index": 96
+  },
+  {
+   "id": "[Asc_dul]",
+   "index": 97
+  },
+  {
+   "id": "[Aloss_sc_dul]",
+   "index": 98
+  },
+  {
+   "id": "[LU__Cpl_dul]",
+   "index": 99
+  },
+  {
+   "id": "[LU__Cti_dul]",
+   "index": 100
+  },
+  {
+   "id": "[HE__Cpl_dul]",
+   "index": 101
+  },
+  {
+   "id": "[HE__Cti_dul]",
+   "index": 102
+  },
+  {
+   "id": "[BR__Cpl_dul]",
+   "index": 103
+  },
+  {
+   "id": "[BR__Cti_dul]",
+   "index": 104
+  },
+  {
+   "id": "[LI__Cpl_dul]",
+   "index": 105
+  },
+  {
+   "id": "[LI__Cti_dul]",
+   "index": 106
+  },
+  {
+   "id": "[KI__Cpl_dul]",
+   "index": 107
+  },
+  {
+   "id": "[KI__Cti_dul]",
+   "index": 108
+  },
+  {
+   "id": "[ST__Cpl_dul]",
+   "index": 109
+  },
+  {
+   "id": "[ST__Cti_dul]",
+   "index": 110
+  },
+  {
+   "id": "[GU__Cpl_dul]",
+   "index": 111
+  },
+  {
+   "id": "[GU__Cti_dul]",
+   "index": 112
+  },
+  {
+   "id": "[SP__Cpl_dul]",
+   "index": 113
+  },
+  {
+   "id": "[SP__Cti_dul]",
+   "index": 114
+  },
+  {
+   "id": "[PA__Cpl_dul]",
+   "index": 115
+  },
+  {
+   "id": "[PA__Cti_dul]",
+   "index": 116
+  },
+  {
+   "id": "[MU__Cpl_dul]",
+   "index": 117
+  },
+  {
+   "id": "[MU__Cti_dul]",
+   "index": 118
+  },
+  {
+   "id": "[SK__Cpl_dul]",
+   "index": 119
+  },
+  {
+   "id": "[SK__Cti_dul]",
+   "index": 120
+  },
+  {
+   "id": "[AD__Cpl_dul]",
+   "index": 121
+  },
+  {
+   "id": "[AD__Cti_dul]",
+   "index": 122
+  },
+  {
+   "id": "[BO__Cpl_dul]",
+   "index": 123
+  },
+  {
+   "id": "[BO__Cti_dul]",
+   "index": 124
+  },
+  {
+   "id": "[GO__Cpl_dul]",
+   "index": 125
+  },
+  {
+   "id": "[GO__Cti_dul]",
+   "index": 126
+  },
+  {
+   "id": "[HBA1C__hba1c]",
+   "index": 127
+  },
+  {
+   "id": "[HBA1C__fpg]",
+   "index": 128
+  },
+  {
+   "id": "[HBA1C__hb]",
+   "index": 129
+  },
+  {
+   "id": "[HBA1C__hb_total]",
+   "index": 130
+  },
+  {
+   "id": "HEIGHT",
+   "index": 131
+  },
+  {
+   "id": "f_Qhe",
+   "index": 132
+  },
+  {
+   "id": "f_Qbr",
+   "index": 133
+  },
+  {
+   "id": "f_Qli",
+   "index": 134
+  },
+  {
+   "id": "f_Qki",
+   "index": 135
+  },
+  {
+   "id": "f_Qst",
+   "index": 136
+  },
+  {
+   "id": "f_Qsi",
+   "index": 137
+  },
+  {
+   "id": "f_Qla",
+   "index": 138
+  },
+  {
+   "id": "f_Qsp",
+   "index": 139
+  },
+  {
+   "id": "f_Qpa",
+   "index": 140
+  },
+  {
+   "id": "f_Qmu",
+   "index": 141
+  },
+  {
+   "id": "f_Qsk",
+   "index": 142
+  },
+  {
+   "id": "f_Qad",
+   "index": 143
+  },
+  {
+   "id": "f_Qbo",
+   "index": 144
+  },
+  {
+   "id": "f_Qgo",
+   "index": 145
+  },
+  {
+   "id": "f_renal_function",
+   "index": 146
+  },
+  {
+   "id": "f_cardiac_function",
+   "index": 147
+  },
+  {
+   "id": "f_shunt",
+   "index": 148
+  },
+  {
+   "id": "f_functional",
+   "index": 149
+  },
+  {
+   "id": "BW_ref",
+   "index": 150
+  },
+  {
+   "id": "HEIGHT_ref",
+   "index": 151
+  },
+  {
+   "id": "BSA_ref",
+   "index": 152
+  },
+  {
+   "id": "fage_FFM",
+   "index": 153
+  },
+  {
+   "id": "FFM_ref",
+   "index": 154
+  },
+  {
+   "id": "CO_ref",
+   "index": 155
+  },
+  {
+   "id": "GFR_ref",
+   "index": 156
+  },
+  {
+   "id": "Vblood_ref",
+   "index": 157
+  },
+  {
+   "id": "fage_HCT",
+   "index": 158
+  },
+  {
+   "id": "HCT_ref",
+   "index": 159
+  },
+  {
+   "id": "HCT",
+   "index": 160
+  },
+  {
+   "id": "Mlu_ref",
+   "index": 161
+  },
+  {
+   "id": "Mhe_ref",
+   "index": 162
+  },
+  {
+   "id": "Mbr_ref",
+   "index": 163
+  },
+  {
+   "id": "Mli_ref",
+   "index": 164
+  },
+  {
+   "id": "Mki_ref",
+   "index": 165
+  },
+  {
+   "id": "Mst_ref",
+   "index": 166
+  },
+  {
+   "id": "Msi_ref",
+   "index": 167
+  },
+  {
+   "id": "Mla_ref",
+   "index": 168
+  },
+  {
+   "id": "Msp_ref",
+   "index": 169
+  },
+  {
+   "id": "Mpa_ref",
+   "index": 170
+  },
+  {
+   "id": "Mmu_ref",
+   "index": 171
+  },
+  {
+   "id": "Msk_ref",
+   "index": 172
+  },
+  {
+   "id": "Mbo_ref",
+   "index": 173
+  },
+  {
+   "id": "Mgo_ref",
+   "index": 174
+  },
+  {
+   "id": "fage_Qbr",
+   "index": 175
+  },
+  {
+   "id": "fage_Qli",
+   "index": 176
+  },
+  {
+   "id": "fage_Qki",
+   "index": 177
+  },
+  {
+   "id": "fage_Qrest",
+   "index": 178
+  },
+  {
+   "id": "fage_Qother",
+   "index": 179
+  },
+  {
+   "id": "fQhe",
+   "index": 180
+  },
+  {
+   "id": "fQbr",
+   "index": 181
+  },
+  {
+   "id": "fQli",
+   "index": 182
+  },
+  {
+   "id": "fQki",
+   "index": 183
+  },
+  {
+   "id": "fQst",
+   "index": 184
+  },
+  {
+   "id": "fQsi",
+   "index": 185
+  },
+  {
+   "id": "fQla",
+   "index": 186
+  },
+  {
+   "id": "fQsp",
+   "index": 187
+  },
+  {
+   "id": "fQpa",
+   "index": 188
+  },
+  {
+   "id": "fQmu",
+   "index": 189
+  },
+  {
+   "id": "fQsk",
+   "index": 190
+  },
+  {
+   "id": "fQad",
+   "index": 191
+  },
+  {
+   "id": "fQbo",
+   "index": 192
+  },
+  {
+   "id": "fQgo",
+   "index": 193
+  },
+  {
+   "id": "fVar",
+   "index": 194
+  },
+  {
+   "id": "fVve",
+   "index": 195
+  },
+  {
+   "id": "fVpo",
+   "index": 196
+  },
+  {
+   "id": "BMI",
+   "index": 197
+  },
+  {
+   "id": "BSA",
+   "index": 198
+  },
+  {
+   "id": "FFM",
+   "index": 199
+  },
+  {
+   "id": "SV_tis",
+   "index": 200
+  },
+  {
+   "id": "Vblood",
+   "index": 201
+  },
+  {
+   "id": "Mlu",
+   "index": 202
+  },
+  {
+   "id": "Mhe",
+   "index": 203
+  },
+  {
+   "id": "Mbr",
+   "index": 204
+  },
+  {
+   "id": "Mli",
+   "index": 205
+  },
+  {
+   "id": "Mki",
+   "index": 206
+  },
+  {
+   "id": "Mst",
+   "index": 207
+  },
+  {
+   "id": "Msi",
+   "index": 208
+  },
+  {
+   "id": "Mla",
+   "index": 209
+  },
+  {
+   "id": "Msp",
+   "index": 210
+  },
+  {
+   "id": "Mpa",
+   "index": 211
+  },
+  {
+   "id": "Mmu",
+   "index": 212
+  },
+  {
+   "id": "Msk",
+   "index": 213
+  },
+  {
+   "id": "Mbo",
+   "index": 214
+  },
+  {
+   "id": "Mgo",
+   "index": 215
+  },
+  {
+   "id": "Mlean",
+   "index": 216
+  },
+  {
+   "id": "Mad",
+   "index": 217
+  },
+  {
+   "id": "Vlu",
+   "index": 218
+  },
+  {
+   "id": "Vhe",
+   "index": 219
+  },
+  {
+   "id": "Vbr",
+   "index": 220
+  },
+  {
+   "id": "Vli",
+   "index": 221
+  },
+  {
+   "id": "Vki",
+   "index": 222
+  },
+  {
+   "id": "Vst",
+   "index": 223
+  },
+  {
+   "id": "Vsi",
+   "index": 224
+  },
+  {
+   "id": "Vla",
+   "index": 225
+  },
+  {
+   "id": "Vsp",
+   "index": 226
+  },
+  {
+   "id": "Vpa",
+   "index": 227
+  },
+  {
+   "id": "Vmu",
+   "index": 228
+  },
+  {
+   "id": "Vsk",
+   "index": 229
+  },
+  {
+   "id": "Vad",
+   "index": 230
+  },
+  {
+   "id": "Vbo",
+   "index": 231
+  },
+  {
+   "id": "Vgo",
+   "index": 232
+  },
+  {
+   "id": "Var",
+   "index": 233
+  },
+  {
+   "id": "Vve",
+   "index": 234
+  },
+  {
+   "id": "Vpo",
+   "index": 235
+  },
+  {
+   "id": "f_vas_lu",
+   "index": 236
+  },
+  {
+   "id": "f_int_lu",
+   "index": 237
+  },
+  {
+   "id": "f_vas_he",
+   "index": 238
+  },
+  {
+   "id": "f_int_he",
+   "index": 239
+  },
+  {
+   "id": "f_vas_br",
+   "index": 240
+  },
+  {
+   "id": "f_int_br",
+   "index": 241
+  },
+  {
+   "id": "f_vas_li",
+   "index": 242
+  },
+  {
+   "id": "f_int_li",
+   "index": 243
+  },
+  {
+   "id": "f_vas_ki",
+   "index": 244
+  },
+  {
+   "id": "f_int_ki",
+   "index": 245
+  },
+  {
+   "id": "f_vas_st",
+   "index": 246
+  },
+  {
+   "id": "f_int_st",
+   "index": 247
+  },
+  {
+   "id": "f_vas_si",
+   "index": 248
+  },
+  {
+   "id": "f_int_si",
+   "index": 249
+  },
+  {
+   "id": "f_vas_la",
+   "index": 250
+  },
+  {
+   "id": "f_int_la",
+   "index": 251
+  },
+  {
+   "id": "f_vas_sp",
+   "index": 252
+  },
+  {
+   "id": "f_int_sp",
+   "index": 253
+  },
+  {
+   "id": "f_vas_pa",
+   "index": 254
+  },
+  {
+   "id": "f_int_pa",
+   "index": 255
+  },
+  {
+   "id": "f_vas_mu",
+   "index": 256
+  },
+  {
+   "id": "f_int_mu",
+   "index": 257
+  },
+  {
+   "id": "f_vas_sk",
+   "index": 258
+  },
+  {
+   "id": "f_int_sk",
+   "index": 259
+  },
+  {
+   "id": "f_vas_ad",
+   "index": 260
+  },
+  {
+   "id": "f_int_ad",
+   "index": 261
+  },
+  {
+   "id": "f_vas_bo",
+   "index": 262
+  },
+  {
+   "id": "f_int_bo",
+   "index": 263
+  },
+  {
+   "id": "f_vas_go",
+   "index": 264
+  },
+  {
+   "id": "f_int_go",
+   "index": 265
+  },
+  {
+   "id": "CO_base",
+   "index": 266
+  },
+  {
+   "id": "CO",
+   "index": 267
+  },
+  {
+   "id": "Qlu",
+   "index": 268
+  },
+  {
+   "id": "Qhe",
+   "index": 269
+  },
+  {
+   "id": "Qbr",
+   "index": 270
+  },
+  {
+   "id": "Qli",
+   "index": 271
+  },
+  {
+   "id": "Qki",
+   "index": 272
+  },
+  {
+   "id": "Qst",
+   "index": 273
+  },
+  {
+   "id": "Qsi",
+   "index": 274
+  },
+  {
+   "id": "Qla",
+   "index": 275
+  },
+  {
+   "id": "Qsp",
+   "index": 276
+  },
+  {
+   "id": "Qpa",
+   "index": 277
+  },
+  {
+   "id": "Qmu",
+   "index": 278
+  },
+  {
+   "id": "Qsk",
+   "index": 279
+  },
+  {
+   "id": "Qad",
+   "index": 280
+  },
+  {
+   "id": "Qbo",
+   "index": 281
+  },
+  {
+   "id": "Qgo",
+   "index": 282
+  },
+  {
+   "id": "Qha",
+   "index": 283
+  },
+  {
+   "id": "Qpo",
+   "index": 284
+  },
+  {
+   "id": "Qh",
+   "index": 285
+  },
+  {
+   "id": "fage_GFR",
+   "index": 286
+  },
+  {
+   "id": "GFR_base",
+   "index": 287
+  },
+  {
+   "id": "GFR",
+   "index": 288
+  },
+  {
+   "id": "CP_severity",
+   "index": 289
+  },
+  {
+   "id": "HF_severity",
+   "index": 290
+  },
+  {
+   "id": "CA_severity",
+   "index": 291
+  },
+  {
+   "id": "CKD_hepatic",
+   "index": 292
+  },
+  {
+   "id": "fcp_functional_liver",
+   "index": 293
+  },
+  {
+   "id": "fcp_hepatic_artery_flow",
+   "index": 294
+  },
+  {
+   "id": "fcp_kidney_flow",
+   "index": 295
+  },
+  {
+   "id": "fcp_cardiac_index",
+   "index": 296
+  },
+  {
+   "id": "fcp_gfr",
+   "index": 297
+  },
+  {
+   "id": "fcp_albumin",
+   "index": 298
+  },
+  {
+   "id": "fcp_agp",
+   "index": 299
+  },
+  {
+   "id": "fcp_hematocrit",
+   "index": 300
+  },
+  {
+   "id": "fcp_shunt",
+   "index": 301
+  },
+  {
+   "id": "f_resection",
+   "index": 302
+  },
+  {
+   "id": "fcp_rest_flow",
+   "index": 303
+  },
+  {
+   "id": "eGFR",
+   "index": 304
+  },
+  {
+   "id": "fckd_plasma_protein",
+   "index": 305
+  },
+  {
+   "id": "fckd_hematocrit",
+   "index": 306
+  },
+  {
+   "id": "fckd_kidney_volume",
+   "index": 307
+  },
+  {
+   "id": "fckd_kidney_flow",
+   "index": 308
+  },
+  {
+   "id": "fckd_gastric_emptying_time",
+   "index": 309
+  },
+  {
+   "id": "fckd_si_transit_time",
+   "index": 310
+  },
+  {
+   "id": "fhf_liver_flow",
+   "index": 311
+  },
+  {
+   "id": "fhf_kidney_flow",
+   "index": 312
+  },
+  {
+   "id": "fhf_peripheral_flow",
+   "index": 313
+  },
+  {
+   "id": "fca_albumin",
+   "index": 314
+  },
+  {
+   "id": "fca_agp",
+   "index": 315
+  },
+  {
+   "id": "fca_hematocrit",
+   "index": 316
+  },
+  {
+   "id": "fimp_Qhe",
+   "index": 317
+  },
+  {
+   "id": "fimp_Qbr",
+   "index": 318
+  },
+  {
+   "id": "fimp_Qli",
+   "index": 319
+  },
+  {
+   "id": "fimp_Qki",
+   "index": 320
+  },
+  {
+   "id": "fimp_Qst",
+   "index": 321
+  },
+  {
+   "id": "fimp_Qsi",
+   "index": 322
+  },
+  {
+   "id": "fimp_Qla",
+   "index": 323
+  },
+  {
+   "id": "fimp_Qsp",
+   "index": 324
+  },
+  {
+   "id": "fimp_Qpa",
+   "index": 325
+  },
+  {
+   "id": "fimp_Qmu",
+   "index": 326
+  },
+  {
+   "id": "fimp_Qsk",
+   "index": 327
+  },
+  {
+   "id": "fimp_Qad",
+   "index": 328
+  },
+  {
+   "id": "fimp_Qbo",
+   "index": 329
+  },
+  {
+   "id": "fimp_Qgo",
+   "index": 330
+  },
+  {
+   "id": "fimp_CO",
+   "index": 331
+  },
+  {
+   "id": "fimp_GFR",
+   "index": 332
+  },
+  {
+   "id": "fimp_HCT",
+   "index": 333
+  },
+  {
+   "id": "fimp_Mki",
+   "index": 334
+  },
+  {
+   "id": "fimp_albumin",
+   "index": 335
+  },
+  {
+   "id": "fimp_agp",
+   "index": 336
+  },
+  {
+   "id": "fimp_plasma_protein",
+   "index": 337
+  },
+  {
+   "id": "fimp_t_stomach",
+   "index": 338
+  },
+  {
+   "id": "fimp_t_si",
+   "index": 339
+  },
+  {
+   "id": "Mr_dul",
+   "index": 340
+  },
+  {
+   "id": "fu_ref_dul",
+   "index": 341
+  },
+  {
+   "id": "fu_dul",
+   "index": 342
+  },
+  {
+   "id": "Kp_dul",
+   "index": 343
+  },
+  {
+   "id": "ftissue_dul",
+   "index": 344
+  },
+  {
+   "id": "Vti_total_ref_dul",
+   "index": 345
+  },
+  {
+   "id": "BP_dul",
+   "index": 346
+  },
+  {
+   "id": "k_bile",
+   "index": 347
+  },
+  {
+   "id": "ka_dul",
+   "index": 348
+  },
+  {
+   "id": "FED",
+   "index": 349
+  },
+  {
+   "id": "IVDOSE_dul",
+   "index": 350
+  },
+  {
+   "id": "ti_dul",
+   "index": 351
+  },
+  {
+   "id": "Kiv_dul",
+   "index": 352
+  },
+  {
+   "id": "Ri_dul",
+   "index": 353
+  },
+  {
+   "id": "Ainfused_dul",
+   "index": 354
+  },
+  {
+   "id": "SCDOSE_dul",
+   "index": 355
+  },
+  {
+   "id": "ti_sc_dul",
+   "index": 356
+  },
+  {
+   "id": "ka_sc_dul",
+   "index": 357
+  },
+  {
+   "id": "f_sc_dul",
+   "index": 358
+  },
+  {
+   "id": "w_arm_sk",
+   "index": 359
+  },
+  {
+   "id": "w_arm_mu",
+   "index": 360
+  },
+  {
+   "id": "Car_free_dul",
+   "index": 361
+  },
+  {
+   "id": "Car_blood_dul",
+   "index": 362
+  },
+  {
+   "id": "Cve_free_dul",
+   "index": 363
+  },
+  {
+   "id": "Cve_blood_dul",
+   "index": 364
+  },
+  {
+   "id": "Cpo_free_dul",
+   "index": 365
+  },
+  {
+   "id": "Cpo_blood_dul",
+   "index": 366
+  },
+  {
+   "id": "Chv_dul",
+   "index": 367
+  },
+  {
+   "id": "Chv_free_dul",
+   "index": 368
+  },
+  {
+   "id": "Chv_blood_dul",
+   "index": 369
+  },
+  {
+   "id": "Carm_dul",
+   "index": 370
+  },
+  {
+   "id": "Carm_free_dul",
+   "index": 371
+  },
+  {
+   "id": "Carm_blood_dul",
+   "index": 372
+  },
+  {
+   "id": "Cout_lu_dul",
+   "index": 373
+  },
+  {
+   "id": "LU__PS_dul",
+   "index": 374
+  },
+  {
+   "id": "LU__Cu_ti_dul",
+   "index": 375
+  },
+  {
+   "id": "Cout_he_dul",
+   "index": 376
+  },
+  {
+   "id": "HE__PS_dul",
+   "index": 377
+  },
+  {
+   "id": "HE__Cu_ti_dul",
+   "index": 378
+  },
+  {
+   "id": "Cout_br_dul",
+   "index": 379
+  },
+  {
+   "id": "BR__PS_dul",
+   "index": 380
+  },
+  {
+   "id": "BR__Cu_ti_dul",
+   "index": 381
+  },
+  {
+   "id": "Cout_li_dul",
+   "index": 382
+  },
+  {
+   "id": "LI__kps_dul",
+   "index": 383
+  },
+  {
+   "id": "LI__PS_dul",
+   "index": 384
+  },
+  {
+   "id": "LI__Cu_ti_dul",
+   "index": 385
+  },
+  {
+   "id": "LI__DULCAT_k",
+   "index": 386
+  },
+  {
+   "id": "Cout_ki_dul",
+   "index": 387
+  },
+  {
+   "id": "KI__PS_dul",
+   "index": 388
+  },
+  {
+   "id": "KI__Cu_ti_dul",
+   "index": 389
+  },
+  {
+   "id": "Cout_st_dul",
+   "index": 390
+  },
+  {
+   "id": "ST__PS_dul",
+   "index": 391
+  },
+  {
+   "id": "ST__Cu_ti_dul",
+   "index": 392
+  },
+  {
+   "id": "GU__Vgu",
+   "index": 393
+  },
+  {
+   "id": "GU__f_vas_gu",
+   "index": 394
+  },
+  {
+   "id": "GU__T_st",
+   "index": 395
+  },
+  {
+   "id": "GU__T_du",
+   "index": 396
+  },
+  {
+   "id": "GU__f_area_du",
+   "index": 397
+  },
+  {
+   "id": "GU__T_jej1",
+   "index": 398
+  },
+  {
+   "id": "GU__f_area_jej1",
+   "index": 399
+  },
+  {
+   "id": "GU__T_jej2",
+   "index": 400
+  },
+  {
+   "id": "GU__f_area_jej2",
+   "index": 401
+  },
+  {
+   "id": "GU__T_ile1",
+   "index": 402
+  },
+  {
+   "id": "GU__f_area_ile1",
+   "index": 403
+  },
+  {
+   "id": "GU__T_ile2",
+   "index": 404
+  },
+  {
+   "id": "GU__f_area_ile2",
+   "index": 405
+  },
+  {
+   "id": "GU__T_cae",
+   "index": 406
+  },
+  {
+   "id": "GU__f_area_cae",
+   "index": 407
+  },
+  {
+   "id": "GU__T_asc",
+   "index": 408
+  },
+  {
+   "id": "GU__f_area_asc",
+   "index": 409
+  },
+  {
+   "id": "GU__T_tra",
+   "index": 410
+  },
+  {
+   "id": "GU__f_area_tra",
+   "index": 411
+  },
+  {
+   "id": "GU__T_des",
+   "index": 412
+  },
+  {
+   "id": "GU__f_area_des",
+   "index": 413
+  },
+  {
+   "id": "GU__T_sig",
+   "index": 414
+  },
+  {
+   "id": "GU__f_area_sig",
+   "index": 415
+  },
+  {
+   "id": "GU__T_rec",
+   "index": 416
+  },
+  {
+   "id": "GU__f_area_rec",
+   "index": 417
+  },
+  {
+   "id": "GU__T_st_fed",
+   "index": 418
+  },
+  {
+   "id": "Cout_si_dul",
+   "index": 419
+  },
+  {
+   "id": "GU__Qgu",
+   "index": 420
+  },
+  {
+   "id": "GU__PS_dul",
+   "index": 421
+  },
+  {
+   "id": "GU__Cu_ti_dul",
+   "index": 422
+  },
+  {
+   "id": "T_st_eff",
+   "index": 423
+  },
+  {
+   "id": "Cout_sp_dul",
+   "index": 424
+  },
+  {
+   "id": "SP__PS_dul",
+   "index": 425
+  },
+  {
+   "id": "SP__Cu_ti_dul",
+   "index": 426
+  },
+  {
+   "id": "Cout_pa_dul",
+   "index": 427
+  },
+  {
+   "id": "PA__PS_dul",
+   "index": 428
+  },
+  {
+   "id": "PA__Cu_ti_dul",
+   "index": 429
+  },
+  {
+   "id": "Cout_mu_dul",
+   "index": 430
+  },
+  {
+   "id": "MU__PS_dul",
+   "index": 431
+  },
+  {
+   "id": "MU__Cu_ti_dul",
+   "index": 432
+  },
+  {
+   "id": "Cout_sk_dul",
+   "index": 433
+  },
+  {
+   "id": "SK__PS_dul",
+   "index": 434
+  },
+  {
+   "id": "SK__Cu_ti_dul",
+   "index": 435
+  },
+  {
+   "id": "Cout_ad_dul",
+   "index": 436
+  },
+  {
+   "id": "AD__PS_dul",
+   "index": 437
+  },
+  {
+   "id": "AD__Cu_ti_dul",
+   "index": 438
+  },
+  {
+   "id": "Cout_bo_dul",
+   "index": 439
+  },
+  {
+   "id": "BO__PS_dul",
+   "index": 440
+  },
+  {
+   "id": "BO__Cu_ti_dul",
+   "index": 441
+  },
+  {
+   "id": "Cout_go_dul",
+   "index": 442
+  },
+  {
+   "id": "GO__PS_dul",
+   "index": 443
+  },
+  {
+   "id": "GO__Cu_ti_dul",
+   "index": 444
+  },
+  {
+   "id": "HBA1C__cf_units_per_mmole",
+   "index": 445
+  },
+  {
+   "id": "HBA1C__hba1c0",
+   "index": 446
+  },
+  {
+   "id": "HBA1C__hba1c_change",
+   "index": 447
+  },
+  {
+   "id": "HBA1C__hba1c_ratio",
+   "index": 448
+  },
+  {
+   "id": "HBA1C__hba1c_relchange",
+   "index": 449
+  },
+  {
+   "id": "HBA1C__fpg0",
+   "index": 450
+  },
+  {
+   "id": "HBA1C__fpg_change",
+   "index": 451
+  },
+  {
+   "id": "HBA1C__fpg_ratio",
+   "index": 452
+  },
+  {
+   "id": "HBA1C__fpg_relchange",
+   "index": 453
+  },
+  {
+   "id": "HBA1C__hb0",
+   "index": 454
+  },
+  {
+   "id": "HBA1C__fpg_baseline",
+   "index": 455
+  },
+  {
+   "id": "HBA1C__fpg_norm",
+   "index": 456
+  },
+  {
+   "id": "HBA1C__k_fpg",
+   "index": 457
+  },
+  {
+   "id": "HBA1C__Emax_glp1_fpg",
+   "index": 458
+  },
+  {
+   "id": "HBA1C__EC50_glp1_fpg",
+   "index": 459
+  },
+  {
+   "id": "HBA1C__f_trial_fpg",
+   "index": 460
+  },
+  {
+   "id": "HBA1C__k_hb_deg",
+   "index": 461
+  },
+  {
+   "id": "HBA1C__k_hb_syn",
+   "index": 462
+  },
+  {
+   "id": "HBA1C__G_off_fpg",
+   "index": 463
+  },
+  {
+   "id": "HBA1C__k_hb_gly",
+   "index": 464
+  },
+  {
+   "id": "BW",
+   "index": 465
+  },
+  {
+   "id": "BODYWEIGHT__BW0",
+   "index": 466
+  },
+  {
+   "id": "BODYWEIGHT__BW_change",
+   "index": 467
+  },
+  {
+   "id": "BODYWEIGHT__BW_ratio",
+   "index": 468
+  },
+  {
+   "id": "BODYWEIGHT__BW_relchange",
+   "index": 469
+  },
+  {
+   "id": "BODYWEIGHT__FAT",
+   "index": 470
+  },
+  {
+   "id": "BODYWEIGHT__FVad",
+   "index": 471
+  },
+  {
+   "id": "BODYWEIGHT__DSAT",
+   "index": 472
+  },
+  {
+   "id": "BODYWEIGHT__SEX",
+   "index": 473
+  },
+  {
+   "id": "BODYWEIGHT__conversion_cm_per_m",
+   "index": 474
+  },
+  {
+   "id": "BODYWEIGHT__Emax_SAT_glp1",
+   "index": 475
+  },
+  {
+   "id": "BODYWEIGHT__gamma_SAT_glp1",
+   "index": 476
+  },
+  {
+   "id": "BODYWEIGHT__EC50_SAT_glp1",
+   "index": 477
+  },
+  {
+   "id": "BODYWEIGHT__k_SAT_glp1",
+   "index": 478
+  },
+  {
+   "id": "BODYWEIGHT__LBW0",
+   "index": 479
+  },
+  {
+   "id": "BODYWEIGHT__VAT0",
+   "index": 480
+  },
+  {
+   "id": "BODYWEIGHT__FAT0",
+   "index": 481
+  },
+  {
+   "id": "BODYWEIGHT__SAT0",
+   "index": 482
+  },
+  {
+   "id": "BODYWEIGHT__LBW",
+   "index": 483
+  },
+  {
+   "id": "BODYWEIGHT__VAT",
+   "index": 484
+  },
+  {
+   "id": "BODYWEIGHT__SAT",
+   "index": 485
+  },
+  {
+   "id": "BODYWEIGHT__BSA",
+   "index": 486
+  },
+  {
+   "id": "BODYWEIGHT__BMI",
+   "index": 487
+  },
+  {
+   "id": "BODYWEIGHT__BFF",
+   "index": 488
+  },
+  {
+   "id": "J_iv_dul",
+   "index": 489
+  },
+  {
+   "id": "J_sc_dul",
+   "index": 490
+  },
+  {
+   "id": "J_sc_abs_dul",
+   "index": 491
+  },
+  {
+   "id": "J_sc_loss_dul",
+   "index": 492
+  },
+  {
+   "id": "LU__J_in_ve_pl_dul",
+   "index": 493
+  },
+  {
+   "id": "LU__J_out_pl_dul",
+   "index": 494
+  },
+  {
+   "id": "LU__J_ti_dul",
+   "index": 495
+  },
+  {
+   "id": "HE__J_in_ar_pl_dul",
+   "index": 496
+  },
+  {
+   "id": "HE__J_out_pl_dul",
+   "index": 497
+  },
+  {
+   "id": "HE__J_ti_dul",
+   "index": 498
+  },
+  {
+   "id": "BR__J_in_ar_pl_dul",
+   "index": 499
+  },
+  {
+   "id": "BR__J_out_pl_dul",
+   "index": 500
+  },
+  {
+   "id": "BR__J_ti_dul",
+   "index": 501
+  },
+  {
+   "id": "LI__J_in_ar_pl_dul",
+   "index": 502
+  },
+  {
+   "id": "LI__J_shunt_ar_pl_dul",
+   "index": 503
+  },
+  {
+   "id": "LI__J_in_po_pl_dul",
+   "index": 504
+  },
+  {
+   "id": "LI__J_shunt_po_pl_dul",
+   "index": 505
+  },
+  {
+   "id": "LI__J_out_pl_dul",
+   "index": 506
+  },
+  {
+   "id": "LI__J_ti_dul",
+   "index": 507
+  },
+  {
+   "id": "LI__DULCAT",
+   "index": 508
+  },
+  {
+   "id": "KI__J_in_ar_pl_dul",
+   "index": 509
+  },
+  {
+   "id": "KI__J_out_pl_dul",
+   "index": 510
+  },
+  {
+   "id": "KI__J_ti_dul",
+   "index": 511
+  },
+  {
+   "id": "ST__J_in_ar_pl_dul",
+   "index": 512
+  },
+  {
+   "id": "ST__J_out_pl_dul",
+   "index": 513
+  },
+  {
+   "id": "ST__J_ti_dul",
+   "index": 514
+  },
+  {
+   "id": "GU__J_in_ar_pl_dul",
+   "index": 515
+  },
+  {
+   "id": "GU__J_out_pl_dul",
+   "index": 516
+  },
+  {
+   "id": "GU__J_ti_dul",
+   "index": 517
+  },
+  {
+   "id": "GU__J_bile_dul",
+   "index": 518
+  },
+  {
+   "id": "SP__J_in_ar_pl_dul",
+   "index": 519
+  },
+  {
+   "id": "SP__J_out_pl_dul",
+   "index": 520
+  },
+  {
+   "id": "SP__J_ti_dul",
+   "index": 521
+  },
+  {
+   "id": "PA__J_in_ar_pl_dul",
+   "index": 522
+  },
+  {
+   "id": "PA__J_out_pl_dul",
+   "index": 523
+  },
+  {
+   "id": "PA__J_ti_dul",
+   "index": 524
+  },
+  {
+   "id": "MU__J_in_ar_pl_dul",
+   "index": 525
+  },
+  {
+   "id": "MU__J_out_pl_dul",
+   "index": 526
+  },
+  {
+   "id": "MU__J_ti_dul",
+   "index": 527
+  },
+  {
+   "id": "SK__J_in_ar_pl_dul",
+   "index": 528
+  },
+  {
+   "id": "SK__J_out_pl_dul",
+   "index": 529
+  },
+  {
+   "id": "SK__J_ti_dul",
+   "index": 530
+  },
+  {
+   "id": "AD__J_in_ar_pl_dul",
+   "index": 531
+  },
+  {
+   "id": "AD__J_out_pl_dul",
+   "index": 532
+  },
+  {
+   "id": "AD__J_ti_dul",
+   "index": 533
+  },
+  {
+   "id": "BO__J_in_ar_pl_dul",
+   "index": 534
+  },
+  {
+   "id": "BO__J_out_pl_dul",
+   "index": 535
+  },
+  {
+   "id": "BO__J_ti_dul",
+   "index": 536
+  },
+  {
+   "id": "GO__J_in_ar_pl_dul",
+   "index": 537
+  },
+  {
+   "id": "GO__J_out_pl_dul",
+   "index": 538
+  },
+  {
+   "id": "GO__J_ti_dul",
+   "index": 539
+  },
+  {
+   "id": "HBA1C__FPGC",
+   "index": 540
+  },
+  {
+   "id": "HBA1C__HBSYN",
+   "index": 541
+  },
+  {
+   "id": "HBA1C__HBDEG",
+   "index": 542
+  },
+  {
+   "id": "HBA1C__HBA1CDEG",
+   "index": 543
+  },
+  {
+   "id": "HBA1C__HBGLYC",
+   "index": 544
+  }
+ ],
+ "jacobian": {
+  "analytic": {
+   "n": 43,
+   "col_ptr": [
+    0,
+    2,
+    2,
+    4,
+    37,
+    52,
+    54,
+    57,
+    57,
+    57,
+    59,
+    62,
+    62,
+    65,
+    67,
+    70,
+    72,
+    75,
+    77,
+    80,
+    82,
+    85,
+    87,
+    90,
+    92,
+    95,
+    97,
+    100,
+    102,
+    105,
+    107,
+    112,
+    114,
+    119,
+    121,
+    124,
+    126,
+    129,
+    131,
+    134,
+    136,
+    137,
+    140,
+    142
+   ],
+   "row_idx": [
+    0,
+    5,
+    2,
+    10,
+    3,
+    4,
+    5,
+    6,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    41,
+    4,
+    5,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30,
+    32,
+    34,
+    36,
+    38,
+    5,
+    12,
+    5,
+    6,
+    18,
+    8,
+    9,
+    5,
+    10,
+    11,
+    4,
+    12,
+    13,
+    12,
+    13,
+    5,
+    14,
+    15,
+    14,
+    15,
+    5,
+    16,
+    17,
+    16,
+    17,
+    5,
+    18,
+    19,
+    18,
+    19,
+    5,
+    20,
+    21,
+    20,
+    21,
+    6,
+    22,
+    23,
+    22,
+    23,
+    6,
+    24,
+    25,
+    24,
+    25,
+    6,
+    26,
+    27,
+    26,
+    27,
+    6,
+    28,
+    29,
+    28,
+    29,
+    3,
+    5,
+    30,
+    31,
+    41,
+    30,
+    31,
+    3,
+    5,
+    32,
+    33,
+    41,
+    32,
+    33,
+    5,
+    34,
+    35,
+    34,
+    35,
+    5,
+    36,
+    37,
+    36,
+    37,
+    5,
+    38,
+    39,
+    38,
+    39,
+    40,
+    40,
+    41,
+    42,
+    40,
+    42
+   ]
+  }
+ },
+ "jacobian_p": {
+  "rows": 43,
+  "col_ptr": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   5,
+   5,
+   38,
+   38,
+   38,
+   38,
+   38,
+   38,
+   38,
+   38,
+   38,
+   38,
+   38,
+   38,
+   38,
+   38,
+   38,
+   38,
+   55,
+   59,
+   61,
+   61,
+   61,
+   94,
+   127,
+   160,
+   177,
+   177,
+   210,
+   210,
+   210,
+   243,
+   249,
+   254,
+   287,
+   292,
+   297,
+   303,
+   309,
+   315,
+   321,
+   327,
+   334,
+   367,
+   372,
+   377,
+   377,
+   377,
+   377,
+   377,
+   377,
+   380,
+   383,
+   386,
+   389,
+   394,
+   399,
+   404,
+   409,
+   414,
+   417,
+   420,
+   423,
+   426,
+   429,
+   444,
+   446,
+   449,
+   449,
+   449,
+   449,
+   449,
+   449,
+   449,
+   449,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   482,
+   485,
+   488,
+   491,
+   494,
+   499,
+   504,
+   509,
+   514,
+   519,
+   522,
+   525,
+   528,
+   531,
+   534,
+   537,
+   537,
+   537,
+   542,
+   542,
+   542,
+   542,
+   542,
+   542,
+   546,
+   546,
+   574,
+   602,
+   628,
+   654,
+   654,
+   656,
+   656,
+   656,
+   658,
+   658,
+   660,
+   662,
+   665,
+   668,
+   670,
+   672,
+   672,
+   672,
+   672,
+   672,
+   672,
+   672,
+   672,
+   672,
+   672,
+   672,
+   672,
+   672,
+   672,
+   672,
+   672,
+   672,
+   672,
+   672,
+   672,
+   672,
+   672,
+   672,
+   674,
+   674,
+   674,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   675,
+   677,
+   677,
+   677,
+   677,
+   677,
+   678,
+   678,
+   678,
+   678,
+   678,
+   678,
+   679,
+   680,
+   681,
+   682,
+   683,
+   685,
+   685,
+   687,
+   689,
+   689,
+   722,
+   722,
+   722,
+   722,
+   722,
+   722,
+   755,
+   755,
+   756,
+   757,
+   758,
+   759,
+   759,
+   759,
+   759,
+   759,
+   759,
+   759,
+   759,
+   759,
+   759,
+   759
+  ],
+  "row_idx": [
+   8,
+   9,
+   40,
+   41,
+   42,
+   3,
+   4,
+   5,
+   6,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   41,
+   4,
+   5,
+   6,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24,
+   26,
+   28,
+   30,
+   32,
+   34,
+   36,
+   38,
+   4,
+   5,
+   6,
+   18,
+   18,
+   19,
+   3,
+   4,
+   5,
+   6,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   41,
+   3,
+   4,
+   5,
+   6,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   41,
+   3,
+   4,
+   5,
+   6,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   41,
+   4,
+   5,
+   6,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24,
+   26,
+   28,
+   30,
+   32,
+   34,
+   36,
+   38,
+   3,
+   4,
+   5,
+   6,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   41,
+   3,
+   4,
+   5,
+   6,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   41,
+   4,
+   5,
+   12,
+   13,
+   34,
+   35,
+   5,
+   14,
+   15,
+   34,
+   35,
+   3,
+   4,
+   5,
+   6,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   41,
+   5,
+   18,
+   19,
+   34,
+   35,
+   5,
+   20,
+   21,
+   34,
+   35,
+   5,
+   6,
+   22,
+   23,
+   34,
+   35,
+   5,
+   6,
+   24,
+   25,
+   34,
+   35,
+   5,
+   6,
+   24,
+   25,
+   34,
+   35,
+   5,
+   6,
+   26,
+   27,
+   34,
+   35,
+   5,
+   6,
+   28,
+   29,
+   34,
+   35,
+   3,
+   5,
+   30,
+   31,
+   34,
+   35,
+   41,
+   3,
+   4,
+   5,
+   6,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   41,
+   5,
+   34,
+   35,
+   36,
+   37,
+   5,
+   34,
+   35,
+   38,
+   39,
+   4,
+   5,
+   14,
+   4,
+   5,
+   16,
+   4,
+   5,
+   18,
+   4,
+   5,
+   20,
+   4,
+   5,
+   6,
+   18,
+   22,
+   4,
+   5,
+   6,
+   18,
+   24,
+   4,
+   5,
+   6,
+   18,
+   24,
+   4,
+   5,
+   6,
+   18,
+   26,
+   4,
+   5,
+   6,
+   18,
+   28,
+   4,
+   5,
+   30,
+   4,
+   5,
+   32,
+   4,
+   5,
+   34,
+   4,
+   5,
+   36,
+   4,
+   5,
+   38,
+   4,
+   5,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24,
+   26,
+   28,
+   30,
+   32,
+   34,
+   36,
+   38,
+   5,
+   12,
+   5,
+   6,
+   18,
+   3,
+   4,
+   5,
+   6,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   41,
+   4,
+   5,
+   14,
+   4,
+   5,
+   16,
+   4,
+   5,
+   18,
+   4,
+   5,
+   20,
+   4,
+   5,
+   6,
+   18,
+   22,
+   4,
+   5,
+   6,
+   18,
+   24,
+   4,
+   5,
+   6,
+   18,
+   24,
+   4,
+   5,
+   6,
+   18,
+   26,
+   4,
+   5,
+   6,
+   18,
+   28,
+   4,
+   5,
+   30,
+   4,
+   5,
+   32,
+   4,
+   5,
+   34,
+   4,
+   5,
+   36,
+   4,
+   5,
+   38,
+   4,
+   5,
+   12,
+   5,
+   20,
+   21,
+   34,
+   35,
+   0,
+   2,
+   5,
+   10,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   8,
+   9,
+   0,
+   5,
+   0,
+   1,
+   2,
+   10,
+   5,
+   10,
+   11,
+   5,
+   10,
+   11,
+   3,
+   41,
+   3,
+   41,
+   18,
+   19,
+   19,
+   40,
+   42,
+   41,
+   41,
+   41,
+   41,
+   41,
+   41,
+   40,
+   42,
+   40,
+   42,
+   40,
+   42,
+   3,
+   4,
+   5,
+   6,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   41,
+   3,
+   4,
+   5,
+   6,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   41,
+   3,
+   3,
+   3,
+   3
+  ]
+ },
+ "events": [],
+ "n_roots": 0,
+ "n_discontinuity_roots": 0,
+ "n_constants": 182,
+ "units": {
+  "AD__Cpl_dul": "mmol",
+  "AD__Cti_dul": "mmol",
+  "AD__Cu_ti_dul": "mmol/l",
+  "AD__J_in_ar_pl_dul": "mmol/min",
+  "AD__J_out_pl_dul": "mmol/min",
+  "AD__J_ti_dul": "mmol/min",
+  "AD__PS_dul": "l/min",
+  "AD__Vpl": "litre",
+  "AD__Vti": "litre",
+  "Afeces_dul": "mmol",
+  "Ainfused_dul": "mg",
+  "Aloss_sc_dul": "mmol",
+  "Asc_dul": "mmol",
+  "Aurine_dul": "mmol",
+  "BMI": "kg/m^2",
+  "BODYWEIGHT__BFF": "dimensionless",
+  "BODYWEIGHT__BMI": "kg/m^2",
+  "BODYWEIGHT__BSA": "m^2",
+  "BODYWEIGHT__BW0": "kg",
+  "BODYWEIGHT__BW_change": "kg",
+  "BODYWEIGHT__BW_ratio": "dimensionless",
+  "BODYWEIGHT__BW_relchange": "dimensionless",
+  "BODYWEIGHT__DSAT": "kg",
+  "BODYWEIGHT__EC50_SAT_glp1": "mmol/l",
+  "BODYWEIGHT__Emax_SAT_glp1": "dimensionless",
+  "BODYWEIGHT__FAT": "kg",
+  "BODYWEIGHT__FAT0": "kg",
+  "BODYWEIGHT__FVad": "l/kg",
+  "BODYWEIGHT__LBW": "kg",
+  "BODYWEIGHT__LBW0": "kg",
+  "BODYWEIGHT__SAT": "kg",
+  "BODYWEIGHT__SAT0": "kg",
+  "BODYWEIGHT__SEX": "dimensionless",
+  "BODYWEIGHT__VAT": "kg",
+  "BODYWEIGHT__VAT0": "kg",
+  "BODYWEIGHT__conversion_cm_per_m": "cm/m",
+  "BODYWEIGHT__gamma_SAT_glp1": "dimensionless",
+  "BODYWEIGHT__k_SAT_glp1": "1/min",
+  "BO__Cpl_dul": "mmol",
+  "BO__Cti_dul": "mmol",
+  "BO__Cu_ti_dul": "mmol/l",
+  "BO__J_in_ar_pl_dul": "mmol/min",
+  "BO__J_out_pl_dul": "mmol/min",
+  "BO__J_ti_dul": "mmol/min",
+  "BO__PS_dul": "l/min",
+  "BO__Vpl": "litre",
+  "BO__Vti": "litre",
+  "BP_dul": "dimensionless",
+  "BR__Cpl_dul": "mmol",
+  "BR__Cti_dul": "mmol",
+  "BR__Cu_ti_dul": "mmol/l",
+  "BR__J_in_ar_pl_dul": "mmol/min",
+  "BR__J_out_pl_dul": "mmol/min",
+  "BR__J_ti_dul": "mmol/min",
+  "BR__PS_dul": "l/min",
+  "BR__Vpl": "litre",
+  "BR__Vti": "litre",
+  "BSA": "m^2",
+  "BSA_ref": "m^2",
+  "BW": "kg",
+  "BW_ref": "kg",
+  "CA_severity": "dimensionless",
+  "CKD_hepatic": "dimensionless",
+  "CO": "l/min",
+  "CO_base": "l/min",
+  "CO_ref": "l/min",
+  "CP_severity": "dimensionless",
+  "Car_blood_dul": "mmol/l",
+  "Car_dul": "mmol",
+  "Car_free_dul": "mmol/l",
+  "Carm_blood_dul": "mmol/l",
+  "Carm_dul": "mmol/l",
+  "Carm_free_dul": "mmol/l",
+  "Cbile_dul": "mmol",
+  "Chv_blood_dul": "mmol/l",
+  "Chv_dul": "mmol/l",
+  "Chv_free_dul": "mmol/l",
+  "Cout_ad_dul": "mmol/l",
+  "Cout_bo_dul": "mmol/l",
+  "Cout_br_dul": "mmol/l",
+  "Cout_go_dul": "mmol/l",
+  "Cout_he_dul": "mmol/l",
+  "Cout_ki_dul": "mmol/l",
+  "Cout_li_dul": "mmol/l",
+  "Cout_lu_dul": "mmol/l",
+  "Cout_mu_dul": "mmol/l",
+  "Cout_pa_dul": "mmol/l",
+  "Cout_si_dul": "mmol/l",
+  "Cout_sk_dul": "mmol/l",
+  "Cout_sp_dul": "mmol/l",
+  "Cout_st_dul": "mmol/l",
+  "Cpo_blood_dul": "mmol/l",
+  "Cpo_dul": "mmol",
+  "Cpo_free_dul": "mmol/l",
+  "Cve_blood_dul": "mmol/l",
+  "Cve_dul": "mmol",
+  "Cve_free_dul": "mmol/l",
+  "FED": "dimensionless",
+  "FFM": "kg",
+  "FFM_ref": "kg",
+  "GFR": "l/min",
+  "GFR_base": "l/min",
+  "GFR_ref": "l/min",
+  "GO__Cpl_dul": "mmol",
+  "GO__Cti_dul": "mmol",
+  "GO__Cu_ti_dul": "mmol/l",
+  "GO__J_in_ar_pl_dul": "mmol/min",
+  "GO__J_out_pl_dul": "mmol/min",
+  "GO__J_ti_dul": "mmol/min",
+  "GO__PS_dul": "l/min",
+  "GO__Vpl": "litre",
+  "GO__Vti": "litre",
+  "GU__Cpl_dul": "mmol",
+  "GU__Cti_dul": "mmol",
+  "GU__Cu_ti_dul": "mmol/l",
+  "GU__J_bile_dul": "mmol/min",
+  "GU__J_in_ar_pl_dul": "mmol/min",
+  "GU__J_out_pl_dul": "mmol/min",
+  "GU__J_ti_dul": "mmol/min",
+  "GU__PS_dul": "l/min",
+  "GU__Qgu": "l/min",
+  "GU__T_asc": "min",
+  "GU__T_cae": "min",
+  "GU__T_des": "min",
+  "GU__T_du": "min",
+  "GU__T_ile1": "min",
+  "GU__T_ile2": "min",
+  "GU__T_jej1": "min",
+  "GU__T_jej2": "min",
+  "GU__T_rec": "min",
+  "GU__T_sig": "min",
+  "GU__T_st": "min",
+  "GU__T_st_fed": "min",
+  "GU__T_tra": "min",
+  "GU__Vgu": "litre",
+  "GU__Vlumen_asc": "litre",
+  "GU__Vlumen_cae": "litre",
+  "GU__Vlumen_des": "litre",
+  "GU__Vlumen_du": "litre",
+  "GU__Vlumen_ile1": "litre",
+  "GU__Vlumen_ile2": "litre",
+  "GU__Vlumen_jej1": "litre",
+  "GU__Vlumen_jej2": "litre",
+  "GU__Vlumen_rec": "litre",
+  "GU__Vlumen_sig": "litre",
+  "GU__Vlumen_st": "litre",
+  "GU__Vlumen_tra": "litre",
+  "GU__Vpl": "litre",
+  "GU__Vti": "litre",
+  "GU__f_area_asc": "dimensionless",
+  "GU__f_area_cae": "dimensionless",
+  "GU__f_area_des": "dimensionless",
+  "GU__f_area_du": "dimensionless",
+  "GU__f_area_ile1": "dimensionless",
+  "GU__f_area_ile2": "dimensionless",
+  "GU__f_area_jej1": "dimensionless",
+  "GU__f_area_jej2": "dimensionless",
+  "GU__f_area_rec": "dimensionless",
+  "GU__f_area_sig": "dimensionless",
+  "GU__f_area_tra": "dimensionless",
+  "GU__f_vas_gu": "dimensionless",
+  "HBA1C__EC50_glp1_fpg": "mmol/l",
+  "HBA1C__Emax_glp1_fpg": "dimensionless",
+  "HBA1C__FPGC": "mmol/min",
+  "HBA1C__G_off_fpg": "mmol/l",
+  "HBA1C__HBA1CDEG": "mmol/min",
+  "HBA1C__HBDEG": "mmol/min",
+  "HBA1C__HBGLYC": "mmol/min",
+  "HBA1C__HBSYN": "mmol/min",
+  "HBA1C__Vext": "litre",
+  "HBA1C__cf_units_per_mmole": "1/mmol",
+  "HBA1C__f_trial_fpg": "dimensionless",
+  "HBA1C__fpg": "mmol",
+  "HBA1C__fpg0": "mmol/l",
+  "HBA1C__fpg_baseline": "mmol/l",
+  "HBA1C__fpg_change": "mmol/l",
+  "HBA1C__fpg_norm": "mmol/l",
+  "HBA1C__fpg_ratio": "dimensionless",
+  "HBA1C__fpg_relchange": "dimensionless",
+  "HBA1C__hb": "dimensionless",
+  "HBA1C__hb0": "dimensionless",
+  "HBA1C__hb_total": "dimensionless",
+  "HBA1C__hba1c": "dimensionless",
+  "HBA1C__hba1c0": "dimensionless",
+  "HBA1C__hba1c_change": "dimensionless",
+  "HBA1C__hba1c_ratio": "dimensionless",
+  "HBA1C__hba1c_relchange": "dimensionless",
+  "HBA1C__k_fpg": "l/min",
+  "HBA1C__k_hb_deg": "mmol/min",
+  "HBA1C__k_hb_gly": "l/min",
+  "HBA1C__k_hb_syn": "mmol/min",
+  "HCT": "dimensionless",
+  "HCT_ref": "dimensionless",
+  "HEIGHT": "cm",
+  "HEIGHT_ref": "cm",
+  "HE__Cpl_dul": "mmol",
+  "HE__Cti_dul": "mmol",
+  "HE__Cu_ti_dul": "mmol/l",
+  "HE__J_in_ar_pl_dul": "mmol/min",
+  "HE__J_out_pl_dul": "mmol/min",
+  "HE__J_ti_dul": "mmol/min",
+  "HE__PS_dul": "l/min",
+  "HE__Vpl": "litre",
+  "HE__Vti": "litre",
+  "HF_severity": "dimensionless",
+  "IVDOSE_dul": "mg",
+  "J_iv_dul": "mmol/min",
+  "J_sc_abs_dul": "mmol/min",
+  "J_sc_dul": "mmol/min",
+  "J_sc_loss_dul": "mmol/min",
+  "KI__Cpl_dul": "mmol",
+  "KI__Cti_dul": "mmol",
+  "KI__Cu_ti_dul": "mmol/l",
+  "KI__J_in_ar_pl_dul": "mmol/min",
+  "KI__J_out_pl_dul": "mmol/min",
+  "KI__J_ti_dul": "mmol/min",
+  "KI__PS_dul": "l/min",
+  "KI__Vpl": "litre",
+  "KI__Vti": "litre",
+  "Kiv_dul": "1/min",
+  "Kp_dul": "dimensionless",
+  "LI__Cpl_dul": "mmol",
+  "LI__Cti_dul": "mmol",
+  "LI__Cu_ti_dul": "mmol/l",
+  "LI__DULCAT": "mmol/min",
+  "LI__DULCAT_k": "1/min",
+  "LI__J_in_ar_pl_dul": "mmol/min",
+  "LI__J_in_po_pl_dul": "mmol/min",
+  "LI__J_out_pl_dul": "mmol/min",
+  "LI__J_shunt_ar_pl_dul": "mmol/min",
+  "LI__J_shunt_po_pl_dul": "mmol/min",
+  "LI__J_ti_dul": "mmol/min",
+  "LI__PS_dul": "l/min",
+  "LI__Vpl": "litre",
+  "LI__Vti": "litre",
+  "LI__kps_dul": "1/min",
+  "LU__Cpl_dul": "mmol",
+  "LU__Cti_dul": "mmol",
+  "LU__Cu_ti_dul": "mmol/l",
+  "LU__J_in_ve_pl_dul": "mmol/min",
+  "LU__J_out_pl_dul": "mmol/min",
+  "LU__J_ti_dul": "mmol/min",
+  "LU__PS_dul": "l/min",
+  "LU__Vpl": "litre",
+  "LU__Vti": "litre",
+  "MU__Cpl_dul": "mmol",
+  "MU__Cti_dul": "mmol",
+  "MU__Cu_ti_dul": "mmol/l",
+  "MU__J_in_ar_pl_dul": "mmol/min",
+  "MU__J_out_pl_dul": "mmol/min",
+  "MU__J_ti_dul": "mmol/min",
+  "MU__PS_dul": "l/min",
+  "MU__Vpl": "litre",
+  "MU__Vti": "litre",
+  "Mad": "kg",
+  "Mbo": "kg",
+  "Mbo_ref": "kg",
+  "Mbr": "kg",
+  "Mbr_ref": "kg",
+  "Mgo": "kg",
+  "Mgo_ref": "kg",
+  "Mhe": "kg",
+  "Mhe_ref": "kg",
+  "Mki": "kg",
+  "Mki_ref": "kg",
+  "Mla": "kg",
+  "Mla_ref": "kg",
+  "Mlean": "kg",
+  "Mli": "kg",
+  "Mli_ref": "kg",
+  "Mlu": "kg",
+  "Mlu_ref": "kg",
+  "Mmu": "kg",
+  "Mmu_ref": "kg",
+  "Mpa": "kg",
+  "Mpa_ref": "kg",
+  "Mr_dul": "g/mol",
+  "Msi": "kg",
+  "Msi_ref": "kg",
+  "Msk": "kg",
+  "Msk_ref": "kg",
+  "Msp": "kg",
+  "Msp_ref": "kg",
+  "Mst": "kg",
+  "Mst_ref": "kg",
+  "PA__Cpl_dul": "mmol",
+  "PA__Cti_dul": "mmol",
+  "PA__Cu_ti_dul": "mmol/l",
+  "PA__J_in_ar_pl_dul": "mmol/min",
+  "PA__J_out_pl_dul": "mmol/min",
+  "PA__J_ti_dul": "mmol/min",
+  "PA__PS_dul": "l/min",
+  "PA__Vpl": "litre",
+  "PA__Vti": "litre",
+  "Qad": "l/min",
+  "Qbo": "l/min",
+  "Qbr": "l/min",
+  "Qgo": "l/min",
+  "Qh": "l/min",
+  "Qha": "l/min",
+  "Qhe": "l/min",
+  "Qki": "l/min",
+  "Qla": "l/min",
+  "Qli": "l/min",
+  "Qlu": "l/min",
+  "Qmu": "l/min",
+  "Qpa": "l/min",
+  "Qpo": "l/min",
+  "Qsi": "l/min",
+  "Qsk": "l/min",
+  "Qsp": "l/min",
+  "Qst": "l/min",
+  "Ri_dul": "mg/min",
+  "SCDOSE_dul": "mg",
+  "SK__Cpl_dul": "mmol",
+  "SK__Cti_dul": "mmol",
+  "SK__Cu_ti_dul": "mmol/l",
+  "SK__J_in_ar_pl_dul": "mmol/min",
+  "SK__J_out_pl_dul": "mmol/min",
+  "SK__J_ti_dul": "mmol/min",
+  "SK__PS_dul": "l/min",
+  "SK__Vpl": "litre",
+  "SK__Vti": "litre",
+  "SP__Cpl_dul": "mmol",
+  "SP__Cti_dul": "mmol",
+  "SP__Cu_ti_dul": "mmol/l",
+  "SP__J_in_ar_pl_dul": "mmol/min",
+  "SP__J_out_pl_dul": "mmol/min",
+  "SP__J_ti_dul": "mmol/min",
+  "SP__PS_dul": "l/min",
+  "SP__Vpl": "litre",
+  "SP__Vti": "litre",
+  "ST__Cpl_dul": "mmol",
+  "ST__Cti_dul": "mmol",
+  "ST__Cu_ti_dul": "mmol/l",
+  "ST__J_in_ar_pl_dul": "mmol/min",
+  "ST__J_out_pl_dul": "mmol/min",
+  "ST__J_ti_dul": "mmol/min",
+  "ST__PS_dul": "l/min",
+  "ST__Vpl": "litre",
+  "ST__Vti": "litre",
+  "SV_tis": "dimensionless",
+  "T_st_eff": "min",
+  "Vad": "litre",
+  "Var": "litre",
+  "Var_bc": "litre",
+  "Var_pl": "litre",
+  "Vbile": "litre",
+  "Vblood": "litre",
+  "Vblood_ref": "litre",
+  "Vbo": "litre",
+  "Vbr": "litre",
+  "Vfeces": "litre",
+  "Vgo": "litre",
+  "Vhe": "litre",
+  "Vki": "litre",
+  "Vla": "litre",
+  "Vli": "litre",
+  "Vlu": "litre",
+  "Vmu": "litre",
+  "Vpa": "litre",
+  "Vpo": "litre",
+  "Vpo_bc": "litre",
+  "Vpo_pl": "litre",
+  "Vsc": "litre",
+  "Vsi": "litre",
+  "Vsk": "litre",
+  "Vsp": "litre",
+  "Vst": "litre",
+  "Vti_total_ref_dul": "litre",
+  "Vurine": "litre",
+  "Vve": "litre",
+  "Vve_bc": "litre",
+  "Vve_pl": "litre",
+  "[AD__Cpl_dul]": "mmol/litre",
+  "[AD__Cti_dul]": "mmol/litre",
+  "[Afeces_dul]": "mmol/litre",
+  "[Aloss_sc_dul]": "mmol/litre",
+  "[Asc_dul]": "mmol/litre",
+  "[Aurine_dul]": "mmol/litre",
+  "[BO__Cpl_dul]": "mmol/litre",
+  "[BO__Cti_dul]": "mmol/litre",
+  "[BR__Cpl_dul]": "mmol/litre",
+  "[BR__Cti_dul]": "mmol/litre",
+  "[Car_dul]": "mmol/litre",
+  "[Cbile_dul]": "mmol/litre",
+  "[Cpo_dul]": "mmol/litre",
+  "[Cve_dul]": "mmol/litre",
+  "[GO__Cpl_dul]": "mmol/litre",
+  "[GO__Cti_dul]": "mmol/litre",
+  "[GU__Cpl_dul]": "mmol/litre",
+  "[GU__Cti_dul]": "mmol/litre",
+  "[HBA1C__fpg]": "mmol/litre",
+  "[HBA1C__hb]": "dimensionless/litre",
+  "[HBA1C__hb_total]": "dimensionless/litre",
+  "[HBA1C__hba1c]": "dimensionless/litre",
+  "[HE__Cpl_dul]": "mmol/litre",
+  "[HE__Cti_dul]": "mmol/litre",
+  "[KI__Cpl_dul]": "mmol/litre",
+  "[KI__Cti_dul]": "mmol/litre",
+  "[LI__Cpl_dul]": "mmol/litre",
+  "[LI__Cti_dul]": "mmol/litre",
+  "[LU__Cpl_dul]": "mmol/litre",
+  "[LU__Cti_dul]": "mmol/litre",
+  "[MU__Cpl_dul]": "mmol/litre",
+  "[MU__Cti_dul]": "mmol/litre",
+  "[PA__Cpl_dul]": "mmol/litre",
+  "[PA__Cti_dul]": "mmol/litre",
+  "[SK__Cpl_dul]": "mmol/litre",
+  "[SK__Cti_dul]": "mmol/litre",
+  "[SP__Cpl_dul]": "mmol/litre",
+  "[SP__Cti_dul]": "mmol/litre",
+  "[ST__Cpl_dul]": "mmol/litre",
+  "[ST__Cti_dul]": "mmol/litre",
+  "eGFR": "l/min",
+  "fQad": "dimensionless",
+  "fQbo": "dimensionless",
+  "fQbr": "dimensionless",
+  "fQgo": "dimensionless",
+  "fQhe": "dimensionless",
+  "fQki": "dimensionless",
+  "fQla": "dimensionless",
+  "fQli": "dimensionless",
+  "fQmu": "dimensionless",
+  "fQpa": "dimensionless",
+  "fQsi": "dimensionless",
+  "fQsk": "dimensionless",
+  "fQsp": "dimensionless",
+  "fQst": "dimensionless",
+  "fVar": "dimensionless",
+  "fVpo": "dimensionless",
+  "fVve": "dimensionless",
+  "f_Qad": "dimensionless",
+  "f_Qbo": "dimensionless",
+  "f_Qbr": "dimensionless",
+  "f_Qgo": "dimensionless",
+  "f_Qhe": "dimensionless",
+  "f_Qki": "dimensionless",
+  "f_Qla": "dimensionless",
+  "f_Qli": "dimensionless",
+  "f_Qmu": "dimensionless",
+  "f_Qpa": "dimensionless",
+  "f_Qsi": "dimensionless",
+  "f_Qsk": "dimensionless",
+  "f_Qsp": "dimensionless",
+  "f_Qst": "dimensionless",
+  "f_cardiac_function": "dimensionless",
+  "f_functional": "dimensionless",
+  "f_int_ad": "dimensionless",
+  "f_int_bo": "dimensionless",
+  "f_int_br": "dimensionless",
+  "f_int_go": "dimensionless",
+  "f_int_he": "dimensionless",
+  "f_int_ki": "dimensionless",
+  "f_int_la": "dimensionless",
+  "f_int_li": "dimensionless",
+  "f_int_lu": "dimensionless",
+  "f_int_mu": "dimensionless",
+  "f_int_pa": "dimensionless",
+  "f_int_si": "dimensionless",
+  "f_int_sk": "dimensionless",
+  "f_int_sp": "dimensionless",
+  "f_int_st": "dimensionless",
+  "f_renal_function": "dimensionless",
+  "f_resection": "dimensionless",
+  "f_sc_dul": "dimensionless",
+  "f_shunt": "dimensionless",
+  "f_vas_ad": "dimensionless",
+  "f_vas_bo": "dimensionless",
+  "f_vas_br": "dimensionless",
+  "f_vas_go": "dimensionless",
+  "f_vas_he": "dimensionless",
+  "f_vas_ki": "dimensionless",
+  "f_vas_la": "dimensionless",
+  "f_vas_li": "dimensionless",
+  "f_vas_lu": "dimensionless",
+  "f_vas_mu": "dimensionless",
+  "f_vas_pa": "dimensionless",
+  "f_vas_si": "dimensionless",
+  "f_vas_sk": "dimensionless",
+  "f_vas_sp": "dimensionless",
+  "f_vas_st": "dimensionless",
+  "fage_FFM": "dimensionless",
+  "fage_GFR": "dimensionless",
+  "fage_HCT": "dimensionless",
+  "fage_Qbr": "dimensionless",
+  "fage_Qki": "dimensionless",
+  "fage_Qli": "dimensionless",
+  "fage_Qother": "dimensionless",
+  "fage_Qrest": "dimensionless",
+  "fca_agp": "dimensionless",
+  "fca_albumin": "dimensionless",
+  "fca_hematocrit": "dimensionless",
+  "fckd_gastric_emptying_time": "dimensionless",
+  "fckd_hematocrit": "dimensionless",
+  "fckd_kidney_flow": "dimensionless",
+  "fckd_kidney_volume": "dimensionless",
+  "fckd_plasma_protein": "dimensionless",
+  "fckd_si_transit_time": "dimensionless",
+  "fcp_agp": "dimensionless",
+  "fcp_albumin": "dimensionless",
+  "fcp_cardiac_index": "dimensionless",
+  "fcp_functional_liver": "dimensionless",
+  "fcp_gfr": "dimensionless",
+  "fcp_hematocrit": "dimensionless",
+  "fcp_hepatic_artery_flow": "dimensionless",
+  "fcp_kidney_flow": "dimensionless",
+  "fcp_rest_flow": "dimensionless",
+  "fcp_shunt": "dimensionless",
+  "fhf_kidney_flow": "dimensionless",
+  "fhf_liver_flow": "dimensionless",
+  "fhf_peripheral_flow": "dimensionless",
+  "fimp_CO": "dimensionless",
+  "fimp_GFR": "dimensionless",
+  "fimp_HCT": "dimensionless",
+  "fimp_Mki": "dimensionless",
+  "fimp_Qad": "dimensionless",
+  "fimp_Qbo": "dimensionless",
+  "fimp_Qbr": "dimensionless",
+  "fimp_Qgo": "dimensionless",
+  "fimp_Qhe": "dimensionless",
+  "fimp_Qki": "dimensionless",
+  "fimp_Qla": "dimensionless",
+  "fimp_Qli": "dimensionless",
+  "fimp_Qmu": "dimensionless",
+  "fimp_Qpa": "dimensionless",
+  "fimp_Qsi": "dimensionless",
+  "fimp_Qsk": "dimensionless",
+  "fimp_Qsp": "dimensionless",
+  "fimp_Qst": "dimensionless",
+  "fimp_agp": "dimensionless",
+  "fimp_albumin": "dimensionless",
+  "fimp_plasma_protein": "dimensionless",
+  "fimp_t_si": "dimensionless",
+  "fimp_t_stomach": "dimensionless",
+  "ftissue_dul": "l/min",
+  "fu_dul": "dimensionless",
+  "fu_ref_dul": "dimensionless",
+  "k_bile": "1/min",
+  "ka_dul": "1/hr",
+  "ka_sc_dul": "1/hr",
+  "ti_dul": "second",
+  "ti_sc_dul": "second",
+  "time": "min",
+  "w_arm_mu": "dimensionless",
+  "w_arm_sk": "dimensionless"
+ },
+ "time_unit": "min",
+ "initial_assignments": [
+  "f_shunt",
+  "f_functional",
+  "BSA_ref",
+  "FFM_ref",
+  "HCT_ref",
+  "HCT",
+  "fage_Qrest",
+  "fage_Qother",
+  "fQhe",
+  "fQbr",
+  "fQli",
+  "fQki",
+  "fQst",
+  "fQsi",
+  "fQla",
+  "fQsp",
+  "fQpa",
+  "fQmu",
+  "fQsk",
+  "fQad",
+  "fQbo",
+  "fQgo",
+  "Mbr",
+  "fcp_functional_liver",
+  "fcp_hepatic_artery_flow",
+  "fcp_kidney_flow",
+  "fcp_cardiac_index",
+  "fcp_gfr",
+  "fcp_albumin",
+  "fcp_agp",
+  "fcp_hematocrit",
+  "fcp_shunt",
+  "fcp_rest_flow",
+  "eGFR",
+  "fckd_plasma_protein",
+  "fckd_hematocrit",
+  "fckd_kidney_volume",
+  "fckd_kidney_flow",
+  "fckd_gastric_emptying_time",
+  "fckd_si_transit_time",
+  "fhf_liver_flow",
+  "fhf_kidney_flow",
+  "fhf_peripheral_flow",
+  "fca_albumin",
+  "fca_agp",
+  "fca_hematocrit",
+  "fimp_Qhe",
+  "fimp_Qbr",
+  "fimp_Qli",
+  "fimp_Qki",
+  "fimp_Qst",
+  "fimp_Qsi",
+  "fimp_Qla",
+  "fimp_Qsp",
+  "fimp_Qpa",
+  "fimp_Qmu",
+  "fimp_Qsk",
+  "fimp_Qad",
+  "fimp_Qbo",
+  "fimp_Qgo",
+  "fimp_CO",
+  "fimp_GFR",
+  "fimp_HCT",
+  "fimp_Mki",
+  "fimp_albumin",
+  "fimp_agp",
+  "fimp_plasma_protein",
+  "fimp_t_stomach",
+  "fimp_t_si",
+  "fu_dul",
+  "BP_dul",
+  "T_st_eff",
+  "HBA1C__k_hb_gly"
+ ],
+ "autonomous": true
+}

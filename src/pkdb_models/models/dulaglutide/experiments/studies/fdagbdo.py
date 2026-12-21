@@ -53,10 +53,12 @@ class FDAGBDO(DulaglutideSimulationExperiment):
         """Get the mean, SD and number of the subjects per group and time.
 
         Fig. 45 shows a point per subject and time without the identity of the
-        subjects, the statistics of the groups are calculated from them.
+        subjects, the statistics of the groups are calculated from them. The
+        identical points of several subjects are one row with their count.
         """
         dsets = {}
         df = self.load_dataframe("Fig45")
+        df = df.loc[df.index.repeat(df["count"])]
         for group, df_group in df.groupby("group"):
             stats = (
                 df_group.groupby("time")["mean"]
@@ -115,7 +117,7 @@ class FDAGBDO(DulaglutideSimulationExperiment):
                     self,
                     task=f"task_dul_{group}",
                     xid="time",
-                    yid="[Cvep_dul]",
+                    yid="Carm_dul",
                 ),
                 metadata=PKPDMappingMetaData(
                     tissue=Tissue.PLASMA,
@@ -147,7 +149,7 @@ class FDAGBDO(DulaglutideSimulationExperiment):
         plots[0].add_data(
             task="task_dul_control",
             xid="time",
-            yid="[Cvep_dul]",
+            yid="Carm_dul",
             label="all groups",
             color=self.colors["control"],
         )
